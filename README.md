@@ -1,4 +1,4 @@
-# VIT Study Material
+# CramKit Study Material (VIT)
 
 Open, community-written study notes for VIT courses, as plain Markdown. Organised the way the courses are taught: **course → module → topic**.
 
@@ -42,8 +42,8 @@ The `NN-` prefix sets the order, so modules and topics appear in syllabus order.
 Everything is static, no API key needed:
 
 ```
-https://raw.githubusercontent.com/<owner>/vit-study-material/main/index.json
-https://raw.githubusercontent.com/<owner>/vit-study-material/main/courses/<CODE>/<module>/<topic>.md
+https://raw.githubusercontent.com/<owner>/cramkit-study-material/main/index.json
+https://raw.githubusercontent.com/<owner>/cramkit-study-material/main/courses/<CODE>/<module>/<topic>.md
 ```
 
 `index.json` lists every course, module and topic with titles and order; the topic path is `courses/<code>/<module.id>/<topic.id>.md`.
