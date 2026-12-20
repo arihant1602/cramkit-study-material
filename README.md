@@ -1,0 +1,49 @@
+# VIT Study Material
+
+Open, community-written study notes for VIT courses, as plain Markdown. Organised the way the courses are taught: **course → module → topic**.
+
+Notes are read in CramKit's Library, but they're ordinary Markdown files, so you can read them on GitHub, in Obsidian, or anywhere else.
+
+## Layout
+
+```
+courses/
+  BACSE104/                                  ← VIT course code, capitals
+    course.json                              ← code, title, credits
+    01-fundamentals-of-c-programming/        ← module: NN-name
+      module.json                            ← { "title": "Fundamentals of C Programming" }
+      01-structure-of-c-program.md           ← topic: NN-name.md
+      02-operators-and-conversions.md
+    02-pointers-structures-and-file-handling-in-c/
+      ...
+index.json                                   ← generated, do not edit by hand
+```
+
+The `NN-` prefix sets the order, so modules and topics appear in syllabus order.
+
+## Adding or improving notes
+
+1. Fork, then add files under `courses/<COURSE_CODE>/`. Copy the starters in [`_templates/`](_templates).
+2. Run the checker: `node scripts/build-index.mjs --validate` (Node 18+, no install needed).
+3. Open a pull request. CI runs the same check. After merge, `index.json` is regenerated automatically.
+
+### Rules
+
+- **Course folder** is the exact VIT course code in capitals (`BACSE104`) with a `course.json`.
+- **Module and topic names** are lowercase with hyphens and a two-digit prefix: `01-pointers`, `03-dynamic-memory-allocation.md`. Write `cpp` for C++.
+- **One topic per file.** Aim for something a student can read in one sitting.
+- **Titles** come from the optional frontmatter `title:`, then the first `# Heading`, then the file name.
+- Optional frontmatter `summary:` shows under the topic in the course outline.
+- Standard Markdown plus GFM tables, `$…$` / `$$…$$` math (KaTeX), fenced code blocks, and ```` ```mermaid ```` diagrams. Raw HTML is not rendered.
+- Write your own notes. Don't copy paid or copyrighted material (textbook chapters, faculty slides marked confidential, etc.).
+
+## Using the data from your own app
+
+Everything is static, no API key needed:
+
+```
+https://raw.githubusercontent.com/<owner>/vit-study-material/main/index.json
+https://raw.githubusercontent.com/<owner>/vit-study-material/main/courses/<CODE>/<module>/<topic>.md
+```
+
+`index.json` lists every course, module and topic with titles and order; the topic path is `courses/<code>/<module.id>/<topic.id>.md`.

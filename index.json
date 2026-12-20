@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "courses": [
+    {
+      "code": "BACSE104",
+      "title": "Structured and Object-Oriented Programming",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-fundamentals-of-c-programming",
+          "order": 1,
+          "title": "Fundamentals of C Programming",
+          "topics": [
+            {
+              "id": "01-structure-of-c-program",
+              "order": 1,
+              "title": "Structure of a C Program and Fundamentals"
+            },
+            {
+              "id": "02-operators-and-conversions",
+              "order": 2,
+              "title": "Operators, Conversions, and I/O Statements"
+            },
+            {
+              "id": "03-control-structures",
+              "order": 3,
+              "title": "Control Structures"
+            },
+            {
+              "id": "04-arrays-and-strings",
+              "order": 4,
+              "title": "Arrays and Strings"
+            },
+            {
+              "id": "05-functions",
+              "order": 5,
+              "title": "Functions"
+            },
+            {
+              "id": "06-storage-classes",
+              "order": 6,
+              "title": "Storage Classes in C"
+            }
+          ]
+        },
+        {
+          "id": "02-pointers-structures-and-file-handling-in-c",
+          "order": 2,
+          "title": "Pointers, Structures and File Handling in C",
+          "topics": [
+            {
+              "id": "01-pointers-and-arrays",
+              "order": 1,
+              "title": "Pointers and Arrays"
+            },
+            {
+              "id": "02-function-pointers",
+              "order": 2,
+              "title": "Function Pointers"
+            },
+            {
+              "id": "03-dynamic-memory-allocation",
+              "order": 3,
+              "title": "Dynamic Memory Allocation"
+            },
+            {
+              "id": "04-structures",
+              "order": 4,
+              "title": "Structures"
+            },
+            {
+              "id": "05-unions-and-bit-fields",
+              "order": 5,
+              "title": "Unions and Bit Fields"
+            },
+            {
+              "id": "06-file-handling-text",
+              "order": 6,
+              "title": "File Handling (Text Files)"
+            },
+            {
+              "id": "07-file-handling-binary",
+              "order": 7,
+              "title": "File Handling (Binary Files)"
+            }
+          ]
+        },
+        {
+          "id": "03-introduction-to-object-oriented-programming",
+          "order": 3,
+          "title": "Introduction to Object-Oriented Programming",
+          "topics": [
+            {
+              "id": "01-oop-features-classes-objects",
+              "order": 1,
+              "title": "Features of Object-Oriented Programming, Classes, and Objects"
+            },
+            {
+              "id": "02-access-specifiers-constructors-this",
+              "order": 2,
+              "title": "Access Specifiers, Constructors, and the `this` Pointer"
+            },
+            {
+              "id": "03-static-members-constant-functions",
+              "order": 3,
+              "title": "Static Members and Constant Functions"
+            },
+            {
+              "id": "04-inline-friend-functions",
+              "order": 4,
+              "title": "Inline Functions and Friend Functions"
+            },
+            {
+              "id": "05-scope-resolution-lambdas",
+              "order": 5,
+              "title": "Scope Resolution Operator and Lambda Expressions"
+            }
+          ]
+        },
+        {
+          "id": "04-inheritance-and-polymorphism-in-cpp",
+          "order": 4,
+          "title": "Inheritance and Polymorphism in C++",
+          "topics": [
+            {
+              "id": "01-types-of-inheritance",
+              "order": 1,
+              "title": "Types of Inheritance in C++"
+            },
+            {
+              "id": "02-ambiguity-constructors-inheritance",
+              "order": 2,
+              "title": "Ambiguity and Constructors in Inheritance"
+            },
+            {
+              "id": "03-function-overloading",
+              "order": 3,
+              "title": "Function Overloading"
+            },
+            {
+              "id": "04-operator-overloading",
+              "order": 4,
+              "title": "Operator Overloading"
+            },
+            {
+              "id": "05-function-overriding-dynamic-polymorphism",
+              "order": 5,
+              "title": "Function Overriding and Dynamic Polymorphism"
+            },
+            {
+              "id": "06-virtual-destructors-pure-virtual-functions",
+              "order": 6,
+              "title": "Virtual Destructors and Pure Virtual Functions"
+            }
+          ]
+        },
+        {
+          "id": "05-exceptions-templates-and-stl-in-cpp",
+          "order": 5,
+          "title": "Exceptions, Templates and STL in C++",
+          "topics": [
+            {
+              "id": "01-exception-handling",
+              "order": 1,
+              "title": "Exception Handling in C++"
+            },
+            {
+              "id": "02-templates",
+              "order": 2,
+              "title": "C++ Templates"
+            },
+            {
+              "id": "03-stl-containers",
+              "order": 3,
+              "title": "Standard Template Library (STL) - Containers"
+            },
+            {
+              "id": "04-iterators-stl-algorithms",
+              "order": 4,
+              "title": "Iterators and STL Algorithms"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
