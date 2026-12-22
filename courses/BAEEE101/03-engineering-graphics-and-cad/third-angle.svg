@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="420" viewBox="0 0 580 420" font-family="sans-serif" font-size="14">
+<rect x="0" y="0" width="580" height="420" fill="white"/>
+<text x="300.0" y="28.0" text-anchor="middle" font-size="18">Third angle projection</text>
+<polygon points="230.0,60.0 410.0,60.0 410.0,180.0 230.0,180.0" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+<line x1="290.0" y1="60.0" x2="290.0" y2="180.0" stroke="black" stroke-width="2"/>
+<polygon points="50.0,230.0 170.0,230.0 170.0,380.0 50.0,380.0" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+<line x1="50.0" y1="320.0" x2="170.0" y2="320.0" stroke="black" stroke-width="1.5" stroke-dasharray="8,5"/>
+<polygon points="230.0,230.0 290.0,230.0 290.0,320.0 410.0,320.0 410.0,380.0 230.0,380.0" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+<line x1="30.0" y1="205.0" x2="550.0" y2="205.0" stroke="black" stroke-width="1"/>
+<text x="42.0" y="199.0" text-anchor="middle" font-size="14">X</text>
+<text x="538.0" y="199.0" text-anchor="middle" font-size="14">Y</text>
+<text x="320.0" y="198.0" text-anchor="middle" font-size="14">Top view</text>
+<text x="110.0" y="402.0" text-anchor="middle" font-size="14">Left side view</text>
+<text x="320.0" y="402.0" text-anchor="middle" font-size="14">Front view</text>
+</svg>
