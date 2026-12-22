@@ -2,6 +2,200 @@
   "version": 1,
   "courses": [
     {
+      "code": "BACSE102",
+      "title": "Problem Solving using Java",
+      "credits": 2,
+      "modules": [
+        {
+          "id": "01-fundamentals-and-control-flow",
+          "order": 1,
+          "title": "Fundamentals and Control Flow",
+          "topics": [
+            {
+              "id": "01-data-types-operators-and-interest-calculation",
+              "order": 1,
+              "title": "Data Types, Operators, and Interest Calculation",
+              "summary": "Covers Java program structure, the JVM compilation pipeline, all eight primitive types, casting, operator precedence, Scanner input, printf formatting, and Indicative Experiment 1a."
+            },
+            {
+              "id": "02-digit-analysis-and-parity-check",
+              "order": 2,
+              "title": "Digit Analysis and Parity Check",
+              "summary": "Covers Java conditional branching, switch expressions, integer division and modulo arithmetic with negative numbers, digit extraction patterns, bitwise vs modulo parity checks, and Indicative Experiment 1b."
+            },
+            {
+              "id": "03-prime-numbers-and-loops",
+              "order": 3,
+              "title": "Prime Numbers and Loops",
+              "summary": "Covers Java loop constructs, break and continue labels, primality testing proofs from O(n) to O(sqrt(n)) and 6k±1, the Sieve of Eratosthenes, overflow-safe bounds, and Indicative Experiment 1c."
+            }
+          ]
+        },
+        {
+          "id": "02-arrays-classes-and-constructors",
+          "order": 2,
+          "title": "Arrays, Classes and Constructors",
+          "topics": [
+            {
+              "id": "01-one-dimensional-arrays-and-merging",
+              "order": 1,
+              "title": "One-Dimensional Arrays and Merging",
+              "summary": "Covers 1D array heap memory layout, reference semantics, copying, aliasing traps, sorted and unsorted array merging, and Indicative Experiment 2a."
+            },
+            {
+              "id": "02-two-dimensional-arrays-and-prime-coordinates",
+              "order": 2,
+              "title": "Two-Dimensional Arrays and Prime Coordinates",
+              "summary": "Covers Java 2D arrays as arrays-of-arrays, memory layout, jagged arrays, row-major traversal, matrix operations, shallow-copy traps, and Indicative Experiment 2b."
+            },
+            {
+              "id": "03-classes-objects-and-methods",
+              "order": 3,
+              "title": "Classes, Objects, and Methods",
+              "summary": "Covers OOP foundations, stack vs heap references, field scopes, access modifiers, encapsulation, pass-by-value semantics, the this keyword, toString(), and Indicative Experiment 3a."
+            },
+            {
+              "id": "04-constructors-and-array-concatenation",
+              "order": 4,
+              "title": "Constructors and Array Concatenation",
+              "summary": "Covers Java constructor types, overloading, this() chaining, copy constructors, defensive copying, immutability, garbage collection vs deprecated finalize(), and Indicative Experiment 3b."
+            }
+          ]
+        },
+        {
+          "id": "03-inheritance-interfaces-and-strings",
+          "order": 3,
+          "title": "Inheritance, Abstract Classes, Interfaces and Strings",
+          "topics": [
+            {
+              "id": "01-hierarchical-inheritance-and-bonus-calculation",
+              "order": 1,
+              "title": "Hierarchical Inheritance and Bonus Calculation",
+              "summary": "Covers IS-A vs HAS-A, Java inheritance forms, diamond problem, super chaining, overriding, covariant returns, field hiding, final, packages, protected visibility, and Indicative Experiment 4a."
+            },
+            {
+              "id": "02-abstract-classes-and-polymorphism",
+              "order": 2,
+              "title": "Abstract Classes and Polymorphism",
+              "summary": "Covers abstract classes and methods, partial abstraction, Template Method intuition, static vs runtime polymorphism, dynamic method dispatch, safe downcasting, Object contract, and Indicative Experiment 4b."
+            },
+            {
+              "id": "03-interfaces-and-method-overloading",
+              "order": 3,
+              "title": "Interfaces and Method Overloading",
+              "summary": "Covers Java interfaces (abstract, default, static, private methods), diamond conflict resolution, functional interfaces, abstract class vs interface comparison, method overloading resolution, and Indicative Experiment 5a."
+            },
+            {
+              "id": "04-strings-and-stringbuilder",
+              "order": 4,
+              "title": "Strings and StringBuilder",
+              "summary": "Covers java.lang auto-import, String immutability and the String Constant Pool, essential String methods, String vs StringBuilder vs StringBuffer, wrapper caching, and Indicative Experiment 5b."
+            }
+          ]
+        },
+        {
+          "id": "04-exception-handling-and-multithreading",
+          "order": 4,
+          "title": "Exception Handling and Multithreading",
+          "topics": [
+            {
+              "id": "01-built-in-and-multi-catch-exceptions",
+              "order": 1,
+              "title": "Built-In and Multi-Catch Exceptions",
+              "summary": "Covers the Throwable hierarchy, checked vs unchecked exceptions, try-catch-finally mechanics, throw vs throws, multi-catch rules, try-with-resources with suppressed exceptions, and Indicative Experiment 6a."
+            },
+            {
+              "id": "02-custom-exceptions",
+              "order": 2,
+              "title": "Custom Exceptions",
+              "summary": "Covers designing checked and unchecked user-defined exceptions, serialVersionUID, message and cause constructors, fail-fast vs error-collecting validation, and Indicative Experiment 6b."
+            },
+            {
+              "id": "03-multithreading-and-producer-consumer-synchronization",
+              "order": 3,
+              "title": "Multithreading and Producer-Consumer Synchronization",
+              "summary": "Covers concurrency vs parallelism, thread lifecycle states, Thread vs Runnable, volatile vs synchronized, intrinsic locks, deadlock, wait/notifyAll mechanics, and Indicative Experiment 7."
+            }
+          ]
+        },
+        {
+          "id": "05-file-io-and-serialization",
+          "order": 5,
+          "title": "File I/O and Object Serialization",
+          "topics": [
+            {
+              "id": "01-file-io-with-numeric-data",
+              "order": 1,
+              "title": "File I/O with Numeric Data",
+              "summary": "Covers Java byte vs character streams, buffered decorators, File vs NIO Path/Files, try-with-resources, relative paths, numeric file parsing, locale caveats, and Indicative Experiment 8."
+            },
+            {
+              "id": "02-file-io-and-text-sentiment-analysis",
+              "order": 2,
+              "title": "File I/O and Text Sentiment Analysis",
+              "summary": "Covers UTF-8 text encoding, line/word tokenization, regex punctuation stripping, BufferedReader vs Scanner performance, keyword conflict handling, and Indicative Experiment 9."
+            },
+            {
+              "id": "03-file-io-and-unit-conversion",
+              "order": 3,
+              "title": "File I/O and Unit Conversion",
+              "summary": "Covers DataInputStream/DataOutputStream binary primitives vs text files, FileWriter.write(int) trap, EOFException, safe double parsing, km/h to m/s derivation, and Indicative Experiment 10."
+            },
+            {
+              "id": "04-object-serialization-and-persistence",
+              "order": 4,
+              "title": "Object Serialization and Persistence",
+              "summary": "Covers object serialization and deserialization, Serializable marker interface, serialVersionUID, transient and static fields, object graphs, security filters, Externalizable, and Indicative Experiment 11."
+            },
+            {
+              "id": "05-serialization-with-conditional-logic",
+              "order": 5,
+              "title": "Serialization with Conditional Logic",
+              "summary": "Covers post-deserialization invariant validation, derived transient fields, multi-object EOFException loops, versioning exceptions, and Indicative Experiment 12."
+            }
+          ]
+        },
+        {
+          "id": "06-generics-and-collections",
+          "order": 6,
+          "title": "Generics and the Java Collection Framework",
+          "topics": [
+            {
+              "id": "01-generic-classes-and-type-safety",
+              "order": 1,
+              "title": "Generic Classes and Type Safety",
+              "summary": "Covers why generics exist, generic classes and methods, type parameter bounds, wildcards and PECS, type erasure restrictions, and Indicative Experiment 13."
+            },
+            {
+              "id": "02-arraylist-and-dynamic-lists",
+              "order": 2,
+              "title": "ArrayList and Dynamic Lists",
+              "summary": "Covers the Java Collection Framework hierarchy, ArrayList internals and resizing, ArrayList vs LinkedList vs array, ConcurrentModificationException, Comparable vs Comparator, and Indicative Experiment 14."
+            },
+            {
+              "id": "03-hashmap-and-statistical-computation",
+              "order": 3,
+              "title": "HashMap and Statistical Computation",
+              "summary": "Covers HashMap bucket internals, treeification, load factor, Map implementations comparison, modern Map helpers, mutable-key trap, median derivation, and Indicative Experiment 15."
+            }
+          ]
+        },
+        {
+          "id": "07-database-connectivity-with-jdbc",
+          "order": 7,
+          "title": "Database Connectivity with JDBC",
+          "topics": [
+            {
+              "id": "01-jdbc-crud-operations-with-mysql",
+              "order": 1,
+              "title": "JDBC CRUD Operations with MySQL",
+              "summary": "Covers JDBC architecture, Driver Types 1–4, the 7-step lifecycle, PreparedStatement vs Statement vs SQL injection, transactions, batching, connection pooling, MySQL setup, and Indicative Experiment 16."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "BACSE104",
       "title": "Structured and Object-Oriented Programming",
       "credits": 4,
@@ -436,6 +630,775 @@
       ]
     },
     {
+      "code": "BACSE202",
+      "title": "Database Systems",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-database-systems-and-data-models",
+          "order": 1,
+          "title": "Database Systems and Data Models",
+          "topics": [
+            {
+              "id": "01-introduction-characteristics-and-advantages-of-dbms",
+              "order": 1,
+              "title": "Introduction, Characteristics, and Advantages of DBMS",
+              "summary": "Core database terminology, file-processing limitations, the defining characteristics of the database approach, DBMS advantages, and when a DBMS is unnecessary."
+            },
+            {
+              "id": "02-actors-and-classification-of-dbms",
+              "order": 2,
+              "title": "Actors and Classification of DBMS",
+              "summary": "Human roles interacting with a database (actors on the scene vs. workers behind the scene) and the six-dimensional classification of DBMS engines."
+            },
+            {
+              "id": "03-data-models-schemas-and-instances",
+              "order": 3,
+              "title": "Data Models, Schemas, and Instances",
+              "summary": "Categories of data models (conceptual, representational, physical, self-describing), the schema-vs-instance distinction, valid states, metadata catalogs, and schema evolution."
+            },
+            {
+              "id": "04-three-schema-architecture-and-database-environment",
+              "order": 4,
+              "title": "Three-Schema Architecture and Database Environment",
+              "summary": "ANSI-SPARC three-schema architecture, logical and physical data independence, DBMS languages (DDL, SDL, VDL, DML, DCL, TCL), interfaces, internal DBMS modules, utilities, and client-server architectures."
+            },
+            {
+              "id": "05-modern-database-types",
+              "order": 5,
+              "title": "Modern Database Types",
+              "summary": "Architecture, data representation, query models, worked calculations, strengths, limitations, and polyglot persistence across relational, semi-structured, graph, vector, time-series, distributed, and unstructured databases."
+            },
+            {
+              "id": "06-relational-model-concepts-and-characteristics",
+              "order": 6,
+              "title": "Relational Model Concepts and Characteristics",
+              "summary": "E.F. Codd's set-theoretic relational model, formal notation (domains, Cartesian products, schemas, states, tuples, degree, cardinality), all six characteristics of relations, NULL semantics with three-valued logic, and terminology mappings."
+            },
+            {
+              "id": "07-relational-constraints-and-constraint-violations",
+              "order": 7,
+              "title": "Relational Constraints and Constraint Violations",
+              "summary": "Inherent, schema-based, and application-based constraints; domain, key, NULL, entity integrity, and referential integrity rules; foreign keys; superkey counting; SQL DDL; and multi-table violation handling across INSERT, DELETE, and UPDATE."
+            }
+          ]
+        },
+        {
+          "id": "02-er-modeling-and-relational-database-design",
+          "order": 2,
+          "title": "ER Modeling and Relational Database Design",
+          "topics": [
+            {
+              "id": "01-entity-relationship-model-and-structural-constraints",
+              "order": 1,
+              "title": "Entity-Relationship Model and Structural Constraints",
+              "summary": "Core ER concepts (entities, keys, all attribute types, relationship degrees, roles, attributes), cardinality ratios, participation constraints, (min, max) notation warnings, weak entities, and a full worked ER schema."
+            },
+            {
+              "id": "02-mapping-er-model-to-relational-schema",
+              "order": 2,
+              "title": "Mapping ER Model to Relational Schema",
+              "summary": "All seven standard Elmasri and Navathe ER-to-Relational mapping steps—including all three 1:1 strategies, weak-entity cascades, and n-ary keys—plus a complete end-to-end SQL DDL translation."
+            },
+            {
+              "id": "03-extended-er-model",
+              "order": 3,
+              "title": "Extended ER (EER) Model",
+              "summary": "Subclasses and superclasses, specialization vs. generalization, all four disjointness and completeness constraints, hierarchies vs. lattices, categories/union types, aggregation, and the four EER-to-Relational mapping options."
+            },
+            {
+              "id": "04-guidelines-for-relational-schema-design",
+              "order": 4,
+              "title": "Guidelines for Relational Schema Design",
+              "summary": "All four informal Elmasri and Navathe relational design guidelines—clear semantics, minimizing redundancy and update anomalies, avoiding excessive NULLs, and preventing spurious tuples—with fully traced bad-vs-good examples."
+            },
+            {
+              "id": "05-functional-dependencies-and-armstrongs-axioms",
+              "order": 5,
+              "title": "Functional Dependencies and Armstrong's Axioms",
+              "summary": "Formal definition of functional dependencies, trivial/non-trivial classification, Armstrong's three axioms with soundness and completeness proofs of derived rules, attribute closure, and systematic candidate-key finding via L/R/LR/N classification."
+            },
+            {
+              "id": "06-equivalence-and-minimal-cover",
+              "order": 6,
+              "title": "Equivalence and Minimal Cover of Functional Dependencies",
+              "summary": "FD set coverage and equivalence testing, extraneous attributes, the three-step minimal (canonical) cover algorithm with order warnings, and three fully worked examples including non-unique canonical covers."
+            },
+            {
+              "id": "07-normalization-1nf-2nf-and-3nf",
+              "order": 7,
+              "title": "Normalization: 1NF, 2NF, and 3NF",
+              "summary": "Full, partial, and transitive dependencies; 1NF, 2NF, and 3NF definitions and decomposition rules; lossless-join (binary and chase test) and dependency-preservation properties; 3NF synthesis algorithm; and fully worked normalization traces."
+            },
+            {
+              "id": "08-bcnf-4nf-and-5nf",
+              "order": 8,
+              "title": "BCNF, 4NF, and 5NF (Higher Normal Forms)",
+              "summary": "Boyce-Codd Normal Form and its dependency-preservation trade-off, Multi-Valued Dependencies and 4NF, Join Dependencies and 5NF/PJNF with a verified 3-way SPJ example, and the complete 1NF-to-5NF comparison table."
+            }
+          ]
+        },
+        {
+          "id": "03-physical-database-design-and-query-processing",
+          "order": 3,
+          "title": "Physical Database Design and Query Processing",
+          "topics": [
+            {
+              "id": "01-file-structures-and-record-organization",
+              "order": 1,
+              "title": "File Structures and Record Organization",
+              "summary": "Storage hierarchy, disk blocks and blocking factors, fixed- vs. variable-length and spanned vs. unspanned records, file operations, and complete I/O cost analysis of unordered (heap) vs. ordered (sequential) files."
+            },
+            {
+              "id": "02-static-and-dynamic-hashing",
+              "order": 2,
+              "title": "Static and Dynamic Hashing",
+              "summary": "Hash functions and overflow handling, static hashing limitations, Extendible Hashing with full binary directory-doubling trace, Linear Hashing with round/split-pointer trace, and a three-way comparison table."
+            },
+            {
+              "id": "03-single-level-and-multi-level-indexing",
+              "order": 3,
+              "title": "Single-Level and Multi-Level Indexing",
+              "summary": "Ordered single-level indexes (primary sparse, clustering, secondary dense with indirection), dense vs. sparse comparison, multi-level fan-out and level formulas, dynamic multilevel intro, and four Python-verified I/O numericals."
+            },
+            {
+              "id": "04-b-plus-tree-indexing",
+              "order": 4,
+              "title": "B+ Tree Indexing",
+              "summary": "B-Tree vs. B+-Tree structure and fan-out, exact order and node-capacity equations, search/insert/delete rules (copy-up vs. push-up), complete m=4 insertion and deletion traces, and byte-level order and height derivations."
+            },
+            {
+              "id": "05-lsm-trees-and-variants",
+              "order": 5,
+              "title": "LSM Trees and Variants",
+              "summary": "Why write-heavy workloads hurt B+ trees, LSM-tree architecture (WAL, MemTable, SSTables, Bloom filters, tombstones), read/write paths, compaction strategies (STCS, LCS, FIFO/TWCS), RUM conjecture, and variants (WiscKey, Monkey, Dostoevsky, PebblesDB, bLSM, cLSM)."
+            },
+            {
+              "id": "06-relational-algebra-and-sql-translation",
+              "order": 6,
+              "title": "Relational Algebra and SQL Translation",
+              "summary": "All fundamental and derived relational algebra operators (selection, projection, rename, set ops, joins, outer joins, semijoin, antijoin, division, aggregation), complete operator sets, and 10+ worked SQL-to-RA translations."
+            },
+            {
+              "id": "07-tuple-relational-calculus",
+              "order": 7,
+              "title": "Tuple Relational Calculus",
+              "summary": "Procedural RA vs. declarative TRC, formal TRC syntax and quantifiers, free vs. bound variables, implication rules, DRC contrast, safe vs. unsafe expressions, Codd's completeness theorem, and nine worked TRC queries."
+            },
+            {
+              "id": "08-query-trees-and-heuristic-optimization",
+              "order": 8,
+              "title": "Query Trees and Heuristic Optimization",
+              "summary": "DBMS query processing pipeline, canonical query trees, all 12 relational algebra equivalence laws, the 6-step heuristic optimization algorithm, two worked optimizations with Mermaid trees and exact cost reductions, and heuristic vs. cost-based trade-offs."
+            }
+          ]
+        },
+        {
+          "id": "04-transaction-processing-concurrency-control-and-recovery",
+          "order": 4,
+          "title": "Transaction Processing, Concurrency Control and Database Recovery",
+          "topics": [
+            {
+              "id": "01-transaction-concepts-acid-and-states",
+              "order": 1,
+              "title": "Transaction Concepts, ACID Properties, and Transaction States",
+              "summary": "Single- vs. multi-user execution, read/write granularity, all five concurrency anomalies with step-by-step traces, ACID properties and responsible DBMS subsystems, transaction state diagram, and system log records."
+            },
+            {
+              "id": "02-schedules-and-recoverability",
+              "order": 2,
+              "title": "Schedules and Recoverability",
+              "summary": "Complete vs. incomplete schedules, serial vs. non-serial interleaving counts, the strictly nested recoverability hierarchy (Recoverable, Cascadeless/ACA, Strict), six Python-verified schedule classifications, and why strictness simplifies recovery."
+            },
+            {
+              "id": "03-serializability-and-conflict-serializability",
+              "order": 3,
+              "title": "Serializability and Conflict Serializability",
+              "summary": "Conflicting operations, conflict equivalence and precedence-graph testing with topological sorting, view equivalence and blind-write counterexamples, SQL isolation-level anomaly matrix, and four Python-verified schedules."
+            },
+            {
+              "id": "04-two-phase-locking-techniques",
+              "order": 4,
+              "title": "Two-Phase Locking Techniques",
+              "summary": "Binary and shared/exclusive locks, the lock manager, the two-phase locking rule and its serializability proof, the Basic, Conservative, Strict and Rigorous variants, and worked schedule checks."
+            },
+            {
+              "id": "05-deadlock-and-starvation",
+              "order": 5,
+              "title": "Deadlock and Starvation",
+              "summary": "Deadlock conditions, wait-die, wound-wait and other prevention protocols, wait-for graph detection, victim selection, timeouts, avoidance, and starvation with its fixes."
+            },
+            {
+              "id": "06-timestamp-ordering-concurrency-control",
+              "order": 6,
+              "title": "Timestamp Ordering Concurrency Control",
+              "summary": "Transaction and item timestamps, basic timestamp ordering, Thomas' write rule, strict timestamp ordering, multiversion concurrency control, and worked traces."
+            },
+            {
+              "id": "07-multiple-granularity-locking",
+              "order": 7,
+              "title": "Multiple Granularity Locking",
+              "summary": "Data item granularity, the lock hierarchy, intention locks (IS, IX, SIX), the compatibility matrix, the MGL protocol rules, and worked multi-transaction scenarios."
+            },
+            {
+              "id": "08-recovery-concepts-deferred-and-immediate-update",
+              "order": 8,
+              "title": "Recovery Concepts: Deferred and Immediate Update",
+              "summary": "Failure types, buffer caching, steal and force policies, write-ahead logging, shadowing, recovery algorithm categories, checkpoints, deferred and immediate update traces, and an ARIES overview."
+            }
+          ]
+        },
+        {
+          "id": "05-distributed-and-nosql-databases",
+          "order": 5,
+          "title": "Distributed and NOSQL Databases",
+          "topics": [
+            {
+              "id": "01-distributed-database-introduction-and-architectures",
+              "order": 1,
+              "title": "Distributed Database Introduction and Architectures",
+              "summary": "What a distributed database is, its transparencies, advantages and costs, and the parallel, pure distributed, federated and three-tier architectures."
+            },
+            {
+              "id": "02-fragmentation-replication-and-allocation",
+              "order": 2,
+              "title": "Fragmentation, Replication and Allocation",
+              "summary": "Horizontal, derived, vertical and mixed fragmentation, correctness rules with a runnable check, replication choices, and allocation with a worked cost comparison."
+            },
+            {
+              "id": "03-distributed-transactions-concurrency-and-recovery",
+              "order": 3,
+              "title": "Distributed Transactions, Concurrency Control and Recovery",
+              "summary": "Global transactions, two-phase and three-phase commit with failure handling, distributed concurrency control, deadlock detection and site recovery."
+            },
+            {
+              "id": "04-distributed-query-processing-and-optimization",
+              "order": 4,
+              "title": "Distributed Query Processing and Optimization",
+              "summary": "Layers of distributed query processing, data localization, data transfer cost, semijoin strategy with a worked cost example, and when a semijoin does not pay."
+            },
+            {
+              "id": "05-nosql-introduction-cap-theorem-and-base",
+              "order": 5,
+              "title": "NoSQL Introduction, CAP Theorem and BASE",
+              "summary": "Why NoSQL systems arose, their characteristics, the CAP theorem, tunable quorum consistency, and ACID compared with BASE."
+            },
+            {
+              "id": "06-nosql-data-modeling-distribution-and-mapreduce",
+              "order": 6,
+              "title": "NoSQL Data Modeling, Distribution and MapReduce",
+              "summary": "Aggregate-oriented modeling, embedding versus referencing, sharding and replication models, consistent hashing, and a worked MapReduce job."
+            },
+            {
+              "id": "07-types-of-nosql-databases",
+              "order": 7,
+              "title": "Types of NoSQL Databases",
+              "summary": "Key-value, document, column-family and graph databases: data model, sample commands, strengths, limits and how to choose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BACSE203",
+      "title": "Computer Networks",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-networking-foundations",
+          "order": 1,
+          "title": "Networking Foundations",
+          "topics": [
+            {
+              "id": "01-layering-protocols-and-network-topology",
+              "order": 1,
+              "title": "Layering, Protocols, and Network Topology",
+              "summary": "Covers network building blocks, cast modes, link types, abstraction and layering, protocol interfaces and graphs, and all six network topologies with link-count formulas and trade-offs."
+            },
+            {
+              "id": "02-encapsulation-multiplexing-and-demultiplexing",
+              "order": 2,
+              "title": "Encapsulation, Multiplexing, and Demultiplexing",
+              "summary": "Explains SDU vs PDU, headers and trailers, step-by-step encapsulation and de-encapsulation, overhead calculations, MTU and fragmentation preview, link-level multiplexing schemes, and protocol demux keys."
+            },
+            {
+              "id": "03-osi-and-tcp-ip-models",
+              "order": 3,
+              "title": "OSI and TCP/IP Reference Models",
+              "summary": "Covers the complete 7-layer ISO OSI reference model, 4-layer and 5-layer TCP/IP models, Peterson and Davie's hourglass architecture, side-by-side comparisons, protocol mappings, and critiques of both models."
+            },
+            {
+              "id": "04-basics-of-physical-layer",
+              "order": 4,
+              "title": "Basics of the Physical Layer",
+              "summary": "Covers analog and digital signals, sine wave parameters, Hz vs bps bandwidth, transmission modes, bit rate vs baud rate, impairments and decibels, Nyquist and Shannon capacity theorems with derivations and numericals, and guided vs unguided media."
+            },
+            {
+              "id": "05-internet-architecture",
+              "order": 5,
+              "title": "Internet Architecture",
+              "summary": "Covers internetworking, Autonomous Systems, Tier-1/2/3 ISPs, IXPs, peering vs transit, multi-homing, Internet flattening by CDNs and clouds, the end-to-end principle, fate sharing, best-effort stateless core, and global Internet governance."
+            },
+            {
+              "id": "06-socket-programming-api",
+              "order": 6,
+              "title": "Socket Programming API",
+              "summary": "Covers the socket abstraction, address families and socket types, ports and byte ordering, TCP and UDP call-sequence diagrams, tested Python and C POSIX client-server implementations with walkthroughs, I/O multiplexing, and common socket pitfalls."
+            },
+            {
+              "id": "07-performance-metrics-and-high-speed-networks",
+              "order": 7,
+              "title": "Performance Metrics and High-Speed Networks",
+              "summary": "Covers bandwidth, throughput, goodput, nodal delay components, traffic intensity and Little's Law, jitter and packet loss, BDP, effective throughput with headers and Stop-and-Wait, optical high-speed networks, RDMA, bufferbloat, and worked numericals."
+            }
+          ]
+        },
+        {
+          "id": "02-direct-links",
+          "order": 2,
+          "title": "Direct Links",
+          "topics": [
+            {
+              "id": "01-connecting-to-a-network-and-encoding",
+              "order": 1,
+              "title": "Connecting to a Network and Encoding",
+              "summary": "Covers the five core Data Link Layer issues, network adaptors and cables, modulation vs encoding, clock recovery and baseline wander, and NRZ, NRZI, Manchester, Differential Manchester, 4B/5B, and AMI/B8ZS encoding with waveforms and worked traces."
+            },
+            {
+              "id": "02-framing-ppp-and-hdlc",
+              "order": 2,
+              "title": "Framing: PPP and HDLC",
+              "summary": "Covers why framing is needed, byte-oriented sentinel (BISYNC, PPP) and byte-counting (DDCMP) framing, byte stuffing with DLE and 0x7D/0x20, bit-oriented HDLC framing with I/S/U frames and bit stuffing, clock-based SONET framing, and worked examples."
+            },
+            {
+              "id": "03-ethernet-ieee-802-3",
+              "order": 3,
+              "title": "Ethernet (IEEE 802.3)",
+              "summary": "Covers Ethernet history and physical evolution, complete IEEE 802.3 frame format and decoding, the 64-byte minimum frame derivation, CSMA/CD with jam signal and binary exponential backoff, capture effect, switched full-duplex Ethernet, and MAC address filtering."
+            },
+            {
+              "id": "04-error-detection-checksum-and-crc",
+              "order": 4,
+              "title": "Error Detection: Internet Checksum and CRC",
+              "summary": "Covers single-bit vs burst errors, Hamming distance bounds, parity and 2D parity, the 16-bit Internet Checksum with end-around carry and weaknesses, CRC GF(2) polynomial arithmetic, burst-error detection theorems, hardware shift registers, and three Python-verified CRC examples."
+            },
+            {
+              "id": "05-error-correction-hamming-code",
+              "order": 5,
+              "title": "Error Correction: Hamming Code",
+              "summary": "Covers FEC vs ARQ, deriving the Hamming redundancy bound 2^r >= m + r + 1, power-of-two parity placement, syndrome-based single-bit correction, extended SECDED Hamming code, two Python-verified worked examples ((7,4) and (12,8)), and burst-error interleaving."
+            },
+            {
+              "id": "06-reliable-transmission-stop-and-wait-and-sliding-window",
+              "order": 6,
+              "title": "Reliable Transmission: Stop-and-Wait and Sliding Window",
+              "summary": "Covers ARQ fundamentals, Stop-and-Wait timelines and 1-bit sequence numbers, efficiency derivations, Sliding Window state invariants (SWS/RWS/LAR/LFS/LFR/LAF), Go-Back-N vs Selective Repeat with wrap-around ambiguity proofs, sequence diagrams, comparison table, and worked numericals."
+            },
+            {
+              "id": "07-multiple-access-protocols",
+              "order": 7,
+              "title": "Multiple Access Protocols",
+              "summary": "Covers the taxonomy of MAC protocols, Pure and Slotted ALOHA throughput derivations with plot graph, 1/non/p-persistent CSMA, CSMA/CD vs CSMA/CA, controlled access (Reservation, Polling, Token Passing), channelization (FDMA, TDMA, CDMA with worked Walsh-code example), and master comparison table."
+            },
+            {
+              "id": "08-wireless-networks-wifi-and-bluetooth",
+              "order": 8,
+              "title": "Wireless Networks: Wi-Fi (802.11) and Bluetooth (802.15.1)",
+              "summary": "Covers wireless link challenges, FHSS/DSSS spread spectrum, IEEE 802.11 physical standards (legacy through Wi-Fi 7), BSS/ESS/DS architecture and scanning, CSMA/CA with RTS/CTS/NAV, 4-address 802.11 frames, WEP/WPA2/WPA3, Bluetooth piconets/scatternets, FHSS TDM, SCO/ACL, BLE, and comparison tables."
+            },
+            {
+              "id": "09-access-and-cellular-networks",
+              "order": 9,
+              "title": "Access and Cellular Networks",
+              "summary": "Covers last-mile access networks (dial-up, DSL/ADSL, cable HFC/DOCSIS, FTTH PON/AON with G-PON vs XGS-PON), cellular geometry and frequency reuse N = i^2 + ij + j^2 with worked numericals, RAN/EPC/handoff, 1G to 5G evolution, CBRS, LTE OFDMA PRBs, and 5G waveforms."
+            }
+          ]
+        },
+        {
+          "id": "03-internetworking",
+          "order": 3,
+          "title": "Internetworking",
+          "topics": [
+            {
+              "id": "01-switching-basics-and-vlans",
+              "order": 1,
+              "title": "Switching Basics and VLANs",
+              "summary": "Covers circuit vs datagram vs virtual-circuit switching with a VCI swapping trace, self-learning Ethernet switches and Spanning Tree Protocol (STP), source routing, switch fabrics, and IEEE 802.1Q VLANs, trunking, and inter-VLAN routing."
+            },
+            {
+              "id": "02-ip-internetwork-service-model-and-forwarding",
+              "order": 2,
+              "title": "IP Internetwork, Service Model, and Forwarding",
+              "summary": "Covers the IPv4 connectionless best-effort service model, the complete 20-to-60-byte IPv4 header format, fragmentation and reassembly with 8-byte offset rules and two worked numericals (including nested fragmentation), routing table flags, and longest-prefix match forwarding."
+            },
+            {
+              "id": "03-classful-classless-addressing-and-subnetting",
+              "order": 3,
+              "title": "Classful, Classless Addressing, and Subnetting",
+              "summary": "Covers IPv4 classful addressing (Classes A-E), private RFC 1918 and special blocks, why classful failed, FLSM and VLSM subnetting methods, CIDR and supernetting rules, and five Python-verified worked problems including /21, /26, and /29 masks."
+            },
+            {
+              "id": "04-arp-dhcp-icmp-and-nat",
+              "order": 4,
+              "title": "ARP, DHCP, ICMP, and NAT",
+              "summary": "Covers ARP packet structure, cache, Proxy/Gratuitous ARP and spoofing, DHCP DORA sequence diagram and lease timers, ICMP error/query types with ping and traceroute mechanics, and NAT/NAPT translation tables, end-to-end trade-offs, and traversal techniques."
+            },
+            {
+              "id": "05-routing-basics-rip-and-ospf",
+              "order": 5,
+              "title": "Routing Basics, RIP, and OSPF",
+              "summary": "Covers graph modeling, control vs data plane, Distance-Vector routing and RIP with a full multi-round Bellman-Ford trace and count-to-infinity remedies, Link-State routing and OSPF with a full Dijkstra SPF trace, metrics, comparison table, and Packet Tracer CLI notes."
+            },
+            {
+              "id": "06-global-internet-and-bgp",
+              "order": 6,
+              "title": "Global Internet and BGP",
+              "summary": "Covers hierarchical routing via Autonomous Systems and OSPF Areas (Area 0, ABR, ASBR, stub areas), IGP vs EGP, BGP-4 path-vector mechanics over TCP 179, eBGP vs iBGP, message types, AS-PATH loop prevention, attributes and best-path order, valley-free policy, and BGP hijacking."
+            },
+            {
+              "id": "07-ipv6-addressing-format-and-routing",
+              "order": 7,
+              "title": "IPv6 Addressing, Header Format, and Routing",
+              "summary": "Covers motivation for IPv6, 128-bit notation and zero-compression rules, address types, the fixed 40-byte header vs IPv4, chained extension headers, NDP and SLAAC with an EUI-64 worked example, IPv6 routing protocols, and Dual-Stack/Tunneling/NAT64 transition strategies."
+            },
+            {
+              "id": "08-multicast-and-dvmrp",
+              "order": 8,
+              "title": "IP Multicast and DVMRP",
+              "summary": "Covers IPv4 Class D multicast addressing and well-known groups, Ethernet 01:00:5E MAC mapping and the 32-to-1 aliasing trap with worked bit proof, IGMPv1/v2/v3, SPT vs RPT trees, RPF/RPB/RPM, DVMRP flood-prune-graft with a worked tree trace, and PIM/MOSPF comparison."
+            }
+          ]
+        },
+        {
+          "id": "04-end-to-end-protocols",
+          "order": 4,
+          "title": "End to End Protocols",
+          "topics": [
+            {
+              "id": "01-udp-simple-demultiplexer",
+              "order": 1,
+              "title": "UDP: The Simple Demultiplexer",
+              "summary": "Covers transport layer goals, the UDP header, pseudo-header checksum with a worked example, port ranges, demultiplexing and why applications choose UDP."
+            },
+            {
+              "id": "02-tcp-basics-segment-format-and-connections",
+              "order": 2,
+              "title": "TCP Basics, Segment Format and Connections",
+              "summary": "End-to-end issues, the byte stream service, every TCP header field, the three-way handshake, teardown, TIME_WAIT, the state diagram and SYN floods."
+            },
+            {
+              "id": "03-tcp-sliding-window-and-triggering-transmission",
+              "order": 3,
+              "title": "TCP Sliding Window and Triggering Transmission",
+              "summary": "Sender and receiver buffer pointers, advertised and effective window, zero-window probes, sequence wrap-around, MSS, silly window syndrome, Nagle and Clark."
+            },
+            {
+              "id": "04-tcp-adaptive-retransmission-and-extensions",
+              "order": 4,
+              "title": "Adaptive Retransmission, Record Boundaries, Extensions and Performance",
+              "summary": "Original, Karn/Partridge and Jacobson/Karels timeout algorithms with traces, message framing over TCP, TCP options and throughput limits."
+            },
+            {
+              "id": "05-sctp-alternative-transport-design",
+              "order": 5,
+              "title": "Alternative Design Choices: SCTP",
+              "summary": "Limits of TCP and UDP, SCTP multi-streaming, multi-homing, cookie handshake, shutdown and packet format, with a UDP, TCP, SCTP and QUIC comparison."
+            },
+            {
+              "id": "06-remote-procedure-call",
+              "order": 6,
+              "title": "Remote Procedure Call",
+              "summary": "RPC model and stub workflow, marshaling and XDR, SunRPC and gRPC, failure semantics, the BLAST, CHAN and SELECT protocols and differences from local calls."
+            },
+            {
+              "id": "07-resource-allocation-and-queuing-disciplines",
+              "order": 7,
+              "title": "Resource Allocation and Queuing Disciplines",
+              "summary": "Taxonomy of allocation, power and fairness metrics, max-min fairness, and FIFO, RED, fair queuing, weighted fair queuing and priority queuing with traces."
+            },
+            {
+              "id": "08-tcp-and-advanced-congestion-control",
+              "order": 8,
+              "title": "TCP and Advanced Congestion Control",
+              "summary": "Congestion collapse, AIMD, slow start, congestion avoidance, fast retransmit and recovery, Tahoe and Reno traces, Vegas, ECN, CUBIC and BBR."
+            },
+            {
+              "id": "09-quality-of-service",
+              "order": 9,
+              "title": "Quality of Service",
+              "summary": "Application requirements, token and leaky bucket shaping, IntServ with RSVP, DiffServ per-hop behaviours, admission control, policing, MPLS and jitter buffers."
+            }
+          ]
+        },
+        {
+          "id": "05-end-to-end-data",
+          "order": 5,
+          "title": "End to End Data",
+          "topics": [
+            {
+              "id": "01-security-attacks-trust-and-threats",
+              "order": 1,
+              "title": "Security Attacks, Trust and Threats",
+              "summary": "What can go wrong on a shared network, the security properties each attack breaks, the role of trust assumptions, and the basic cryptographic tools used in defence."
+            },
+            {
+              "id": "02-ipsec-and-firewalls",
+              "order": 2,
+              "title": "IPsec and Firewalls",
+              "summary": "IPsec protocols AH and ESP, transport and tunnel modes, security associations and IKEv2, followed by firewall types and a worked packet-filter rule table."
+            },
+            {
+              "id": "03-email-protocols-smtp-mime-and-pop3",
+              "order": 3,
+              "title": "Email Protocols: SMTP, MIME and POP3",
+              "summary": "How email travels from sender to reader, with full SMTP and POP3 dialogues, message format, MIME headers and worked Base64 encoding."
+            },
+            {
+              "id": "04-web-and-remote-access-http-ftp-and-telnet",
+              "order": 4,
+              "title": "Web and Remote Access: HTTP, FTP and Telnet",
+              "summary": "HTTP messages, methods, status codes and connection timing numericals, FTP active and passive modes, and Telnet with its network virtual terminal."
+            },
+            {
+              "id": "05-infrastructure-applications-dns-and-snmp",
+              "order": 5,
+              "title": "Infrastructure Applications: DNS and SNMP",
+              "summary": "DNS hierarchy, recursive and iterative resolution, resource records and caching, followed by SNMP operations, SMI, MIB and protocol versions."
+            },
+            {
+              "id": "06-software-defined-networking",
+              "order": 6,
+              "title": "Software Defined Networking",
+              "summary": "Introduction to SDN: separating control and data planes, the controller architecture, OpenFlow match-action tables and a worked flow example."
+            }
+          ]
+        },
+        {
+          "id": "06-contemporary-issues",
+          "order": 6,
+          "title": "Contemporary Issues",
+          "topics": [
+            {
+              "id": "01-netconf-and-telemetry",
+              "order": 1,
+              "title": "NETCONF and Telemetry",
+              "summary": "Model-driven network management with NETCONF layers, operations, datastores, YANG and RPC XML, and streaming telemetry with gNMI compared with SNMP polling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BACSE324",
+      "title": "Embedded Systems Architecture",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-introduction",
+          "order": 1,
+          "title": "Introduction",
+          "topics": [
+            {
+              "id": "01-embedded-computing-characteristics-challenges-and-performance",
+              "order": 1,
+              "title": "Embedded Computing: Characteristics, Challenges, and Performance",
+              "summary": "Covers what distinguishes embedded systems from general-purpose computers, processor choices, application characteristics, design challenges, and quantitative performance, power, and cost analysis."
+            },
+            {
+              "id": "02-embedded-system-design-process",
+              "order": 2,
+              "title": "Embedded System Design Process",
+              "summary": "Explains Marilyn Wolf's five-step top-down and bottom-up embedded design methodology, functional and non-functional requirements, structured specification, hardware/software architecture, component design, co-design, and system integration."
+            },
+            {
+              "id": "03-8051-microcontroller-architecture",
+              "order": 3,
+              "title": "8051 Microcontroller Architecture",
+              "summary": "Covers the classic Intel 8051 Harvard architecture, internal block diagram, all 40 DIP pins and alternate functions, RAM/ROM/SFR memory map, key control registers, interrupts, machine cycles, baud-rate math, addressing modes, and worked assembly and Embedded C examples."
+            },
+            {
+              "id": "04-pic-microcontroller-architecture",
+              "order": 4,
+              "title": "PIC Microcontroller Architecture",
+              "summary": "Covers the Microchip PIC family, mid-range PIC16F877A Harvard RISC architecture, 2-stage pipeline and Fosc/4 timing, WREG and STATUS register, banked RAM/SFR organization, 8-level stack, I/O and peripherals, addressing modes, worked timing/PWM examples, and an 8051 vs. PIC comparison."
+            },
+            {
+              "id": "05-arm-microcontroller-architecture",
+              "order": 5,
+              "title": "ARM Microcontroller Architecture",
+              "summary": "Explains the ARM RISC philosophy, ARM7TDMI (ARMv4T) core and SoC architecture, AMBA AHB/APB buses, ARM/Thumb/Thumb-2 ISAs, 3-stage pipeline and PC+8 rule, register model, CPSR, all 7 modes and banked registers, exceptions, Cortex-M profiles, worked assembly examples, and a full 8051 vs. PIC vs. ARM comparison."
+            },
+            {
+              "id": "06-case-study-iot-board",
+              "order": 6,
+              "title": "Case Study: IoT Development Board (ESP32)",
+              "summary": "Presents a complete architectural case study of the ESP32-WROOM-32 IoT board—core, memory, wireless stack, power regulation, sleep modes, pinout caveats, firmware pipeline, worked battery-life math, Arduino-ESP32 sketch, and comparison with NodeMCU (ESP8266), Arduino Uno, and Raspberry Pi."
+            }
+          ]
+        },
+        {
+          "id": "02-io-interfacing-techniques",
+          "order": 2,
+          "title": "I/O Interfacing Techniques",
+          "topics": [
+            {
+              "id": "01-memory-interfacing",
+              "order": 1,
+              "title": "Memory Interfacing",
+              "summary": "Covers memory device types, bus sizing, absolute vs. linear address decoding, aliasing, wait states, 8051 external ROM/RAM interfacing with 74LS373 and 74LS138, worked address-map designs, and memory-mapped vs. I/O-mapped I/O."
+            },
+            {
+              "id": "02-adc-and-dac-interfacing",
+              "order": 2,
+              "title": "Analog-to-Digital and Digital-to-Analog Interfacing",
+              "summary": "Explains the ADC sampling/quantization pipeline, Nyquist-Shannon theorem, SNR, ADC architectures with a worked 8-bit SAR trace, 8051 interfacing with ADC0804 and ADC0808/0809, binary-weighted and R-2R DAC derivations, DAC0808 op-amp interfacing, and sine-wave lookup-table Embedded C code."
+            },
+            {
+              "id": "03-timers-counters-and-watchdog-timer",
+              "order": 3,
+              "title": "Timers, Counters, and Watchdog Timer",
+              "summary": "Covers hardware timers vs. counters vs. software loops, prescalers/reload/capture/compare, 8051 Timers 0 and 1 (TMOD, TCON, Modes 0–3, Timer 2 note), worked polling and interrupt-driven Embedded C examples, external pulse counting, and Watchdog Timer safety design."
+            },
+            {
+              "id": "04-uart-serial-communication",
+              "order": 4,
+              "title": "UART Serial Communication",
+              "summary": "Covers serial vs. parallel links, duplex modes, UART framing (LSB-first), baud vs. bit rate and payload throughput, 16× oversampling and clock drift tolerance, 8051 UART registers (SCON, SBUF, PCON.SMOD), exact TH1 baud tables, polling and interrupt Embedded C code, error flags, and RS232/MAX232 level shifting."
+            },
+            {
+              "id": "05-sensor-interfacing",
+              "order": 5,
+              "title": "Sensor Interfacing",
+              "summary": "Covers sensor taxonomy and performance metrics, analog/digital signal conditioning, interfacing LM35, LDR, DHT11/DHT22, HC-SR04 ultrasonic, PIR, and IR proximity sensors, switch debouncing, calibration, and moving-average filtering with worked numericals and code."
+            },
+            {
+              "id": "06-pwm-dc-motor-control",
+              "order": 6,
+              "title": "PWM Control of DC Motor",
+              "summary": "Covers PWM fundamentals, duty cycle and average voltage, frequency selection, why MCUs cannot drive motors directly, L293D/L298N H-bridge truth tables, flyback diode physics, worked 8051/Arduino PWM numericals, servo 50 Hz PWM, and closed-loop PID speed control intuition."
+            },
+            {
+              "id": "07-stepper-motor-interfacing",
+              "order": 7,
+              "title": "Stepper Motor Interfacing",
+              "summary": "Covers stepper motor principles, step-angle and RPM formulas, motor/driver comparisons (PM/VR/Hybrid, unipolar vs. bipolar, ULN2003 vs. A4988), all three 4-coil excitation tables (wave, full-step, half-step), microstepping, worked numericals, and 8051/Arduino code."
+            }
+          ]
+        },
+        {
+          "id": "03-programming-tools",
+          "order": 3,
+          "title": "Programming Tools",
+          "topics": [
+            {
+              "id": "01-embedded-programming-tools",
+              "order": 1,
+              "title": "Embedded Programming Tools",
+              "summary": "Covers the host-to-target cross-development toolchain, startup code and linker scripts, Intel HEX record decoding with checksum verification, IDEs/simulators/ISS/ICE/JTAG/SWD debuggers, bootloaders, and embedded testing and analysis tools."
+            },
+            {
+              "id": "02-program-modeling-dfg-cdfg-and-fsm",
+              "order": 2,
+              "title": "Modeling Programs: DFG, CDFG, and FSM",
+              "summary": "Covers embedded program modeling with Data Flow Graphs (DFG), Control/Data Flow Graphs (CDFG), and Finite State Machines (Mealy vs. Moore, state encoding, C implementation), plus comparison and control-path WCET intuition."
+            },
+            {
+              "id": "03-code-optimization",
+              "order": 3,
+              "title": "Code Optimization for Embedded Systems",
+              "summary": "Covers speed/size/power trade-offs, ten compiler optimizations with before/after snippets, memory and struct-packing math, the volatile caveat, fixed-point Q8.8 arithmetic for FPU-less MCUs, cache-friendly loops, and GCC -O0/-O2/-Os/-O3 flags."
+            },
+            {
+              "id": "04-logic-analyzers",
+              "order": 4,
+              "title": "Logic Analyzers",
+              "summary": "Covers logic analyzers vs. oscilloscopes/multimeters/protocol analyzers, internal architecture, timing (asynchronous) vs. state (synchronous) modes, triggering and capture-buffer sizing with worked numericals, step-by-step UART/I2C/SPI decoding traces, and common measurement pitfalls."
+            }
+          ]
+        },
+        {
+          "id": "04-real-time-operating-system",
+          "order": 4,
+          "title": "Real Time Operating System",
+          "topics": [
+            {
+              "id": "01-classification-issues-and-challenges-in-rts",
+              "order": 1,
+              "title": "Classification, Issues, and Challenges in Real-Time Systems",
+              "summary": "Covers real-time correctness, GPOS vs. RTOS comparison, hard/firm/soft and static/dynamic classifications, the periodic/aperiodic/sporadic task model, core RTS challenges, and RTOS kernel architecture including task states, TCB, and IPC primitives."
+            },
+            {
+              "id": "02-priority-based-and-real-time-scheduling-schemes",
+              "order": 2,
+              "title": "Priority-Based and Real-Time Scheduling Schemes",
+              "summary": "Covers CPU utilization and hyperperiod, Rate Monotonic (Liu-Layland and exact RTA), Deadline Monotonic, Earliest Deadline First, Least Laxity First, cyclic executives, complete Python-verified RMS vs. EDF hyperperiod traces, and algorithm comparisons."
+            },
+            {
+              "id": "03-shared-resources-and-synchronization",
+              "order": 3,
+              "title": "Shared Resources and Synchronization in RTOS",
+              "summary": "Covers critical sections, mutex vs. binary/counting semaphores, deadlock (Coffman conditions) and livelock, unbounded priority inversion (Mars Pathfinder 1997), Priority Inheritance (PIP) and Priority Ceiling (PCP) protocols, worked blocking-time RTA numerical, and ISR synchronization rules."
+            },
+            {
+              "id": "04-ecos-and-posix",
+              "order": 4,
+              "title": "eCos and POSIX Real-Time Standards",
+              "summary": "Covers eCos layered architecture, CDL compile-time configurability, Bitmap vs. MLQ schedulers, ISR/DSR two-level interrupts, eCos primitives, POSIX IEEE 1003.1/1003.1b real-time extensions, a GCC-verified POSIX pthread C program, and an eCos vs. POSIX vs. FreeRTOS comparison."
+            }
+          ]
+        },
+        {
+          "id": "05-embedded-networking-protocols-and-applications",
+          "order": 5,
+          "title": "Embedded Networking Protocols and Applications",
+          "topics": [
+            {
+              "id": "01-i2c-protocol",
+              "order": 1,
+              "title": "I2C Protocol",
+              "summary": "Covers the two-wire open-drain I2C bus, pull-up resistor sizing, addressing, frame timing, clock stretching, multi-master arbitration, speed modes, comparison with SPI and UART, and a bit-banged C driver."
+            },
+            {
+              "id": "02-controller-area-network-can",
+              "order": 2,
+              "title": "Controller Area Network (CAN)",
+              "summary": "Covers the CAN differential bus, bitwise arbitration, standard and extended frames, bit stuffing and CRC, error handling and fault confinement, CAN FD, bit timing and bus-load numericals."
+            },
+            {
+              "id": "03-embedded-ethernet-controller",
+              "order": 3,
+              "title": "Embedded Ethernet Controller",
+              "summary": "Covers why embedded systems use Ethernet, the MCU, MAC, PHY and magnetics architecture, controller chips and MII or RMII, frame format, DMA buffering, lightweight TCP/IP stacks, PoE, TSN and throughput calculations."
+            },
+            {
+              "id": "04-rs232-protocol",
+              "order": 4,
+              "title": "RS-232 Protocol",
+              "summary": "Covers TIA/EIA-232 voltage levels, DB-9 pinout, DTE and DCE, null modem wiring, hardware and software flow control, MAX232 level shifting, distance limits, and comparison with RS-422 and RS-485."
+            },
+            {
+              "id": "05-bluetooth-zigbee-and-wifi",
+              "order": 5,
+              "title": "Bluetooth, Zigbee and Wi-Fi",
+              "summary": "Covers Bluetooth Classic and BLE, Zigbee over IEEE 802.15.4 and Wi-Fi, their topologies, stacks, security, power behaviour, a three-way comparison and how to choose a wireless protocol."
+            },
+            {
+              "id": "06-embedded-system-case-studies",
+              "order": 6,
+              "title": "Embedded System Case Studies",
+              "summary": "Architecture, communication, constraints and safety for embedded systems in agriculture, automotive, consumer, industrial and medical applications, with worked numericals."
+            },
+            {
+              "id": "07-embedded-ai-and-quantum-embedded-systems",
+              "order": 7,
+              "title": "Embedded AI and Quantum Embedded Systems",
+              "summary": "Covers TinyML deployment, INT8 quantization with worked arithmetic, accelerators, memory and latency budgets, and the classical control architecture of quantum processors."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "BAENG101",
       "title": "Technical English Communication",
       "credits": 4,
@@ -543,6 +1506,378 @@
       ]
     },
     {
+      "code": "BAHUM106",
+      "title": "Microeconomics",
+      "credits": 3,
+      "modules": [
+        {
+          "id": "01-microeconomic-principles",
+          "order": 1,
+          "title": "Microeconomic Principles",
+          "topics": [
+            {
+              "id": "01-introduction-and-definitions-of-economics",
+              "order": 1,
+              "title": "Introduction and Definitions of Economics",
+              "summary": "Origin of economics, micro versus macroeconomics, economics as a science and an art, and the four classic definitions by Smith, Marshall, Robbins, and Samuelson."
+            },
+            {
+              "id": "02-central-problems-of-an-economy",
+              "order": 2,
+              "title": "Central Problems of an Economy",
+              "summary": "Why scarcity generates unavoidable economic choices, the three fundamental and three extended central problems, and how market, command, and mixed economies solve them."
+            },
+            {
+              "id": "03-ten-principles-of-economics",
+              "order": 3,
+              "title": "Ten Principles of Economics",
+              "summary": "N. Gregory Mankiw's ten foundational principles covering individual decision-making, market interaction, and economy-wide macroeconomic behavior with worked examples."
+            },
+            {
+              "id": "04-positive-vs-normative-approaches",
+              "order": 4,
+              "title": "Positive vs. Normative Approaches",
+              "summary": "How positive and normative economic statements differ, economists as scientists versus policy advisors, why economists disagree, deductive versus inductive methods, and fourteen worked classifications."
+            },
+            {
+              "id": "05-production-possibility-frontier",
+              "order": 5,
+              "title": "Production Possibility Frontier",
+              "summary": "Complete theory of the Production Possibility Frontier (PPF/PPC): assumptions, schedule, MRT and law of increasing opportunity cost, concave vs linear vs convex shapes, efficiency regions, shifts versus rotations, and four worked numericals."
+            }
+          ]
+        },
+        {
+          "id": "02-consumer-behavior",
+          "order": 2,
+          "title": "Consumer Behavior",
+          "topics": [
+            {
+              "id": "01-utility-cardinal-vs-ordinal-approach",
+              "order": 1,
+              "title": "Utility: Cardinal vs. Ordinal Approach",
+              "summary": "Definition and features of utility, Total vs Marginal vs Average Utility formulas and graphs, and a complete comparison of the Cardinal (Marshall) and Ordinal (Hicks-Allen) approaches."
+            },
+            {
+              "id": "02-law-of-diminishing-marginal-utility-and-cardinal-equilibrium",
+              "order": 2,
+              "title": "Law of Diminishing Marginal Utility and Cardinal Equilibrium",
+              "summary": "Gossen's First Law (LDMU) with schedule, three phases, assumptions and exceptions; one- and two-commodity cardinal equilibrium (Law of Equi-Marginal Utility) with verified numericals; and derivation of the downward-sloping demand curve."
+            },
+            {
+              "id": "03-indifference-curve-analysis-and-ordinal-equilibrium",
+              "order": 3,
+              "title": "Indifference Curve Analysis and Ordinal Equilibrium",
+              "summary": "Indifference curves, MRS derivation, proofs of all IC properties, special IC shapes, budget line mechanics, ordinal equilibrium with Cobb-Douglas Lagrangian worked proof, Hicks/Slutsky decomposition, and ICC/PCC/Engel curves."
+            },
+            {
+              "id": "04-demand-analysis-and-shifts",
+              "order": 4,
+              "title": "Demand Analysis and Shifts in Demand",
+              "summary": "Effective demand versus desire, demand types and determinants, Law of Demand and exceptions, horizontal market summation, and movement along versus shift in the demand curve."
+            },
+            {
+              "id": "05-supply-analysis-and-shifts",
+              "order": 5,
+              "title": "Supply Analysis and Shifts in Supply",
+              "summary": "Supply versus stock, supply function and determinants, Law of Supply and exceptions, horizontal market summation, and extension/contraction versus increase/decrease in supply."
+            },
+            {
+              "id": "06-market-equilibrium",
+              "order": 6,
+              "title": "Market Equilibrium, Comparative Statics, and Intervention",
+              "summary": "Equilibrium price and quantity, shortage/surplus adjustments, all eight comparative-statics cases, consumer and producer surplus numericals, price ceilings/floors, and per-unit tax incidence."
+            },
+            {
+              "id": "07-elasticity-of-demand",
+              "order": 7,
+              "title": "Elasticity of Demand",
+              "summary": "Price elasticity of demand (all five measurement methods, five degrees, revenue link, and determinants), income and cross-price elasticity, and four fully worked numericals."
+            },
+            {
+              "id": "08-elasticity-of-supply",
+              "order": 8,
+              "title": "Elasticity of Supply and Tax Incidence",
+              "summary": "Price elasticity of supply formulas, all five degrees, algebraic proof of the origin-intercept geometric rule, Marshall's three time periods, determinants, Ed vs Es comparison, tax incidence formula, and worked numericals."
+            }
+          ]
+        },
+        {
+          "id": "03-production-function",
+          "order": 3,
+          "title": "Production Function",
+          "topics": [
+            {
+              "id": "01-production-function-and-law-of-variable-proportions",
+              "order": 1,
+              "title": "Production Function and Law of Variable Proportions",
+              "summary": "Production function, short run versus long run, TP/AP/MP formulas and calculus proofs, the Law of Variable Proportions with all three stages, why rational firms operate in Stage II, and worked numericals."
+            },
+            {
+              "id": "02-returns-to-scale-and-scale-of-production",
+              "order": 2,
+              "title": "Returns to Scale and Scale of Production",
+              "summary": "Long-run homogeneous production functions, increasing/constant/decreasing returns to scale with algebraic tests and isoquant spacing intuition, LVP vs RTS comparison table, and small-scale vs large-scale production."
+            },
+            {
+              "id": "03-economies-and-diseconomies-of-scale",
+              "order": 3,
+              "title": "Economies and Diseconomies of Scale",
+              "summary": "Internal and external economies and diseconomies of scale, real-world industry examples, and how they shape and shift the long-run average cost (LAC) curve."
+            },
+            {
+              "id": "04-cobb-douglas-and-ces-production-functions",
+              "order": 4,
+              "title": "Cobb-Douglas and CES Production Functions",
+              "summary": "Complete mathematical properties of Cobb-Douglas (MP, AP, MRTS, Euler's theorem, output elasticities, income shares, unit substitution elasticity) and CES (elasticity of substitution derivation and limiting special cases), with worked numericals."
+            },
+            {
+              "id": "05-isoquants-isocosts-and-producer-equilibrium",
+              "order": 5,
+              "title": "Isoquants, Isocosts, and Producer Equilibrium",
+              "summary": "Isoquants and MRTS derivation, properties and special shapes (linear, Leontief, convex), isocost line shifts and pivots, cost minimization and output maximization with a worked Lagrangian, expansion path, ridge lines, and IC vs isoquant comparison."
+            }
+          ]
+        },
+        {
+          "id": "04-cost-and-revenue-function",
+          "order": 4,
+          "title": "Cost and Revenue Function",
+          "topics": [
+            {
+              "id": "01-cost-functions-short-run-and-long-run",
+              "order": 1,
+              "title": "Cost Functions: Short Run and Long Run",
+              "summary": "Economic versus accounting cost, all seven short-run cost curves with exact calculus proofs and production links, long-run envelope LAC and LMC curves, and three verified worked numericals."
+            },
+            {
+              "id": "02-traditional-and-modern-theory-of-costs",
+              "order": 2,
+              "title": "Traditional and Modern Theory of Costs",
+              "summary": "Side-by-side mastery of Traditional U-shaped cost curves versus Modern (Koutsoyiannis/Andrews/Stigler) saucer-shaped SAVC and L-shaped LAC curves, reserve capacity, load factor, and visual plots."
+            },
+            {
+              "id": "03-revenue-functions-perfect-and-imperfect-markets",
+              "order": 3,
+              "title": "Revenue Functions: Perfect and Imperfect Markets",
+              "summary": "TR, AR, and MR definitions, revenue geometry in perfect versus imperfect competition (twice-the-slope proof), complete derivation of the Amoroso-Robinson formula, plots, and worked numericals."
+            },
+            {
+              "id": "04-break-even-analysis",
+              "order": 4,
+              "title": "Break-Even Analysis and Profit Maximization",
+              "summary": "Linear break-even formulas (BEP, contribution margin, CMR, margin of safety, target profit, operating leverage), shutdown versus break-even point, quadratic double-BEP case with plot, profit-maximization rules, limitations, and four worked numericals."
+            }
+          ]
+        },
+        {
+          "id": "05-market-structure",
+          "order": 5,
+          "title": "Market Structure",
+          "topics": [
+            {
+              "id": "01-market-characteristics-and-perfect-competition",
+              "order": 1,
+              "title": "Market Characteristics and Perfect Competition",
+              "summary": "How markets are classified, and short-run and long-run equilibrium of the firm and industry under perfect competition, with shutdown rule, supply curves and worked numericals."
+            },
+            {
+              "id": "02-monopoly-and-equilibrium",
+              "order": 2,
+              "title": "Monopoly and Equilibrium",
+              "summary": "Sources of monopoly power, profit-maximising equilibrium, the Lerner index, deadweight loss, price discrimination and regulation, with verified numericals."
+            },
+            {
+              "id": "03-monopolistic-competition-and-equilibrium",
+              "order": 3,
+              "title": "Monopolistic Competition and Equilibrium",
+              "summary": "Product differentiation, short-run and long-run (tangency) equilibrium, selling costs, excess capacity, and comparison with perfect competition and monopoly."
+            },
+            {
+              "id": "04-duopoly-oligopoly-and-kinked-demand-curve",
+              "order": 4,
+              "title": "Duopoly, Oligopoly and the Kinked Demand Curve",
+              "summary": "Interdependence among few firms: Cournot, Bertrand and Stackelberg duopoly, Sweezy's kinked demand curve, price leadership and cartels, with verified numericals."
+            },
+            {
+              "id": "05-game-theory-and-nash-equilibrium",
+              "order": 5,
+              "title": "Game Theory and Nash Equilibrium",
+              "summary": "Payoff matrices, dominance, the Prisoner's Dilemma, pure and mixed Nash equilibria, repeated games and backward induction, with fully worked games."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BAJAP101",
+      "title": "Japanese Level I",
+      "credits": 2,
+      "modules": [
+        {
+          "id": "01-japanese-writing-systems-pronunciation-and-basic-expressions",
+          "order": 1,
+          "title": "Japanese Writing Systems, Pronunciation & Basic Expressions",
+          "topics": [
+            {
+              "id": "01-hiragana-and-katakana",
+              "order": 1,
+              "title": "Hiragana and Katakana: The Japanese Kana Scripts",
+              "summary": "Complete guide to Japanese writing systems, all 46 Hiragana and Katakana gojūon characters, dakuten, handakuten, yōon, confusing pairs, loanword rules, and stroke-order basics."
+            },
+            {
+              "id": "02-japanese-phonetics-and-basic-expressions",
+              "order": 2,
+              "title": "Japanese Phonetics and Basic Expressions",
+              "summary": "Covers mora timing, the five pure vowels, long vowels, sokuon, syllabic n, vowel devoicing, pitch accent, particle spelling exceptions, and essential polite classroom expressions."
+            },
+            {
+              "id": "03-kanji-introduction-and-module-1-kanji",
+              "order": 3,
+              "title": "Introduction to Kanji and 25 Essential Module 1 Kanji",
+              "summary": "Explains the origins and four main types of Kanji, Onyomi vs Kunyomi readings, stroke-order rules, radicals, and presents a complete 25-character JLPT N5 starter Kanji table."
+            },
+            {
+              "id": "04-japanese-numerals",
+              "order": 4,
+              "title": "Japanese Numerals and Large-Number Grouping",
+              "summary": "Covers Sino-Japanese and native Japanese numbers 0–10, sound changes in tens/hundreds/thousands, 4-digit grouping (man and oku), decimals, fractions, prices, dates, and superstitions."
+            },
+            {
+              "id": "05-module-1-vocabulary",
+              "order": 5,
+              "title": "Module 1 Vocabulary Bank (60 Essential Words)",
+              "summary": "Complete 60-word Module 1 vocabulary bank organized by theme—combining words from the class PDFs with curated JLPT N5 and Marugoto A1 essentials—plus a practice quiz and answer key."
+            }
+          ]
+        },
+        {
+          "id": "02-self-introduction-personal-details-and-basic-grammar",
+          "order": 2,
+          "title": "Self-Introduction, Personal Details and Basic Grammar Pattern aligned with JLPT N5",
+          "topics": [
+            {
+              "id": "01-daily-greetings-and-self-introduction",
+              "order": 1,
+              "title": "Daily Greetings, Address Suffixes and Self-Introduction (Jikoshōkai)",
+              "summary": "Covers polite daily greetings with bowing etiquette, the complete Jikoshōkai template, age counter sound changes, language-ability phrases, honorific suffixes, and three worked self-introductions."
+            },
+            {
+              "id": "02-noun-sentences-questions-and-particles",
+              "order": 2,
+              "title": "Noun Sentences, Question Formation, Core Particles and Demonstratives",
+              "summary": "Explains SOV word order, all four polite copula forms, question words including nani vs nan, nine core particles (with ha vs ga contrast), and the full ko-so-a-do demonstrative matrix."
+            },
+            {
+              "id": "03-module-2-vocabulary-and-kanji",
+              "order": 3,
+              "title": "Module 2 Vocabulary (60 Words) and Kanji (25 Characters)",
+              "summary": "Complete 60-word Module 2 vocabulary bank organized across six self-introduction themes plus 25 unique JLPT N5 Kanji (non-overlapping with Module 1), with readings, stroke counts, and compounds."
+            },
+            {
+              "id": "04-reading-practice-short-passages",
+              "order": 4,
+              "title": "Reading Practice: Four Graded Short Passages",
+              "summary": "Four progressive JLPT N5 reading passages—freshers introduction, café dialogue, club profile card, and teacher–student Q&A—with readings, vocab tables, translations, grammar notes, and Q&A."
+            }
+          ]
+        },
+        {
+          "id": "03-family-food-counting-and-everyday-actions",
+          "order": 3,
+          "title": "Family, Food, Counting, Everyday Actions and Grammar Pattern aligned with JLPT N5",
+          "topics": [
+            {
+              "id": "01-family-members-and-compliments",
+              "order": 1,
+              "title": "Family Members (Uchi vs Soto) and Giving Compliments",
+              "summary": "Covers complete in-group (humble) and out-group (polite) family terminology, describing family size and details, giving and modestly deflecting compliments, and a worked family-photo dialogue."
+            },
+            {
+              "id": "02-counters-for-people-and-objects",
+              "order": 2,
+              "title": "Japanese Counters for People and Objects (Josūshi)",
+              "summary": "Complete 1–10 and question-word tables for nine essential JLPT N5 counters—people, generic items, long objects, flat objects, small animals, machines, books, cups, floors, and frequency—with every sound change."
+            },
+            {
+              "id": "03-everyday-actions-and-grammar-patterns",
+              "order": 3,
+              "title": "Everyday Actions, Verb Groups, Action Particles and Existence Verbs",
+              "summary": "Introduces the three JLPT N5 verb groups, deceptive Group 1 verbs, all four polite -masu conjugations, action particles, animate vs inanimate existence verbs, meal phrases, and invitations."
+            },
+            {
+              "id": "04-module-3-vocabulary-kanji-and-reading",
+              "order": 4,
+              "title": "Module 3 Vocabulary (60 Words), Kanji (20 Characters) and Reading Practice",
+              "summary": "Complete 60-word Module 3 vocabulary bank, 20 unique JLPT N5 Kanji (non-overlapping with Modules 1–2), and three graded short reading passages restricted to Modules 1–3 Kanji."
+            }
+          ]
+        },
+        {
+          "id": "04-favorite-food-hobby-and-adjectives",
+          "order": 4,
+          "title": "Favorite food, hobby and use of adjectives. Basic Grammar Pattern aligned with JLPT N5",
+          "topics": [
+            {
+              "id": "01-food-meals-and-ordering-at-a-restaurant",
+              "order": 1,
+              "title": "Favorite Food, Meals and Ordering at a Restaurant",
+              "summary": "Covers breakfast/lunch/dinner vocabulary, cuisines, tastes and textures, likes/dislikes grammar (ga not o), the full restaurant ordering script, a sample yen menu, and a worked café/ramen-shop dialogue."
+            },
+            {
+              "id": "02-hobbies-free-time-and-inviting-availability",
+              "order": 2,
+              "title": "Hobbies, Day-Off Activities and Accepting or Declining Invitations",
+              "summary": "Covers talking about hobbies with nominalized -koto desu, frequency adverbs matched to polarity, expressing availability and ability, and culturally polite acceptance or indirect refusal of invitations."
+            },
+            {
+              "id": "03-adjectives-and-grammar-patterns",
+              "order": 3,
+              "title": "Japanese Adjectives (i-Adj vs na-Adj) and Comparison Grammar",
+              "summary": "Complete guide to i-adjectives and na-adjectives—all four polite conjugations, the irregular ii->yoi table, deceptive na-adjectives ending in -i, noun modification, chaining (-kute vs -de), and comparisons."
+            },
+            {
+              "id": "04-module-4-vocabulary-kanji-and-reading",
+              "order": 4,
+              "title": "Module 4 Vocabulary (60 Words), Kanji (20 Characters) and Reading Practice",
+              "summary": "Complete 60-word Module 4 vocabulary bank, 20 unique Kanji (non-overlapping with Modules 1–3), and three graded reading passages—including a Japanese restaurant menu—restricted strictly to Modules 1–4 Kanji."
+            }
+          ]
+        },
+        {
+          "id": "05-time-daily-routine-home-and-invitations",
+          "order": 5,
+          "title": "Time, week days, month, year and daily routine. Home, Location Words, Invitations. Grammar Pattern aligned with JLPT N5",
+          "topics": [
+            {
+              "id": "01-time-weekdays-months-years-and-daily-routine",
+              "order": 1,
+              "title": "Time, Weekdays, Months, Years and Daily Routine",
+              "summary": "Clock times, days, dates, months, years, relative time words, the particle ni, and how to describe a daily routine and a weekly schedule."
+            },
+            {
+              "id": "02-home-rooms-furniture-and-location-words",
+              "order": 2,
+              "title": "Home, Rooms, Furniture and Location Words",
+              "summary": "Rooms, furniture and appliances, home etiquette, position words, the two existence sentence patterns, and describing where you live."
+            },
+            {
+              "id": "03-invitations-and-reading-signboards",
+              "order": 3,
+              "title": "Invitations and Reading Signboards",
+              "summary": "Inviting, suggesting and offering with masu-stem patterns, accepting and declining politely, fixing time and place, and reading common Japanese signs."
+            },
+            {
+              "id": "04-module-5-vocabulary-kanji-and-reading",
+              "order": 4,
+              "title": "Module 5 Vocabulary (60 Words), Kanji (10 Characters) and Reading Practice",
+              "summary": "Sixty new words, ten new kanji, a cumulative 100-kanji index and three graded reading passages for the final module."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "BAMAT205",
       "title": "Discrete Mathematics and Linear Algebra",
       "credits": 4,
@@ -619,6 +1954,439 @@
               "id": "03-quadratic-forms",
               "order": 3,
               "title": "Quadratic Forms"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BAMAT207",
+      "title": "Probability and Statistics",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-probability-and-random-variables",
+          "order": 1,
+          "title": "Probability and Random Variables",
+          "topics": [
+            {
+              "id": "01-axioms-probability-spaces-and-conditional-probability",
+              "order": 1,
+              "title": "Axioms, Probability Spaces, and Conditional Probability",
+              "summary": "Foundations of probability theory covering sample spaces, events, Kolmogorov's axioms and derived rules, counting methods, conditional probability, and pairwise versus mutual independence."
+            },
+            {
+              "id": "02-bayes-theorem",
+              "order": 2,
+              "title": "Law of Total Probability and Bayes' Theorem",
+              "summary": "Partitions of a sample space, the Law of Total Probability, derivation and odds form of Bayes' theorem, sequential updating, and worked examples including the base-rate fallacy and Monty Hall."
+            },
+            {
+              "id": "03-discrete-and-continuous-random-variables",
+              "order": 3,
+              "title": "Discrete and Continuous Random Variables",
+              "summary": "Formal definition of random variables, PMFs for discrete variables, PDFs for continuous variables (including why P(X=x)=0 and f(x) can exceed 1), CDFs with complete proofs of all properties, quantiles, median, mode, and mixed random variables."
+            },
+            {
+              "id": "04-joint-marginal-and-conditional-distributions",
+              "order": 4,
+              "title": "Joint, Marginal, and Conditional Distributions",
+              "summary": "Bivariate discrete and continuous random variables covering joint PMFs/PDFs, marginal and conditional distributions, joint CDFs with mixed partial derivatives, rectangular-support requirement for independence, and worked rectangular and triangular examples."
+            },
+            {
+              "id": "05-expectation-moments-and-variance",
+              "order": 5,
+              "title": "Expectation, Moments, Variance, and MGFs",
+              "summary": "Expected value, LOTUS, linearity of expectation with the indicator-variable trick, variance and standard deviation, raw and central moments with complete conversions, skewness, kurtosis, and Moment Generating Functions."
+            },
+            {
+              "id": "06-covariance-correlation-and-independence",
+              "order": 6,
+              "title": "Covariance, Correlation, Conditional Expectation, and Independence",
+              "summary": "Covariance and its bilinearity, variance of linear combinations, Pearson correlation with full Cauchy-Schwarz proof, why uncorrelated does not imply independent (discrete and continuous counterexamples), conditional expectation, Tower Property, and Law of Total Variance."
+            },
+            {
+              "id": "07-functions-of-one-dimensional-random-variables",
+              "order": 7,
+              "title": "Functions of One-Dimensional Random Variables",
+              "summary": "Finding the distribution of Y = g(X) using all three standard methods—discrete grouping, the universal CDF method, and the monotonic and many-to-one Jacobian change-of-variables theorems—plus the Probability Integral Transform and mixed/clipped transformations."
+            }
+          ]
+        },
+        {
+          "id": "02-probability-distributions",
+          "order": 2,
+          "title": "Probability Distributions",
+          "topics": [
+            {
+              "id": "01-bernoulli-and-binomial-distributions",
+              "order": 1,
+              "title": "Bernoulli and Binomial Distributions",
+              "summary": "Bernoulli trials, Binomial PMF derivation, complete proofs of mean, variance, skewness, kurtosis, MGF, recurrence relation, mode, additive property, fitting a Binomial model to observed data, and R commands."
+            },
+            {
+              "id": "02-poisson-distribution",
+              "order": 2,
+              "title": "Poisson Distribution",
+              "summary": "Poisson process intuition and axioms, limiting derivation from the Binomial distribution, proofs of mean, variance, skewness, kurtosis, MGF, recurrence, mode, additivity, fitting a Poisson model to observed frequencies, and R commands."
+            },
+            {
+              "id": "03-geometric-and-negative-binomial-distributions",
+              "order": 3,
+              "title": "Geometric and Negative Binomial Distributions",
+              "summary": "Both parameterizations of Geometric and Negative Binomial (Pascal) distributions with full PMF, CDF, mean, variance, MGF, and memorylessness proofs, R lab conventions, worked numericals, and a master comparison table of all five discrete distributions."
+            },
+            {
+              "id": "04-uniform-and-normal-distributions",
+              "order": 4,
+              "title": "Uniform and Normal Distributions",
+              "summary": "Continuous (and brief discrete) Uniform distribution with derivations, and the Normal (Gaussian) distribution covering properties, inflection-point and MGF proofs, 68-95-99.7 rule, Standard Normal Z-tables, continuity correction, linear combinations, plots, R syntax, and worked numericals."
+            },
+            {
+              "id": "05-exponential-gamma-and-weibull-distributions",
+              "order": 5,
+              "title": "Exponential, Gamma, and Weibull Distributions",
+              "summary": "Exponential, Gamma (including Erlang), and Weibull distributions for waiting times and reliability engineering, covering parameterization warnings, full derivations, memorylessness, hazard rates and bathtub curve, plots, R commands, worked numericals, and a master continuous comparison table."
+            },
+            {
+              "id": "06-central-limit-theorem",
+              "order": 6,
+              "title": "Central Limit Theorem",
+              "summary": "Lindeberg-Lévy Central Limit Theorem for sample means, sums, and proportions, MGF proof sketch, sample-size rules of thumb, finite population correction, continuity correction, failure cases like Cauchy, and five worked numericals."
+            },
+            {
+              "id": "07-sampling-distributions-t-f-and-chi-square",
+              "order": 7,
+              "title": "Sampling Distributions: Chi-Square, t, and F (Concept Only)",
+              "summary": "Conceptual overview of parameters vs. statistics, standard error, degrees of freedom, and the Chi-square, Student's t, and Snedecor's F sampling distributions with a relationship flowchart, comparison table, and short conceptual examples."
+            }
+          ]
+        },
+        {
+          "id": "03-testing-of-hypothesis",
+          "order": 3,
+          "title": "Testing of Hypothesis",
+          "topics": [
+            {
+              "id": "01-hypothesis-formulation-and-errors",
+              "order": 1,
+              "title": "Hypothesis Formulation, Errors, Power, and p-Values",
+              "summary": "Foundations of statistical hypothesis testing covering null vs. alternative hypotheses, simple vs. composite hypotheses, Type I and Type II errors, power and OC curves, p-value interpretation, Neyman-Pearson Lemma intuition, a 6-step testing flowchart, and a worked power calculation."
+            },
+            {
+              "id": "02-z-tests",
+              "order": 2,
+              "title": "Parametric Z-Tests for Means and Proportions",
+              "summary": "Assumptions, standard-error derivations, critical-value tables, R syntax, and fully worked numericals for all four Z-tests: single mean, two independent means, single proportion, and two proportions (highlighting pooled vs. unpooled SE)."
+            },
+            {
+              "id": "03-t-tests",
+              "order": 3,
+              "title": "Student's t-Tests (One-Sample, Two-Sample, and Paired)",
+              "summary": "Why Student's t replaces Z when sigma is unknown, complete formulas and R syntax for one-sample, pooled and Welch two-sample, and paired t-tests, Z-vs-t decision table, and fully worked numericals."
+            },
+            {
+              "id": "04-f-test",
+              "order": 4,
+              "title": "F-Test for Equality of Two Population Variances",
+              "summary": "Snedecor's F-test for comparing two population variances covering numerator ordering conventions, reciprocal critical-value rules, normality sensitivity warning, R var.test syntax, three worked numericals (linking directly to pooled vs. Welch t-tests), and ANOVA/regression previews."
+            },
+            {
+              "id": "05-chi-square-tests",
+              "order": 5,
+              "title": "Chi-Square Tests (Goodness-of-Fit, Independence, and Single Variance)",
+              "summary": "Pearson's chi-square statistic, Goodness-of-Fit test with class pooling (Cochran rule) and parameter deduction, Independence of Attributes (including 2x2 shortcut and Yates correction), homogeneity comparison, single-variance test, R chisq.test calls, and three worked numericals."
+            },
+            {
+              "id": "06-confidence-intervals",
+              "order": 6,
+              "title": "Confidence Intervals and Estimation",
+              "summary": "Point estimator properties (unbiasedness, efficiency, consistency), exact frequentist CI interpretation, CI-to-hypothesis-test duality, master formula table and worked numericals for means, proportions, variances, and variance ratios, sample-size formulas, and R commands."
+            }
+          ]
+        },
+        {
+          "id": "04-correlation-and-regression",
+          "order": 4,
+          "title": "Correlation and Regression",
+          "topics": [
+            {
+              "id": "01-pearsons-and-spearmans-correlation",
+              "order": 1,
+              "title": "Pearson's and Spearman's Correlation",
+              "summary": "Scatter plots, Pearson's product-moment coefficient and its properties and t-test, Spearman's rank coefficient with tied ranks, and worked numericals with R."
+            },
+            {
+              "id": "02-multiple-and-partial-correlation",
+              "order": 2,
+              "title": "Multiple and Partial Correlation",
+              "summary": "Partial and multiple correlation coefficients for three variables, their derivation and interpretation, feasibility of a correlation matrix, and worked numericals."
+            },
+            {
+              "id": "03-simple-linear-regression",
+              "order": 3,
+              "title": "Simple Linear Regression",
+              "summary": "The simple linear model and its assumptions, least-squares derivation, ANOVA decomposition and R-squared, the two regression lines, inference and intervals, with worked numericals."
+            },
+            {
+              "id": "04-multiple-linear-regression",
+              "order": 4,
+              "title": "Multiple Linear Regression",
+              "summary": "The matrix form of the linear model, least-squares solution, adjusted R-squared, F and t tests, dummy variables, interactions and a complete two-predictor numerical."
+            },
+            {
+              "id": "05-model-diagnostics-and-validation",
+              "order": 5,
+              "title": "Model Diagnostics and Validation",
+              "summary": "Residual analysis, checking regression assumptions, multicollinearity, influential points and Cook's distance, cross-validation, error metrics and information criteria."
+            }
+          ]
+        },
+        {
+          "id": "05-anova-and-design-of-experiments",
+          "order": 5,
+          "title": "ANOVA and Design of Experiments",
+          "topics": [
+            {
+              "id": "01-one-way-anova-and-crd",
+              "order": 1,
+              "title": "One-Way ANOVA and the Completely Randomised Design",
+              "summary": "Principles of experimental design, the one-way ANOVA model, sum-of-squares derivation, shortcut formulas, post-hoc comparisons and worked CRD problems."
+            },
+            {
+              "id": "02-two-way-anova-and-rbd",
+              "order": 2,
+              "title": "Two-Way ANOVA and the Randomised Block Design",
+              "summary": "The randomised block design and two-way ANOVA with and without replication, including derivations, post-hoc comparisons, relative efficiency, missing values and worked problems."
+            },
+            {
+              "id": "03-latin-square-design-lsd",
+              "order": 3,
+              "title": "Latin Square Design (LSD)",
+              "summary": "Two-directional blocking with the Latin square design, its model and ANOVA, post-hoc comparisons, relative efficiency, worked problems and comparison with CRD and RBD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BASTS101",
+      "title": "Qualitative and Quantitative Skills Practice I",
+      "credits": 1,
+      "modules": [
+        {
+          "id": "01-speed-math",
+          "order": 1,
+          "title": "Speed Math",
+          "topics": [
+            {
+              "id": "01-addition-and-subtraction-of-bigger-numbers",
+              "order": 1,
+              "title": "Addition and Subtraction of Bigger Numbers",
+              "summary": "Master fast mental and low-scratch addition, subtraction, complement methods, mixed-sign chains, and error-checking techniques for timed aptitude tests."
+            },
+            {
+              "id": "02-squares-square-roots-cubes-and-cube-roots",
+              "order": 2,
+              "title": "Squares, Square Roots, Cubes, and Cube Roots",
+              "summary": "Master exact reference tables, non-square elimination rules, Vedic squaring and cubing shortcuts, exact root extraction, long division, and fast approximations."
+            },
+            {
+              "id": "03-vedic-math-and-multiplication-shortcuts",
+              "order": 3,
+              "title": "Vedic Math and Multiplication Shortcuts",
+              "summary": "Learn key Vedic Math sutras, rapid special-case multiplication tricks, near-base products, and the universal Urdhva-Tiryagbhyam method for 3-digit, 4-digit, and larger numbers."
+            },
+            {
+              "id": "04-simplifications-and-comparing-fractions",
+              "order": 4,
+              "title": "Simplifications and Comparing Fractions",
+              "summary": "Master VBODMAS precedence rules, algebraic simplification identities, surds and indices, MCQ approximation techniques, and all six methods for comparing and ordering fractions."
+            },
+            {
+              "id": "05-calculation-shortcuts-and-divisibility-rules",
+              "order": 5,
+              "title": "Calculation Shortcuts and Divisibility Rules",
+              "summary": "Master fast division tricks, unit-digit cyclicity, last-two-digit rules, Vedic Paravartya and Flag division, complete divisibility rules with proofs for 2 through 125, osculators for primes, and missing-digit MCQs."
+            }
+          ]
+        },
+        {
+          "id": "02-percentages-simple-and-compound-interest",
+          "order": 2,
+          "title": "Percentages, Simple and Compound Interest",
+          "topics": [
+            {
+              "id": "01-percentages-fractions-and-decimals",
+              "order": 1,
+              "title": "Percentages, Fractions, and Decimals",
+              "summary": "Master percentage-fraction-decimal conversions, multiplying factors, the AB constant-product rule, successive changes, and classic exam problem patterns with worked drills."
+            },
+            {
+              "id": "02-simple-interest",
+              "order": 2,
+              "title": "Simple Interest",
+              "summary": "Master core simple interest formulas, day/month/week conversions with leap-year and banker's rules, variable rates, n-times shortcuts, SI installments, and worked drills."
+            },
+            {
+              "id": "03-compound-interest-and-relation-to-si",
+              "order": 3,
+              "title": "Compound Interest and Relation to Simple Interest",
+              "summary": "Master compounding frequencies, EAR, Pascal's-triangle ratio shortcuts, fractional periods, exact CI-SI difference formulas with derivations, CI installments, and Rule of 72."
+            }
+          ]
+        },
+        {
+          "id": "03-profit-loss-partnership-and-time-speed-distance",
+          "order": 3,
+          "title": "Profit and Loss, Partnership, Time, Speed and Distance",
+          "topics": [
+            {
+              "id": "01-profit-and-loss",
+              "order": 1,
+              "title": "Profit and Loss",
+              "summary": "Master CP, SP, MP relationships, discount-markup shortcuts, dishonest dealer false-weight traps, same-SP vs same-CP rules, article-equivalence problems, and timed drills."
+            },
+            {
+              "id": "02-partnership",
+              "order": 2,
+              "title": "Partnership",
+              "summary": "Master simple and compound partnerships, capital-time ratios, working vs sleeping partner salaries, mid-year capital changes, charity deductions, and missing-term problems."
+            },
+            {
+              "id": "03-averages-and-weighted-averages",
+              "order": 3,
+              "title": "Averages and Weighted Averages",
+              "summary": "Master arithmetic mean, the assumed-mean deviation shortcut, member add/remove/replace formulas, overlapping groups, AP averages, weighted balancing, cricket averages, and age shifts."
+            },
+            {
+              "id": "04-mixtures-and-alligations",
+              "order": 4,
+              "title": "Mixtures and Alligations",
+              "summary": "Master the Rule of Alligation with its derivation, unit-consistency trap, 2- and 3-variety mixing, repeated and unequal replacement formulas, milk-water dilution, and vessel mixing."
+            },
+            {
+              "id": "05-tsd-basics-relative-and-average-speed",
+              "order": 5,
+              "title": "TSD Basics, Relative Speed, and Average Speed",
+              "summary": "Master unit conversions, proportionality shortcuts, early/late and stoppage formulas, relative speed with post-meeting proof, and harmonic vs arithmetic average speeds."
+            },
+            {
+              "id": "06-problems-on-trains",
+              "order": 6,
+              "title": "Problems on Trains",
+              "summary": "Master the complete effective-distance table for train crossings, the passenger-inside-moving-train trap, crossing-ratio shortcuts, and train delay/accident problems."
+            },
+            {
+              "id": "07-problems-on-boats-and-streams",
+              "order": 7,
+              "title": "Problems on Boats and Streams",
+              "summary": "Master downstream/upstream equations, inverse formulas for boat and stream speeds, round-trip distance formulas, river vs still-water comparison, and the floating-object trick."
+            },
+            {
+              "id": "08-problems-on-races",
+              "order": 8,
+              "title": "Problems on Races",
+              "summary": "Master race terminology, speed-ratio translations, transitive 3-runner races with exact proof, circular track meetings (anywhere vs starting point), and games of skill."
+            }
+          ]
+        },
+        {
+          "id": "04-data-arrangements-blood-relations-and-cryptarithmetic",
+          "order": 4,
+          "title": "Data Arrangements, Blood relations, Cryptarithmetic and Attention to detail",
+          "topics": [
+            {
+              "id": "01-linear-arrangement",
+              "order": 1,
+              "title": "Linear Arrangement",
+              "summary": "Master single-row (North, South, mixed), double-row parallel seating, uncertain-length rows, exact clue-decoding traps (who vs and/but), and 4 Python-verified unique puzzles."
+            },
+            {
+              "id": "02-circular-arrangement",
+              "order": 2,
+              "title": "Circular Arrangement",
+              "summary": "Master center, outward, and mixed circular seating directions, rectangular/polygonal corner vs mid-edge rules, circular permutation count (n-1)!, and 4 Python-verified unique puzzles."
+            },
+            {
+              "id": "03-multi-dimensional-arrangement",
+              "order": 3,
+              "title": "Multi-Dimensional Arrangement",
+              "summary": "Master 2D/3D elimination matrices, floor-building and scheduling puzzles, cross-linking deductions, and 3 complete Python-verified unique puzzles."
+            },
+            {
+              "id": "04-blood-relations",
+              "order": 4,
+              "title": "Blood Relations",
+              "summary": "Master Indian and exam family-tree terminology, generation levels, Mermaid tree notation, pointing/conversation gender traps, puzzle trees, and forward/backward coded blood relations."
+            },
+            {
+              "id": "05-cryptarithmetic-addition-and-multiplication",
+              "order": 5,
+              "title": "Cryptarithmetic: Addition and Multiplication",
+              "summary": "Master cryptarithmetic rules, carry bounds, mod-9/mod-10/parity deductions, 3 Python-verified unique addition puzzles, and 3 unique multiplication puzzles with step-by-step derivations."
+            },
+            {
+              "id": "06-attention-to-detail",
+              "order": 6,
+              "title": "Attention to Detail",
+              "summary": "Master exact string/ID comparisons, lookalike traps, rule-based eligibility screening, operator substitution, tabular/date error spotting, sequence counting, and 12 Python-verified practice problems."
+            }
+          ]
+        },
+        {
+          "id": "05-reading-comprehension-and-vocabulary",
+          "order": 5,
+          "title": "Reading Comprehension and Vocabulary",
+          "topics": [
+            {
+              "id": "01-reading-comprehension-types-and-strategies",
+              "order": 1,
+              "title": "Reading Comprehension: Question Types and Strategies",
+              "summary": "Recognise every common reading comprehension question type, read passages efficiently, eliminate trap options, and practise on three original passages with explained answers."
+            },
+            {
+              "id": "02-synonyms-and-antonyms",
+              "order": 2,
+              "title": "Synonyms and Antonyms",
+              "summary": "Work out word meanings using roots, prefixes and context, learn a core word table, and practise synonym and antonym questions with explanations."
+            },
+            {
+              "id": "03-analogies",
+              "order": 3,
+              "title": "Analogies",
+              "summary": "Identify the relationship between a pair of words, apply the bridge-sentence method, and practise analogy questions with explained answers."
+            },
+            {
+              "id": "04-confusing-words",
+              "order": 4,
+              "title": "Confusing Words",
+              "summary": "Distinguish commonly confused word pairs through meanings, example sentences, memory aids and a practice set."
+            }
+          ]
+        },
+        {
+          "id": "06-profile-building-networking-and-resume-writing",
+          "order": 6,
+          "title": "Profile Building, Professional Networking and Resume writing",
+          "topics": [
+            {
+              "id": "01-profile-building",
+              "order": 1,
+              "title": "Profile Building",
+              "summary": "Build a truthful and consistent personal and professional profile through self-assessment, evidence, goals and a steady online presence."
+            },
+            {
+              "id": "02-resume-portfolio-and-linkedin-profile",
+              "order": 2,
+              "title": "Resume, Portfolio and LinkedIn Profile",
+              "summary": "Identify the elements of a resume, portfolio and LinkedIn profile, write strong bullet points and study a complete sample resume."
+            },
+            {
+              "id": "03-professional-networking",
+              "order": 3,
+              "title": "Professional Networking",
+              "summary": "Understand why professional networking matters, how to build and keep relationships, and how to write clear, polite messages."
             }
           ]
         }
