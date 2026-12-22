@@ -182,6 +182,447 @@
           ]
         }
       ]
+    },
+    {
+      "code": "BACSE105",
+      "title": "Data Structures and Algorithms",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-algorithm-analysis",
+          "order": 1,
+          "title": "Algorithm Analysis",
+          "topics": [
+            {
+              "id": "01-fundamentals-space-and-time-complexity",
+              "order": 1,
+              "title": "Importance of Algorithms and Data Structures, Fundamentals of Algorithm Analysis, Space and Time Complexity"
+            },
+            {
+              "id": "02-asymptotic-notations-and-efficiency",
+              "order": 2,
+              "title": "Types of Asymptotic Notations and Orders of Growth, Algorithm Efficiency"
+            },
+            {
+              "id": "03-non-recursive-analysis-insertion-sort",
+              "order": 3,
+              "title": "Analysis of Non-Recursive Algorithms: Insertion Sort"
+            },
+            {
+              "id": "04-recursion-tree-method-merge-sort",
+              "order": 4,
+              "title": "Analysis of Recursive Algorithms (Recursion Tree Method): Merge Sort"
+            },
+            {
+              "id": "05-substitution-method",
+              "order": 5,
+              "title": "Analysis of Recursive Algorithms: Substitution Method"
+            },
+            {
+              "id": "06-masters-theorem",
+              "order": 6,
+              "title": "Analysis of Recursive Algorithms: Master's Theorem"
+            },
+            {
+              "id": "07-proof-of-correctness-insertion-sort",
+              "order": 7,
+              "title": "Proof of Correctness (Iterative): Insertion Sort"
+            },
+            {
+              "id": "08-proof-of-correctness-merge-sort",
+              "order": 8,
+              "title": "Proof of Correctness (Recursive): Merge Sort"
+            }
+          ]
+        },
+        {
+          "id": "02-data-structures",
+          "order": 2,
+          "title": "Data Structures",
+          "topics": [
+            {
+              "id": "01-1d-and-2d-arrays",
+              "order": 1,
+              "title": "1D and 2D arrays"
+            },
+            {
+              "id": "02-stack-operations-and-applications",
+              "order": 2,
+              "title": "Stack operations and applications: Infix to Postfix, Postfix evaluation"
+            },
+            {
+              "id": "03-queue-operations-and-priority-queue",
+              "order": 3,
+              "title": "Queue operations, Priority Queue"
+            },
+            {
+              "id": "04-circular-queue-and-deque",
+              "order": 4,
+              "title": "Circular queue, Double-ended queue (Deque)"
+            },
+            {
+              "id": "05-singly-linked-list",
+              "order": 5,
+              "title": "Linked Lists: Singly Linked List"
+            },
+            {
+              "id": "06-doubly-linked-list",
+              "order": 6,
+              "title": "Linked Lists: Doubly Linked List"
+            },
+            {
+              "id": "07-trees-terminology-and-conversion",
+              "order": 7,
+              "title": "Trees: Terminology, types, General tree to Binary tree conversion"
+            },
+            {
+              "id": "08-tree-traversals-and-expression-trees",
+              "order": 8,
+              "title": "Tree Traversals, Expression trees, Binary tree construction from traversals"
+            },
+            {
+              "id": "09-binary-search-tree-operations",
+              "order": 9,
+              "title": "Binary Search Tree (BST) operations"
+            },
+            {
+              "id": "10-avl-tree-rotations",
+              "order": 10,
+              "title": "AVL tree: Definition, Insertion, Single and Double rotations"
+            },
+            {
+              "id": "11-graph-terminology-and-representation",
+              "order": 11,
+              "title": "Graph: Terminology and representation"
+            },
+            {
+              "id": "12-graph-traversals-bfs-and-dfs",
+              "order": 12,
+              "title": "Graph Traversals: BFS and DFS"
+            },
+            {
+              "id": "13-hashing-open-hashing-and-addressing",
+              "order": 13,
+              "title": "Hashing: Open hashing and Open addressing"
+            },
+            {
+              "id": "14-collision-resolution-and-rehashing",
+              "order": 14,
+              "title": "Linear probing, Quadratic probing, Double hashing, Rehashing"
+            }
+          ]
+        },
+        {
+          "id": "03-algorithm-strategies-i",
+          "order": 3,
+          "title": "Algorithm Strategies I",
+          "topics": [
+            {
+              "id": "01-divide-and-conquer-quick-sort",
+              "order": 1,
+              "title": "Divide and Conquer: Quick Sort"
+            },
+            {
+              "id": "02-divide-and-conquer-karatsuba-multiplication",
+              "order": 2,
+              "title": "Divide and Conquer: Karatsuba faster integer multiplication"
+            },
+            {
+              "id": "03-backtracking-n-queens",
+              "order": 3,
+              "title": "Backtracking: N-Queens problem (4 queens)"
+            },
+            {
+              "id": "04-backtracking-graph-coloring",
+              "order": 4,
+              "title": "Backtracking: Graph Coloring"
+            },
+            {
+              "id": "05-backtracking-0-1-knapsack",
+              "order": 5,
+              "title": "Backtracking: 0-1 Knapsack"
+            },
+            {
+              "id": "06-branch-and-bound-job-selection",
+              "order": 6,
+              "title": "Branch and Bound: LIFO BB and FIFO BB (Job Selection problem)"
+            },
+            {
+              "id": "07-branch-and-bound-subset-sum",
+              "order": 7,
+              "title": "Branch and Bound: Subset Sum"
+            }
+          ]
+        },
+        {
+          "id": "04-algorithm-strategies-ii",
+          "order": 4,
+          "title": "Algorithm Strategies II",
+          "topics": [
+            {
+              "id": "01-greedy-huffman-coding",
+              "order": 1,
+              "title": "Greedy Technique: Huffman Coding"
+            },
+            {
+              "id": "02-greedy-mst-kruskals",
+              "order": 2,
+              "title": "Greedy Technique: Minimum Spanning Tree (Kruskal’s)"
+            },
+            {
+              "id": "03-greedy-mst-prims",
+              "order": 3,
+              "title": "Greedy Technique: Minimum Spanning Tree (Prim’s)"
+            },
+            {
+              "id": "04-shortest-path-dijkstras-algorithm",
+              "order": 4,
+              "title": "Shortest Path: Dijkstra’s Algorithm"
+            },
+            {
+              "id": "05-dp-matrix-chain-multiplication",
+              "order": 5,
+              "title": "Dynamic Programming: Matrix Chain Multiplication"
+            },
+            {
+              "id": "06-dp-longest-common-subsequence",
+              "order": 6,
+              "title": "Dynamic Programming: Longest Common Subsequence (LCS)"
+            }
+          ]
+        },
+        {
+          "id": "05-complexity-classes",
+          "order": 5,
+          "title": "Complexity Classes",
+          "topics": [
+            {
+              "id": "01-classes-of-complexity-p-np-npc",
+              "order": 1,
+              "title": "Classes of complexity: P, NP, NPC"
+            },
+            {
+              "id": "02-reducibility-and-np-completeness",
+              "order": 2,
+              "title": "Reducibility and NP-completeness"
+            },
+            {
+              "id": "03-sat-and-3sat",
+              "order": 3,
+              "title": "SAT - Problem Definition and statement, 3SAT"
+            },
+            {
+              "id": "04-independent-set-and-clique",
+              "order": 4,
+              "title": "Independent Set, Clique"
+            },
+            {
+              "id": "05-approximation-vertex-cover",
+              "order": 5,
+              "title": "Approximation Algorithm: Vertex Cover"
+            },
+            {
+              "id": "06-approximation-set-cover",
+              "order": 6,
+              "title": "Approximation Algorithm: Set Cover"
+            },
+            {
+              "id": "07-approximation-tsp",
+              "order": 7,
+              "title": "Approximation Algorithm: Travelling Salesman Problem (TSP)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BAENG101",
+      "title": "Technical English Communication",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-technical-writing",
+          "order": 1,
+          "title": "Technical Writing",
+          "topics": [
+            {
+              "id": "01-taxonomy-of-technical-writing",
+              "order": 1,
+              "title": "Taxonomy Of Technical Writing"
+            },
+            {
+              "id": "02-five-cs-of-technical-writing",
+              "order": 2,
+              "title": "Five Cs Of Technical Writing"
+            }
+          ]
+        },
+        {
+          "id": "02-workplace-and-interpersonal-communication",
+          "order": 2,
+          "title": "Workplace and Interpersonal Communication",
+          "topics": [
+            {
+              "id": "01-interpersonal-communication",
+              "order": 1,
+              "title": "Interpersonal Communication"
+            },
+            {
+              "id": "02-belbin-team-roles",
+              "order": 2,
+              "title": "Belbin Team Roles"
+            },
+            {
+              "id": "03-conflict-management-and-negotiation",
+              "order": 3,
+              "title": "Conflict Management And Negotiation"
+            },
+            {
+              "id": "04-leadership-styles",
+              "order": 4,
+              "title": "Leadership Styles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BAHUM101",
+      "title": "India Studies",
+      "credits": 1,
+      "modules": [
+        {
+          "id": "01-weekly-study-notes",
+          "order": 1,
+          "title": "Weekly Study Notes",
+          "topics": [
+            {
+              "id": "01-essence-of-traditional-knowledge-and-culture",
+              "order": 1,
+              "title": "Essence Of Traditional Knowledge And Culture"
+            },
+            {
+              "id": "02-science-technology-and-biodiversity-in-india",
+              "order": 2,
+              "title": "Science Technology And Biodiversity In India"
+            },
+            {
+              "id": "03-the-indian-constitution",
+              "order": 3,
+              "title": "The Indian Constitution"
+            },
+            {
+              "id": "04-fundamental-rights-duties-dpsp-and-governance",
+              "order": 4,
+              "title": "Fundamental Rights Duties Dpsp And Governance"
+            },
+            {
+              "id": "05-urban-local-government-judiciary-and-elections",
+              "order": 5,
+              "title": "Urban Local Government Judiciary And Elections"
+            },
+            {
+              "id": "06-rural-local-administration",
+              "order": 6,
+              "title": "Rural Local Administration"
+            }
+          ]
+        },
+        {
+          "id": "02-memorization-vault",
+          "order": 2,
+          "title": "Memorization Vault",
+          "topics": [
+            {
+              "id": "01-combined-memorization-vault",
+              "order": 1,
+              "title": "BAHUM101 Combined Memorization Vault (Weeks 1-4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BAMAT205",
+      "title": "Discrete Mathematics and Linear Algebra",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-mathematical-logic",
+          "order": 1,
+          "title": "Mathematical Logic",
+          "topics": [
+            {
+              "id": "01-predicate-calculus",
+              "order": 1,
+              "title": "Predicate Calculus"
+            }
+          ]
+        },
+        {
+          "id": "02-counting-techniques",
+          "order": 2,
+          "title": "Counting Techniques",
+          "topics": [
+            {
+              "id": "01-combinatorics",
+              "order": 1,
+              "title": "Combinatorics"
+            },
+            {
+              "id": "02-generating-functions",
+              "order": 2,
+              "title": "Generating Functions"
+            }
+          ]
+        },
+        {
+          "id": "03-algebraic-structures-and-lattices",
+          "order": 3,
+          "title": "Algebraic Structures and Lattices",
+          "topics": [
+            {
+              "id": "01-groups-and-lattices",
+              "order": 1,
+              "title": "Groups And Lattices"
+            }
+          ]
+        },
+        {
+          "id": "04-vector-spaces-and-linear-transformations",
+          "order": 4,
+          "title": "Vector Spaces and Linear Transformations",
+          "topics": [
+            {
+              "id": "01-vector-spaces",
+              "order": 1,
+              "title": "Vector Spaces"
+            }
+          ]
+        },
+        {
+          "id": "05-inner-product-spaces",
+          "order": 5,
+          "title": "Inner Product Spaces",
+          "topics": [
+            {
+              "id": "01-inner-product",
+              "order": 1,
+              "title": "Inner Product"
+            },
+            {
+              "id": "02-gram-schmidt",
+              "order": 2,
+              "title": "Regular Ass"
+            },
+            {
+              "id": "03-quadratic-forms",
+              "order": 3,
+              "title": "Quadratic Forms"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
