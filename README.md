@@ -23,6 +23,10 @@ The `NN-` prefix sets the order, so modules and topics appear in syllabus order.
 
 ## Adding or improving notes
 
+**Adding a whole course? Use [PROMPT.md](PROMPT.md)**: your AI asks for the syllabus and writes the notes.
+
+By hand:
+
 1. Fork, then add files under `courses/<COURSE_CODE>/`. Copy the starters in [`_templates/`](_templates).
 2. Run the checker: `node scripts/build-index.mjs --validate` (Node 18+, no install needed).
 3. Open a pull request. CI runs the same check. After merge, `index.json` is regenerated automatically.
@@ -38,7 +42,7 @@ The `NN-` prefix sets the order, so modules and topics appear in syllabus order.
 - Callouts: `> [!NOTE]`, `> [!TIP]`, `> [!WARNING]` and friends.
 - Function graphs: a ```` ```plot ```` block with one `y = …` per line, optionally `x: -6, 6` and `y: -2, 4`.
 - Images: put the file next to the note and link it relatively, `![alt](diagram.png)`. Raw HTML is not rendered.
-- Write your own notes. Don't copy paid or copyrighted material (textbook chapters, faculty slides marked confidential, etc.).
+- AI-written notes are welcome; read and check them before you send them. Don't copy paid or copyrighted material (textbook chapters, faculty slides marked confidential, etc.).
 
 ## Using the data from your own app
 
@@ -50,3 +54,7 @@ https://raw.githubusercontent.com/<owner>/cramkit-study-material/main/courses/<C
 ```
 
 `index.json` lists every course, module and topic with titles and order; the topic path is `courses/<code>/<module.id>/<topic.id>.md`.
+
+## Licence
+
+Notes and code in this repository are shared under [CC BY-SA 4.0](LICENSE): reuse them, credit CramKit Study Material contributors, and share changes under the same licence. By opening a pull request you agree to this.
