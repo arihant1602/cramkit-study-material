@@ -2,6 +2,700 @@
   "version": 1,
   "courses": [
     {
+      "code": "BACHY101",
+      "title": "Environmental Sciences",
+      "credits": 2,
+      "modules": [
+        {
+          "id": "01-fundamentals-of-environment-and-ecosystems",
+          "order": 1,
+          "title": "Fundamentals of Environment and Ecosystems",
+          "topics": [
+            {
+              "id": "01-environmental-science-and-earth-as-a-life-support-system",
+              "order": 1,
+              "title": "Environmental Science and Earth as a Life-Support System",
+              "summary": "Definition and scope of environmental science, the four spheres of Earth, and the energy flow and nutrient cycling that keep life going."
+            },
+            {
+              "id": "02-ecosystem-definition-and-components",
+              "order": 2,
+              "title": "Ecosystem Definition and Components of the Environment",
+              "summary": "What an ecosystem is, its biotic and abiotic components, limiting factors and tolerance, and the main types of ecosystems."
+            },
+            {
+              "id": "03-structure-and-function-of-ecosystems",
+              "order": 3,
+              "title": "Structure and Function of Ecosystems",
+              "summary": "Species composition, stratification and trophic structure, food chains and webs, ecological pyramids, productivity, decomposition and nutrient cycles."
+            },
+            {
+              "id": "04-energy-flow-in-an-ecosystem",
+              "order": 4,
+              "title": "Energy Flow in an Ecosystem",
+              "summary": "How energy enters, moves through trophic levels and leaves as heat, with the laws of thermodynamics, Lindeman's ten percent rule, energy flow models and numericals."
+            },
+            {
+              "id": "05-ecological-succession",
+              "order": 5,
+              "title": "Ecological Succession",
+              "summary": "Orderly replacement of communities over time: primary and secondary succession, seral stages, hydrosere and xerosere, climax theories and human influence."
+            }
+          ]
+        },
+        {
+          "id": "02-biodiversity-and-environmental-quality",
+          "order": 2,
+          "title": "Biodiversity and Environmental Quality",
+          "topics": [
+            {
+              "id": "01-biodiversity-levels-and-significance",
+              "order": 1,
+              "title": "Biodiversity: Levels and Significance",
+              "summary": "Definition of biodiversity, genetic, species and ecosystem levels, ways to measure it, India and hotspots, and why it matters."
+            },
+            {
+              "id": "02-threats-to-biodiversity-and-species-categories",
+              "order": 2,
+              "title": "Threats to Biodiversity and Categories of Species",
+              "summary": "The main drivers of biodiversity loss and the meaning of extinct, endangered, endemic and rare species, with the IUCN Red List categories."
+            },
+            {
+              "id": "03-species-interactions",
+              "order": 3,
+              "title": "Species Interactions",
+              "summary": "Mutualism, commensalism, predation, parasitism, competition and amensalism, with a predator-prey model and the competitive exclusion principle."
+            },
+            {
+              "id": "04-conservation-strategies",
+              "order": 4,
+              "title": "Biodiversity Conservation Strategies",
+              "summary": "In-situ and ex-situ conservation, protected areas, India's species projects, community action and international agreements."
+            },
+            {
+              "id": "05-genetically-modified-crops",
+              "order": 5,
+              "title": "Genetically Modified Crops",
+              "summary": "How crops are genetically modified, major examples, benefits and risks, effect on biodiversity, and regulation in India and internationally."
+            },
+            {
+              "id": "06-environmental-hazards-and-disaster-management",
+              "order": 6,
+              "title": "Environmental Hazards and Disaster Management",
+              "summary": "Definition, types, causes and solutions of environmental hazards, risk analysis, the disaster management cycle and the Indian and global frameworks."
+            },
+            {
+              "id": "07-biological-hazards-malaria-and-covid-19",
+              "order": 7,
+              "title": "Biological Hazards: Malaria and COVID-19",
+              "summary": "Cause, transmission, life cycle, symptoms, control and environmental links of malaria and COVID-19, with simple epidemic calculations."
+            },
+            {
+              "id": "08-chemical-hazards-bpa-and-heavy-metals",
+              "order": 8,
+              "title": "Chemical Hazards: BPA and Heavy Metals",
+              "summary": "Sources, health effects, standards and solutions for bisphenol A and toxic heavy metals, with bioaccumulation, biomagnification and dose calculations."
+            }
+          ]
+        },
+        {
+          "id": "03-pollution-and-its-management-techniques",
+          "order": 3,
+          "title": "Pollution and Its Management Techniques",
+          "topics": [
+            {
+              "id": "01-air-pollution",
+              "order": 1,
+              "title": "Air Pollution: Causes, Effects and Control",
+              "summary": "Air pollutants and their sources, smog and acid rain, ozone depletion, air quality standards and AQI, and control equipment and policy."
+            },
+            {
+              "id": "02-water-pollution",
+              "order": 2,
+              "title": "Water Pollution: Causes, Effects and Control",
+              "summary": "Sources and types of water pollutants, eutrophication, water quality measures such as DO, BOD and COD, and the stages of wastewater treatment."
+            },
+            {
+              "id": "03-soil-pollution",
+              "order": 3,
+              "title": "Soil Pollution: Causes, Effects and Control",
+              "summary": "Soil structure, sources of soil contamination and degradation, erosion and salinity, remediation methods and soil conservation."
+            },
+            {
+              "id": "04-noise-and-thermal-pollution",
+              "order": 4,
+              "title": "Noise and Thermal Pollution",
+              "summary": "Sound levels in decibels, noise sources, effects, legal limits and control, plus causes, effects and control of thermal pollution, with numericals."
+            },
+            {
+              "id": "05-water-management-and-conservation",
+              "order": 5,
+              "title": "Water Management and Conservation",
+              "summary": "Water availability and stress, integrated water resources management, rainwater harvesting, watershed management, efficient irrigation and reuse."
+            },
+            {
+              "id": "06-solid-waste-management-and-circular-economy",
+              "order": 6,
+              "title": "Solid Waste Management and Circular Economy",
+              "summary": "Types of solid waste, the waste hierarchy, collection and treatment methods, India's waste rules and the circular economy."
+            }
+          ]
+        },
+        {
+          "id": "04-environmental-laws-and-sustainable-development-goals",
+          "order": 4,
+          "title": "Environmental Laws and Sustainable Development Goals",
+          "topics": [
+            {
+              "id": "01-environmental-impact-assessment",
+              "order": 1,
+              "title": "Environmental Impact Assessment (EIA)",
+              "summary": "Purpose and principles of EIA, its history in India, project categories under the 2006 notification, the four stages, methods such as checklists and matrices, and limits."
+            },
+            {
+              "id": "02-environment-protection-air-and-water-acts",
+              "order": 2,
+              "title": "Environment (Protection), Air and Water Acts",
+              "summary": "Constitutional basis and the purpose, powers and penalties of the Water Act 1974, Air Act 1981 and Environment (Protection) Act 1986, with later amendments."
+            },
+            {
+              "id": "03-forest-conservation-and-wildlife-protection-acts",
+              "order": 3,
+              "title": "Forest Conservation and Wildlife Protection Acts",
+              "summary": "Purpose, main provisions and amendments of the Wild Life (Protection) Act 1972 and the Forest (Conservation) Act 1980, with related forest and biodiversity laws."
+            },
+            {
+              "id": "04-kyoto-protocol-and-paris-agreement",
+              "order": 4,
+              "title": "International Environmental Law: Kyoto and Paris",
+              "summary": "Key international environmental agreements, the UNFCCC, the Kyoto Protocol and its mechanisms, the Paris Agreement, and India's climate commitments."
+            },
+            {
+              "id": "05-sustainable-development-goals",
+              "order": 5,
+              "title": "Sustainable Development and the SDGs",
+              "summary": "The meaning and pillars of sustainable development, the 17 Sustainable Development Goals of the 2030 Agenda, how they are measured and India's role."
+            }
+          ]
+        },
+        {
+          "id": "05-climate-change-and-emerging-environmental-issues",
+          "order": 5,
+          "title": "Climate Change and Emerging Environmental Issues",
+          "topics": [
+            {
+              "id": "01-climate-change-science-and-global-warming",
+              "order": 1,
+              "title": "Climate Change Science and Global Warming",
+              "summary": "Weather and climate, the greenhouse effect, greenhouse gases and their warming potential, radiative forcing, evidence, feedbacks, impacts and IPCC findings."
+            },
+            {
+              "id": "02-carbon-footprint-and-mitigation-strategies",
+              "order": 2,
+              "title": "Carbon Footprint and Mitigation Strategies",
+              "summary": "Definition and calculation of carbon footprints, emission scopes, mitigation and adaptation strategies, carbon markets and net zero."
+            },
+            {
+              "id": "03-role-of-ai-and-iot-in-environmental-monitoring",
+              "order": 3,
+              "title": "Role of AI and IoT in Environmental Monitoring",
+              "summary": "IoT sensor architecture, AI methods, applications in air, water, forests and disasters, a working anomaly detection example, and the limits and footprint of these technologies."
+            }
+          ]
+        },
+        {
+          "id": "06-green-energy-technologies",
+          "order": 6,
+          "title": "Contemporary Topics: Green Energy Technologies",
+          "topics": [
+            {
+              "id": "01-green-energy-technologies",
+              "order": 1,
+              "title": "Green Energy Technologies",
+              "summary": "Solar, wind, hydro, biomass, geothermal, ocean and hydrogen energy, storage and smart grids, India's programmes and basic energy calculations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BACHY105",
+      "title": "Applied Chemistry",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-chemical-thermodynamics-and-kinetics",
+          "order": 1,
+          "title": "Chemical thermodynamics and kinetics",
+          "topics": [
+            {
+              "id": "01-thermodynamic-terminology-and-zeroth-law",
+              "order": 1,
+              "title": "Thermodynamic Terminology and the Zeroth Law",
+              "summary": "Systems, properties, state and path functions, processes, sign convention, and the zeroth law that defines temperature."
+            },
+            {
+              "id": "02-first-law-internal-energy-enthalpy-and-heat-capacity",
+              "order": 2,
+              "title": "First Law, Internal Energy, Enthalpy and Heat Capacity",
+              "summary": "The first law as energy conservation, internal energy and enthalpy, heat capacities, the relation between Cp and Cv, and Hess law."
+            },
+            {
+              "id": "03-applications-of-the-first-law",
+              "order": 3,
+              "title": "Applications of the First Law to Gas Processes",
+              "summary": "Work, heat, internal energy and enthalpy changes for isothermal, adiabatic, isobaric, isochoric and free expansion, with numericals."
+            },
+            {
+              "id": "04-second-law-entropy-and-carnot-cycle",
+              "order": 4,
+              "title": "Second Law, Entropy and the Carnot Cycle",
+              "summary": "Statements of the second law, entropy and its calculation, the Clausius inequality, and the Carnot heat engine and refrigerator."
+            },
+            {
+              "id": "05-third-law-gibbs-energy-and-gibbs-helmholtz",
+              "order": 5,
+              "title": "Third Law, Gibbs Energy and the Gibbs Helmholtz Equation",
+              "summary": "Absolute entropy, Gibbs and Helmholtz energies, spontaneity criteria, the Gibbs Helmholtz equation and its use with cell EMF."
+            },
+            {
+              "id": "06-rate-law-order-and-molecularity",
+              "order": 6,
+              "title": "Rate Law, Order and Molecularity of Reactions",
+              "summary": "Reaction rate, rate equation and rate constant, order versus molecularity, elementary steps, and ways of finding order."
+            },
+            {
+              "id": "07-integrated-rate-equations-and-half-life",
+              "order": 7,
+              "title": "Integrated Rate Equations and Half Life",
+              "summary": "Derivations for zero, first and second order reactions, their straight line plots and half lives, and the ester hydrolysis experiment."
+            },
+            {
+              "id": "08-collision-theory-temperature-and-catalysis",
+              "order": 8,
+              "title": "Collision Theory, Temperature Effect and Catalysis",
+              "summary": "Collision theory of reaction rates, activation energy, the Arrhenius equation and how catalysts speed reactions, with numericals."
+            }
+          ]
+        },
+        {
+          "id": "02-energy-devices",
+          "order": 2,
+          "title": "Energy devices",
+          "topics": [
+            {
+              "id": "01-electrochemical-electrolytic-cells-and-electrode-materials",
+              "order": 1,
+              "title": "Electrochemical and Electrolytic Cells and Electrode Materials",
+              "summary": "Galvanic and electrolytic cells, cell notation, electrode types and materials including semiconductor electrodes, and Faraday laws."
+            },
+            {
+              "id": "02-electrode-potential-nernst-equation-and-potentiometry",
+              "order": 2,
+              "title": "Electrode Potential, Cell EMF, Nernst Equation and Potentiometry",
+              "summary": "Standard potentials, cell EMF, the Nernst equation, links with Gibbs energy and equilibrium constant, and redox potentiometry of iron."
+            },
+            {
+              "id": "03-batteries-and-lithium-ion-chemistry",
+              "order": 3,
+              "title": "Batteries and the Chemistry of Lithium Ion Cells",
+              "summary": "Primary, secondary, flow and reserve batteries, lithium ion electrode reactions and materials, capacity calculations and state of charge."
+            },
+            {
+              "id": "04-fuel-cells-hydrogen-oxygen-and-sofc",
+              "order": 4,
+              "title": "Fuel Cells: Hydrogen Oxygen and Solid Oxide",
+              "summary": "Working, reactions, materials, efficiency and uses of the hydrogen oxygen fuel cell and the solid oxide fuel cell."
+            },
+            {
+              "id": "05-silicon-photovoltaic-solar-cells",
+              "order": 5,
+              "title": "Silicon Photovoltaic Solar Cells",
+              "summary": "The photovoltaic effect, the p-n junction silicon cell, its construction, characteristics, efficiency calculation and losses."
+            },
+            {
+              "id": "06-photoelectrochemical-and-dye-sensitized-solar-cells",
+              "order": 6,
+              "title": "Photoelectrochemical and Dye Sensitized Solar Cells",
+              "summary": "Semiconductor liquid junction cells, water splitting, and the construction, electron flow and testing of dye sensitized solar cells."
+            }
+          ]
+        },
+        {
+          "id": "03-functional-materials",
+          "order": 3,
+          "title": "Functional materials",
+          "topics": [
+            {
+              "id": "01-ohms-law-resistivity-and-classification-of-solids",
+              "order": 1,
+              "title": "Ohm Law, Resistivity and Classification of Solids",
+              "summary": "Ohm law, resistance, resistivity and conductivity, band theory classification of metals, semiconductors and insulators, and solution conductometry."
+            },
+            {
+              "id": "02-intrinsic-and-extrinsic-semiconductors",
+              "order": 2,
+              "title": "Intrinsic and Extrinsic Semiconductors",
+              "summary": "Carriers in pure silicon, n type and p type doping, carrier concentration and conductivity calculations, p-n junction and zinc oxide."
+            },
+            {
+              "id": "03-superconductors",
+              "order": 3,
+              "title": "Superconductors",
+              "summary": "Zero resistance, critical temperature, field and current, the Meissner effect, type I and II superconductors, BCS idea and applications."
+            },
+            {
+              "id": "04-magnetic-materials-and-storage-devices",
+              "order": 4,
+              "title": "Magnetic Materials and Storage Devices",
+              "summary": "Origin of magnetism, dia, para, ferro and antiferromagnetism, hysteresis, soft and hard magnets and their use in data storage."
+            },
+            {
+              "id": "05-liquid-cooling-coolants-and-thermal-conductivity",
+              "order": 5,
+              "title": "Liquid Cooling, Coolants and Thermal Conductivity",
+              "summary": "Why liquid cooling is used, types of coolants, heat transfer by conduction and convection, flow rate calculations and applications."
+            },
+            {
+              "id": "06-nanomaterials-and-synthesis-approaches",
+              "order": 6,
+              "title": "Nanomaterials and Their Synthesis",
+              "summary": "What makes materials nano, surface area effects, top down and bottom up synthesis, and lab preparation of silver, zinc oxide and hydroxyapatite."
+            },
+            {
+              "id": "07-bulk-versus-nano-gold-and-quantum-dots",
+              "order": 7,
+              "title": "Bulk versus Nano Gold and Quantum Dots",
+              "summary": "How properties of gold change at the nanoscale, surface plasmon resonance, quantum confinement, quantum dots and size dependent colour."
+            }
+          ]
+        },
+        {
+          "id": "04-spectroscopic-and-diffraction-techniques",
+          "order": 4,
+          "title": "Spectroscopic and diffraction techniques",
+          "topics": [
+            {
+              "id": "01-fundamentals-of-spectroscopy-and-diffraction",
+              "order": 1,
+              "title": "Fundamentals of Spectroscopy and Diffraction",
+              "summary": "Electromagnetic radiation, the spectrum, energy level transitions, absorption and emission, and the basic ideas of interference and diffraction."
+            },
+            {
+              "id": "02-uv-visible-principle-transitions-and-beer-lambert",
+              "order": 2,
+              "title": "UV Visible Spectroscopy: Principle, Transitions and Beer Lambert Law",
+              "summary": "Electronic transitions, chromophores and shifts, colour, and the derivation, use and limits of the Beer Lambert law."
+            },
+            {
+              "id": "03-uv-visible-instrumentation-and-applications",
+              "order": 3,
+              "title": "UV Visible Instrumentation and Applications",
+              "summary": "Parts of single and double beam spectrophotometers, calibration curves, colorimetry of nickel and iron including the smartphone method."
+            },
+            {
+              "id": "04-powder-xrd-principle-instrumentation-and-applications",
+              "order": 4,
+              "title": "Powder XRD: Bragg Law, Instrumentation and Applications",
+              "summary": "X ray production, Bragg law with derivation, crystal planes, the powder diffractometer, phase identification and peak indexing."
+            },
+            {
+              "id": "05-crystallite-size-by-the-scherrer-equation",
+              "order": 5,
+              "title": "Crystallite Size by the Debye Scherrer Equation",
+              "summary": "Why small crystals broaden XRD peaks, the Scherrer equation, unit handling, instrumental correction and solved numericals."
+            }
+          ]
+        },
+        {
+          "id": "05-computational-chemistry-basics-to-applications",
+          "order": 5,
+          "title": "Computational Chemistry Basics to applications",
+          "topics": [
+            {
+              "id": "01-introduction-and-quantum-mechanical-calculations",
+              "order": 1,
+              "title": "Computational Chemistry and Quantum Mechanical Calculations",
+              "summary": "What computational chemistry does, the Schrodinger equation, approximations, and the families of methods from molecular mechanics to DFT."
+            },
+            {
+              "id": "02-atomic-orbitals-and-hybridisation",
+              "order": 2,
+              "title": "Atomic Orbitals, Hybridisation and Orbital Contributions",
+              "summary": "Quantum numbers, shapes and nodes of atomic orbitals, filling rules, sp, sp2 and sp3 hybrids and how to read orbital contributions."
+            },
+            {
+              "id": "03-molecular-orbital-theory-and-chemical-bonding",
+              "order": 3,
+              "title": "Molecular Orbital Theory, Orbital Interactions and Bonding",
+              "summary": "LCAO, bonding and antibonding orbitals, conditions for orbital interaction, diatomic MO diagrams, bond order, magnetism and Huckel theory."
+            },
+            {
+              "id": "04-potential-energy-surfaces-geometry-optimisation-and-frequencies",
+              "order": 4,
+              "title": "Potential Energy Surfaces, Geometry Optimisation and Frequencies",
+              "summary": "Potential energy curves and surfaces, stationary points, optimisation algorithms, vibrational frequencies and conformational analysis."
+            },
+            {
+              "id": "05-electrostatic-potentials-and-reaction-mechanisms",
+              "order": 5,
+              "title": "Electrostatic Potential Maps and Reaction Mechanisms",
+              "summary": "Molecular electrostatic potential and how to read its map, transition states, reaction coordinates, activation energies and computing mechanisms."
+            },
+            {
+              "id": "06-application-of-ai-to-screen-semiconductors",
+              "order": 6,
+              "title": "Application of AI to Screen Semiconductors",
+              "summary": "The machine learning screening workflow for new semiconductors: data, descriptors, models, validation, a small runnable example and limits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BACSE101",
+      "title": "Problem Solving using Python",
+      "credits": 2,
+      "modules": [
+        {
+          "id": "01-python-basics-and-control-flow",
+          "order": 1,
+          "title": "Python Basics, Control Flow and Menu Programs",
+          "topics": [
+            {
+              "id": "01-variables-types-and-input-output",
+              "order": 1,
+              "title": "Variables, Data Types and Input Output",
+              "summary": "How a Python program runs, what variables and types are, how to convert them, and how to read input and print formatted output."
+            },
+            {
+              "id": "02-operators-and-expressions",
+              "order": 2,
+              "title": "Operators and Expressions",
+              "summary": "Arithmetic, comparison, logical and bitwise operators, their precedence, and worked expression evaluations."
+            },
+            {
+              "id": "03-conditionals-and-loops",
+              "order": 3,
+              "title": "Conditionals and Loops",
+              "summary": "Decisions with if, elif and else, repetition with while and for, range, break, continue and nested loops."
+            },
+            {
+              "id": "04-experiment-subsidy-computation",
+              "order": 4,
+              "title": "Experiment: Menu Driven Subsidy Computation",
+              "summary": "Functions, dictionaries for lookup and the menu loop pattern, applied to computing crop subsidies for Rice, Wheat and Maize."
+            }
+          ]
+        },
+        {
+          "id": "02-strings-lists-and-regular-expressions",
+          "order": 2,
+          "title": "Strings, Lists, Exceptions and Regular Expressions",
+          "topics": [
+            {
+              "id": "01-strings-and-string-methods",
+              "order": 1,
+              "title": "Strings and String Methods",
+              "summary": "Indexing, slicing, immutability and the string methods used to split, clean, search and rebuild text."
+            },
+            {
+              "id": "02-lists-exceptions-and-climate-analyzer",
+              "order": 2,
+              "title": "Lists, Exceptions and the Climate Data Analyzer",
+              "summary": "List operations and error handling, applied to parsing, validating and summarising a string of daily temperatures."
+            },
+            {
+              "id": "03-regular-expressions-and-username-validator",
+              "order": 3,
+              "title": "Regular Expressions and the Username Validator",
+              "summary": "Pattern syntax and the re module, applied to validating leaderboard usernames in an online game."
+            }
+          ]
+        },
+        {
+          "id": "03-search-recursion-and-divide-and-conquer",
+          "order": 3,
+          "title": "Search, Recursion and Divide and Conquer",
+          "topics": [
+            {
+              "id": "01-number-game-expression-search",
+              "order": 1,
+              "title": "Number Game: Exhaustive Search over Expressions",
+              "summary": "Generating every operator combination with itertools, evaluating left to right, and picking the single closest expression to a target."
+            },
+            {
+              "id": "02-recursion-memoisation-and-drone-delivery",
+              "order": 2,
+              "title": "Recursion, Memoisation and the Drone Delivery Path",
+              "summary": "How recursion works and how to store results, applied top down to find the shortest path on a grid with obstacles."
+            },
+            {
+              "id": "03-divide-and-conquer-fastest-student",
+              "order": 3,
+              "title": "Divide and Conquer: The Fastest Student",
+              "summary": "The divide, conquer and combine method, applied to finding the student with the lowest total completion time."
+            }
+          ]
+        },
+        {
+          "id": "04-decisions-loops-and-collections",
+          "order": 4,
+          "title": "Decisions, Loops and Collections in Applications",
+          "topics": [
+            {
+              "id": "01-rental-computation",
+              "order": 1,
+              "title": "Rental Computation with Threshold Discounts",
+              "summary": "Threshold based discounts with functions and conditionals, applied to video and drone camera rental costs."
+            },
+            {
+              "id": "02-leader-selection-josephus",
+              "order": 2,
+              "title": "Leader Selection: The Josephus Problem",
+              "summary": "Simulating elimination in a circle with a list, a queue, recursion and a closed formula."
+            },
+            {
+              "id": "03-health-risk-analysis",
+              "order": 3,
+              "title": "Health Risk Analyzer",
+              "summary": "Classifying BMI, blood pressure and heart rate with conditionals, looping over several people and counting risk categories."
+            },
+            {
+              "id": "04-dictionaries-and-sets",
+              "order": 4,
+              "title": "Dictionaries and Sets",
+              "summary": "Key to value mappings and unordered unique collections, with counting, grouping and set algebra."
+            },
+            {
+              "id": "05-dna-sequence-processing",
+              "order": 5,
+              "title": "DNA Sequence Processing",
+              "summary": "Validating DNA strings and performing matching, counting, replacement, transcription, position search and complement operations."
+            }
+          ]
+        },
+        {
+          "id": "05-recursive-transfer-and-sorting",
+          "order": 5,
+          "title": "Recursive Transfer Protocols and Sorting",
+          "topics": [
+            {
+              "id": "01-renewable-energy-grid",
+              "order": 1,
+              "title": "Renewable Energy Grid Transfer",
+              "summary": "A three station transfer protocol solved recursively, with proof of the move count and checks for every constraint."
+            },
+            {
+              "id": "02-sorting-in-python",
+              "order": 2,
+              "title": "Sorting in Python",
+              "summary": "Built in sorting with keys, stability, and the bubble, insertion and merge sort algorithms with traces."
+            },
+            {
+              "id": "03-rainfall-prediction",
+              "order": 3,
+              "title": "Rainfall Prediction Using Sorting",
+              "summary": "Computing relative humidity from air temperature and dew point, sorting the readings and stating a rainfall prediction."
+            }
+          ]
+        },
+        {
+          "id": "06-stacks-queues-collections-and-menu-programs",
+          "order": 6,
+          "title": "Stacks, Queues, Collections and Menu Programs",
+          "topics": [
+            {
+              "id": "01-stacks-and-browser-tracking",
+              "order": 1,
+              "title": "Stacks and Browser Tracking",
+              "summary": "The last in first out stack, built from a Python list, applied to a browser back and forward navigation simulator."
+            },
+            {
+              "id": "02-queues-and-order-processing",
+              "order": 2,
+              "title": "Queues and Customer Order Processing",
+              "summary": "The first in first out queue using collections deque, applied to processing factory orders and computing time taken."
+            },
+            {
+              "id": "03-collections-and-smart-building-overlap",
+              "order": 3,
+              "title": "Tuples, the collections Module and Building Overlap",
+              "summary": "Named tuples and other collections tools, applied to computing the overlapping area of two rectangular buildings."
+            },
+            {
+              "id": "04-water-quality-functions-and-menu",
+              "order": 4,
+              "title": "Water Quality Analyzer",
+              "summary": "A menu driven program built from functions that classifies water at several locations as safe or unsafe and gives recommendations."
+            }
+          ]
+        },
+        {
+          "id": "07-functions-and-recursion",
+          "order": 7,
+          "title": "Functions and Recursion",
+          "topics": [
+            {
+              "id": "01-functions-in-depth-and-reforestation",
+              "order": 1,
+              "title": "Functions in Depth and the Reforestation Model",
+              "summary": "Parameters, defaults, variable arguments, scope and lambdas, applied to a tree growth model solved by loop, recursion and formula."
+            },
+            {
+              "id": "02-recurring-character",
+              "order": 2,
+              "title": "Recursion: First Recurring Character",
+              "summary": "Replacing loops with recursion to find the first repeated uppercase letter and the two indices where it appears."
+            },
+            {
+              "id": "03-tower-of-hanoi",
+              "order": 3,
+              "title": "Tower of Hanoi with Robotic Arms",
+              "summary": "The recursive Tower of Hanoi for stacked containers, with step display, the rack states and a call trace."
+            }
+          ]
+        },
+        {
+          "id": "08-numpy-pandas-and-files",
+          "order": 8,
+          "title": "NumPy, Pandas and Data Files",
+          "topics": [
+            {
+              "id": "01-numpy-basics",
+              "order": 1,
+              "title": "NumPy Basics",
+              "summary": "Arrays, shapes, data types, indexing, vectorised arithmetic, boolean masks, axis based aggregation and broadcasting."
+            },
+            {
+              "id": "02-student-attendance-analysis",
+              "order": 2,
+              "title": "Student Attendance Analysis with NumPy",
+              "summary": "Totals, averages, lowest attendance day and percentage shortfall computed from a students by days matrix."
+            },
+            {
+              "id": "03-pandas-basics-and-marks-analysis",
+              "order": 3,
+              "title": "Pandas Basics and Student Marks Analysis",
+              "summary": "Series and DataFrame operations, applied to totals, class averages, toppers and students scoring below forty percent."
+            },
+            {
+              "id": "04-files-csv-and-food-waste-analysis",
+              "order": 4,
+              "title": "Files, CSV Cleaning and Restaurant Food Waste",
+              "summary": "Reading and writing files, cleaning missing data with Pandas, and summarising restaurant food waste cost with suggestions."
+            },
+            {
+              "id": "05-smart-energy-grid-numpy",
+              "order": 5,
+              "title": "Smart Energy Grid Analysis with NumPy",
+              "summary": "Daily and monthly consumption, peak hours above the daily average and a seven day average forecast from a 30 by 24 array."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "BACSE102",
       "title": "Problem Solving using Java",
       "credits": 2,
@@ -190,6 +884,288 @@
               "order": 1,
               "title": "JDBC CRUD Operations with MySQL",
               "summary": "Covers JDBC architecture, Driver Types 1–4, the 7-step lifecycle, PreparedStatement vs Statement vs SQL injection, transactions, batching, connection pooling, MySQL setup, and Indicative Experiment 16."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BACSE103",
+      "title": "Computation Structures",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-digital-systems-and-combinational-circuits",
+          "order": 1,
+          "title": "Digital Systems and Combinational Circuits",
+          "topics": [
+            {
+              "id": "01-number-systems-and-base-conversion",
+              "order": 1,
+              "title": "Number Systems and Base Conversion",
+              "summary": "Digital versus analog, positional number systems, conversion between binary, octal, decimal and hexadecimal, and basic binary arithmetic."
+            },
+            {
+              "id": "02-signed-numbers-complements-and-fixed-point",
+              "order": 2,
+              "title": "Signed Numbers, Complements and Fixed Point",
+              "summary": "Sign-magnitude, ones and twos complement, subtraction by complements, overflow detection and fixed point formats."
+            },
+            {
+              "id": "03-floating-point-ieee-754",
+              "order": 3,
+              "title": "Floating Point Representation and IEEE 754",
+              "summary": "Normalised scientific notation in binary, the IEEE 754 single and double formats, special values, encoding, decoding, rounding and addition."
+            },
+            {
+              "id": "04-logic-gates-and-boolean-algebra",
+              "order": 4,
+              "title": "Logic Gates and Boolean Algebra",
+              "summary": "The basic and universal gates, the laws of Boolean algebra, canonical SOP and POS forms, and NAND or NOR only realisations."
+            },
+            {
+              "id": "05-karnaugh-map-simplification",
+              "order": 5,
+              "title": "Simplification Using Karnaugh Maps",
+              "summary": "Drawing two to five variable maps, grouping rules, prime implicants, SOP and POS minimisation and dont care conditions."
+            },
+            {
+              "id": "06-adders-subtractors-and-carry-lookahead",
+              "order": 6,
+              "title": "Adders, Subtractors and Carry Look-Ahead",
+              "summary": "Half and full adders and subtractors, the ripple carry adder, the adder subtractor circuit and the carry look-ahead adder with its delay analysis."
+            },
+            {
+              "id": "07-encoders-and-decoders",
+              "order": 7,
+              "title": "Encoders and Decoders",
+              "summary": "Binary decoders with enable, decoder based function design, the error detecting decoder, binary and priority encoders and code display decoding."
+            },
+            {
+              "id": "08-multiplexers-and-demultiplexers",
+              "order": 8,
+              "title": "Multiplexers and Demultiplexers",
+              "summary": "Data selectors and distributors, building larger multiplexers and implementing Boolean functions with them, including the four bit prime checker."
+            }
+          ]
+        },
+        {
+          "id": "02-sequential-circuits",
+          "order": 2,
+          "title": "Sequential Circuits",
+          "topics": [
+            {
+              "id": "01-latches-and-flip-flops",
+              "order": 1,
+              "title": "Latches and Flip-Flops",
+              "summary": "Storage elements from the SR latch to edge triggered SR, D, JK and T flip-flops, the race around problem, master slave operation and timing parameters."
+            },
+            {
+              "id": "02-excitation-tables-and-flip-flop-conversion",
+              "order": 2,
+              "title": "Excitation Tables and Flip-Flop Conversion",
+              "summary": "Excitation tables of SR, JK, D and T flip-flops and the systematic method for building one flip-flop from another."
+            },
+            {
+              "id": "03-analysis-of-clocked-sequential-circuits",
+              "order": 3,
+              "title": "Analysis of Clocked Sequential Circuits",
+              "summary": "Going from a circuit diagram to flip-flop input equations, state equations, a state table, a state diagram and a timing trace."
+            },
+            {
+              "id": "04-finite-state-machines-mealy-and-moore",
+              "order": 4,
+              "title": "Finite State Machines: Mealy and Moore",
+              "summary": "The finite state machine model, Mealy versus Moore outputs and complete overlapping sequence detector designs for both."
+            },
+            {
+              "id": "05-sequential-circuit-design",
+              "order": 5,
+              "title": "Sequential Circuit Design Procedure",
+              "summary": "State reduction and assignment, excitation based design, unused states and self correcting circuits, with a complete irregular sequence example."
+            },
+            {
+              "id": "06-registers-and-shift-registers",
+              "order": 6,
+              "title": "Registers and Shift Registers",
+              "summary": "Parallel load registers, the four shift register types, bidirectional and universal shift registers and a serial input binary counter display."
+            },
+            {
+              "id": "07-asynchronous-counters",
+              "order": 7,
+              "title": "Asynchronous Counters",
+              "summary": "Ripple up and down counters, propagation delay limits, decoding glitches and modulus counters made with asynchronous clear."
+            },
+            {
+              "id": "08-synchronous-counters",
+              "order": 8,
+              "title": "Synchronous Counters",
+              "summary": "Design of binary up and up down counters, modulus counters and a bidirectional queue occupancy counter with JK and T flip-flops."
+            },
+            {
+              "id": "09-timing-sequences-ring-and-johnson-counters",
+              "order": 9,
+              "title": "Timing Sequences, Ring and Johnson Counters",
+              "summary": "Generating timing signals with ring counters, Johnson counters and counter plus decoder circuits, and finding the maximum clock frequency."
+            }
+          ]
+        },
+        {
+          "id": "03-computer-architectures-and-arithmetic-algorithms",
+          "order": 3,
+          "title": "Computer Architectures and Arithmetic Algorithms",
+          "topics": [
+            {
+              "id": "01-von-neumann-and-harvard-architectures",
+              "order": 1,
+              "title": "Von Neumann and Harvard Architectures",
+              "summary": "The stored program computer, its units and registers, the Von Neumann bottleneck and how Harvard and modified Harvard designs differ."
+            },
+            {
+              "id": "02-booths-multiplication-algorithm",
+              "order": 2,
+              "title": "Booths Multiplication Algorithm",
+              "summary": "Shift and add multiplication, Booth recoding of signed numbers, the flowchart and two register level traces."
+            },
+            {
+              "id": "03-modified-booth-multiplication",
+              "order": 3,
+              "title": "Modified Booth Multiplication",
+              "summary": "Radix 4 Booth recoding that examines three bits at a time and halves the number of partial products, with two traced examples."
+            },
+            {
+              "id": "04-restoring-and-non-restoring-division",
+              "order": 4,
+              "title": "Restoring and Non-Restoring Division",
+              "summary": "The two shift based algorithms for unsigned binary division with flowcharts, register traces and signed number handling."
+            },
+            {
+              "id": "05-instruction-set-architecture-formats-and-types",
+              "order": 5,
+              "title": "Instruction Set Architecture, Formats and Types",
+              "summary": "What an ISA defines, zero to three address formats, instruction categories, ARM style encodings and RISC versus CISC."
+            },
+            {
+              "id": "06-addressing-modes",
+              "order": 6,
+              "title": "Addressing Modes",
+              "summary": "How an instruction specifies where its operand is, with effective address rules, a worked memory example and ARM forms."
+            },
+            {
+              "id": "07-instruction-cycle",
+              "order": 7,
+              "title": "Instruction Cycle",
+              "summary": "The fetch, decode, execute and interrupt phases written as register transfers, with a simulated accumulator machine."
+            },
+            {
+              "id": "08-single-cycle-datapath-design",
+              "order": 8,
+              "title": "Single Cycle Datapath Design",
+              "summary": "Building a LEGv8 datapath where every instruction finishes in one clock, with control signals, ALU control and timing."
+            },
+            {
+              "id": "09-multicycle-datapath-and-control",
+              "order": 9,
+              "title": "Multicycle Datapath and Control",
+              "summary": "Splitting instructions into short clock steps that share hardware, the control state machine, CPI calculation and hardwired versus microprogrammed control."
+            }
+          ]
+        },
+        {
+          "id": "04-memory-and-io-peripherals",
+          "order": 4,
+          "title": "Memory and I/O Peripherals",
+          "topics": [
+            {
+              "id": "01-memory-organisation-and-hierarchy",
+              "order": 1,
+              "title": "Memory Organisation and Hierarchy",
+              "summary": "Memory characteristics, access methods, semiconductor memory types, the hierarchy, locality and average access time."
+            },
+            {
+              "id": "02-memory-design-with-ram-and-rom-chips",
+              "order": 2,
+              "title": "Memory Design with RAM and ROM Chips",
+              "summary": "Chip pins, expanding word length and capacity, address decoding and building a memory address map."
+            },
+            {
+              "id": "03-cache-memory-and-mapping-techniques",
+              "order": 3,
+              "title": "Cache Memory and Mapping Techniques",
+              "summary": "How a cache works, direct, associative and set associative mapping with address field calculations and miss types."
+            },
+            {
+              "id": "04-cache-replacement-and-write-policies",
+              "order": 4,
+              "title": "Cache Replacement Algorithms and Write Policies",
+              "summary": "FIFO, LRU, LFU, random and optimal replacement with traced examples, Belady anomaly and write through versus write back."
+            },
+            {
+              "id": "05-programmed-io-and-interrupt-driven-io",
+              "order": 5,
+              "title": "IO Fundamentals, Programmed IO and Interrupts",
+              "summary": "IO interfaces, memory mapped versus isolated IO, handshaking, polling, interrupts and priority schemes."
+            },
+            {
+              "id": "06-direct-memory-access",
+              "order": 6,
+              "title": "Direct Memory Access",
+              "summary": "The DMA controller, the bus handshake, burst, cycle stealing and transparent modes and the CPU overhead calculations."
+            },
+            {
+              "id": "07-shared-memory-architectures",
+              "order": 7,
+              "title": "Shared Memory Architectures",
+              "summary": "Multiprocessors with a common address space, UMA, NUMA and COMA, the cache coherence problem, snooping, directories and MESI."
+            }
+          ]
+        },
+        {
+          "id": "05-advanced-architecture",
+          "order": 5,
+          "title": "Advanced Architecture",
+          "topics": [
+            {
+              "id": "01-introduction-to-microcontrollers",
+              "order": 1,
+              "title": "Introduction to Microcontrollers",
+              "summary": "Microprocessor versus microcontroller, internal blocks, GPIO with LEDs and buttons, a simple calculator and Bluetooth over UART."
+            },
+            {
+              "id": "02-arm-architecture-versions-and-registers",
+              "order": 2,
+              "title": "ARM Architecture Versions and Programmer Model",
+              "summary": "Features of ARM, the architecture versions and profiles, processor modes, registers, the status register and the pipeline."
+            },
+            {
+              "id": "03-arm-instruction-set",
+              "order": 3,
+              "title": "ARM Instruction Set",
+              "summary": "Data processing with the barrel shifter, condition codes, load and store forms, branches and complete small programs."
+            },
+            {
+              "id": "04-arm-stacks-and-subroutines",
+              "order": 4,
+              "title": "Stacks and Subroutines in ARM",
+              "summary": "Stack types, PUSH and POP, calling with BL and returning, parameter passing, register saving, nested and recursive calls."
+            },
+            {
+              "id": "05-instruction-level-parallelism",
+              "order": 5,
+              "title": "Instruction Level Parallelism",
+              "summary": "Pipelining, speed up, structural, data and control hazards, forwarding and stalls, superscalar, VLIW and out of order execution."
+            },
+            {
+              "id": "06-thread-level-parallelism",
+              "order": 6,
+              "title": "Thread Level Parallelism",
+              "summary": "Processes and threads, hardware multithreading, multicore processors, decomposition strategies and the laws of Amdahl and Gustafson."
+            },
+            {
+              "id": "07-openmp-programming",
+              "order": 7,
+              "title": "Parallel Programming with OpenMP",
+              "summary": "Parallel regions, thread identification, work sharing, data scoping, synchronisation constructs, timing and performance analysis."
             }
           ]
         }
@@ -624,6 +1600,671 @@
               "id": "07-approximation-tsp",
               "order": 7,
               "title": "Approximation Algorithm: Travelling Salesman Problem (TSP)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BACSE106",
+      "title": "Operating Systems",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-operating-systems-and-structure",
+          "order": 1,
+          "title": "Operating Systems and Structure",
+          "topics": [
+            {
+              "id": "01-operating-system-basics-and-history",
+              "order": 1,
+              "title": "Operating System Basics and History",
+              "summary": "What an operating system is, the roles it plays, how dual mode protects it, and how operating systems evolved from serial processing to cloud and mobile."
+            },
+            {
+              "id": "02-os-structures",
+              "order": 2,
+              "title": "OS Structures",
+              "summary": "Simple, monolithic, layered, microkernel, modular and hybrid kernel designs, with their trade-offs and examples."
+            },
+            {
+              "id": "03-os-services-and-interfaces",
+              "order": 3,
+              "title": "OS Services and Interfaces",
+              "summary": "The services an operating system offers to users, programs and the system itself, and the command line, graphical and programming interfaces used to reach them."
+            },
+            {
+              "id": "04-system-calls-and-types",
+              "order": 4,
+              "title": "System Calls and Their Types",
+              "summary": "How a system call moves from user mode to kernel mode, how parameters are passed, the categories of calls, and a C program that uses them."
+            },
+            {
+              "id": "05-interrupts",
+              "order": 5,
+              "title": "Interrupts",
+              "summary": "Interrupts, traps and exceptions, the interrupt vector, the handling sequence, priorities and masking, and how they compare with polling and DMA."
+            },
+            {
+              "id": "06-design-issues-building-and-booting",
+              "order": 6,
+              "title": "OS Design Issues, Building and Booting",
+              "summary": "Design goals and trade-offs, how an operating system is configured and built, the boot sequence from power on to login, and a small bootloader."
+            },
+            {
+              "id": "07-linux-commands-and-shell-scripting",
+              "order": 7,
+              "title": "Linux Commands and Shell Scripting",
+              "summary": "Everyday Linux commands for files, text, processes and permissions, redirection and pipes, and the basics of bash scripting with a working script."
+            }
+          ]
+        },
+        {
+          "id": "02-process-scheduling-threads-and-deadlocks",
+          "order": 2,
+          "title": "Process, Scheduling, Threads and Deadlocks",
+          "topics": [
+            {
+              "id": "01-process-concepts-states-and-scheduling",
+              "order": 1,
+              "title": "Process Concepts, States and Scheduling",
+              "summary": "What a process is, its memory layout and control block, the process state diagram, scheduling queues, the schedulers, and context switching."
+            },
+            {
+              "id": "02-process-creation-termination-and-cooperation",
+              "order": 2,
+              "title": "Process Creation, Termination and Cooperation",
+              "summary": "The process tree, fork, exec, wait and exit, zombie and orphan processes, and cooperating processes, with working C programs."
+            },
+            {
+              "id": "03-threads-and-multithreading-models",
+              "order": 3,
+              "title": "Threads and Multithreading Models",
+              "summary": "Threads compared with processes, benefits, user and kernel threads, the many-to-one, one-to-one and many-to-many models, Pthreads, and Amdahl's law."
+            },
+            {
+              "id": "04-scheduling-criteria-and-non-preemptive-algorithms",
+              "order": 4,
+              "title": "Scheduling Criteria and Non-preemptive Scheduling",
+              "summary": "CPU burst behaviour, the dispatcher, scheduling criteria, and FCFS, SJF and priority scheduling with Gantt charts, tables and a C program."
+            },
+            {
+              "id": "05-preemptive-scheduling-rr-srtf-and-priority",
+              "order": 5,
+              "title": "Preemptive Scheduling: Round Robin, SRTF and Priority",
+              "summary": "Round Robin, shortest remaining time first and preemptive priority scheduling with Gantt charts, the effect of the time quantum, and a C simulator."
+            },
+            {
+              "id": "06-multilevel-queue-and-feedback-queue",
+              "order": 6,
+              "title": "Multilevel Queue and Multilevel Feedback Queue",
+              "summary": "Scheduling with several ready queues, fixed assignment against movement between queues, worked timelines, and the parameters of a feedback queue."
+            },
+            {
+              "id": "07-deadlock-characterization-and-rag",
+              "order": 7,
+              "title": "Deadlock Characterization and Resource Allocation Graphs",
+              "summary": "The system model, the four necessary conditions for deadlock, resource allocation graphs and wait-for graphs, and how to read them."
+            },
+            {
+              "id": "08-deadlock-handling-methods",
+              "order": 8,
+              "title": "Deadlock Handling Methods",
+              "summary": "Ignoring deadlocks, preventing them by breaking a necessary condition, avoiding them, detecting them with an algorithm, and recovering."
+            },
+            {
+              "id": "09-bankers-algorithm",
+              "order": 9,
+              "title": "Bankers Algorithm",
+              "summary": "Data structures, the safety algorithm and the resource-request algorithm, with full traces of granted, delayed, denied and invalid requests, and a C program."
+            }
+          ]
+        },
+        {
+          "id": "03-process-synchronization",
+          "order": 3,
+          "title": "Process Synchronization",
+          "topics": [
+            {
+              "id": "01-ipc-shared-memory-and-message-passing",
+              "order": 1,
+              "title": "Inter-process Communication",
+              "summary": "Shared memory and message passing, direct and indirect naming, blocking and buffering choices, and working POSIX programs for both models."
+            },
+            {
+              "id": "02-race-condition-and-critical-section",
+              "order": 2,
+              "title": "Race Conditions and the Critical Section Problem",
+              "summary": "How unsynchronised updates go wrong, the structure of a critical section, the three requirements of a solution, and kernel approaches."
+            },
+            {
+              "id": "03-petersons-solution-and-bakery-algorithm",
+              "order": 3,
+              "title": "Petersons Solution and the Bakery Algorithm",
+              "summary": "Software solutions for two and for n processes, with correctness arguments, a ticket trace, C programs and the memory ordering caveat."
+            },
+            {
+              "id": "04-hardware-synchronization-and-mutex-locks",
+              "order": 4,
+              "title": "Hardware Synchronization and Mutex Locks",
+              "summary": "Atomic test-and-set and swap instructions, locks built from them, bounded waiting, mutex locks, spinlocks and C programs."
+            },
+            {
+              "id": "05-semaphores",
+              "order": 5,
+              "title": "Semaphores",
+              "summary": "Counting and binary semaphores, wait and signal with blocking queues, ordering and counting uses, and the dangers of deadlock and starvation."
+            },
+            {
+              "id": "06-bounded-buffer-producer-consumer",
+              "order": 6,
+              "title": "Bounded Buffer Producer Consumer Problem",
+              "summary": "Solving the bounded buffer with three semaphores, why the order of waits matters, a trace of the counts, and a pthread program."
+            },
+            {
+              "id": "07-readers-writers-problem",
+              "order": 7,
+              "title": "Readers Writers Problem",
+              "summary": "Allowing many readers or one writer, the first readers-writers solution, the writer preference variant, traces and a pthread program."
+            },
+            {
+              "id": "08-dining-philosophers-problem",
+              "order": 8,
+              "title": "Dining Philosophers Problem",
+              "summary": "Five philosophers and five forks, why the naive solution deadlocks, three ways to fix it, and a semaphore program."
+            },
+            {
+              "id": "09-monitors",
+              "order": 9,
+              "title": "Monitors",
+              "summary": "The monitor construct, condition variables, signal and wait semantics, a resource allocator monitor, and a bounded buffer with a mutex and condition variables."
+            }
+          ]
+        },
+        {
+          "id": "04-memory-and-file-management",
+          "order": 4,
+          "title": "Memory and File Management",
+          "topics": [
+            {
+              "id": "01-address-binding-and-address-spaces",
+              "order": 1,
+              "title": "Address Binding and Logical and Physical Address Space",
+              "summary": "When program addresses are bound to memory, logical and physical addresses, the MMU, base and limit protection, dynamic loading and linking, and swapping."
+            },
+            {
+              "id": "02-contiguous-allocation-fragmentation-and-placement",
+              "order": 2,
+              "title": "Contiguous Allocation, Fragmentation and Placement Algorithms",
+              "summary": "Fixed and variable partitions, holes, internal and external fragmentation, compaction, and first fit, best fit and worst fit worked on the same data."
+            },
+            {
+              "id": "03-paging-and-tlb",
+              "order": 3,
+              "title": "Paging and the Translation Lookaside Buffer",
+              "summary": "Pages and frames, address translation, page table size, the TLB and effective access time, protection bits, shared pages and multi-level, hashed and inverted tables."
+            },
+            {
+              "id": "04-segmentation",
+              "order": 4,
+              "title": "Segmentation",
+              "summary": "Dividing a program into logical segments, the segment table with base and limit, address translation, protection, sharing and comparison with paging."
+            },
+            {
+              "id": "05-virtual-memory-and-demand-paging",
+              "order": 5,
+              "title": "Virtual Memory and Demand Paging",
+              "summary": "Running programs larger than memory, the valid-invalid bit, the page fault service steps, effective access time, copy on write and free frames."
+            },
+            {
+              "id": "06-page-replacement-algorithms",
+              "order": 6,
+              "title": "Page Replacement Algorithms",
+              "summary": "FIFO, Optimal, LRU and the second chance approximation with full frame traces, Belady anomaly, LRU implementations and a C program."
+            },
+            {
+              "id": "07-thrashing-and-working-set",
+              "order": 7,
+              "title": "Thrashing and the Working Set Model",
+              "summary": "Why too little memory makes a system spend its time paging, locality, the working set model with a trace, page fault frequency and cures."
+            },
+            {
+              "id": "08-file-system-concepts-and-access-methods",
+              "order": 8,
+              "title": "File System Concepts and Access Methods",
+              "summary": "Files, attributes, operations and open file tables, the layered file system and inode, sequential, direct and indexed access, and file system calls in C."
+            },
+            {
+              "id": "09-directory-structures-and-file-allocation",
+              "order": 9,
+              "title": "Directory Structures, Implementation and File Allocation",
+              "summary": "Single level to graph directories, linear and hash directory implementation, contiguous, linked and indexed allocation with access costs, inodes and free space."
+            }
+          ]
+        },
+        {
+          "id": "05-devices-security-protection-and-virtualization",
+          "order": 5,
+          "title": "Managing Devices, Security and Protection and Virtualization",
+          "topics": [
+            {
+              "id": "01-io-devices-and-disk-structure",
+              "order": 1,
+              "title": "I-O Device Management and Disk Structure",
+              "summary": "Device controllers and drivers, polling, interrupts and DMA, the kernel I-O subsystem, disk geometry, logical block addressing and access time."
+            },
+            {
+              "id": "02-raid-structure",
+              "order": 2,
+              "title": "RAID Structure",
+              "summary": "Mirroring, striping and parity, the common RAID levels, capacity and write costs, XOR reconstruction and nested levels."
+            },
+            {
+              "id": "03-disk-scheduling-algorithms",
+              "order": 3,
+              "title": "Disk Scheduling Algorithms",
+              "summary": "FCFS, SSTF, SCAN, C-SCAN, LOOK and C-LOOK worked on one request queue with a stated direction, total head movement and a C program."
+            },
+            {
+              "id": "04-program-and-network-threats",
+              "order": 4,
+              "title": "Program and Network Threats",
+              "summary": "Security goals, malware types, code injection and buffer overflow, network attacks and the defences against each."
+            },
+            {
+              "id": "05-cryptography-as-a-security-tool",
+              "order": 5,
+              "title": "Cryptography as a Security Tool",
+              "summary": "Symmetric and public key encryption, hashing, message authentication codes, digital signatures, certificates and TLS, with small worked RSA and Diffie-Hellman examples."
+            },
+            {
+              "id": "06-protection-domains-access-matrix-and-capabilities",
+              "order": 6,
+              "title": "Protection Domains, Access Matrix and Capability Based Systems",
+              "summary": "Least privilege, domains as sets of access rights, the access matrix with copy, owner and control rights, access lists, capability lists and capability systems."
+            },
+            {
+              "id": "07-virtual-machines-and-hypervisors",
+              "order": 7,
+              "title": "Virtualization, Virtual Machines and Hypervisors",
+              "summary": "Why virtualize, virtual machine architectures, type 1 and type 2 hypervisors, trap and emulate, full virtualization, para virtualization and hardware assistance."
+            },
+            {
+              "id": "08-containers-and-docker",
+              "order": 8,
+              "title": "OS Level Virtualization, Containers and Docker",
+              "summary": "Containers built from namespaces and control groups, Docker images, layers, commands and a Dockerfile, and a comparison with virtual machines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BACSE191",
+      "title": "Basic Multidisciplinary Project",
+      "credits": 2,
+      "modules": [
+        {
+          "id": "01-team-and-problem",
+          "order": 1,
+          "title": "Team and Problem",
+          "topics": [
+            {
+              "id": "01-course-and-team-formation",
+              "order": 1,
+              "title": "The Course and Team Formation",
+              "summary": "What the project course asks for, how to build a team of 3 to 5 from at least three disciplines, and how to run it."
+            },
+            {
+              "id": "02-choosing-a-problem",
+              "order": 2,
+              "title": "Choosing a Problem and Writing Requirements",
+              "summary": "How to find a real problem, screen candidates with scores, and turn the chosen one into measurable requirements."
+            }
+          ]
+        },
+        {
+          "id": "02-design-and-planning",
+          "order": 2,
+          "title": "Design, Cost and Planning",
+          "topics": [
+            {
+              "id": "01-concept-selection",
+              "order": 1,
+              "title": "Concept Generation and Selection",
+              "summary": "Generating alternative designs, screening them with must-haves, a weighted decision matrix, sensitivity analysis and a Pugh matrix."
+            },
+            {
+              "id": "02-planning-and-time-management",
+              "order": 2,
+              "title": "Planning and Time Management",
+              "summary": "Work breakdown, dependencies, the critical path method, slack, Gantt charts, PERT estimates and weekly control."
+            },
+            {
+              "id": "03-bill-of-materials-and-cost",
+              "order": 3,
+              "title": "Bill of Materials and Cost-effectiveness",
+              "summary": "Building a bill of materials, budgeting with contingency, payback and break-even, and judging cost-effectiveness honestly."
+            }
+          ]
+        },
+        {
+          "id": "03-prototype-and-validation",
+          "order": 3,
+          "title": "Prototype and Validation",
+          "topics": [
+            {
+              "id": "01-prototyping-and-tools",
+              "order": 1,
+              "title": "From Concept to Working Prototype",
+              "summary": "Prototype stages, tool choice, design calculations for water and power, control logic and safe integration."
+            },
+            {
+              "id": "02-testing-and-validation",
+              "order": 2,
+              "title": "Testing and Validating Performance",
+              "summary": "Test plans, calibration and error measures, a paired comparison trial with a confidence interval, and a requirement verification table."
+            }
+          ]
+        },
+        {
+          "id": "04-impact-and-communication",
+          "order": 4,
+          "title": "Impact, Report and Presentation",
+          "topics": [
+            {
+              "id": "01-sustainability-impact-and-ethics",
+              "order": 1,
+              "title": "Sustainability, Societal Impact and Ethics",
+              "summary": "Life-cycle thinking, measuring benefit, who is affected, safety and privacy, and ethical conduct in a student project."
+            },
+            {
+              "id": "02-technical-report",
+              "order": 2,
+              "title": "Writing the Technical Report",
+              "summary": "Report structure, clear technical writing, figures and citations, and documenting each member's individual contribution."
+            },
+            {
+              "id": "03-presentation-and-viva",
+              "order": 3,
+              "title": "Presentation, Demonstration and Viva",
+              "summary": "Planning a timed talk, designing slides, running a safe live demonstration and answering questions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BACSE201",
+      "title": "Models of Computation",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-foundations-of-formal-languages-and-proof-techniques",
+          "order": 1,
+          "title": "Foundations of Formal Languages and Proof Techniques",
+          "topics": [
+            {
+              "id": "01-mathematical-preliminaries-and-proof-by-induction",
+              "order": 1,
+              "title": "Proof by Induction",
+              "summary": "Sets, statements and the three forms of induction (weak, strong and structural) with complete proofs about numbers, strings and recursively defined objects."
+            },
+            {
+              "id": "02-proof-by-contradiction-and-contrapositive",
+              "order": 2,
+              "title": "Proof by Contradiction and Contrapositive",
+              "summary": "Indirect proof methods, how to negate statements correctly, and worked proofs including irrationality, infinitude of primes, the pigeonhole principle and diagonalisation."
+            },
+            {
+              "id": "03-alphabets-strings-languages-and-operations",
+              "order": 3,
+              "title": "Alphabets, Strings, Languages and Operations",
+              "summary": "The basic objects of formal language theory and the operations on them: concatenation, powers, Kleene closure, reversal, complement, homomorphism and prefixes."
+            },
+            {
+              "id": "04-grammars-and-the-chomsky-hierarchy",
+              "order": 4,
+              "title": "Grammars and the Chomsky Hierarchy",
+              "summary": "Formal grammars, derivations, the four types of grammar, the machines and closure properties that go with each, and worked grammars of every type."
+            },
+            {
+              "id": "05-overview-of-automata-models",
+              "order": 5,
+              "title": "Overview of Automata Models",
+              "summary": "Finite automata, pushdown automata, linear bounded automata and Turing machines compared by memory, power and use, with a simulation of a first machine."
+            }
+          ]
+        },
+        {
+          "id": "02-finite-automata-and-regular-languages",
+          "order": 2,
+          "title": "Finite Automata and Regular Languages",
+          "topics": [
+            {
+              "id": "01-deterministic-finite-automata",
+              "order": 1,
+              "title": "Deterministic Finite Automata",
+              "summary": "The formal definition of a DFA, the extended transition function, design by deciding what each state remembers, the product construction and correctness proofs."
+            },
+            {
+              "id": "02-nondeterministic-finite-automata",
+              "order": 2,
+              "title": "Nondeterministic Finite Automata",
+              "summary": "NFAs, their extended transition function, acceptance by some path, set-of-states simulation and design of compact machines for pattern languages."
+            },
+            {
+              "id": "03-epsilon-nfa",
+              "order": 3,
+              "title": "NFA With Epsilon Moves",
+              "summary": "Epsilon transitions, epsilon closure, the extended transition function, removal of epsilon moves and worked machines for concatenated patterns and signed decimals."
+            },
+            {
+              "id": "04-nfa-to-dfa-conversion",
+              "order": 4,
+              "title": "NFA to DFA Conversion",
+              "summary": "The subset construction for NFAs with and without epsilon moves, fully worked tables, the equivalence proof and the exponential state bound."
+            },
+            {
+              "id": "05-minimisation-of-dfa",
+              "order": 5,
+              "title": "Minimisation of DFA",
+              "summary": "Removing unreachable states, distinguishability, the table filling and partition refinement algorithms, and the Myhill-Nerode theorem that guarantees a unique minimal DFA."
+            },
+            {
+              "id": "06-regular-expressions",
+              "order": 6,
+              "title": "Regular Expressions",
+              "summary": "Syntax, meaning and precedence of regular expressions, algebraic laws, a library of worked patterns and the practical regex notation used by tools."
+            },
+            {
+              "id": "07-equivalence-of-finite-automata-and-regular-expressions",
+              "order": 7,
+              "title": "Equivalence of Finite Automata and Regular Expressions",
+              "summary": "Kleene's theorem in both directions: Thompson construction from expression to automaton, and path labelling, state elimination and Arden's lemma from automaton to expression."
+            },
+            {
+              "id": "08-lexical-analysis-and-program-constructs",
+              "order": 8,
+              "title": "Lexical Analysis and Program Constructs",
+              "summary": "How a scanner turns characters into tokens using regular expressions and finite automata, with patterns for identifiers, numbers, operators, comments and statements."
+            },
+            {
+              "id": "09-regular-languages-and-pumping-lemma",
+              "order": 9,
+              "title": "Regular Languages and the Pumping Lemma",
+              "summary": "Closure and decision properties of regular languages, a rigorous proof of the pumping lemma and fully worked non-regularity proofs."
+            }
+          ]
+        },
+        {
+          "id": "03-context-free-grammars-and-languages",
+          "order": 3,
+          "title": "Context Free Grammars and Languages",
+          "topics": [
+            {
+              "id": "01-context-free-grammars-languages-and-derivations",
+              "order": 1,
+              "title": "Context Free Grammars and Derivations",
+              "summary": "Definition of CFGs and context free languages, leftmost and rightmost derivations, parse trees, grammar design patterns, correctness proofs and closure properties."
+            },
+            {
+              "id": "02-ambiguous-and-unambiguous-grammars",
+              "order": 2,
+              "title": "Ambiguous and Unambiguous Grammars",
+              "summary": "What ambiguity is, how to demonstrate it with two parse trees, removing it with precedence and associativity, the dangling else and inherently ambiguous languages."
+            },
+            {
+              "id": "03-left-recursion-and-left-factoring",
+              "order": 3,
+              "title": "Left Recursion and Left Factoring",
+              "summary": "Removing immediate and indirect left recursion and factoring common prefixes so that a grammar is suitable for top down parsing."
+            },
+            {
+              "id": "04-first-and-follow",
+              "order": 4,
+              "title": "FIRST and FOLLOW",
+              "summary": "Rules for computing FIRST and FOLLOW sets, the fixed point method and three fully worked grammars."
+            },
+            {
+              "id": "05-simplification-of-cfg",
+              "order": 5,
+              "title": "Simplification of Context Free Grammars",
+              "summary": "Eliminating useless symbols, epsilon productions and unit productions in the correct order, with proofs of the key ideas and complete worked examples."
+            },
+            {
+              "id": "06-chomsky-normal-form",
+              "order": 6,
+              "title": "Chomsky Normal Form",
+              "summary": "The CNF conversion algorithm step by step with three complete conversions, and the properties of CNF derivations."
+            },
+            {
+              "id": "07-greibach-normal-form",
+              "order": 7,
+              "title": "Greibach Normal Form",
+              "summary": "The GNF conversion using substitution and left recursion removal, with a complete three variable conversion and its use in building pushdown automata."
+            },
+            {
+              "id": "08-cyk-algorithm",
+              "order": 8,
+              "title": "CYK Algorithm",
+              "summary": "The Cocke Younger Kasami dynamic programming test for membership in a CNF grammar, with filled tables, complexity and code."
+            }
+          ]
+        },
+        {
+          "id": "04-parsing-and-pushdown-automata",
+          "order": 4,
+          "title": "Parsing and Pushdown Automata",
+          "topics": [
+            {
+              "id": "01-introduction-to-parsing",
+              "order": 1,
+              "title": "Introduction to Parsing",
+              "summary": "What a parser does, top down and bottom up strategies, handles, the families of parsers and a complete recursive descent parser."
+            },
+            {
+              "id": "02-ll1-parsing",
+              "order": 2,
+              "title": "LL(1) Parsing",
+              "summary": "The LL(1) condition, construction of the predictive parsing table from FIRST and FOLLOW, and table driven parse traces including errors and conflicts."
+            },
+            {
+              "id": "03-slr-parsing-items-and-tables",
+              "order": 3,
+              "title": "SLR Parsing Items and Tables",
+              "summary": "LR(0) items, the augmented grammar, closure and goto, the canonical collection and construction of the SLR parsing table."
+            },
+            {
+              "id": "04-slr-parsing-traces-and-conflicts",
+              "order": 4,
+              "title": "SLR Parse Traces and Conflicts",
+              "summary": "The LR driver algorithm with full traces, a grammar that is not SLR(1), and resolving ambiguity with precedence and associativity."
+            },
+            {
+              "id": "05-pushdown-automata",
+              "order": 5,
+              "title": "Pushdown Automata",
+              "summary": "The formal definition of a PDA, instantaneous descriptions, both acceptance modes and their equivalence, design examples and the equivalence with context free grammars."
+            },
+            {
+              "id": "06-deterministic-and-nondeterministic-pda",
+              "order": 6,
+              "title": "Deterministic and Non-deterministic PDA",
+              "summary": "The determinism condition, DPDA and NPDA examples, why nondeterminism adds power and the place of deterministic context free languages."
+            },
+            {
+              "id": "07-interpreting-syntactic-statements-using-pda",
+              "order": 7,
+              "title": "Interpreting Syntactic Statements Using PDA",
+              "summary": "Using a stack machine to check nesting, if-else and block structure, to follow expression derivations and to translate and evaluate expressions."
+            }
+          ]
+        },
+        {
+          "id": "05-turing-machines-and-undecidability",
+          "order": 5,
+          "title": "Turing Machines and Undecidability",
+          "topics": [
+            {
+              "id": "01-turing-machines-as-acceptors",
+              "order": 1,
+              "title": "Turing Machines as Acceptors",
+              "summary": "The formal Turing machine, instantaneous descriptions, two complete recognisers with traces, programming techniques and the equivalence of multitape and nondeterministic variants."
+            },
+            {
+              "id": "02-turing-machines-as-transducers",
+              "order": 2,
+              "title": "Turing Machines as Transducers",
+              "summary": "Using Turing machines to compute functions, with complete and tested machines for unary addition, binary increment, proper subtraction and string copying."
+            },
+            {
+              "id": "03-encoding-and-universal-turing-machine",
+              "order": 3,
+              "title": "Encoding and the Universal Turing Machine",
+              "summary": "Encoding Turing machines as binary strings, enumerating all machines, and how a universal Turing machine simulates any encoded machine."
+            },
+            {
+              "id": "04-church-turing-thesis",
+              "order": 4,
+              "title": "Church Turing Thesis",
+              "summary": "The statement of the thesis, why it cannot be proved, the evidence for it, equivalent models and what it does and does not claim."
+            },
+            {
+              "id": "05-recursive-and-recursively-enumerable-languages",
+              "order": 5,
+              "title": "Recursive, Recursively Enumerable and Non Recursive Languages",
+              "summary": "Deciders and recognisers, closure properties with proofs, the complement theorem, a language that is not recursively enumerable and the universal language."
+            },
+            {
+              "id": "06-reducibility",
+              "order": 6,
+              "title": "Reducibility",
+              "summary": "Many one reductions, the reduction theorem with proof, complete reductions for emptiness and related problems, and Rice theorem."
+            },
+            {
+              "id": "07-halting-problem",
+              "order": 7,
+              "title": "Undecidability and the Halting Problem",
+              "summary": "Decision problems and undecidability, two complete proofs that the halting problem is undecidable, its classification and related undecidable questions."
+            },
+            {
+              "id": "08-post-correspondence-problem",
+              "order": 8,
+              "title": "Post Correspondence Problem",
+              "summary": "PCP and its modified form, solved and unsolvable instances, the full undecidability proof and the consequence for grammar ambiguity."
+            },
+            {
+              "id": "09-tools-jflap-and-regex",
+              "order": 9,
+              "title": "Tools JFLAP and REGEX",
+              "summary": "Using JFLAP to build and test automata and grammars, and using regular expressions with grep and Python, with real output."
+            },
+            {
+              "id": "10-tools-lex-and-yacc",
+              "order": 10,
+              "title": "Tools LEX and YACC",
+              "summary": "Writing scanners with LEX and parsers with YACC, with a token counter and a calculator that were built with flex and bison and run."
             }
           ]
         }
@@ -1189,6 +2830,726 @@
       ]
     },
     {
+      "code": "BACSE204",
+      "title": "Software Engineering",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-introduction",
+          "order": 1,
+          "title": "Introduction",
+          "topics": [
+            {
+              "id": "01-nature-of-software-process-and-practice",
+              "order": 1,
+              "title": "Nature of Software, Software Engineering and Practice",
+              "summary": "What software is, what software engineering adds to programming, the software process, and the principles of practice."
+            },
+            {
+              "id": "02-generic-process-model",
+              "order": 2,
+              "title": "Generic Process Model and Process Flow",
+              "summary": "The five framework activities, umbrella activities, task sets, process flows and process patterns."
+            },
+            {
+              "id": "03-perspective-process-models",
+              "order": 3,
+              "title": "Prescriptive (Perspective) Process Models",
+              "summary": "Waterfall, V, incremental, prototyping, spiral and concurrent models with when to use each."
+            },
+            {
+              "id": "04-specialized-models-and-unified-process",
+              "order": 4,
+              "title": "Specialized Process Models and the Unified Process",
+              "summary": "Component based, formal methods and aspect oriented development, and the phases of the Unified Process."
+            },
+            {
+              "id": "05-agility-and-extreme-programming",
+              "order": 5,
+              "title": "Agility and Extreme Programming",
+              "summary": "The agile manifesto, its principles, and the XP values, activities and practices."
+            },
+            {
+              "id": "06-scrum-other-agile-models-and-tools",
+              "order": 6,
+              "title": "Scrum, Other Agile Models and Agile Tools",
+              "summary": "Scrum roles, events and artifacts, then Kanban, DSDM, Crystal, FDD, Lean, ASD and the tools teams use."
+            },
+            {
+              "id": "07-system-engineering",
+              "order": 7,
+              "title": "System Engineering",
+              "summary": "How software fits into a larger system of hardware, people, data and procedures, and how system views are refined."
+            },
+            {
+              "id": "08-choosing-a-process-model",
+              "order": 8,
+              "title": "Choosing a Process Model: Case Studies",
+              "summary": "A repeatable way to select a process model, worked on an online examination platform and other scenarios."
+            }
+          ]
+        },
+        {
+          "id": "02-software-project-management",
+          "order": 2,
+          "title": "Software Project Management",
+          "topics": [
+            {
+              "id": "01-management-spectrum",
+              "order": 1,
+              "title": "The Management Spectrum: People, Product, Process, Project",
+              "summary": "The four Ps of software project management, team structures, communication, and the W5HH questions."
+            },
+            {
+              "id": "02-process-and-project-metrics",
+              "order": 2,
+              "title": "Process and Project Metrics",
+              "summary": "Measures, metrics and indicators, size and function oriented metrics, quality and defect removal efficiency."
+            },
+            {
+              "id": "03-project-planning-scope-feasibility-and-case-tools",
+              "order": 3,
+              "title": "Project Planning, Feasibility, Resources, Milestones and CASE Tools",
+              "summary": "The planning process, software scope and feasibility study, resources, milestones, deliverables and tool support."
+            },
+            {
+              "id": "04-decomposition-wbs-and-size-estimation",
+              "order": 4,
+              "title": "Decomposition, Work Breakdown Structure and Size Estimation",
+              "summary": "Four ways to build a WBS, LOC and function point estimation, and make or buy decisions with worked numbers."
+            },
+            {
+              "id": "05-empirical-estimation-cocomo",
+              "order": 5,
+              "title": "Empirical Estimation Models and COCOMO",
+              "summary": "Basic and intermediate COCOMO, COCOMO II, the software equation, with worked numbers."
+            },
+            {
+              "id": "06-project-scheduling",
+              "order": 6,
+              "title": "Project Scheduling: Task Networks, CPM, PERT and Gantt Charts",
+              "summary": "Scheduling principles, effort distribution, critical path method, PERT probability and timeline charts."
+            },
+            {
+              "id": "07-earned-value-analysis",
+              "order": 7,
+              "title": "Project Tracking with Earned Value Analysis",
+              "summary": "Planned value, earned value, actual cost, variances, indices and forecasts with a worked status report."
+            },
+            {
+              "id": "08-risk-management",
+              "order": 8,
+              "title": "Risk Management",
+              "summary": "Identifying, projecting, prioritising and handling software risks, with risk exposure and RMMM plans."
+            }
+          ]
+        },
+        {
+          "id": "03-requirements-modeling-and-design",
+          "order": 3,
+          "title": "Requirements Modeling and Design",
+          "topics": [
+            {
+              "id": "01-requirements-engineering-and-elicitation",
+              "order": 1,
+              "title": "Requirements Engineering and Elicitation",
+              "summary": "The requirements engineering tasks and the techniques used to draw requirements out of stakeholders."
+            },
+            {
+              "id": "02-functional-nonfunctional-traceability-and-validation",
+              "order": 2,
+              "title": "Functional and Non-Functional Requirements, Traceability and Validation",
+              "summary": "How to write testable requirements, build a traceability matrix and validate the set."
+            },
+            {
+              "id": "03-data-modeling-entity-relationship",
+              "order": 3,
+              "title": "Data Modeling with Entity Relationship Diagrams",
+              "summary": "Entities, attributes, relationships, cardinality and mapping to tables, using an online bookstore."
+            },
+            {
+              "id": "04-flow-oriented-modeling-dfd",
+              "order": 4,
+              "title": "Flow Oriented Modeling: Context Diagram and DFD",
+              "summary": "DFD notation, rules, levelling and balancing, with a restaurant ordering system from context to level 2."
+            },
+            {
+              "id": "05-behavioral-modeling-state-and-sequence",
+              "order": 5,
+              "title": "Behavioral Modeling: State Transition and Sequence Diagrams",
+              "summary": "States, events, guards and actions, with an account lifecycle worked and implemented."
+            },
+            {
+              "id": "06-structured-language-and-formal-specification",
+              "order": 6,
+              "title": "Structured Language and Formal Specification",
+              "summary": "Structured English, decision tables and trees, pseudocode, and mathematical specification with invariants and Z."
+            },
+            {
+              "id": "07-design-concepts-modularity-cohesion-coupling",
+              "order": 7,
+              "title": "Design Concepts, Cohesion, Coupling and Detailed Design",
+              "summary": "Core design ideas and principles, the cohesion and coupling scales, and component level design."
+            },
+            {
+              "id": "08-architectural-design-and-styles",
+              "order": 8,
+              "title": "Architectural Design and Architectural Styles",
+              "summary": "What architecture is, the main styles, and mapping data flow diagrams by transform and transaction analysis."
+            },
+            {
+              "id": "09-object-oriented-analysis-use-case-and-class",
+              "order": 9,
+              "title": "Object Oriented Analysis and Design: Use Case and Class Models",
+              "summary": "Actors, use cases, class identification and relationships, using a university course registration system."
+            },
+            {
+              "id": "10-uml-interaction-package-component-deployment",
+              "order": 10,
+              "title": "UML Interaction, Package, Component and Deployment Models",
+              "summary": "Sequence and communication diagrams for appointment booking, and package, component and deployment views of a bank."
+            },
+            {
+              "id": "11-design-patterns",
+              "order": 11,
+              "title": "Design Patterns",
+              "summary": "Creational, structural and behavioural patterns with runnable Python examples."
+            },
+            {
+              "id": "12-user-interface-design",
+              "order": 12,
+              "title": "User Interface Design and Storyboarding",
+              "summary": "Golden rules, the design process, usability heuristics and a mobile banking storyboard with mockups."
+            }
+          ]
+        },
+        {
+          "id": "04-software-testing-and-metrics",
+          "order": 4,
+          "title": "Software Testing and Metrics",
+          "topics": [
+            {
+              "id": "01-implementation-guidelines-and-testing-fundamentals",
+              "order": 1,
+              "title": "Implementation Guidelines and Testing Fundamentals",
+              "summary": "Coding guidelines, testing principles, verification and validation, and static versus dynamic testing."
+            },
+            {
+              "id": "02-levels-of-testing",
+              "order": 2,
+              "title": "Levels of Testing: Unit, Integration, Validation, System and Acceptance",
+              "summary": "What each level tests, integration strategies with stubs and drivers, system test types and acceptance testing."
+            },
+            {
+              "id": "03-black-box-testing",
+              "order": 3,
+              "title": "Black Box Testing: Partitioning, Boundary Values and Decision Tables",
+              "summary": "Test design from the specification using equivalence partitioning, boundary value analysis and decision tables."
+            },
+            {
+              "id": "04-white-box-testing-and-cyclomatic-complexity",
+              "order": 4,
+              "title": "White Box Testing and Cyclomatic Complexity",
+              "summary": "Structural coverage criteria, flow graphs, cyclomatic complexity, basis paths and loop testing."
+            },
+            {
+              "id": "05-testing-web-and-mobile-applications",
+              "order": 5,
+              "title": "Testing Web and Mobile Applications",
+              "summary": "Test dimensions for web and mobile apps, with functional and non-functional test cases for a railway booking system."
+            },
+            {
+              "id": "06-regression-testing-and-debugging",
+              "order": 6,
+              "title": "Regression Testing and Debugging",
+              "summary": "Keeping old behaviour working after changes, prioritising tests, and systematic debugging strategies."
+            },
+            {
+              "id": "07-automation-tools-selenium-and-appium",
+              "order": 7,
+              "title": "Test Automation Tools: Selenium and Appium",
+              "summary": "What to automate, Selenium for web browsers, Appium for mobile apps, and sample scripts."
+            },
+            {
+              "id": "08-software-metrics",
+              "order": 8,
+              "title": "Software Metrics: Requirements, OO Design, Testing and SCM",
+              "summary": "Metrics for requirement quality, object oriented design, testing effort and configuration management."
+            }
+          ]
+        },
+        {
+          "id": "05-maintenance-and-quality-management",
+          "order": 5,
+          "title": "Maintenance and Quality Management",
+          "topics": [
+            {
+              "id": "01-software-maintenance-and-types",
+              "order": 1,
+              "title": "Software Maintenance and Its Types",
+              "summary": "Why software changes after release, corrective, adaptive, perfective and preventive maintenance, and effort estimates."
+            },
+            {
+              "id": "02-reengineering-and-reverse-engineering",
+              "order": 2,
+              "title": "Re-Engineering and Reverse Engineering",
+              "summary": "The reengineering process model, reverse engineering levels, restructuring, forward engineering and cost benefit."
+            },
+            {
+              "id": "03-software-configuration-management",
+              "order": 3,
+              "title": "Software Configuration Management",
+              "summary": "Configuration items, baselines, the repository, and the SCM process of identification, version and change control, audit and reporting."
+            },
+            {
+              "id": "04-software-quality-and-quality-assurance",
+              "order": 4,
+              "title": "Software Quality and Software Quality Assurance",
+              "summary": "Quality views and models, the cost of quality, elements of SQA and statistical SQA with Six Sigma."
+            },
+            {
+              "id": "05-software-reliability",
+              "order": 5,
+              "title": "Software Reliability, Availability and Safety",
+              "summary": "MTTF, MTTR, MTBF, availability, reliability functions, series and parallel systems, and software safety."
+            },
+            {
+              "id": "06-process-improvement-cmm-and-cmmi",
+              "order": 6,
+              "title": "Process Improvement Models: CMM and CMMI",
+              "summary": "The five CMM maturity levels, CMMI staged and continuous representations, process areas and how to improve."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BACSE205",
+      "title": "Fundamentals of Artificial Intelligence and Machine Learning",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-foundations-of-ai-and-intelligent-agents",
+          "order": 1,
+          "title": "Foundations of AI and Intelligent Agents",
+          "topics": [
+            {
+              "id": "01-introduction-and-types-of-ai",
+              "order": 1,
+              "title": "Introduction to AI and Types of AI",
+              "summary": "What artificial intelligence means, the four classic views of it, its history and branches, and the types of AI by capability and functionality."
+            },
+            {
+              "id": "02-intelligent-agents-peas-and-agent-types",
+              "order": 2,
+              "title": "Intelligent Agents, PEAS and Agent Types",
+              "summary": "The structure of agents, the PEAS description of a task, environment properties, the five agent types, and a simulated vacuum cleaner agent."
+            },
+            {
+              "id": "03-breadth-first-and-depth-first-search",
+              "order": 3,
+              "title": "Problem Formulation, BFS and DFS",
+              "summary": "How to state a search problem, how to measure search algorithms, and breadth first and depth first search traced with frontier and explored lists."
+            },
+            {
+              "id": "04-uniform-cost-and-iterative-deepening-search",
+              "order": 4,
+              "title": "Uniform Cost and Iterative Deepening Search",
+              "summary": "Cheapest-first search with a priority queue, and depth-limited search repeated with growing limits, both traced with node counts and proofs of their properties."
+            },
+            {
+              "id": "05-greedy-best-first-and-a-star-search",
+              "order": 5,
+              "title": "Heuristics, Greedy Best First and A* Search",
+              "summary": "Heuristic functions, greedy best first search, A* with admissibility and consistency, optimality proof and traced examples."
+            },
+            {
+              "id": "06-minimax-algorithm",
+              "order": 6,
+              "title": "Adversarial Search and the Minimax Algorithm",
+              "summary": "Game trees, the minimax value, the recursive algorithm, depth limits with evaluation functions and worked games."
+            },
+            {
+              "id": "07-alpha-beta-pruning",
+              "order": 7,
+              "title": "Alpha-Beta Pruning",
+              "summary": "Skipping branches that cannot change the minimax decision, with alpha and beta bounds, traced prunings and the effect of move ordering."
+            }
+          ]
+        },
+        {
+          "id": "02-knowledge-representation-and-logical-reasoning",
+          "order": 2,
+          "title": "Knowledge Representation and Logical Reasoning",
+          "topics": [
+            {
+              "id": "01-knowledge-representation-and-reasoning",
+              "order": 1,
+              "title": "Knowledge Representation and Reasoning",
+              "summary": "Knowledge based agents, representation schemes such as logic, semantic networks, frames and rules, and what entailment, soundness and completeness mean."
+            },
+            {
+              "id": "02-propositional-logic",
+              "order": 2,
+              "title": "Propositional Logic",
+              "summary": "Syntax, truth tables, equivalences, validity, CNF conversion, inference rules and a room security system built from true or false sensors."
+            },
+            {
+              "id": "03-first-order-logic",
+              "order": 3,
+              "title": "First-Order Logic",
+              "summary": "Objects, relations, functions and quantifiers, translating English into FOL, quantifier rules, and Skolemisation and CNF conversion."
+            },
+            {
+              "id": "04-forward-and-backward-chaining",
+              "order": 4,
+              "title": "Forward and Backward Chaining",
+              "summary": "Data driven and goal driven inference over definite clauses, with AND-OR graph, traces, FOL example and comparison."
+            },
+            {
+              "id": "05-unification",
+              "order": 5,
+              "title": "Unification",
+              "summary": "Substitutions, the most general unifier, the unification algorithm with the occurs check, and hand worked and coded examples."
+            },
+            {
+              "id": "06-resolution",
+              "order": 6,
+              "title": "Resolution",
+              "summary": "The resolution rule, proof by refutation in propositional and first-order logic, completeness, search strategies and worked proofs."
+            }
+          ]
+        },
+        {
+          "id": "03-supervised-learning-and-model-evaluation",
+          "order": 3,
+          "title": "Supervised Learning and Model Evaluation",
+          "topics": [
+            {
+              "id": "01-machine-learning-life-cycle",
+              "order": 1,
+              "title": "Machine Learning Life Cycle",
+              "summary": "The stages from problem framing to monitoring, data splits, leakage, cross validation and a small end to end pipeline."
+            },
+            {
+              "id": "02-gradient-descent-and-stochastic-gradient-descent",
+              "order": 2,
+              "title": "Gradient Descent and Stochastic Gradient Descent",
+              "summary": "Minimising a loss by following the negative gradient, learning rate, batch, stochastic and mini-batch variants, momentum and Adam, with hand worked steps."
+            },
+            {
+              "id": "03-bias-variance-trade-off",
+              "order": 3,
+              "title": "Bias Variance Trade-off",
+              "summary": "Underfitting and overfitting, the decomposition of expected squared error, its derivation, a simulation and the remedies."
+            },
+            {
+              "id": "04-performance-metrics",
+              "order": 4,
+              "title": "Performance Metrics",
+              "summary": "Confusion matrix, accuracy, precision, recall, F1, ROC and AUC, multi class averaging and regression error measures."
+            },
+            {
+              "id": "05-linear-and-multiple-linear-regression",
+              "order": 5,
+              "title": "Linear and Multiple Linear Regression",
+              "summary": "Least squares for one and many inputs, derivation of the normal equation, goodness of fit, assumptions and a house price example."
+            },
+            {
+              "id": "06-logistic-regression",
+              "order": 6,
+              "title": "Logistic Regression",
+              "summary": "Sigmoid probability model, log odds, cross entropy loss, gradient derivation, decision boundary and softmax."
+            },
+            {
+              "id": "07-decision-trees-and-id3",
+              "order": 7,
+              "title": "Decision Trees and ID3",
+              "summary": "Tree structure, entropy and information gain, the ID3 algorithm worked fully on the play tennis data, gain ratio and pruning."
+            },
+            {
+              "id": "08-cart-and-random-forest",
+              "order": 8,
+              "title": "CART and Random Forest",
+              "summary": "Gini based binary splits for classification, variance splits for regression, cost complexity pruning and bagged forests."
+            },
+            {
+              "id": "09-naive-bayes-classification",
+              "order": 9,
+              "title": "Bayesian Classification and Naive Bayes",
+              "summary": "Bayes theorem, MAP decisions, the naive independence assumption, Laplace smoothing, Gaussian naive Bayes and Bayesian networks."
+            },
+            {
+              "id": "10-k-nearest-neighbor",
+              "order": 10,
+              "title": "K Nearest Neighbor",
+              "summary": "Instance based classification and regression, distance measures, choosing k, weighted voting, feature scaling and the curse of dimensionality."
+            },
+            {
+              "id": "11-support-vector-machine",
+              "order": 11,
+              "title": "Support Vector Machine",
+              "summary": "Maximum margin hyperplane, support vectors, primal and dual, soft margin with hinge loss, kernels and a hand solved margin."
+            },
+            {
+              "id": "12-perceptron",
+              "order": 12,
+              "title": "Perceptron",
+              "summary": "The single neuron classifier, its learning rule, convergence theorem, traces for AND and the failure on XOR."
+            },
+            {
+              "id": "13-backpropagation-algorithm",
+              "order": 13,
+              "title": "Backpropagation Algorithm",
+              "summary": "Multilayer networks, activation functions, derivation of the backward pass by the chain rule, one complete numerical pass and XOR training."
+            }
+          ]
+        },
+        {
+          "id": "04-unsupervised-learning-and-dimensionality-reduction",
+          "order": 4,
+          "title": "Unsupervised Learning and Dimensionality Reduction",
+          "topics": [
+            {
+              "id": "01-k-means-clustering",
+              "order": 1,
+              "title": "K-Means Clustering",
+              "summary": "Unsupervised learning and clustering, the K-means objective and algorithm, convergence, initialisation and a fully worked run."
+            },
+            {
+              "id": "02-k-modes-clustering",
+              "order": 2,
+              "title": "K-Modes Clustering",
+              "summary": "Clustering categorical data with matching dissimilarity and modes, with a worked run and comparison to K-means."
+            },
+            {
+              "id": "03-hierarchical-clustering-agnes-and-diana",
+              "order": 3,
+              "title": "Hierarchical Clustering with AGNES and DIANA",
+              "summary": "Agglomerative and divisive clustering, linkage measures, dendrograms and both algorithms worked on one distance matrix."
+            },
+            {
+              "id": "04-density-based-clustering-dbscan",
+              "order": 4,
+              "title": "Density Based Clustering with DBSCAN",
+              "summary": "Core, border and noise points, density reachability, the DBSCAN algorithm, parameter choice and a worked example."
+            },
+            {
+              "id": "05-optimal-cluster-number-and-cluster-evaluation",
+              "order": 5,
+              "title": "Choosing the Number of Clusters and Evaluating Clustering",
+              "summary": "Elbow, silhouette, gap statistic, Davies Bouldin, adjusted Rand index and information criteria, computed by hand and by code."
+            },
+            {
+              "id": "06-self-organizing-map",
+              "order": 6,
+              "title": "Self Organizing Map",
+              "summary": "Kohonen networks, competitive learning with a neighbourhood, training steps, worked weight updates and a comparison with PCA."
+            },
+            {
+              "id": "07-expectation-maximization",
+              "order": 7,
+              "title": "Expectation Maximization",
+              "summary": "Gaussian mixture models, soft assignment, the E and M steps with derivation of the guarantee, and worked iterations."
+            },
+            {
+              "id": "08-principal-component-analysis",
+              "order": 8,
+              "title": "Principal Component Analysis",
+              "summary": "Dimensionality reduction by directions of maximum variance, derivation via eigenvectors, a worked two dimensional example and SVD."
+            },
+            {
+              "id": "09-linear-discriminant-analysis",
+              "order": 9,
+              "title": "Linear Discriminant Analysis",
+              "summary": "Supervised dimensionality reduction that maximises class separation, Fisher criterion, scatter matrices and a worked two class example."
+            }
+          ]
+        },
+        {
+          "id": "05-reinforcement-learning",
+          "order": 5,
+          "title": "Reinforcement Learning",
+          "topics": [
+            {
+              "id": "01-reinforcement-learning-foundations-components-and-types",
+              "order": 1,
+              "title": "Reinforcement Learning Foundations, Components and Types",
+              "summary": "The agent environment loop, Markov decision processes, returns, value functions, Bellman equations, exploration and the types of RL methods."
+            },
+            {
+              "id": "02-temporal-difference-learning",
+              "order": 2,
+              "title": "Temporal Difference Learning",
+              "summary": "Model free value prediction by bootstrapping, the TD error, TD zero, n step and eligibility ideas, and comparison with Monte Carlo."
+            },
+            {
+              "id": "03-q-learning",
+              "order": 3,
+              "title": "Q Learning",
+              "summary": "Off policy temporal difference control, the update rule, hand worked episodes, a maze experiment and learning curves."
+            },
+            {
+              "id": "04-sarsa",
+              "order": 4,
+              "title": "SARSA",
+              "summary": "On policy temporal difference control, the update using the next chosen action, comparison with Q learning and expected SARSA."
+            },
+            {
+              "id": "05-monte-carlo-methods",
+              "order": 5,
+              "title": "Monte Carlo Methods",
+              "summary": "Learning values from complete episodes, first visit and every visit estimates, incremental updates, control and importance sampling."
+            },
+            {
+              "id": "06-proximal-policy-optimization",
+              "order": 6,
+              "title": "Policy Based Methods and Proximal Policy Optimization",
+              "summary": "Policy gradients, baselines and advantage, the PPO clipped objective, generalised advantage estimation and a robot arm experiment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BACSE291",
+      "title": "Innovative Design Project",
+      "credits": 2,
+      "modules": [
+        {
+          "id": "01-problem-identification-and-research",
+          "order": 1,
+          "title": "Problem Identification and Research",
+          "topics": [
+            {
+              "id": "01-engineering-design-process",
+              "order": 1,
+              "title": "The Engineering Design Process",
+              "summary": "The stages of a design project, why they loop, how progress is gated, and the example project used in these notes."
+            },
+            {
+              "id": "02-problem-identification-and-user-needs",
+              "order": 2,
+              "title": "Problem Identification and User Needs",
+              "summary": "Finding and framing a worthwhile problem, writing a mission statement, collecting user needs and ranking them."
+            },
+            {
+              "id": "03-literature-and-prior-art-research",
+              "order": 3,
+              "title": "Literature, Patent and Prior Art Research",
+              "summary": "Searching papers, standards, patents and products, using search logic and classification codes, and turning findings into a design gap."
+            }
+          ]
+        },
+        {
+          "id": "02-specifications-and-concept-design",
+          "order": 2,
+          "title": "Specifications and Concept Design",
+          "topics": [
+            {
+              "id": "01-requirements-and-specifications",
+              "order": 1,
+              "title": "Requirements and Specifications",
+              "summary": "Turning needs into measurable metrics with target values, the needs-metrics matrix, benchmarking, constraints and traceability."
+            },
+            {
+              "id": "02-concept-generation",
+              "order": 2,
+              "title": "Concept Generation",
+              "summary": "Functional decomposition, external and internal search, brainstorming aids and the combination table for producing many design concepts."
+            },
+            {
+              "id": "03-concept-selection",
+              "order": 3,
+              "title": "Concept Screening, Scoring and Selection",
+              "summary": "Pugh screening, weighted scoring, sensitivity analysis and concept testing for choosing a design concept defensibly."
+            }
+          ]
+        },
+        {
+          "id": "03-modeling-and-prototyping",
+          "order": 3,
+          "title": "Modeling and Prototyping",
+          "topics": [
+            {
+              "id": "01-modeling-and-simulation",
+              "order": 1,
+              "title": "Modeling and Simulation",
+              "summary": "Analytical and numerical models, a room CO2 mass balance, a power budget, simulation code, parameter estimation and model checking."
+            },
+            {
+              "id": "02-prototyping-and-integration",
+              "order": 2,
+              "title": "Prototyping and System Integration",
+              "summary": "Prototype types and purposes, product architecture and interfaces, staged integration, design for manufacture and a firmware example."
+            }
+          ]
+        },
+        {
+          "id": "04-testing-optimization-and-evaluation",
+          "order": 4,
+          "title": "Testing, Optimization and Evaluation",
+          "topics": [
+            {
+              "id": "01-test-planning-verification-and-validation",
+              "order": 1,
+              "title": "Test Planning, Verification and Validation",
+              "summary": "Verification versus validation, test methods, writing test cases, test levels, sample size and recording results."
+            },
+            {
+              "id": "02-measurement-calibration-and-data-analysis",
+              "order": 2,
+              "title": "Measurement, Calibration and Data Analysis",
+              "summary": "Errors and uncertainty, linear calibration with independent validation, confidence intervals and comparing two designs statistically."
+            },
+            {
+              "id": "03-design-of-experiments-and-optimization",
+              "order": 3,
+              "title": "Design of Experiments and Optimization",
+              "summary": "Two level factorial experiments, main effects and interactions, constrained optimization and trade-offs with a worked design choice."
+            },
+            {
+              "id": "04-safety-risk-and-fmea",
+              "order": 4,
+              "title": "Safety Evaluation, Hazards and FMEA",
+              "summary": "Hazard identification, risk assessment, the hierarchy of controls, failure mode and effects analysis, standards and design ethics."
+            },
+            {
+              "id": "05-cost-and-sustainability-evaluation",
+              "order": 5,
+              "title": "Cost and Sustainability Evaluation",
+              "summary": "Bill of materials, unit and development cost, break-even, life cycle thinking and energy and waste estimates for a design."
+            }
+          ]
+        },
+        {
+          "id": "05-project-management-and-communication",
+          "order": 5,
+          "title": "Project Management, Documentation and Presentation",
+          "topics": [
+            {
+              "id": "01-teamwork-and-project-planning",
+              "order": 1,
+              "title": "Teamwork and Project Planning",
+              "summary": "Team roles and agreements, work breakdown, critical path scheduling, estimates, risk register and earned value tracking."
+            },
+            {
+              "id": "02-technical-documentation-and-reports",
+              "order": 2,
+              "title": "Technical Documentation and Report Writing",
+              "summary": "Engineering notebook, project records, report structure, clear technical writing, figures, tables and references."
+            },
+            {
+              "id": "03-professional-presentation-and-viva",
+              "order": 3,
+              "title": "Professional Presentation and Viva",
+              "summary": "Structuring and timing a design talk, slide design, live demonstrations, posters and answering review questions."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "BACSE324",
       "title": "Embedded Systems Architecture",
       "credits": 4,
@@ -1399,6 +3760,306 @@
       ]
     },
     {
+      "code": "BAEEE101",
+      "title": "Basic Engineering",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-circuits-and-power-conversion",
+          "order": 1,
+          "title": "Principles of Electrical Engineering: Circuits and Power Conversion Equipment",
+          "topics": [
+            {
+              "id": "01-circuit-components-and-laws",
+              "order": 1,
+              "title": "Circuit Components and Basic Laws",
+              "summary": "Active and passive elements, Ohm's law, Kirchhoff's laws, series and parallel combinations, dividers and sources."
+            },
+            {
+              "id": "02-mesh-current-analysis",
+              "order": 2,
+              "title": "Mesh Current Analysis",
+              "summary": "Writing KVL mesh equations by inspection, solving them, and handling current sources with the supermesh."
+            },
+            {
+              "id": "03-node-voltage-analysis",
+              "order": 3,
+              "title": "Node Voltage Analysis",
+              "summary": "Writing KCL equations in node voltages, the conductance matrix, and the supernode for floating voltage sources."
+            },
+            {
+              "id": "04-superposition-theorem",
+              "order": 4,
+              "title": "Superposition Theorem",
+              "summary": "Analysing a linear circuit one independent source at a time and adding the results, with worked examples and limits."
+            },
+            {
+              "id": "05-thevenin-theorem",
+              "order": 5,
+              "title": "Thevenin's Theorem",
+              "summary": "Replacing a linear network by one voltage source and series resistance, finding Vth and Rth, and maximum power transfer."
+            },
+            {
+              "id": "06-ac-circuits-rl-rc-rlc",
+              "order": 6,
+              "title": "Single Phase AC Circuits: RL, RC and RLC",
+              "summary": "Sinusoids, RMS values, phasors, impedance, series and parallel RL, RC and RLC circuits, resonance and the RL transient."
+            },
+            {
+              "id": "07-power-energy-and-power-factor",
+              "order": 7,
+              "title": "Power, Energy and Power Factor",
+              "summary": "Instantaneous, active, reactive and apparent power, energy billing, power factor correction and the three voltmeter method."
+            },
+            {
+              "id": "08-electrical-safety-and-earthing",
+              "order": 8,
+              "title": "Electrical Safety and Earthing",
+              "summary": "Effects of electric shock, hazards and protective devices, purpose and types of earthing, and earth resistance."
+            },
+            {
+              "id": "09-electromechanical-conversion-and-dc-motor",
+              "order": 9,
+              "title": "Electromechanical Energy Conversion and the DC Motor",
+              "summary": "Faraday and force laws, energy flow in machines, DC machine construction, back EMF, torque, speed control and starting."
+            },
+            {
+              "id": "10-induction-and-bldc-motors",
+              "order": 10,
+              "title": "Induction Motors and BLDC Motors",
+              "summary": "Rotating magnetic field, slip, construction and starting of induction motors, and the operation and uses of brushless DC motors."
+            },
+            {
+              "id": "11-single-phase-transformer",
+              "order": 11,
+              "title": "Single Phase Transformer",
+              "summary": "Principle, construction, EMF equation, turns ratio, losses, efficiency and regulation of a single phase transformer."
+            },
+            {
+              "id": "12-power-electronics-and-drives",
+              "order": 12,
+              "title": "Power Electronics and Industrial Drives",
+              "summary": "Power semiconductor switches, the four converter types, and qualitative operation and applications of electrical drives."
+            }
+          ]
+        },
+        {
+          "id": "02-electronics-and-communication",
+          "order": 2,
+          "title": "Foundations of Electronics and Communication Systems: Devices, Circuits, and Systems",
+          "topics": [
+            {
+              "id": "01-pn-junction-and-zener-diode",
+              "order": 1,
+              "title": "PN Junction Diode and Zener Diode",
+              "summary": "Semiconductor basics, the depletion region, biasing, V-I characteristics, breakdown, and the Zener diode."
+            },
+            {
+              "id": "02-bipolar-junction-transistor",
+              "order": 2,
+              "title": "Bipolar Junction Transistor",
+              "summary": "BJT structure, current relations, configurations, characteristic curves, regions of operation, biasing and switching."
+            },
+            {
+              "id": "03-mosfet",
+              "order": 3,
+              "title": "MOSFET",
+              "summary": "Structure, enhancement and depletion types, operating regions, characteristics, and comparison with the BJT."
+            },
+            {
+              "id": "04-rectifiers-and-filters",
+              "order": 4,
+              "title": "Rectifiers and Filters",
+              "summary": "Half wave, centre tapped and bridge rectifiers, their DC and RMS values, ripple factor, efficiency, PIV and the capacitor filter."
+            },
+            {
+              "id": "05-voltage-regulators",
+              "order": 5,
+              "title": "Voltage Regulators",
+              "summary": "Line and load regulation, the Zener shunt regulator design, series pass and IC regulators, and switching regulators."
+            },
+            {
+              "id": "06-operational-amplifiers",
+              "order": 6,
+              "title": "Operational Amplifiers",
+              "summary": "The ideal op-amp, virtual short, and the inverting, non-inverting, buffer, summing, difference, integrator, differentiator and comparator circuits."
+            },
+            {
+              "id": "07-electromagnetic-spectrum-and-communication-systems",
+              "order": 7,
+              "title": "Electromagnetic Spectrum and Communication Systems",
+              "summary": "The EM spectrum and its uses, the elements of a communication system, modulation, bandwidth, propagation and multiplexing."
+            },
+            {
+              "id": "08-cellular-communication",
+              "order": 8,
+              "title": "Cellular Communication",
+              "summary": "Cells, frequency reuse, clusters, handoff, network architecture, multiple access and the generations from 1G to 5G."
+            },
+            {
+              "id": "09-satellite-communication-and-radar",
+              "order": 9,
+              "title": "Satellite Communication and Radar",
+              "summary": "Orbits, the satellite link and transponder, delay calculations, and radar operation with range, resolution and Doppler."
+            }
+          ]
+        },
+        {
+          "id": "03-engineering-graphics-and-cad",
+          "order": 3,
+          "title": "Engineering Graphics and CAD",
+          "topics": [
+            {
+              "id": "01-engineering-drawing-and-bis-standards",
+              "order": 1,
+              "title": "Engineering Drawing and BIS Standards",
+              "summary": "Why engineering graphics matters, instruments, sheets and scales, and BIS rules for lines, lettering and dimensioning."
+            },
+            {
+              "id": "02-orthographic-projection",
+              "order": 2,
+              "title": "Orthographic Projection: First and Third Angle",
+              "summary": "Principles of projection, the principal planes and quadrants, projection of points, and first and third angle layouts."
+            },
+            {
+              "id": "03-projection-of-solids",
+              "order": 3,
+              "title": "Projection of Solids",
+              "summary": "Types of solids, their positions relative to the planes, and the step by step method for upright and inclined solids."
+            },
+            {
+              "id": "04-isometric-and-perspective-projection",
+              "order": 4,
+              "title": "Isometric and Perspective Projection",
+              "summary": "Isometric axes and scale, drawing blocks and circles in isometric view, and one, two and three point perspective."
+            },
+            {
+              "id": "05-freehand-sketching",
+              "order": 5,
+              "title": "Freehand Sketching of Machine Components",
+              "summary": "Sketching technique for lines, circles and proportions, and how to sketch common machine components."
+            },
+            {
+              "id": "06-residential-floor-plan",
+              "order": 6,
+              "title": "Residential Floor Plan",
+              "summary": "What a floor plan is, building symbols, minimum room sizes as per the National Building Code (SP 7), and a worked small house plan."
+            },
+            {
+              "id": "07-introduction-to-cad",
+              "order": 7,
+              "title": "Introduction to CAD",
+              "summary": "What computer aided design is, 2D and 3D modelling types, sketch constraints, features and drawing generation."
+            }
+          ]
+        },
+        {
+          "id": "04-manufacturing-energy-and-automation",
+          "order": 4,
+          "title": "Manufacturing Processes, Energy Conversions and Mechanical Automation",
+          "topics": [
+            {
+              "id": "01-metal-casting",
+              "order": 1,
+              "title": "Metal Casting",
+              "summary": "Sand casting, pattern and mould elements, solidification time, casting processes and defects."
+            },
+            {
+              "id": "02-metal-forming",
+              "order": 2,
+              "title": "Metal Forming",
+              "summary": "Plastic deformation, hot and cold working, bulk processes such as rolling, forging, extrusion and drawing, and sheet metal work."
+            },
+            {
+              "id": "03-joining-and-cutting-processes",
+              "order": 3,
+              "title": "Joining and Cutting Processes",
+              "summary": "Welding, brazing, soldering, mechanical and adhesive joints, and machining operations with cutting parameters."
+            },
+            {
+              "id": "04-cnc-and-additive-manufacturing",
+              "order": 4,
+              "title": "CNC Machining and Additive Manufacturing",
+              "summary": "How CNC machines work with basic G codes, and the principles, processes and applications of 3D printing."
+            },
+            {
+              "id": "05-thermal-systems-and-ic-engines",
+              "order": 5,
+              "title": "Thermal Engineering Systems and IC Engines",
+              "summary": "Laws of thermodynamics, heat engines, two and four stroke IC engines, SI and CI engines and performance numbers."
+            },
+            {
+              "id": "06-power-plants",
+              "order": 6,
+              "title": "Introduction to Power Plants",
+              "summary": "Thermal, hydroelectric, nuclear, gas turbine, wind and solar power plants, their energy chains, layouts and comparison."
+            },
+            {
+              "id": "07-refrigeration-and-air-conditioning",
+              "order": 7,
+              "title": "Refrigeration and Air Conditioning",
+              "summary": "Refrigeration concepts, ton of refrigeration and COP, the vapour compression cycle, refrigerants and air conditioning."
+            },
+            {
+              "id": "08-fuel-cells-and-sustainable-energy",
+              "order": 8,
+              "title": "Fuel Cells and Sustainable Energy Technologies",
+              "summary": "How a hydrogen fuel cell works, its types and efficiency, and the main sustainable energy technologies and storage."
+            },
+            {
+              "id": "09-mechanisms-four-bar-and-hexapod",
+              "order": 9,
+              "title": "Mechanisms: Four Bar Linkage and Hexapod",
+              "summary": "Links, kinematic pairs, degrees of freedom, constrained motion, the four bar chain and its inversions with Grashof law, and hexapods."
+            },
+            {
+              "id": "10-mechanical-components-and-motion-control",
+              "order": 10,
+              "title": "Mechanical Components and Motion Control",
+              "summary": "Shafts, bearings, gears, belts, chains, screws, cams and couplings, and open and closed loop motion control."
+            },
+            {
+              "id": "11-robotics-and-pneumatic-hydraulic-actuators",
+              "order": 11,
+              "title": "Robotics, Automation and Fluid Actuators",
+              "summary": "Robot anatomy and configurations, types of automation, and pneumatic and hydraulic actuators with force and speed calculations."
+            }
+          ]
+        },
+        {
+          "id": "05-bio-inspired-design",
+          "order": 5,
+          "title": "Bio-Inspired Design in Engineering",
+          "topics": [
+            {
+              "id": "01-biomimicry-core-principles",
+              "order": 1,
+              "title": "Introduction to Biomimicry and Core Principles",
+              "summary": "What biomimicry is, the levels of imitation, nature's design principles, the design process and its limits."
+            },
+            {
+              "id": "02-velcro-and-self-healing-materials",
+              "order": 2,
+              "title": "Case Studies: Velcro and Self Healing Materials",
+              "summary": "How burrs led to hook and loop fasteners, and how skin regeneration inspires capsule, vascular and intrinsic self healing materials."
+            },
+            {
+              "id": "03-termite-ventilation-insect-drones-and-soft-robotics",
+              "order": 3,
+              "title": "Case Studies: Termite Ventilation, Insect Drones and Soft Robotics",
+              "summary": "Passive building ventilation inspired by termite mounds, flapping insect inspired drones, swarms, and soft robots."
+            },
+            {
+              "id": "04-neural-networks-and-bio-inspired-problem-solving",
+              "order": 4,
+              "title": "Neural Networks and Bio Inspired Problem Solving",
+              "summary": "Artificial neurons and networks modelled on the brain, a worked forward pass and training step, and a method to brainstorm bio inspired solutions."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "BAENG101",
       "title": "Technical English Communication",
       "credits": 4,
@@ -1500,6 +4161,234 @@
               "id": "01-combined-memorization-vault",
               "order": 1,
               "title": "BAHUM101 Combined Memorization Vault (Weeks 1-4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BAHUM103",
+      "title": "Ethics and Values",
+      "credits": 2,
+      "modules": [
+        {
+          "id": "01-ethics-morals-and-values",
+          "order": 1,
+          "title": "Ethics, Morals and Values",
+          "topics": [
+            {
+              "id": "01-meaning-and-nature-of-ethics-morals-and-values",
+              "order": 1,
+              "title": "Meaning and Nature of Ethics, Morals and Values",
+              "summary": "What ethics, morals and values mean, how they differ, their nature, types and the main ethical theories used to judge a case."
+            },
+            {
+              "id": "02-gandhian-values-truth-and-non-violence",
+              "order": 2,
+              "title": "Gandhian Values: Truth and Non-violence",
+              "summary": "Gandhi's ideas of truth, non-violence, satyagraha, sarvodaya and trusteeship, the seven social sins, and how to apply them today."
+            },
+            {
+              "id": "03-conflict-of-values-and-ethical-dilemmas",
+              "order": 3,
+              "title": "Conflict of Values and Ethical Dilemmas",
+              "summary": "Why values clash, how society interest and self-interest pull apart, and methods to resolve ethical dilemmas."
+            },
+            {
+              "id": "04-comparative-analysis-of-past-and-present-leaders",
+              "order": 4,
+              "title": "Comparative Analysis of Past and Present Leaders",
+              "summary": "A framework for comparing leaders fairly on values, with widely accepted historical examples and the changed conditions of present-day leadership."
+            },
+            {
+              "id": "05-personal-and-social-responsibility",
+              "order": 5,
+              "title": "Personal and Social Responsibility",
+              "summary": "Responsibility to oneself and society, helping the needy, charity, volunteering and the law that protects Good Samaritans."
+            }
+          ]
+        },
+        {
+          "id": "02-human-rights-and-social-issues",
+          "order": 2,
+          "title": "Human Rights and Social Issues",
+          "topics": [
+            {
+              "id": "01-constitutional-rights-and-duties",
+              "order": 1,
+              "title": "Constitutional Rights and Duties",
+              "summary": "Fundamental Rights, Directive Principles and Fundamental Duties under the Indian Constitution, with remedies and worked cases."
+            },
+            {
+              "id": "02-human-rights-violations",
+              "order": 2,
+              "title": "Human Rights Violations",
+              "summary": "The meaning and features of human rights, international and Indian protections, kinds of violations and how to seek redress."
+            },
+            {
+              "id": "03-harassment-types-prevention-and-posh",
+              "order": 3,
+              "title": "Harassment: Types, Prevention and the POSH Act",
+              "summary": "Kinds of harassment, the Sexual Harassment of Women at Workplace Act 2013, its committees, timelines, penalties and prevention."
+            },
+            {
+              "id": "04-violence-domestic-violence-and-sexual-assault",
+              "order": 4,
+              "title": "Violence: Domestic Violence and Sexual Assault",
+              "summary": "Types of violence, the Domestic Violence Act 2005, sexual assault law under the BNS and POCSO, and support for survivors."
+            },
+            {
+              "id": "05-terrorism",
+              "order": 5,
+              "title": "Terrorism",
+              "summary": "Meaning, types, causes and impact of terrorism, Indian anti-terror law and the ethical balance between security and liberty."
+            }
+          ]
+        },
+        {
+          "id": "03-personal-professional-and-business-ethics",
+          "order": 3,
+          "title": "Personal, Professional, and Business Ethics",
+          "topics": [
+            {
+              "id": "01-corruption",
+              "order": 1,
+              "title": "Corruption: Values, Causes, Impact, Laws and Prevention",
+              "summary": "What corruption is, why it happens, its damage, the Prevention of Corruption Act with its 2018 amendment and practical prevention."
+            },
+            {
+              "id": "02-caste-based-discrimination",
+              "order": 2,
+              "title": "Caste-based Discrimination",
+              "summary": "How caste discrimination works, constitutional safeguards, the SC and ST Prevention of Atrocities Act and ethical responses."
+            },
+            {
+              "id": "03-gender-inequality-and-discrimination-at-workplace",
+              "order": 3,
+              "title": "Gender Inequality and Discrimination at the Workplace",
+              "summary": "Meaning and forms of gender discrimination at work, Indian legal protections including the labour codes, and remedies."
+            },
+            {
+              "id": "04-electoral-malpractices",
+              "order": 4,
+              "title": "Electoral Malpractices",
+              "summary": "Types of electoral malpractice, the law under the Representation of the People Act and BNS, safeguards and the voter's ethical duty."
+            },
+            {
+              "id": "05-white-collar-crimes-tax-evasion-and-unfair-trade-practices",
+              "order": 5,
+              "title": "White Collar Crimes, Tax Evasion and Unfair Trade Practices",
+              "summary": "Meaning and types of white collar crime, how tax evasion differs from avoidance, unfair trade practices and consumer remedies."
+            },
+            {
+              "id": "06-dishonesty-stealing-malpractices-and-plagiarism",
+              "order": 6,
+              "title": "Dishonesty: Stealing, Examination Malpractice and Plagiarism",
+              "summary": "Forms of dishonesty, why people do it, exam malpractice rules and law, plagiarism levels under UGC rules and how to cite properly."
+            },
+            {
+              "id": "07-digital-ethics-privacy-and-data-protection",
+              "order": 7,
+              "title": "Digital Ethics, Online Behaviour, Privacy and Data Protection",
+              "summary": "Ethical online conduct, privacy as a right, the Digital Personal Data Protection Act 2023 with its rules, and safe habits."
+            },
+            {
+              "id": "08-artificial-intelligence-and-ethics",
+              "order": 8,
+              "title": "Artificial Intelligence and Ethics",
+              "summary": "Ethical issues raised by AI such as bias, privacy, accountability and deepfakes, with principles, Indian guidance and case analysis."
+            },
+            {
+              "id": "09-business-ethics-leadership-environment-and-csr",
+              "order": 9,
+              "title": "Business Ethics: Ethical Leadership, Environment and CSR",
+              "summary": "What business ethics means, the qualities of ethical leaders, environmental responsibility and corporate social responsibility under Indian law."
+            },
+            {
+              "id": "10-esg-sdgs-and-sustainability",
+              "order": 10,
+              "title": "ESG, Sustainable Development Goals and Sustainability",
+              "summary": "Sustainability, the three pillars, the 17 Sustainable Development Goals, ESG factors and BRSR reporting in India."
+            }
+          ]
+        },
+        {
+          "id": "04-health-and-substance-abuse",
+          "order": 4,
+          "title": "Health and Substance Abuse",
+          "topics": [
+            {
+              "id": "01-mental-health-wellbeing-and-stress",
+              "order": 1,
+              "title": "Mental Health, Wellbeing and Stress",
+              "summary": "What mental health means, signs of concern, how stress works, healthy coping and the rights given by the Mental Healthcare Act 2017."
+            },
+            {
+              "id": "02-depression-and-suicide-prevention",
+              "order": 2,
+              "title": "Depression and Suicide: Causes, Prevention and Remedies",
+              "summary": "Recognising depression, understanding suicide risk and warning signs, how to support someone safely and where to get help in India."
+            },
+            {
+              "id": "03-yoga-and-meditation",
+              "order": 3,
+              "title": "Practice of Yoga and Meditation",
+              "summary": "The meaning of yoga, Patanjali's eight limbs, types of meditation, benefits with sensible limits and how to start."
+            },
+            {
+              "id": "04-sexual-health-pre-marital-pregnancy-and-stds",
+              "order": 4,
+              "title": "Sexual Health: Pre-marital Pregnancy and Sexually Transmitted Diseases",
+              "summary": "Sexual health and consent, the effects of unplanned pre-marital pregnancy, common STDs, prevention, testing and the relevant laws."
+            },
+            {
+              "id": "05-peer-pressure-and-alcoholism",
+              "order": 5,
+              "title": "Peer Pressure and Alcoholism",
+              "summary": "How peer pressure works and how to refuse, then the causes, effects, ethics, laws and prevention of alcohol misuse."
+            },
+            {
+              "id": "06-smoking-ill-effects-and-prevention",
+              "order": 6,
+              "title": "Smoking: Ill Effects and Prevention",
+              "summary": "Why tobacco is addictive, the harm from smoking and second-hand smoke, Indian tobacco laws, the e-cigarette ban and how to quit."
+            },
+            {
+              "id": "07-drug-abuse-causes-impact-laws-and-prevention",
+              "order": 7,
+              "title": "Abuse of Legal and Illegal Drugs",
+              "summary": "Types of drugs and their abuse, causes and impact, the NDPS Act and other laws, and prevention, treatment and recovery."
+            }
+          ]
+        },
+        {
+          "id": "05-digital-wellbeing-and-ethics",
+          "order": 5,
+          "title": "Digital Wellbeing and Ethics",
+          "topics": [
+            {
+              "id": "01-hacking-piracy-and-cybercrimes",
+              "order": 1,
+              "title": "Hacking, Piracy and Other Cybercrimes",
+              "summary": "Kinds of hackers and cybercrimes, software and media piracy, the laws that apply, protection habits and how to report."
+            },
+            {
+              "id": "02-information-technology-act-2000",
+              "order": 2,
+              "title": "Information Technology Act, 2000",
+              "summary": "Objectives and structure of the IT Act, electronic signatures, civil contraventions, offences, intermediary rules and the striking down of section 66A."
+            },
+            {
+              "id": "03-technology-abuse-and-behavioural-addiction",
+              "order": 3,
+              "title": "Technology Abuse and Behavioural Addiction",
+              "summary": "The impact of technology misuse and compulsive use of phones, games and social networks, warning signs, design tricks and ways to regain balance."
+            },
+            {
+              "id": "04-social-and-academic-impact-of-ai",
+              "order": 4,
+              "title": "Social and Academic Impact of AI",
+              "summary": "How AI changes work, society and learning, its benefits and risks, academic integrity and responsible student use."
             }
           ]
         }
@@ -1878,6 +4767,264 @@
       ]
     },
     {
+      "code": "BAMAT101",
+      "title": "Multivariable Calculus and Differential Equations",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-functions-of-several-variables",
+          "order": 1,
+          "title": "Functions of Several Variables",
+          "topics": [
+            {
+              "id": "01-functions-and-partial-derivatives",
+              "order": 1,
+              "title": "Functions of Two Variables and Partial Derivatives",
+              "summary": "Domains, level curves, limits, first and higher partial derivatives, and the equality of mixed partials."
+            },
+            {
+              "id": "02-total-differential-and-chain-rule",
+              "order": 2,
+              "title": "Total Differential, Chain Rule and Implicit Differentiation",
+              "summary": "The total differential for approximations and error estimates, total derivatives of composite functions, and implicit functions."
+            },
+            {
+              "id": "03-jacobians",
+              "order": 3,
+              "title": "Jacobians and Their Properties",
+              "summary": "The Jacobian determinant, its chain and inverse properties, area scaling, and the test for functional dependence."
+            },
+            {
+              "id": "04-taylor-expansion-two-variables",
+              "order": 4,
+              "title": "Taylor Expansion for Two Variables",
+              "summary": "Taylor and Maclaurin series in two variables, linear, quadratic and cubic approximations, with worked expansions."
+            },
+            {
+              "id": "05-maxima-and-minima",
+              "order": 5,
+              "title": "Maxima and Minima of Functions of Two Variables",
+              "summary": "Critical points, the second derivative test, saddle points and worked unconstrained optimisation problems."
+            },
+            {
+              "id": "06-lagrange-multipliers",
+              "order": 6,
+              "title": "Constrained Extrema and Lagrange Multipliers",
+              "summary": "Optimisation subject to one or two constraints using Lagrange multipliers, with the geometric reason and exam problems."
+            },
+            {
+              "id": "07-applications-jacobian-sensitivity-and-cloud-optimization",
+              "order": 7,
+              "title": "Applications: Jacobian Sensitivity Analysis and Cloud Optimisation",
+              "summary": "Using the Jacobian matrix to measure feature sensitivity and Lagrange multipliers to allocate cloud resources."
+            }
+          ]
+        },
+        {
+          "id": "02-multiple-integrals",
+          "order": 2,
+          "title": "Multiple Integrals",
+          "topics": [
+            {
+              "id": "01-double-integrals",
+              "order": 1,
+              "title": "Evaluation of Double Integrals",
+              "summary": "Meaning of a double integral, Fubini theorem, iterated integration over rectangles and general regions, area and volume."
+            },
+            {
+              "id": "02-change-of-order-of-integration",
+              "order": 2,
+              "title": "Change of Order of Integration",
+              "summary": "Re-describing the region with the other strip direction to make an iterated integral solvable."
+            },
+            {
+              "id": "03-change-of-variables-polar-coordinates",
+              "order": 3,
+              "title": "Change of Variables and Polar Coordinates",
+              "summary": "The Jacobian change of variables formula and the switch between Cartesian and polar coordinates in double integrals."
+            },
+            {
+              "id": "04-triple-integrals",
+              "order": 4,
+              "title": "Evaluation of Triple Integrals",
+              "summary": "Iterated triple integrals in Cartesian coordinates, setting limits for solids, and volume by triple integration."
+            },
+            {
+              "id": "05-cylindrical-and-spherical-coordinates",
+              "order": 5,
+              "title": "Triple Integrals in Cylindrical and Spherical Coordinates",
+              "summary": "Change of variables from Cartesian to cylindrical and spherical coordinates, their volume elements and limits."
+            },
+            {
+              "id": "06-applications-object-recognition-density-and-moments",
+              "order": 6,
+              "title": "Applications: Object Recognition, Density and Image Moments",
+              "summary": "Mass, centroid and moments of a lamina, image moments and their behaviour under change of variables."
+            }
+          ]
+        },
+        {
+          "id": "03-vector-differentiation-and-integration",
+          "order": 3,
+          "title": "Vector Differentiation and Integration",
+          "topics": [
+            {
+              "id": "01-scalar-and-vector-fields-gradient",
+              "order": 1,
+              "title": "Scalar and Vector Functions and the Gradient",
+              "summary": "Scalar and vector fields, derivatives of vector functions, the gradient, level surfaces, normals and tangent planes."
+            },
+            {
+              "id": "02-directional-derivative",
+              "order": 2,
+              "title": "Directional Derivative",
+              "summary": "Rate of change of a scalar field in a chosen direction, its maximum value and exam problems."
+            },
+            {
+              "id": "03-divergence-and-curl",
+              "order": 3,
+              "title": "Divergence, Curl and Vector Identities",
+              "summary": "Divergence and curl of vector fields, their physical meaning, solenoidal and irrotational fields, and identities."
+            },
+            {
+              "id": "04-scalar-and-vector-potentials",
+              "order": 4,
+              "title": "Scalar and Vector Potentials",
+              "summary": "Conservative and solenoidal fields, constructing a scalar potential and a vector potential, with verification."
+            },
+            {
+              "id": "05-line-integrals",
+              "order": 5,
+              "title": "Line Integrals",
+              "summary": "Scalar and vector line integrals, work and circulation, parametrisation, path independence and orientation."
+            },
+            {
+              "id": "06-surface-and-volume-integrals",
+              "order": 6,
+              "title": "Surface and Volume Integrals",
+              "summary": "Surface area elements, flux through oriented surfaces and volume integrals of scalar and vector fields."
+            },
+            {
+              "id": "07-greens-theorem",
+              "order": 7,
+              "title": "Green Theorem in the Plane",
+              "summary": "Statement of the theorem, orientation, verification on standard regions and area by line integrals."
+            },
+            {
+              "id": "08-stokes-theorem",
+              "order": 8,
+              "title": "Stokes Theorem",
+              "summary": "Circulation as the flux of the curl, right hand orientation, and verification on planes, cubes and hemispheres."
+            },
+            {
+              "id": "09-gauss-divergence-theorem",
+              "order": 9,
+              "title": "Gauss Divergence Theorem",
+              "summary": "Outward flux as the volume integral of the divergence, verified on boxes, spheres, cylinders and hemispheres."
+            },
+            {
+              "id": "10-applications-cad-electromagnetics-and-antennas",
+              "order": 10,
+              "title": "Applications: Electromagnetic Simulation and Antenna Design",
+              "summary": "How gradient, divergence, curl and vector integrals express Maxwell equations used in CAD and antenna analysis."
+            }
+          ]
+        },
+        {
+          "id": "04-ordinary-differential-equations",
+          "order": 4,
+          "title": "Ordinary Differential Equations",
+          "topics": [
+            {
+              "id": "01-linear-equations-with-constant-coefficients",
+              "order": 1,
+              "title": "Linear Second Order ODEs with Constant Coefficients",
+              "summary": "Structure of solutions, the auxiliary equation and the three root cases, with initial and boundary value problems."
+            },
+            {
+              "id": "02-method-of-undetermined-coefficients",
+              "order": 2,
+              "title": "Method of Undetermined Coefficients",
+              "summary": "Guessing the form of a particular integral for polynomial, exponential and trigonometric forcing, including resonance."
+            },
+            {
+              "id": "03-method-of-variation-of-parameters",
+              "order": 3,
+              "title": "Method of Variation of Parameters",
+              "summary": "Derivation of the variation of parameters formula and its use for forcing terms that cannot be guessed."
+            },
+            {
+              "id": "04-cauchy-euler-equations",
+              "order": 4,
+              "title": "Cauchy-Euler Differential Equations",
+              "summary": "Reducing equidimensional equations to constant coefficients with the substitution x equals e to the t."
+            },
+            {
+              "id": "05-cauchy-legendre-equations",
+              "order": 5,
+              "title": "Cauchy-Legendre Linear Equations",
+              "summary": "Equations with powers of a linear factor ax plus b, reduced to constant coefficients by a logarithmic substitution."
+            },
+            {
+              "id": "06-applications-of-second-order-equations",
+              "order": 6,
+              "title": "Applications of Second Order Linear Equations",
+              "summary": "Spring mass systems, damping, resonance, the simple pendulum and LCR circuits modelled by second order equations."
+            },
+            {
+              "id": "07-applications-steady-state-response-and-lcr-simulation",
+              "order": 7,
+              "title": "Applications: Steady State Response and LCR Simulation",
+              "summary": "Frequency response of second order systems to sinusoidal inputs, gain and phase, and numerical simulation of circuits."
+            }
+          ]
+        },
+        {
+          "id": "05-partial-differential-equations",
+          "order": 5,
+          "title": "Partial Differential Equations",
+          "topics": [
+            {
+              "id": "01-formation-of-partial-differential-equations",
+              "order": 1,
+              "title": "Formation of Partial Differential Equations",
+              "summary": "Building a PDE by eliminating arbitrary constants or arbitrary functions, with order, degree and linearity."
+            },
+            {
+              "id": "02-standard-forms-f-pq-and-f-zpq",
+              "order": 2,
+              "title": "First Order Non-linear PDEs: Forms F(p,q)=0 and F(z,p,q)=0",
+              "summary": "Complete, singular and general integrals, and the methods for equations without x and y, or without x, y explicitly."
+            },
+            {
+              "id": "03-separable-form-and-clairaut-form",
+              "order": 3,
+              "title": "Separable Form F(x,p)=G(y,q) and Clairaut Form",
+              "summary": "Solving separable first order PDEs and Clairaut equations, with complete, singular and general integrals."
+            },
+            {
+              "id": "04-lagrange-linear-equation",
+              "order": 4,
+              "title": "Lagrange Linear Equation Pp + Qq = R",
+              "summary": "Solving quasi-linear first order PDEs through auxiliary equations, by grouping and by multipliers."
+            },
+            {
+              "id": "05-separation-of-variables",
+              "order": 5,
+              "title": "Linear First Order PDEs by Separation of Variables",
+              "summary": "The product solution method for linear first order PDEs, matching boundary data by superposition."
+            },
+            {
+              "id": "06-applications-flow-modelling-and-cpu-temperature",
+              "order": 6,
+              "title": "Applications: Flow Modelling and CPU Temperature",
+              "summary": "Lagrange equations for transport along streamlines and separation of variables for heat conduction in a chip."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "BAMAT205",
       "title": "Discrete Mathematics and Linear Algebra",
       "credits": 4,
@@ -2170,6 +5317,252 @@
       ]
     },
     {
+      "code": "BAPHY105",
+      "title": "Engineering Physics",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-wave-particle-duality",
+          "order": 1,
+          "title": "Wave-Particle Duality",
+          "topics": [
+            {
+              "id": "01-dual-nature-of-radiation",
+              "order": 1,
+              "title": "Dual Nature of Radiation",
+              "summary": "How interference shows that light is a wave, how the photoelectric and Compton effects show that it arrives as photons, and how to calculate with both."
+            },
+            {
+              "id": "02-youngs-double-slit-experiment",
+              "order": 2,
+              "title": "Young's Double Slit Experiment",
+              "summary": "Interference from two slits, the fringe width formula, the single-photon and single-electron versions, and what which-path detection does to the pattern."
+            },
+            {
+              "id": "03-blackbody-radiation",
+              "order": 3,
+              "title": "Blackbody Radiation",
+              "summary": "What a blackbody emits, the Stefan-Boltzmann and Wien laws, and the Rayleigh-Jeans derivation that fails with the ultraviolet catastrophe."
+            },
+            {
+              "id": "04-plancks-hypothesis",
+              "order": 4,
+              "title": "Plancks Hypothesis and Radiation Law",
+              "summary": "Energy quantisation, the derivation of the average oscillator energy and Planck's law, and how it gives Rayleigh-Jeans, Wien and Stefan-Boltzmann as results."
+            },
+            {
+              "id": "05-de-broglie-hypothesis",
+              "order": 5,
+              "title": "de Broglie Hypothesis and Matter Waves",
+              "summary": "Wavelength of moving particles, electron diffraction in the Davisson-Germer experiment, phase and group velocity, and worked wavelength calculations."
+            },
+            {
+              "id": "06-wave-function",
+              "order": 6,
+              "title": "The Wave Function",
+              "summary": "Born's probability meaning of the wave function, the conditions it must satisfy, normalisation, probabilities, expectation values and the uncertainty principle."
+            },
+            {
+              "id": "07-stern-gerlach-experiment",
+              "order": 7,
+              "title": "Stern-Gerlach Experiment",
+              "summary": "Splitting of a silver atom beam in a non-uniform magnetic field, why two spots show that spin is quantised, and the force and deflection calculation."
+            }
+          ]
+        },
+        {
+          "id": "02-mathematical-foundations",
+          "order": 2,
+          "title": "Mathematical Foundations of Quantum Mechanics",
+          "topics": [
+            {
+              "id": "01-linear-vector-spaces-and-basis",
+              "order": 1,
+              "title": "Linear Vector Spaces and Basis Vectors",
+              "summary": "Vector space axioms over complex numbers, linear independence, span, basis and dimension, with worked tests and coordinate calculations."
+            },
+            {
+              "id": "02-inner-product-orthonormal-sets-and-hilbert-space",
+              "order": 2,
+              "title": "Inner Product, Orthonormal Sets and Hilbert Space",
+              "summary": "Complex inner product, norm, orthonormal bases, Gram-Schmidt, the Schwarz inequality and the definition of a Hilbert space."
+            },
+            {
+              "id": "03-dirac-notation-inner-and-outer-products",
+              "order": 3,
+              "title": "Dirac Notation, Inner and Outer Products",
+              "summary": "Kets, bras, inner and outer products, the completeness relation and how operators are written as matrices in a basis."
+            },
+            {
+              "id": "04-tensor-products",
+              "order": 4,
+              "title": "Tensor Product of Vector Spaces",
+              "summary": "Building the state space of two systems, the Kronecker product for states and operators, product and entangled states, and the ordering convention."
+            },
+            {
+              "id": "05-linear-operators-and-matrix-algebra",
+              "order": 5,
+              "title": "Linear Operators and Matrix Algebra",
+              "summary": "Linear operators, their matrices, products, adjoint, transpose, trace, determinant, inverse and functions of operators, with worked calculations."
+            },
+            {
+              "id": "06-hermitian-unitary-projection-operators",
+              "order": 6,
+              "title": "Hermitian, Unitary and Projection Operators",
+              "summary": "The three operator classes of quantum mechanics, their definitions, properties with proofs, and how to test a matrix."
+            },
+            {
+              "id": "07-eigenvalues-and-eigenvectors",
+              "order": 7,
+              "title": "Eigenvalues and Eigenvectors",
+              "summary": "The characteristic equation, step by step solutions including degenerate and complex cases, diagonalisation and the spectral decomposition."
+            },
+            {
+              "id": "08-pauli-matrices",
+              "order": 8,
+              "title": "Pauli Matrices",
+              "summary": "The three Pauli matrices, their algebra, eigenstates, the spin operators, spin along any direction and the expansion of any 2 by 2 matrix."
+            },
+            {
+              "id": "09-commutation-relations",
+              "order": 9,
+              "title": "Commutation Relations and Uncertainty",
+              "summary": "Commutators and their identities, the position momentum relation, compatible observables and the general uncertainty relation."
+            }
+          ]
+        },
+        {
+          "id": "03-postulates-of-quantum-mechanics",
+          "order": 3,
+          "title": "Postulates of Quantum Mechanics",
+          "topics": [
+            {
+              "id": "01-postulates-and-observables",
+              "order": 1,
+              "title": "Postulates of Quantum Mechanics and Observables",
+              "summary": "The postulates stated in Dirac notation, what an observable is, the standard operators and how a problem is solved using them."
+            },
+            {
+              "id": "02-measurement-in-quantum-mechanics",
+              "order": 2,
+              "title": "Measurement in Quantum Mechanics",
+              "summary": "Projective measurement, the Born rule, state collapse, repeated and incompatible measurements, degenerate outcomes and a simulation."
+            },
+            {
+              "id": "03-expectation-values",
+              "order": 3,
+              "title": "Expectation Values and Uncertainty of Observables",
+              "summary": "Average values and standard deviations of observables for matrix and wave function states, with Ehrenfest relations and worked calculations."
+            },
+            {
+              "id": "04-sequential-stern-gerlach-experiment",
+              "order": 4,
+              "title": "Sequential Stern-Gerlach Experiment",
+              "summary": "Stern-Gerlach magnets in series along z and x, the probabilities at each stage, and what they show about state collapse and incompatible observables."
+            },
+            {
+              "id": "05-time-dependent-schrodinger-equation",
+              "order": 5,
+              "title": "Time-Dependent Schrodinger Equation",
+              "summary": "Building the time-dependent equation from de Broglie waves, its properties, probability conservation and time evolution as a unitary operator."
+            },
+            {
+              "id": "06-time-independent-schrodinger-equation",
+              "order": 6,
+              "title": "Time-Independent Schrodinger Equation",
+              "summary": "Separation of variables, stationary states, boundary conditions, the general solution method and solutions for constant potentials."
+            }
+          ]
+        },
+        {
+          "id": "04-applications-of-quantum-mechanics",
+          "order": 4,
+          "title": "Applications of Quantum Mechanics",
+          "topics": [
+            {
+              "id": "01-particle-in-a-one-dimensional-box",
+              "order": 1,
+              "title": "Particle in a One-Dimensional Potential Well",
+              "summary": "Full derivation of energy eigenvalues and normalised eigenfunctions for the infinite square well, with their properties and numericals."
+            },
+            {
+              "id": "02-particle-in-a-three-dimensional-box",
+              "order": 2,
+              "title": "Particle in a Three-Dimensional Potential Box",
+              "summary": "Separation of variables in three dimensions, the eigenfunctions and energies of rectangular and cubical boxes, and numericals."
+            },
+            {
+              "id": "03-degeneracy-of-energy-levels",
+              "order": 3,
+              "title": "Degeneracy of Energy Levels",
+              "summary": "Degenerate states of the cubical box, counting them, the role of symmetry, accidental degeneracy and how distortion lifts it."
+            },
+            {
+              "id": "04-quantum-tunneling",
+              "order": 4,
+              "title": "Quantum Tunneling Phenomenon",
+              "summary": "Why a particle can cross a barrier higher than its energy, the step potential, evanescent waves and the applications of tunnelling."
+            },
+            {
+              "id": "05-tunneling-probability",
+              "order": 5,
+              "title": "Tunneling Probability for a Rectangular Barrier",
+              "summary": "Exact derivation of the transmission coefficient, the thick barrier approximation and when it may be used, resonances and numerical checks."
+            }
+          ]
+        },
+        {
+          "id": "05-elements-of-quantum-computing",
+          "order": 5,
+          "title": "Elements of Quantum Computing",
+          "topics": [
+            {
+              "id": "01-introduction-to-qubits",
+              "order": 1,
+              "title": "Introduction to Qubits",
+              "summary": "The qubit as a two level quantum system, amplitudes and probabilities, global and relative phase, measurement and physical realisations."
+            },
+            {
+              "id": "02-single-qubit-states-and-the-bloch-sphere",
+              "order": 2,
+              "title": "Single Qubit States and the Bloch Sphere",
+              "summary": "The Bloch sphere parametrisation, Bloch vector components, positions of the common states and conversion in both directions."
+            },
+            {
+              "id": "03-two-qubit-systems",
+              "order": 3,
+              "title": "Two-Qubit Systems",
+              "summary": "The four dimensional state space, joint and partial measurement, product states and how single qubit gates act on one of two qubits."
+            },
+            {
+              "id": "04-quantum-entanglement-and-bell-states",
+              "order": 4,
+              "title": "Quantum Entanglement and Bell States",
+              "summary": "Definition and test of entanglement, the four Bell states, their correlations, why no signal is sent and what the Bell inequality shows."
+            },
+            {
+              "id": "05-single-qubit-gates-pauli-and-hadamard",
+              "order": 5,
+              "title": "Single-Qubit Gates: Pauli and Hadamard",
+              "summary": "The X, Y, Z and Hadamard gates with matrices, actions, Bloch sphere rotations, identities and worked circuits."
+            },
+            {
+              "id": "06-two-qubit-gates-cnot",
+              "order": 6,
+              "title": "Two-Qubit Gates: CNOT",
+              "summary": "The controlled NOT gate, its truth table and matrix, action on superpositions, phase kickback, reversed control and related gates."
+            },
+            {
+              "id": "07-generation-of-entangled-states",
+              "order": 7,
+              "title": "Generation of Entangled States",
+              "summary": "The Hadamard and CNOT circuit for all four Bell states, Bell measurement, the three qubit GHZ state and a small simulator."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "BASTS101",
       "title": "Qualitative and Quantitative Skills Practice I",
       "credits": 1,
@@ -2387,6 +5780,283 @@
               "order": 3,
               "title": "Professional Networking",
               "summary": "Understand why professional networking matters, how to build and keep relationships, and how to write clear, polite messages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BASTS102",
+      "title": "Qualitative and Quantitative Skills Practice II",
+      "credits": 1,
+      "modules": [
+        {
+          "id": "01-permutation-combination-and-probability",
+          "order": 1,
+          "title": "Permutation and Combinations, Probability",
+          "topics": [
+            {
+              "id": "01-fundamental-principle-of-counting",
+              "order": 1,
+              "title": "Fundamental Principle of Counting",
+              "summary": "Product and sum rules, the slot method and complement counting, with solved problems from easy to placement level."
+            },
+            {
+              "id": "02-permutations",
+              "order": 2,
+              "title": "Permutations",
+              "summary": "Ordered arrangements: nPr, repeated letters, together and apart restrictions, ordering conditions and the rank of a word."
+            },
+            {
+              "id": "03-combinations",
+              "order": 3,
+              "title": "Combinations",
+              "summary": "Unordered selections: nCr, key identities, committees, geometry counting, grouping and distributing identical objects."
+            },
+            {
+              "id": "04-circular-permutations",
+              "order": 4,
+              "title": "Circular Permutations",
+              "summary": "Arrangements around a circle: the (n-1)! rule, necklaces, adjacency restrictions, numbered seats and table shapes."
+            },
+            {
+              "id": "05-basics-of-probability",
+              "order": 5,
+              "title": "Basics of Probability",
+              "summary": "Sample space and events, the classical formula, addition and complement rules, with coins, dice, cards and balls."
+            },
+            {
+              "id": "06-conditional-probability-and-bayes-theorem",
+              "order": 6,
+              "title": "Conditional Probability, Independence and Bayes Theorem",
+              "summary": "Probability with extra information, multiplication rule, independent events, total probability, Bayes theorem and expected value."
+            }
+          ]
+        },
+        {
+          "id": "02-time-and-work-logarithms-and-progression",
+          "order": 2,
+          "title": "Time and Work, Logarithms, Progression",
+          "topics": [
+            {
+              "id": "01-work-and-efficiency",
+              "order": 1,
+              "title": "Time, Work and Efficiency",
+              "summary": "The LCM unit method for workers with different efficiencies, pairs, joining and leaving, and alternate day work."
+            },
+            {
+              "id": "02-pipes-and-cisterns",
+              "order": 2,
+              "title": "Pipes and Cisterns",
+              "summary": "Inlets, outlets and leaks as positive and negative work, alternate operation, capacity and diameter problems."
+            },
+            {
+              "id": "03-work-equivalence-and-division-of-wages",
+              "order": 3,
+              "title": "Work Equivalence and Division of Wages",
+              "summary": "Man-days-hours relation, mixed teams of men, women and children, food supply problems and splitting payment by work done."
+            },
+            {
+              "id": "04-advanced-time-and-work",
+              "order": 4,
+              "title": "Advanced Time and Work Problems",
+              "summary": "Heavier calculations: leaving before completion, growing and shrinking teams, rotating pairs and more-days-than-together puzzles."
+            },
+            {
+              "id": "05-logarithms",
+              "order": 5,
+              "title": "Logarithms",
+              "summary": "Definition and laws of logarithms with proofs, change of base, digit counting and logarithmic equations."
+            },
+            {
+              "id": "06-arithmetic-progression",
+              "order": 6,
+              "title": "Arithmetic Progression",
+              "summary": "nth term, sum of terms, arithmetic means, symmetric choice of terms and word problems."
+            },
+            {
+              "id": "07-geometric-and-harmonic-progression",
+              "order": 7,
+              "title": "Geometric and Harmonic Progression",
+              "summary": "GP terms and sums including infinite sums, harmonic progression through reciprocals, and the AM, GM, HM relation."
+            }
+          ]
+        },
+        {
+          "id": "03-logical-reasoning",
+          "order": 3,
+          "title": "Logical Reasoning",
+          "topics": [
+            {
+              "id": "01-coding-and-decoding",
+              "order": 1,
+              "title": "Coding and Decoding",
+              "summary": "Letter shifts, reverse alphabet, position sums, substitution and sentence codes, with a method for cracking each."
+            },
+            {
+              "id": "02-visual-reasoning",
+              "order": 2,
+              "title": "Visual Reasoning",
+              "summary": "Figure series and matrices, mirror and water images, paper folding and counting squares, rectangles and triangles."
+            },
+            {
+              "id": "03-clocks",
+              "order": 3,
+              "title": "Clocks",
+              "summary": "Angles between the hands, coincidences and right angles, fast and slow clocks, mirror times and striking."
+            },
+            {
+              "id": "04-calendars",
+              "order": 4,
+              "title": "Calendars",
+              "summary": "Odd days, leap years, finding the weekday of a date and which years repeat a calendar."
+            },
+            {
+              "id": "05-direction-sense",
+              "order": 5,
+              "title": "Direction Sense",
+              "summary": "Tracking turns and distances on a grid, shortest distance, shadows and rotated direction maps."
+            },
+            {
+              "id": "06-cubes-and-dice",
+              "order": 6,
+              "title": "Cubes and Dice",
+              "summary": "Painted cube counts, cuboids, cutting into pieces and finding opposite faces of dice."
+            }
+          ]
+        },
+        {
+          "id": "04-number-system-and-algorithmic-thinking",
+          "order": 4,
+          "title": "Number System and Algorithmic Thinking",
+          "topics": [
+            {
+              "id": "01-power-cycle",
+              "order": 1,
+              "title": "Power Cycle and Unit Digits",
+              "summary": "Cyclicity of unit digits and last two digits, with towers of powers and sums."
+            },
+            {
+              "id": "02-remainder-cycle",
+              "order": 2,
+              "title": "Remainder Cycle and Modular Arithmetic",
+              "summary": "Remainder cycles, negative remainders, Fermat, Euler and Wilson theorems, and simultaneous remainders."
+            },
+            {
+              "id": "03-applications-of-number-system",
+              "order": 3,
+              "title": "Applications of Number System",
+              "summary": "Divisibility, factors, HCF and LCM, trailing zeros and highest powers, and conversion between bases."
+            },
+            {
+              "id": "04-introduction-to-algorithmic-thinking",
+              "order": 4,
+              "title": "Introduction to Algorithmic Thinking and Problem Solving",
+              "summary": "What an algorithm is, a problem solving routine, decomposition, pattern finding, tracing and growth of work."
+            },
+            {
+              "id": "05-thinking-with-numbers",
+              "order": 5,
+              "title": "Thinking with Numbers",
+              "summary": "Number puzzles solved by algorithms: Euclid, sieve of primes, pairing, weighing and invariants."
+            },
+            {
+              "id": "06-thinking-with-visuals-and-shortest-path",
+              "order": 6,
+              "title": "Thinking with Visuals and Finding the Shortest Path",
+              "summary": "Drawing models, grid path counting, breadth first search, Dijkstra, and state graph puzzles."
+            },
+            {
+              "id": "07-branching-and-repetitive-problems",
+              "order": 7,
+              "title": "Branching and Repetitive Problems",
+              "summary": "Decisions, loops, nested loops, recursion and dry runs with flowcharts and runnable examples."
+            }
+          ]
+        },
+        {
+          "id": "05-verbal-ability",
+          "order": 5,
+          "title": "Verbal Ability",
+          "topics": [
+            {
+              "id": "01-sentence-correction",
+              "order": 1,
+              "title": "Sentence Correction Strategy",
+              "summary": "A checklist for spotting errors, plus fragments, run ons, redundancy, word pairs and reported speech traps."
+            },
+            {
+              "id": "02-subject-verb-agreement",
+              "order": 2,
+              "title": "Subject Verb Agreement",
+              "summary": "Rules for matching verbs with singular and plural subjects, including compound, indefinite and collective subjects."
+            },
+            {
+              "id": "03-modifiers-and-parallelism",
+              "order": 3,
+              "title": "Modifiers and Parallelism",
+              "summary": "Placing modifiers correctly, fixing dangling and misplaced phrases, and keeping lists and paired ideas in the same grammatical form."
+            },
+            {
+              "id": "04-pronoun-antecedent-agreement",
+              "order": 4,
+              "title": "Pronoun Antecedent Agreement",
+              "summary": "Matching pronouns to their nouns in number, person and gender, choosing case and avoiding vague reference."
+            },
+            {
+              "id": "05-verb-time-sequence",
+              "order": 5,
+              "title": "Verb Time Sequence",
+              "summary": "The twelve tenses, order of past and future events, conditionals and sequence of tenses in reported speech."
+            },
+            {
+              "id": "06-comparisons",
+              "order": 6,
+              "title": "Comparisons",
+              "summary": "Degrees of adjectives, comparing like with like, using other and else, and preposition choices in comparisons."
+            },
+            {
+              "id": "07-prepositions-and-determiners",
+              "order": 7,
+              "title": "Prepositions and Determiners",
+              "summary": "Prepositions of time and place, fixed word combinations, articles and quantifiers with the reasons behind each choice."
+            }
+          ]
+        },
+        {
+          "id": "06-grooming-impression-management-and-personal-interview",
+          "order": 6,
+          "title": "Grooming, Impression Management and Personal Interview",
+          "topics": [
+            {
+              "id": "01-grooming-and-dressing-etiquette",
+              "order": 1,
+              "title": "Grooming and Dressing Etiquette",
+              "summary": "Personal grooming habits and choosing clean, comfortable and context suited dress for campus and workplace occasions."
+            },
+            {
+              "id": "02-impression-management-and-personal-brand",
+              "order": 2,
+              "title": "Impression Management and Personal Branding",
+              "summary": "First impressions, honest self presentation techniques, and building and maintaining a positive personal brand."
+            },
+            {
+              "id": "03-body-language-and-non-verbal-cues",
+              "order": 3,
+              "title": "Body Language and Non Verbal Cues",
+              "summary": "Posture, gestures, eye contact, face, voice and space, with cultural and accessibility caveats."
+            },
+            {
+              "id": "04-types-of-interviews-telephonic-and-panel",
+              "order": 4,
+              "title": "Types of Interviews with Telephonic and Panel Interviews",
+              "summary": "Interview formats and how to prepare, with detailed handling of telephonic, video and panel interviews."
+            },
+            {
+              "id": "05-hr-interview",
+              "order": 5,
+              "title": "HR Interview",
+              "summary": "What HR rounds assess, how to structure answers, and sample answers to the common questions."
             }
           ]
         }
