@@ -99,7 +99,8 @@ else {
       const topics = [];
       const topicOrders = new Set();
       for (const f of files(mdir)) {
-        if (f === "module.json") continue;
+        // Images sit next to the topics that show them.
+        if (f === "module.json" || /\.(png|jpe?g|webp|gif|svg)$/.test(f)) continue;
         const tm = /^(\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$/.exec(f);
         if (!tm) {
           fail(`courses/${code}/${mid}/${f}: topics must look like 01-topic-name.md (lowercase, hyphens)`);

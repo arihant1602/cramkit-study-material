@@ -34,7 +34,10 @@ The `NN-` prefix sets the order, so modules and topics appear in syllabus order.
 - **One topic per file.** Aim for something a student can read in one sitting.
 - **Titles** come from the optional frontmatter `title:`, then the first `# Heading`, then the file name.
 - Optional frontmatter `summary:` shows under the topic in the course outline.
-- Standard Markdown plus GFM tables, `$…$` / `$$…$$` math (KaTeX), fenced code blocks, and ```` ```mermaid ```` diagrams. Raw HTML is not rendered.
+- Standard Markdown plus GFM tables, `$…$` / `$$…$$` math (KaTeX), fenced code blocks, and ```` ```mermaid ```` diagrams (flowcharts, `pie`, `xychart-beta` bar/line charts).
+- Callouts: `> [!NOTE]`, `> [!TIP]`, `> [!WARNING]` and friends.
+- Function graphs: a ```` ```plot ```` block with one `y = …` per line, optionally `x: -6, 6` and `y: -2, 4`.
+- Images: put the file next to the note and link it relatively, `![alt](diagram.png)`. Raw HTML is not rendered.
 - Write your own notes. Don't copy paid or copyrighted material (textbook chapters, faculty slides marked confidential, etc.).
 
 ## Using the data from your own app
