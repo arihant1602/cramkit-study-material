@@ -3760,6 +3760,294 @@
       ]
     },
     {
+      "code": "BACSE325",
+      "title": "Full Stack Development",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-web-foundations",
+          "order": 1,
+          "title": "Web Foundations",
+          "topics": [
+            {
+              "id": "01-html-structure-tags-attributes-and-meta-tags",
+              "order": 1,
+              "title": "HTML Structure, Tags, Attributes and Meta Tags",
+              "summary": "How an HTML document is built from elements and attributes, and what the head and meta tags do."
+            },
+            {
+              "id": "02-html-lists-tables-and-images",
+              "order": 2,
+              "title": "HTML Lists, Tables and Images",
+              "summary": "Unordered, ordered and definition lists, table structure with spanning cells, and images, figures and media."
+            },
+            {
+              "id": "03-html-forms",
+              "order": 3,
+              "title": "HTML Forms",
+              "summary": "Form element, input types, labels, radio buttons and checkboxes, built-in validation and how data is submitted."
+            },
+            {
+              "id": "04-css-selectors-and-properties",
+              "order": 4,
+              "title": "CSS Selectors and Properties",
+              "summary": "Ways to add CSS, selector types, the cascade, specificity, inheritance, units and common properties."
+            },
+            {
+              "id": "05-css-box-model",
+              "order": 5,
+              "title": "CSS Box Model",
+              "summary": "Content, padding, border and margin, box-sizing, size calculations and margin collapsing."
+            },
+            {
+              "id": "06-css-animations-and-frameworks",
+              "order": 6,
+              "title": "CSS Animations and Frameworks",
+              "summary": "Transitions, transforms, keyframe animations, media queries, Flexbox and Grid, Bootstrap and Tailwind."
+            },
+            {
+              "id": "07-javascript-data-types-functions-and-objects",
+              "order": 7,
+              "title": "JavaScript Data Types, Functions and Objects",
+              "summary": "Primitive and reference types, declarations, coercion, functions, scope, closures, this, objects and arrays."
+            },
+            {
+              "id": "08-dom-and-event-handling",
+              "order": 8,
+              "title": "DOM Basics and Event Handling",
+              "summary": "Selecting and changing elements, event handlers such as onclick, onchange and onmouseover, propagation and delegation."
+            },
+            {
+              "id": "09-form-validation-with-regular-expressions",
+              "order": 9,
+              "title": "Form Validation with Regular Expressions",
+              "summary": "Regular expression syntax, JavaScript regex methods, common validation patterns and live form validation."
+            }
+          ]
+        },
+        {
+          "id": "02-react-essentials",
+          "order": 2,
+          "title": "React Essentials",
+          "topics": [
+            {
+              "id": "01-react-architecture-and-setup",
+              "order": 1,
+              "title": "React: Architecture and Setup",
+              "summary": "Declarative component-based UI, the virtual DOM, reconciliation, one-way data flow and creating a project with Vite."
+            },
+            {
+              "id": "02-jsx-and-components",
+              "order": 2,
+              "title": "JSX and Components",
+              "summary": "JSX syntax rules, expressions, conditional and list rendering with keys, function and class components, composition."
+            },
+            {
+              "id": "03-props-and-state",
+              "order": 3,
+              "title": "Props and State",
+              "summary": "Passing data with props, holding changing data in state, immutable updates and lifting state up."
+            },
+            {
+              "id": "04-styling-in-react",
+              "order": 4,
+              "title": "Styling in React",
+              "summary": "Inline style objects, external stylesheets, CSS Modules and styled-components, and when to use each."
+            },
+            {
+              "id": "05-event-handling-and-modularization",
+              "order": 5,
+              "title": "Event Handling and Modularization",
+              "summary": "React events, passing arguments, ES module imports and exports, and the colour changer lab in plain JavaScript and React."
+            },
+            {
+              "id": "06-hooks-usestate-and-useeffect",
+              "order": 6,
+              "title": "Hooks: useState and useEffect",
+              "summary": "Rules of hooks, useState in depth, useEffect dependencies and cleanup, and data fetching."
+            },
+            {
+              "id": "07-react-routing",
+              "order": 7,
+              "title": "React Routing",
+              "summary": "Client-side routing with React Router: routes, links, URL parameters, nested layouts, navigation and 404 pages."
+            },
+            {
+              "id": "08-client-side-forms-in-react",
+              "order": 8,
+              "title": "Client-Side Form Programming in React",
+              "summary": "Controlled and uncontrolled inputs, handling every control type, validation, submission and React 19 form actions."
+            },
+            {
+              "id": "09-react-native-core-components-and-styling",
+              "order": 9,
+              "title": "React Native: Core Components and Styling",
+              "summary": "Cross-platform mobile development with React Native, its core components, StyleSheet, Flexbox and platform differences."
+            }
+          ]
+        },
+        {
+          "id": "03-angular-with-typescript",
+          "order": 3,
+          "title": "Angular with TypeScript",
+          "topics": [
+            {
+              "id": "01-typescript-essentials",
+              "order": 1,
+              "title": "TypeScript Essentials",
+              "summary": "Static types, interfaces, type aliases, unions, generics, classes, modules and decorators as used by Angular."
+            },
+            {
+              "id": "02-angular-setup-and-architecture",
+              "order": 2,
+              "title": "Angular Setup and Architecture",
+              "summary": "Angular CLI, project layout, standalone components, bootstrapping, building blocks and change detection."
+            },
+            {
+              "id": "03-components-and-templates",
+              "order": 3,
+              "title": "Angular Components and Templates",
+              "summary": "Component classes, template syntax, interpolation, control flow, parent and child communication, pipes and lifecycle hooks."
+            },
+            {
+              "id": "04-data-binding",
+              "order": 4,
+              "title": "Angular Data Binding",
+              "summary": "Interpolation, property, attribute, class, style, event and two-way binding with ngModel."
+            },
+            {
+              "id": "05-directives",
+              "order": 5,
+              "title": "Angular Directives",
+              "summary": "Component, structural and attribute directives: ngIf, ngFor, ngSwitch, ngClass, ngStyle, built-in control flow and custom directives."
+            },
+            {
+              "id": "06-forms-and-validation",
+              "order": 6,
+              "title": "Angular Forms and Validation",
+              "summary": "Template-driven and reactive forms, built-in and custom validators, control states, error messages and the event booking lab."
+            },
+            {
+              "id": "07-services-and-dependency-injection",
+              "order": 7,
+              "title": "Services and Dependency Injection",
+              "summary": "Creating services, injecting them, provider scopes, hierarchical injectors and sharing state with signals."
+            },
+            {
+              "id": "08-routing",
+              "order": 8,
+              "title": "Angular Routing",
+              "summary": "Route configuration, router-outlet, routerLink, route and query parameters, programmatic navigation and guards."
+            },
+            {
+              "id": "09-consuming-rest-apis-with-httpclient",
+              "order": 9,
+              "title": "Consuming REST APIs with HttpClient",
+              "summary": "REST basics, HttpClient, observables, error handling, interceptors and the weather dashboard lab."
+            }
+          ]
+        },
+        {
+          "id": "04-nodejs-and-mongodb",
+          "order": 4,
+          "title": "Node.js and MongoDB",
+          "topics": [
+            {
+              "id": "01-nodejs-setup-and-npm-packages",
+              "order": 1,
+              "title": "Node.js Setup and NPM Packages",
+              "summary": "What Node.js is, installing it, running scripts, CommonJS and ES modules, package.json, npm and semantic versions."
+            },
+            {
+              "id": "02-events-and-listeners",
+              "order": 2,
+              "title": "Events and Listeners",
+              "summary": "The events module, EventEmitter methods, synchronous dispatch, error events and extending EventEmitter."
+            },
+            {
+              "id": "03-timers-callbacks-and-the-event-loop",
+              "order": 3,
+              "title": "Timers, Callbacks and the Event Loop",
+              "summary": "Callbacks, promises and async/await, setTimeout, setInterval, setImmediate, process.nextTick and execution order."
+            },
+            {
+              "id": "04-building-http-services",
+              "order": 4,
+              "title": "Building Simple HTTP Services in Node.js",
+              "summary": "The http module, request and response objects, routing, reading bodies and a task reminder service."
+            },
+            {
+              "id": "05-mongodb-environment-and-document-model",
+              "order": 5,
+              "title": "MongoDB: Environment and Document Model",
+              "summary": "Documents, collections, BSON and ObjectId, installing and starting MongoDB, mongosh and the configuration file."
+            },
+            {
+              "id": "06-users-and-access-control",
+              "order": 6,
+              "title": "MongoDB Users and Access Control",
+              "summary": "Authentication versus authorization, roles, createUser, enabling authorization and testing permissions."
+            },
+            {
+              "id": "07-managing-databases-and-collections",
+              "order": 7,
+              "title": "Managing Databases and Collections",
+              "summary": "Creating and dropping databases and collections, CRUD operations, query and update operators, indexes and aggregation."
+            },
+            {
+              "id": "08-connecting-nodejs-with-mongodb",
+              "order": 8,
+              "title": "Connecting Node.js with MongoDB",
+              "summary": "The official driver, connection handling, CRUD from Node, ObjectId, injection safety, Mongoose and the library manager."
+            }
+          ]
+        },
+        {
+          "id": "05-expressjs-and-restful-apis",
+          "order": 5,
+          "title": "ExpressJS and RESTful APIs",
+          "topics": [
+            {
+              "id": "01-express-setup-and-the-nodejs-runtime",
+              "order": 1,
+              "title": "Setting up Express and the Node.js Runtime",
+              "summary": "Installing Express, the request-response cycle, how Express sits on Node's http module, static files and Express 5 changes."
+            },
+            {
+              "id": "02-routing-and-middleware",
+              "order": 2,
+              "title": "Express Routing and Middleware",
+              "summary": "Route methods and parameters, query strings, the middleware chain, built-in and custom middleware, routers and error handling."
+            },
+            {
+              "id": "03-restful-api-design",
+              "order": 3,
+              "title": "RESTful API Design with Express",
+              "summary": "REST constraints, resources and methods, status codes, safety and idempotency, and a complete CRUD API."
+            },
+            {
+              "id": "04-templating-and-data-handling",
+              "order": 4,
+              "title": "Templating and Data Handling",
+              "summary": "Server-side rendering with EJS, template syntax and escaping, partials, Pug and Handlebars, and passing data to views."
+            },
+            {
+              "id": "05-form-handling",
+              "order": 5,
+              "title": "Form Handling in Express",
+              "summary": "Parsing form data, server-side validation, re-rendering with errors, PUT and DELETE from forms, file uploads and the blog lab."
+            },
+            {
+              "id": "06-authentication-with-cookies-and-sessions",
+              "order": 6,
+              "title": "Authentication with Cookies and Sessions",
+              "summary": "Cookies and their security attributes, server-side sessions, password hashing, login and logout, and the membership lab."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "BAEEE101",
       "title": "Basic Engineering",
       "credits": 4,
@@ -4105,6 +4393,270 @@
               "id": "04-leadership-styles",
               "order": 4,
               "title": "Leadership Styles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BAGER101",
+      "title": "German Level I",
+      "credits": 2,
+      "modules": [
+        {
+          "id": "01-die-erste-begegnung",
+          "order": 1,
+          "title": "Die erste Begegnung (First Meeting)",
+          "topics": [
+            {
+              "id": "01-alphabet-pronunciation-and-spelling",
+              "order": 1,
+              "title": "Alphabet, Pronunciation and Spelling",
+              "summary": "German letters, umlauts and ß, sound rules, and spelling names and e-mail addresses aloud."
+            },
+            {
+              "id": "02-greetings-and-farewells",
+              "order": 2,
+              "title": "Greetings and Farewells",
+              "summary": "Greeting and leaving by time of day and region, and choosing between du and Sie."
+            },
+            {
+              "id": "03-numbers-to-100-and-phone-numbers",
+              "order": 3,
+              "title": "Numbers to 100 and Phone Numbers",
+              "summary": "Counting from 0 to 100, saying ages, and giving telephone numbers."
+            },
+            {
+              "id": "04-introducing-yourself-and-others",
+              "order": 4,
+              "title": "Introducing Yourself and Others",
+              "summary": "A ready-made self-introduction and how to introduce another person."
+            },
+            {
+              "id": "05-countries-nationalities-and-languages",
+              "order": 5,
+              "title": "Countries, Nationalities and Languages",
+              "summary": "Saying where you are from, what nationality you are and which languages you speak."
+            },
+            {
+              "id": "06-w-questions-and-statements",
+              "order": 6,
+              "title": "W-Questions and Statements",
+              "summary": "Question words and the verb-second rule for statements and open questions."
+            },
+            {
+              "id": "07-personal-pronouns-and-verb-conjugation",
+              "order": 7,
+              "title": "Personal Pronouns and Verb Conjugation",
+              "summary": "Nominative pronouns and the present tense of sein, kommen, wohnen, lernen, studieren, sprechen, buchstabieren and heißen."
+            },
+            {
+              "id": "08-definite-articles-and-noun-gender",
+              "order": 8,
+              "title": "Definite Articles and Noun Gender",
+              "summary": "der, die and das, plural die, and rules that help predict a noun's gender."
+            }
+          ]
+        },
+        {
+          "id": "02-hobbys-und-berufe",
+          "order": 2,
+          "title": "Hobbys und Berufe (Hobbies and Jobs)",
+          "topics": [
+            {
+              "id": "01-hobbies-and-free-time",
+              "order": 1,
+              "title": "Hobbies and Free Time",
+              "summary": "Vocabulary and sentence patterns for saying what you do in your free time and how much you like it."
+            },
+            {
+              "id": "02-days-months-and-seasons",
+              "order": 2,
+              "title": "Days, Months and Seasons",
+              "summary": "Weekdays, months, seasons and parts of the day, with the words am and im."
+            },
+            {
+              "id": "03-telling-the-time",
+              "order": 3,
+              "title": "Telling the Time",
+              "summary": "Asking and giving the time, both the official 24-hour way and the everyday way with Viertel and halb."
+            },
+            {
+              "id": "04-jobs-workplaces-and-working-hours",
+              "order": 4,
+              "title": "Jobs, Workplaces and Working Hours",
+              "summary": "Job titles in male and female forms, where people work and for how long."
+            },
+            {
+              "id": "05-regular-and-irregular-verbs",
+              "order": 5,
+              "title": "Regular and Irregular Verbs",
+              "summary": "Present-tense endings, the small spelling adjustments, stem-vowel changes, and haben and sein."
+            },
+            {
+              "id": "06-definite-and-indefinite-articles",
+              "order": 6,
+              "title": "Definite and Indefinite Articles",
+              "summary": "der, die, das versus ein, eine, and when to use each or none."
+            },
+            {
+              "id": "07-yes-no-questions-and-word-order",
+              "order": 7,
+              "title": "Yes/No Questions and Word Order",
+              "summary": "Verb-first questions, ja, nein and doch, inversion, and the order of time and place."
+            },
+            {
+              "id": "08-negation-nicht-and-kein",
+              "order": 8,
+              "title": "Negation: nicht and kein",
+              "summary": "Choosing between nicht and kein and placing nicht correctly in the sentence."
+            }
+          ]
+        },
+        {
+          "id": "03-alltag-und-familie",
+          "order": 3,
+          "title": "Alltag und Familie (Daily Life and Family)",
+          "topics": [
+            {
+              "id": "01-daily-routine",
+              "order": 1,
+              "title": "Daily Routine",
+              "summary": "Describing a normal day from waking up to going to bed, with sequence words and correct word order."
+            },
+            {
+              "id": "02-family-vocabulary-and-descriptions",
+              "order": 2,
+              "title": "Family Vocabulary and Descriptions",
+              "summary": "Family members, a family tree, marital status and simple descriptions."
+            },
+            {
+              "id": "03-possessive-articles",
+              "order": 3,
+              "title": "Possessive Articles",
+              "summary": "mein, dein, sein, ihr, unser, euer and Ihr in the nominative and accusative."
+            },
+            {
+              "id": "04-time-expressions-am-um-im",
+              "order": 4,
+              "title": "Time Expressions: am, um, im",
+              "summary": "Choosing the right preposition with days, dates, clock times, months, seasons and years."
+            },
+            {
+              "id": "05-modal-verbs",
+              "order": 5,
+              "title": "Modal Verbs",
+              "summary": "können, müssen, wollen, dürfen, sollen, mögen and möchten, and the sentence bracket."
+            },
+            {
+              "id": "06-nominative-and-accusative",
+              "order": 6,
+              "title": "Nominative and Accusative",
+              "summary": "Subject versus direct object, how articles change and the personal pronouns in both cases."
+            },
+            {
+              "id": "07-making-plans-and-phone-appointments",
+              "order": 7,
+              "title": "Making Plans and Phone Appointments",
+              "summary": "Arranging to meet, accepting or declining, and booking an appointment by telephone."
+            }
+          ]
+        },
+        {
+          "id": "04-essen-und-trinken",
+          "order": 4,
+          "title": "Essen und Trinken (Food and Drink)",
+          "topics": [
+            {
+              "id": "01-food-drinks-and-meals",
+              "order": 1,
+              "title": "Food, Drinks and Meals",
+              "summary": "Core vocabulary for food, drinks and mealtimes with articles and plurals."
+            },
+            {
+              "id": "02-talking-about-food-preferences-moegen-and-moechten",
+              "order": 2,
+              "title": "Food Preferences: mögen and möchten",
+              "summary": "Saying what you like with mögen and gern, and what you would like now with möchten."
+            },
+            {
+              "id": "03-conversations-at-the-table",
+              "order": 3,
+              "title": "Conversations at the Table",
+              "summary": "Phrases for offering, asking for, praising and refusing food during a meal."
+            },
+            {
+              "id": "04-shopping-for-food",
+              "order": 4,
+              "title": "Shopping for Food",
+              "summary": "Quantities, containers, prices and a complete shopping conversation."
+            },
+            {
+              "id": "05-verbs-with-accusative",
+              "order": 5,
+              "title": "Verbs with the Accusative",
+              "summary": "Common verbs that take a direct object and how to form sentences with them."
+            },
+            {
+              "id": "06-accusative-prepositions",
+              "order": 6,
+              "title": "Accusative Prepositions",
+              "summary": "durch, für, gegen, ohne, um and bis, which are always followed by the accusative."
+            }
+          ]
+        },
+        {
+          "id": "05-zusammen-mit-freunden",
+          "order": 5,
+          "title": "Zusammen mit Freunden (Together with Friends)",
+          "topics": [
+            {
+              "id": "01-planning-activities-together",
+              "order": 1,
+              "title": "Planning Activities Together",
+              "summary": "Suggesting, agreeing, declining and fixing the details of a shared activity."
+            },
+            {
+              "id": "02-birthdays-and-dates",
+              "order": 2,
+              "title": "Birthdays and Dates",
+              "summary": "Ordinal numbers, saying and writing dates, asking about birthdays and giving wishes."
+            },
+            {
+              "id": "03-reading-and-writing-invitations",
+              "order": 3,
+              "title": "Reading and Writing Invitations",
+              "summary": "The layout and phrases of informal and formal German invitations and replies."
+            },
+            {
+              "id": "04-restaurant-menu-ordering-and-paying",
+              "order": 4,
+              "title": "At the Restaurant: Menu, Ordering and Paying",
+              "summary": "Reading a German menu and the phrases for ordering, complaining politely and paying."
+            },
+            {
+              "id": "05-finding-your-way-in-a-department-store",
+              "order": 5,
+              "title": "Finding Your Way in a Department Store",
+              "summary": "Floors, departments, asking where things are and understanding short directions."
+            },
+            {
+              "id": "06-separable-verbs",
+              "order": 6,
+              "title": "Separable Verbs",
+              "summary": "Verbs whose prefix moves to the end of the sentence, and how they behave with modals and questions."
+            },
+            {
+              "id": "07-personal-pronouns-in-the-accusative",
+              "order": 7,
+              "title": "Personal Pronouns in the Accusative",
+              "summary": "mich, dich, ihn, sie, es, uns, euch, sie and Sie as direct objects and after accusative prepositions."
+            },
+            {
+              "id": "08-praeteritum-of-haben-and-sein",
+              "order": 8,
+              "title": "Präteritum of haben and sein",
+              "summary": "war and hatte: talking about the past with to be and to have."
             }
           ]
         }
