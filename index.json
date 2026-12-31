@@ -3412,6 +3412,318 @@
       ]
     },
     {
+      "code": "BACSE206",
+      "title": "Foundations of Artificial Intelligence",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-introduction-to-artificial-intelligence",
+          "order": 1,
+          "title": "Introduction to Artificial Intelligence",
+          "topics": [
+            {
+              "id": "01-intelligence-and-history-of-ai",
+              "order": 1,
+              "title": "Artificial and Natural Intelligence, and the History of AI",
+              "summary": "What intelligence means for people and machines, the four views of AI, the Turing test and the main eras of AI."
+            },
+            {
+              "id": "02-applications-and-types-of-ai",
+              "order": 2,
+              "title": "Applications and Types of AI",
+              "summary": "Where AI is used, and how AI systems are classified by capability, functionality and approach."
+            },
+            {
+              "id": "03-intelligent-agents-and-environments",
+              "order": 3,
+              "title": "Intelligent Agents and the Nature of Environments",
+              "summary": "Agents, percepts, rationality, the PEAS description and the properties that classify task environments."
+            },
+            {
+              "id": "04-structure-and-classification-of-agents",
+              "order": 4,
+              "title": "Structure and Classification of Agents",
+              "summary": "Table driven, simple reflex, model based, goal based, utility based and learning agents."
+            },
+            {
+              "id": "05-agent-design-architectures-and-multi-agent-systems",
+              "order": 5,
+              "title": "Designing Agents, Agent Architectures and Multi-Agent Systems",
+              "summary": "A design procedure, reactive, deliberative, hybrid and BDI architectures, autonomy and multi-agent systems."
+            }
+          ]
+        },
+        {
+          "id": "02-problem-solving-by-search",
+          "order": 2,
+          "title": "Problem Solving by Search",
+          "topics": [
+            {
+              "id": "01-state-space-search",
+              "order": 1,
+              "title": "State Space Search",
+              "summary": "Formulating problems as states and actions, tree and graph search, and how strategies are judged."
+            },
+            {
+              "id": "02-breadth-first-and-depth-first-search",
+              "order": 2,
+              "title": "Breadth First Search and Depth First Search",
+              "summary": "The two basic uninformed strategies, traced on one graph, with their properties."
+            },
+            {
+              "id": "03-iterative-deepening-and-bidirectional-search",
+              "order": 3,
+              "title": "Iterative Deepening and Bidirectional Search",
+              "summary": "Depth limited search repeated with growing limits, and searching from both ends at once."
+            },
+            {
+              "id": "04-uniform-cost-search",
+              "order": 4,
+              "title": "Uniform Cost Search",
+              "summary": "Expanding the cheapest path first to get an optimal solution with unequal step costs."
+            },
+            {
+              "id": "05-heuristics-and-greedy-best-first-search",
+              "order": 5,
+              "title": "Heuristics and Greedy Best First Search",
+              "summary": "Heuristic functions, admissibility, consistency, dominance and the greedy strategy."
+            },
+            {
+              "id": "06-a-star-search",
+              "order": 6,
+              "title": "A* Search",
+              "summary": "Combining path cost and heuristic, a full trace, and why A* is optimal."
+            },
+            {
+              "id": "07-iterative-deepening-a-star",
+              "order": 7,
+              "title": "Iterative Deepening A* (IDA*)",
+              "summary": "Depth first search with a growing f-cost bound, traced iteration by iteration."
+            },
+            {
+              "id": "08-minimax-and-board-games",
+              "order": 8,
+              "title": "Adversarial Search, Minimax and Board Games",
+              "summary": "Game trees, the minimax algorithm, cutoffs, evaluation functions and how board game programs work."
+            },
+            {
+              "id": "09-alpha-beta-pruning",
+              "order": 9,
+              "title": "Alpha-Beta Pruning",
+              "summary": "Cutting branches that cannot change the minimax decision, with two full traces."
+            },
+            {
+              "id": "10-constraint-satisfaction-problems",
+              "order": 10,
+              "title": "Constraint Satisfaction Problems",
+              "summary": "Variables, domains and constraints, backtracking with MRV and forward checking, and AC-3."
+            },
+            {
+              "id": "11-graph-colouring-problem",
+              "order": 11,
+              "title": "Graph Colouring Problem",
+              "summary": "Colouring vertices so neighbours differ: CSP model, greedy and Welsh-Powell methods, chromatic number."
+            },
+            {
+              "id": "12-hill-climbing-and-simulated-annealing",
+              "order": 12,
+              "title": "Local Search: Hill Climbing and Simulated Annealing",
+              "summary": "Improving a single current state, the problems of local maxima and plateaus, and escaping by random downhill moves."
+            },
+            {
+              "id": "13-genetic-algorithms",
+              "order": 13,
+              "title": "Genetic Algorithms",
+              "summary": "Population based search with selection, crossover and mutation, worked through one full generation."
+            },
+            {
+              "id": "14-job-shop-scheduling",
+              "order": 14,
+              "title": "Job-Shop Scheduling",
+              "summary": "Ordering operations on machines to minimise makespan, with dispatch rules and search."
+            },
+            {
+              "id": "15-travelling-salesman-problem",
+              "order": 15,
+              "title": "Travelling Salesman Problem",
+              "summary": "Exact and approximate methods for the shortest round trip, traced on five cities."
+            }
+          ]
+        },
+        {
+          "id": "03-knowledge-representation-and-inference",
+          "order": 3,
+          "title": "Knowledge Representation and Inference",
+          "topics": [
+            {
+              "id": "01-knowledge-based-systems",
+              "order": 1,
+              "title": "Knowledge Based Systems",
+              "summary": "Knowledge bases, inference engines, the TELL and ASK cycle and how expert systems are built."
+            },
+            {
+              "id": "02-propositional-logic-syntax-and-semantics",
+              "order": 2,
+              "title": "Propositional Logic: Syntax, Semantics and Entailment",
+              "summary": "Sentences, truth tables, models, entailment, validity, satisfiability and equivalences."
+            },
+            {
+              "id": "03-propositional-inference-and-modus-ponens",
+              "order": 3,
+              "title": "Propositional Inference: Modus Ponens and Other Rules",
+              "summary": "Inference rules, proofs as search, and a propositional resolution refutation."
+            },
+            {
+              "id": "04-horn-clauses-forward-and-backward-chaining",
+              "order": 4,
+              "title": "Horn Clauses, Forward Chaining and Backward Chaining",
+              "summary": "Definite clauses and the data driven and goal driven chaining algorithms with traces."
+            },
+            {
+              "id": "05-first-order-logic-syntax-and-semantics",
+              "order": 5,
+              "title": "First-Order Predicate Logic: Syntax and Semantics",
+              "summary": "Objects, relations, functions and quantifiers, interpretations, and translating English."
+            },
+            {
+              "id": "06-unification",
+              "order": 6,
+              "title": "Unification and Generalised Modus Ponens",
+              "summary": "Finding substitutions that make expressions identical, the occurs check and lifted modus ponens."
+            },
+            {
+              "id": "07-first-order-forward-and-backward-chaining",
+              "order": 7,
+              "title": "First-Order Forward and Backward Chaining",
+              "summary": "Chaining with variables using unification, traced on an ancestor knowledge base."
+            },
+            {
+              "id": "08-resolution-by-refutation",
+              "order": 8,
+              "title": "Resolution by Refutation in First-Order Logic",
+              "summary": "Conversion to CNF, Skolemisation, the lifted resolution rule and a complete proof."
+            },
+            {
+              "id": "09-knights-and-knaves-puzzles",
+              "order": 9,
+              "title": "Inference Problems: Knights and Knaves",
+              "summary": "Encoding truth teller and liar puzzles in propositional logic and solving them by cases and by code."
+            },
+            {
+              "id": "10-curiosity-and-the-cat",
+              "order": 10,
+              "title": "Inference Problems: Did Curiosity Kill the Cat?",
+              "summary": "The classic puzzle translated into first-order logic, converted to CNF and proved by resolution."
+            }
+          ]
+        },
+        {
+          "id": "04-reasoning-under-uncertainty",
+          "order": 4,
+          "title": "Reasoning under Uncertainty",
+          "topics": [
+            {
+              "id": "01-uncertainty-joint-distributions-and-independence",
+              "order": 1,
+              "title": "Uncertainty, Probability, Joint Distributions and Independence",
+              "summary": "Why agents need probability, the axioms, full joint distributions and conditional independence."
+            },
+            {
+              "id": "02-bayes-rule-and-coloured-ball-problems",
+              "order": 2,
+              "title": "Bayes' Rule, Priors, Posteriors and Coloured Ball Problems",
+              "summary": "Updating beliefs with evidence, with medical test and bag of balls problems."
+            },
+            {
+              "id": "03-bayesian-belief-networks",
+              "order": 3,
+              "title": "Bayesian Belief Networks",
+              "summary": "Structure, conditional probability tables, the factorisation, construction and independence rules."
+            },
+            {
+              "id": "04-exact-inference",
+              "order": 4,
+              "title": "Exact Inference in Bayesian Networks",
+              "summary": "Inference by enumeration and variable elimination with factors, worked numerically."
+            },
+            {
+              "id": "05-approximate-inference",
+              "order": 5,
+              "title": "Approximate Inference by Sampling",
+              "summary": "Prior sampling, rejection sampling, likelihood weighting and Gibbs sampling with worked numbers."
+            },
+            {
+              "id": "06-burglar-earthquake-alarm-problem",
+              "order": 6,
+              "title": "The Burglar and Earthquake Alarm Problem",
+              "summary": "Every standard query on the alarm network, computed step by step."
+            }
+          ]
+        },
+        {
+          "id": "05-automated-planning",
+          "order": 5,
+          "title": "Automated Planning",
+          "topics": [
+            {
+              "id": "01-classical-planning",
+              "order": 1,
+              "title": "Classical Planning and PDDL",
+              "summary": "The planning problem, its assumptions, states as fluents and action schemas with preconditions and effects."
+            },
+            {
+              "id": "02-algorithms-and-heuristics-for-planning",
+              "order": 2,
+              "title": "Algorithms and Heuristics for Classical Planning",
+              "summary": "Forward, backward, SAT and partial order planning, and heuristics from relaxed problems."
+            },
+            {
+              "id": "03-hierarchical-planning",
+              "order": 3,
+              "title": "Hierarchical Planning",
+              "summary": "Hierarchical task networks: high level actions, refinements and search over them."
+            },
+            {
+              "id": "04-planning-graphs",
+              "order": 4,
+              "title": "Planning Graphs and Graphplan",
+              "summary": "Levels, mutex relations, heuristics from the graph and the Graphplan algorithm."
+            },
+            {
+              "id": "05-planning-in-nondeterministic-domains",
+              "order": 5,
+              "title": "Planning in Nondeterministic Domains",
+              "summary": "Sensorless, contingency and online planning, belief states and AND-OR search."
+            },
+            {
+              "id": "06-time-schedules-and-resources",
+              "order": 6,
+              "title": "Time, Schedules and Resources",
+              "summary": "Critical path method, slack, resource constraints and minimising makespan."
+            },
+            {
+              "id": "07-analysis-of-planning-approaches",
+              "order": 7,
+              "title": "Analysis of Planning Approaches",
+              "summary": "Comparing state space, SAT, graph based, partial order, hierarchical and nondeterministic planning."
+            },
+            {
+              "id": "08-blocks-world-problem",
+              "order": 8,
+              "title": "Problems in Planning: Blocks World",
+              "summary": "PDDL encoding, the Sussman anomaly, goal stack planning and a breadth first planner."
+            },
+            {
+              "id": "09-tour-planning-problem",
+              "order": 9,
+              "title": "Problems in Planning: Tour Planning",
+              "summary": "Modelling a trip as planning with time windows and budget, using hierarchy and checking schedules."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "BACSE291",
       "title": "Innovative Design Project",
       "credits": 2,
@@ -3544,6 +3856,684 @@
               "order": 3,
               "title": "Professional Presentation and Viva",
               "summary": "Structuring and timing a design talk, slide design, live demonstrations, posters and answering review questions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BACSE302",
+      "title": "Machine Learning and Optimization",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-introduction",
+          "order": 1,
+          "title": "Introduction",
+          "topics": [
+            {
+              "id": "01-machine-learning-and-learning-paradigms",
+              "order": 1,
+              "title": "Machine Learning and Learning Paradigms",
+              "summary": "What learning from data means, and how supervised, unsupervised, semi-supervised, self-supervised and reinforcement learning differ."
+            },
+            {
+              "id": "02-information-theoretic-learning",
+              "order": 2,
+              "title": "Information Theoretic Learning",
+              "summary": "Entropy, mutual information, KL divergence and cross-entropy, and how learners use them as objectives."
+            },
+            {
+              "id": "03-version-spaces",
+              "order": 3,
+              "title": "Version Spaces",
+              "summary": "Concept learning, the general-to-specific ordering, Find-S and the Candidate Elimination algorithm."
+            },
+            {
+              "id": "04-finite-and-infinite-hypothesis-spaces",
+              "order": 4,
+              "title": "Finite and Infinite Hypothesis Spaces",
+              "summary": "Counting hypotheses, the halving algorithm, and how to measure the capacity of infinite classes with the growth function."
+            },
+            {
+              "id": "05-pac-learning",
+              "order": 5,
+              "title": "PAC Learning",
+              "summary": "Probably Approximately Correct learning, sample complexity bounds for finite hypothesis spaces and their derivations."
+            },
+            {
+              "id": "06-vc-dimension",
+              "order": 6,
+              "title": "VC Dimension",
+              "summary": "Shattering, the Vapnik-Chervonenkis dimension of common classes with proofs, and generalisation bounds."
+            },
+            {
+              "id": "07-inductive-bias-and-occams-razor",
+              "order": 7,
+              "title": "Inductive Bias and Occam's Razor",
+              "summary": "Why every learner needs assumptions, the kinds of inductive bias, No Free Lunch and the preference for simpler explanations."
+            },
+            {
+              "id": "08-empirical-and-structural-risk-minimization",
+              "order": 8,
+              "title": "Empirical and Structural Risk Minimization",
+              "summary": "Risk, empirical risk, why minimising training error can overfit, and how SRM and regularisation add a complexity penalty."
+            }
+          ]
+        },
+        {
+          "id": "02-supervised-learning",
+          "order": 2,
+          "title": "Supervised Learning",
+          "topics": [
+            {
+              "id": "01-linear-regression",
+              "order": 1,
+              "title": "Linear Regression",
+              "summary": "Simple linear regression by least squares, its assumptions, goodness of fit, and a wind speed forecasting lab."
+            },
+            {
+              "id": "02-multiple-linear-regression",
+              "order": 2,
+              "title": "Multiple Linear Regression",
+              "summary": "Regression with several features in matrix form, the normal equation, multicollinearity and a ticket sales time series lab."
+            },
+            {
+              "id": "03-model-calibration-and-uncertainty-estimation",
+              "order": 3,
+              "title": "Model Calibration and Uncertainty Estimation",
+              "summary": "Calibrated probabilities, Platt, isotonic and temperature scaling, types of uncertainty, and confidence versus prediction intervals."
+            },
+            {
+              "id": "04-logistic-regression",
+              "order": 4,
+              "title": "Logistic Regression",
+              "summary": "The sigmoid model, log loss and its gradient, odds ratios, softmax for many classes and a fraud detection lab."
+            },
+            {
+              "id": "05-k-nearest-neighbours",
+              "order": 5,
+              "title": "K-Nearest Neighbours",
+              "summary": "Instance-based classification and regression, distance metrics, choosing k, and a customer classification lab."
+            },
+            {
+              "id": "06-naive-bayes",
+              "order": 6,
+              "title": "Naive Bayes",
+              "summary": "Bayes' rule with conditional independence; Gaussian, Multinomial and Bernoulli variants; and a spam detection lab."
+            },
+            {
+              "id": "07-decision-trees-and-id3",
+              "order": 7,
+              "title": "Decision Trees and ID3",
+              "summary": "Entropy and information gain, the ID3 algorithm with a full hand-built tree, gain ratio and an employee attrition lab."
+            },
+            {
+              "id": "08-cart",
+              "order": 8,
+              "title": "CART: Classification and Regression Trees",
+              "summary": "Binary splits with Gini impurity or squared error, regression trees and cost-complexity pruning."
+            },
+            {
+              "id": "09-neural-networks-and-multi-layer-perceptron",
+              "order": 9,
+              "title": "Neural Networks and the Multi-Layer Perceptron",
+              "summary": "The neuron, why hidden layers are needed, forward pass and backpropagation with a full numerical example."
+            },
+            {
+              "id": "10-gradient-descent-and-stochastic-gradient-descent",
+              "order": 10,
+              "title": "Gradient Descent and Stochastic Gradient Descent",
+              "summary": "Following the negative gradient: batch, stochastic and mini-batch forms, learning rates and convergence."
+            },
+            {
+              "id": "11-momentum-and-nesterov",
+              "order": 11,
+              "title": "Momentum and Nesterov Accelerated Gradient",
+              "summary": "Using a running velocity to speed up gradient descent, and Nesterov's look-ahead correction."
+            },
+            {
+              "id": "12-rmsprop-and-adam",
+              "order": 12,
+              "title": "RMSProp and Adam",
+              "summary": "Per-parameter adaptive learning rates: AdaGrad, RMSProp, Adam with bias correction and AdamW."
+            },
+            {
+              "id": "13-linear-support-vector-machines",
+              "order": 13,
+              "title": "Linear Support Vector Machines",
+              "summary": "Maximum margin classification, the primal and dual problems, support vectors and the soft margin."
+            },
+            {
+              "id": "14-nonlinear-svm-and-kernels",
+              "order": 14,
+              "title": "Nonlinear SVM and the Kernel Trick",
+              "summary": "Mapping to feature space, common kernels, Mercer's condition and a hand-solved XOR example."
+            },
+            {
+              "id": "15-support-vector-regression",
+              "order": 15,
+              "title": "Support Vector Regression",
+              "summary": "The epsilon-insensitive tube, the SVR optimisation problem and a salary prediction lab."
+            },
+            {
+              "id": "16-loss-functions-and-huber-loss",
+              "order": 16,
+              "title": "Loss Functions and Huber Loss",
+              "summary": "Losses for regression and classification, their gradients and robustness, with Huber loss worked out."
+            },
+            {
+              "id": "17-regularization-ridge-lasso-elastic-net",
+              "order": 17,
+              "title": "Regularisation: Ridge, LASSO and Elastic Net",
+              "summary": "Penalising large weights, why LASSO gives zeros, closed forms and a house price lab."
+            },
+            {
+              "id": "18-evaluation-metrics",
+              "order": 18,
+              "title": "Evaluation Metrics for Supervised Learning",
+              "summary": "Confusion matrix measures, ROC and precision-recall curves, regression errors and cross-validation."
+            },
+            {
+              "id": "19-class-imbalance",
+              "order": 19,
+              "title": "Handling Class Imbalance",
+              "summary": "Class weights, resampling, SMOTE and threshold moving, with a rare disease screening lab."
+            }
+          ]
+        },
+        {
+          "id": "03-unsupervised-learning",
+          "order": 3,
+          "title": "Unsupervised Learning",
+          "topics": [
+            {
+              "id": "01-clustering-and-k-means",
+              "order": 1,
+              "title": "Clustering and K-Means",
+              "summary": "Types of clustering, Lloyd's algorithm with a hand trace, choosing k and a customer segmentation lab."
+            },
+            {
+              "id": "02-k-modes",
+              "order": 2,
+              "title": "K-Modes",
+              "summary": "Partitional clustering for categorical data using mismatch distance and modes."
+            },
+            {
+              "id": "03-hierarchical-clustering-agnes-and-diana",
+              "order": 3,
+              "title": "Hierarchical Clustering: AGNES and DIANA",
+              "summary": "Bottom-up and top-down clustering, linkage rules, dendrograms and hand-worked examples."
+            },
+            {
+              "id": "04-dbscan",
+              "order": 4,
+              "title": "DBSCAN",
+              "summary": "Density-based clustering with core, border and noise points, traced by hand."
+            },
+            {
+              "id": "05-gaussian-mixture-models-and-em",
+              "order": 5,
+              "title": "Gaussian Mixture Models and Expectation Maximisation",
+              "summary": "Soft clustering with a mixture of Gaussians, the EM updates and one iteration by hand."
+            },
+            {
+              "id": "06-self-organizing-map",
+              "order": 6,
+              "title": "Self-Organising Map",
+              "summary": "Kohonen's competitive learning that maps data onto a grid while keeping neighbours close."
+            },
+            {
+              "id": "07-principal-component-analysis",
+              "order": 7,
+              "title": "Principal Component Analysis",
+              "summary": "Directions of maximum variance from the covariance matrix, a 2D example and digit dimensionality reduction."
+            },
+            {
+              "id": "08-contrastive-self-supervised-learning",
+              "order": 8,
+              "title": "Contrastive Self-Supervised Learning: SimCLR and BYOL",
+              "summary": "Learning representations from unlabelled images with augmented views, the NT-Xent loss and BYOL's target network."
+            },
+            {
+              "id": "09-manifold-learning",
+              "order": 9,
+              "title": "Manifold Learning",
+              "summary": "Unrolling curved low-dimensional structure with Isomap, LLE, Laplacian eigenmaps and t-SNE."
+            },
+            {
+              "id": "10-spectral-clustering",
+              "order": 10,
+              "title": "Spectral Clustering",
+              "summary": "Clustering through the eigenvectors of a graph Laplacian, with a two-triangle example."
+            },
+            {
+              "id": "11-cluster-evaluation-metrics",
+              "order": 11,
+              "title": "Cluster Evaluation: Silhouette, Dunn and Davies-Bouldin",
+              "summary": "Internal quality measures computed by hand, plus external measures when labels exist."
+            }
+          ]
+        },
+        {
+          "id": "04-ensemble-learning",
+          "order": 4,
+          "title": "Ensemble Learning",
+          "topics": [
+            {
+              "id": "01-ensemble-learning-and-bagging",
+              "order": 1,
+              "title": "Ensemble Learning and Bagging",
+              "summary": "Why combining models helps, voting and stacking, bootstrap aggregating and out-of-bag error."
+            },
+            {
+              "id": "02-random-forests",
+              "order": 2,
+              "title": "Random Forests",
+              "summary": "Bagged trees with random feature selection, importance measures and a wine quality lab."
+            },
+            {
+              "id": "03-adaboost",
+              "order": 3,
+              "title": "Boosting and AdaBoost",
+              "summary": "Reweighting misclassified points round by round, with three rounds worked by hand."
+            },
+            {
+              "id": "04-gradient-boosting-xgboost-and-lightgbm",
+              "order": 4,
+              "title": "Gradient Boosting: XGBoost and LightGBM",
+              "summary": "Fitting trees to gradients, the XGBoost leaf weight and split gain, and LightGBM's speed techniques."
+            },
+            {
+              "id": "05-calibration-ece-and-mce",
+              "order": 5,
+              "title": "Calibration in Large Models: ECE and MCE",
+              "summary": "Confidence estimation for large networks and language models, with expected and maximum calibration error computed."
+            },
+            {
+              "id": "06-bias-variance-trade-off",
+              "order": 6,
+              "title": "Bias and Variance Trade-off",
+              "summary": "Decomposing expected squared error, diagnosing underfitting and overfitting, and how ensembles act."
+            }
+          ]
+        },
+        {
+          "id": "05-hyperparameter-tuning-and-optimization",
+          "order": 5,
+          "title": "Hyperparameter Tuning and Optimization",
+          "topics": [
+            {
+              "id": "01-convex-and-non-convex-optimization",
+              "order": 1,
+              "title": "Convex and Non-Convex Optimization",
+              "summary": "Convex sets and functions, the tests for convexity and why local minima matter."
+            },
+            {
+              "id": "02-optimality-conditions-and-unconstrained-optimization",
+              "order": 2,
+              "title": "Optimality Conditions and Unconstrained Optimization",
+              "summary": "First and second order conditions, classifying stationary points, gradient and Newton methods."
+            },
+            {
+              "id": "03-constrained-optimization-and-kkt",
+              "order": 3,
+              "title": "Constrained Optimization and KKT Conditions",
+              "summary": "Lagrange multipliers, the KKT conditions, duality and projected gradient, with worked problems."
+            },
+            {
+              "id": "04-optimization-variants",
+              "order": 4,
+              "title": "Optimization Variants",
+              "summary": "Proximal, coordinate, projected, derivative-free and heuristic methods, with a delivery route lab."
+            },
+            {
+              "id": "05-trust-region-methods",
+              "order": 5,
+              "title": "Trust Region Methods",
+              "summary": "Choosing a step within a radius where a quadratic model is reliable, with Cauchy and dogleg steps."
+            },
+            {
+              "id": "06-stochastic-approximation-and-mini-batch-stability",
+              "order": 6,
+              "title": "Stochastic Approximation and Mini-batch Stability",
+              "summary": "The Robbins-Monro conditions, noise in mini-batch gradients and how step size and batch size set stability."
+            },
+            {
+              "id": "07-hyperparameter-tuning-grid-and-random-search",
+              "order": 7,
+              "title": "Hyperparameter Tuning: Grid and Random Search",
+              "summary": "Hyperparameters, proper validation, nested cross-validation and why random search often wins."
+            },
+            {
+              "id": "08-bayesian-optimization",
+              "order": 8,
+              "title": "Bayesian Optimization",
+              "summary": "Gaussian process surrogate models and acquisition functions for tuning expensive objectives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BACSE320",
+      "title": "Penetration Testing and Vulnerability Assessment",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-essentials-of-penetration-testing",
+          "order": 1,
+          "title": "Essentials of Pen Testing",
+          "topics": [
+            {
+              "id": "01-penetration-testing-methodology",
+              "order": 1,
+              "title": "Penetration Testing Methodology and the Law",
+              "summary": "What a penetration test is, the written authorisation it needs, its standard phases and how findings are reported."
+            },
+            {
+              "id": "02-pentest-types-targets-and-specialisations",
+              "order": 2,
+              "title": "Pentest Types, Targets and Specialisations",
+              "summary": "Black, grey and white box testing, team colours, the common targets and the specialisations testers follow."
+            },
+            {
+              "id": "03-vulnerability-scanning-and-assessment",
+              "order": 3,
+              "title": "Vulnerability Scanning and Vulnerability Assessment",
+              "summary": "How scanners work, how a full assessment turns scan output into a ranked risk list, and how both differ from a pentest."
+            },
+            {
+              "id": "04-mobile-penetration-testing",
+              "order": 4,
+              "title": "Mobile Penetration Testing",
+              "summary": "The mobile attack surface, OWASP Mobile Top 10, static and dynamic analysis, and how to defend an app."
+            },
+            {
+              "id": "05-cloud-penetration-testing",
+              "order": 5,
+              "title": "Cloud Penetration Testing",
+              "summary": "Shared responsibility, provider rules, the common cloud misconfigurations and how to detect and fix them."
+            },
+            {
+              "id": "06-cia-triad-and-security-controls",
+              "order": 6,
+              "title": "CIA Triad and Security Controls",
+              "summary": "Confidentiality, integrity and availability, the types of controls, and simple risk and availability calculations."
+            },
+            {
+              "id": "07-access-control",
+              "order": 7,
+              "title": "Access Control",
+              "summary": "Identification, authentication and authorisation, the access control models, Bell-LaPadula and Biba, and testing for broken access control."
+            },
+            {
+              "id": "08-incident-response",
+              "order": 8,
+              "title": "Incident Response",
+              "summary": "Events versus incidents, the response lifecycle, evidence handling, reporting duties and response metrics."
+            },
+            {
+              "id": "09-malware-and-advanced-persistent-threats",
+              "order": 9,
+              "title": "Malware and Advanced Persistent Threats",
+              "summary": "Malware families and how they spread, APT characteristics, analysis approaches, detection and defence."
+            },
+            {
+              "id": "10-cyber-kill-chain",
+              "order": 10,
+              "title": "The Cyber Kill Chain",
+              "summary": "The seven stages of the Lockheed Martin kill chain, the defender's action at each, and how it compares with MITRE ATT&CK."
+            },
+            {
+              "id": "11-air-gapped-machines-and-dark-web",
+              "order": 11,
+              "title": "Air-gapped Machines and the Dark Web",
+              "summary": "What an air gap protects and how it can be crossed; the surface, deep and dark web and how Tor hides traffic."
+            }
+          ]
+        },
+        {
+          "id": "02-network-intrusion-testing",
+          "order": 2,
+          "title": "Network Intrusion Testing",
+          "topics": [
+            {
+              "id": "01-network-penetration-testing",
+              "order": 1,
+              "title": "Network Penetration Testing and Wireless Basics",
+              "summary": "The network testing workflow and the Wi-Fi terms, frames and adapter modes needed for the rest of the module."
+            },
+            {
+              "id": "02-pre-connection-attacks",
+              "order": 2,
+              "title": "Pre-connection Attacks",
+              "summary": "What can be learned or done against a Wi-Fi network without knowing its key, and how to notice and limit it."
+            },
+            {
+              "id": "03-packet-sniffing-and-targeted-sniffing",
+              "order": 3,
+              "title": "Packet Sniffing and Targeted Packet Sniffing",
+              "summary": "Capturing traffic, focusing on one access point, reading captures in Wireshark, and why encryption limits what is seen."
+            },
+            {
+              "id": "04-deauthentication-attacks",
+              "order": 4,
+              "title": "De-authentication Attacks",
+              "summary": "How forged management frames disconnect clients, why attackers do it, and how Protected Management Frames stop it."
+            },
+            {
+              "id": "05-fake-access-point",
+              "order": 5,
+              "title": "Fake Access Points",
+              "summary": "Rogue access points and evil twins: why devices join them, what risk they create, and how to detect and prevent them."
+            },
+            {
+              "id": "06-wep-cracking-and-fake-authentication",
+              "order": 6,
+              "title": "Gaining Access: WEP Cracking and Fake Authentication",
+              "summary": "Why WEP is broken, how weak IVs are collected, and the role of fake authentication against an idle WEP network."
+            },
+            {
+              "id": "07-wps-cracking",
+              "order": 7,
+              "title": "WPS Cracking",
+              "summary": "How Wi-Fi Protected Setup works, why its PIN design cuts 100 million guesses to 11,000, and how to defend."
+            },
+            {
+              "id": "08-wpa-handshake-theory",
+              "order": 8,
+              "title": "WPA and WPA2 Handshake Theory",
+              "summary": "How the passphrase becomes keys, what each of the four handshake messages does, and why a capture allows offline guessing."
+            },
+            {
+              "id": "09-wordlist-cracking",
+              "order": 9,
+              "title": "Wordlist Cracking",
+              "summary": "Dictionary, rule and brute force guessing against a captured handshake or hash, with keyspace and time calculations."
+            },
+            {
+              "id": "10-securing-wireless-networks",
+              "order": 10,
+              "title": "Securing Networks from Wireless Attacks",
+              "summary": "A layered hardening plan for Wi-Fi that answers each attack in this module, with monitoring and an audit checklist."
+            }
+          ]
+        },
+        {
+          "id": "03-web-attacks",
+          "order": 3,
+          "title": "Web Attacks",
+          "topics": [
+            {
+              "id": "01-post-connection-and-man-in-the-middle-attacks",
+              "order": 1,
+              "title": "Post-connection Attacks and Man-in-the-Middle",
+              "summary": "What an attacker can do once on the same network, and how man-in-the-middle positions are obtained and prevented."
+            },
+            {
+              "id": "02-arp-spoofing",
+              "order": 2,
+              "title": "ARP Spoofing",
+              "summary": "How ARP maps addresses, why it can be poisoned, what the attack does to traffic and how switches block it."
+            },
+            {
+              "id": "03-bypassing-https",
+              "order": 3,
+              "title": "Bypassing HTTPS",
+              "summary": "Why attacks on HTTPS target the step before encryption or the user, how SSL stripping works, and how HSTS stops it."
+            },
+            {
+              "id": "04-session-hijacking",
+              "order": 4,
+              "title": "Session Hijacking",
+              "summary": "Session identifiers, the ways they are stolen or fixed, entropy of tokens and secure cookie handling."
+            },
+            {
+              "id": "05-dns-spoofing",
+              "order": 5,
+              "title": "DNS Spoofing",
+              "summary": "How name resolution can be faked locally or poisoned in caches, and the protections DNSSEC and encrypted DNS give."
+            },
+            {
+              "id": "06-keyloggers",
+              "order": 6,
+              "title": "Keyloggers",
+              "summary": "Hardware and software keyloggers, how they capture and exfiltrate input in principle, and how to detect and resist them."
+            },
+            {
+              "id": "07-code-injection",
+              "order": 7,
+              "title": "Code Injection",
+              "summary": "Injecting code into pages in transit and into applications, file upload and inclusion flaws, and how to prevent them."
+            },
+            {
+              "id": "08-detecting-arp-poisoning",
+              "order": 8,
+              "title": "Detecting ARP Poisoning",
+              "summary": "Manual checks, a small detection script, Wireshark filters and switch features that reveal forged ARP messages."
+            },
+            {
+              "id": "09-suspicious-behaviour",
+              "order": 9,
+              "title": "Recognising Suspicious Behaviour",
+              "summary": "Baselines, network, host and account warning signs, intrusion detection types and how to measure detector quality."
+            }
+          ]
+        },
+        {
+          "id": "04-securing-web-applications",
+          "order": 4,
+          "title": "Securing Web Applications",
+          "topics": [
+            {
+              "id": "01-secure-application-architecture",
+              "order": 1,
+              "title": "Secure Application Architecture",
+              "summary": "Trust boundaries, layered web architecture and the design decisions that make security part of the structure."
+            },
+            {
+              "id": "02-defensive-software-architecture-and-threat-modelling",
+              "order": 2,
+              "title": "Defensive Software Architecture and Threat Modelling",
+              "summary": "Threat modelling with data flow diagrams and STRIDE, ranking risks, and architectural patterns that contain damage."
+            },
+            {
+              "id": "03-vulnerability-analysis-and-management",
+              "order": 3,
+              "title": "Vulnerability Analysis and Management",
+              "summary": "The continuous lifecycle of finding, rating, fixing and verifying flaws, with SLAs and metrics."
+            },
+            {
+              "id": "04-secure-credentials",
+              "order": 4,
+              "title": "Secure Credentials",
+              "summary": "Password policy, multi-factor authentication, account recovery, and keeping application secrets out of code."
+            },
+            {
+              "id": "05-hashing-credentials",
+              "order": 5,
+              "title": "Hashing Credentials",
+              "summary": "Why passwords are stored as slow salted hashes, how to verify them, and which algorithms to use."
+            },
+            {
+              "id": "06-secure-coding-anti-patterns",
+              "order": 6,
+              "title": "Secure Coding Anti-patterns",
+              "summary": "Recurring coding habits that create vulnerabilities, with the safer replacement for each."
+            },
+            {
+              "id": "07-static-and-dynamic-analysis",
+              "order": 7,
+              "title": "Security Automation: Static and Dynamic Analysis",
+              "summary": "SAST, DAST, dependency and secret scanning in a pipeline, taint analysis, ZAP, and measuring tool quality."
+            },
+            {
+              "id": "08-vulnerability-regression-testing",
+              "order": 8,
+              "title": "Vulnerability Regression Testing",
+              "summary": "Turning every fixed flaw into an automated test so it cannot quietly return."
+            },
+            {
+              "id": "09-bug-bounty-programs",
+              "order": 9,
+              "title": "Bug Bounty Programs",
+              "summary": "Responsible disclosure and paid bounty programs: scope, rules, safe harbour, triage and writing a good report."
+            }
+          ]
+        },
+        {
+          "id": "05-vulnerability-management-and-hacking-prevention",
+          "order": 5,
+          "title": "Vulnerability Management and Hacking Prevention",
+          "topics": [
+            {
+              "id": "01-common-vulnerability-scoring-system",
+              "order": 1,
+              "title": "Common Vulnerability Scoring System (CVSS)",
+              "summary": "CVSS v3.1 metrics, the base score formulas and fully worked score calculations."
+            },
+            {
+              "id": "02-defending-against-attacks",
+              "order": 2,
+              "title": "Defending Against Attacks",
+              "summary": "A layered defensive programme covering hardening, filtering, monitoring and the OWASP Top 10."
+            },
+            {
+              "id": "03-cross-site-scripting",
+              "order": 3,
+              "title": "Cross-Site Scripting (XSS)",
+              "summary": "Reflected, stored and DOM based XSS, vulnerable and fixed code, Content Security Policy and detection."
+            },
+            {
+              "id": "04-cross-site-request-forgery",
+              "order": 4,
+              "title": "Cross-Site Request Forgery (CSRF)",
+              "summary": "How a browser's automatic cookies are abused, vulnerable and fixed code, tokens and SameSite."
+            },
+            {
+              "id": "05-xml-external-entity",
+              "order": 5,
+              "title": "XML External Entity (XXE) Injection",
+              "summary": "How XML entity processing can read files or reach internal services, with vulnerable and fixed parser settings."
+            },
+            {
+              "id": "06-injection-sql-and-command",
+              "order": 6,
+              "title": "Injection: SQL and Command Injection",
+              "summary": "How injection changes a query or command, the types of SQL injection, vulnerable and fixed code and detection."
+            },
+            {
+              "id": "07-denial-of-service",
+              "order": 7,
+              "title": "Denial of Service (DoS)",
+              "summary": "Volumetric, protocol and application layer denial of service, amplification, rate limiting and mitigation."
+            },
+            {
+              "id": "08-securing-third-party-dependencies",
+              "order": 8,
+              "title": "Securing Third-Party Dependencies",
+              "summary": "Supply chain risk from libraries and packages, inventory, scanning, pinning, integrity checks and SBOMs."
             }
           ]
         }
@@ -4042,6 +5032,318 @@
               "order": 6,
               "title": "Authentication with Cookies and Sessions",
               "summary": "Cookies and their security attributes, server-side sessions, password hashing, login and logout, and the membership lab."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BACSE344",
+      "title": "Cloud Infrastructure and Architecture",
+      "credits": 4,
+      "modules": [
+        {
+          "id": "01-fundamentals-of-cloud-architecture",
+          "order": 1,
+          "title": "Fundamentals of Cloud Architecture",
+          "topics": [
+            {
+              "id": "01-business-drivers-and-technology-innovations",
+              "order": 1,
+              "title": "Business Drivers and Technology Innovations",
+              "summary": "Why organisations move to cloud, and the technologies that made cloud computing possible."
+            },
+            {
+              "id": "02-grid-computing-and-serverless",
+              "order": 2,
+              "title": "Grid Computing and Serverless",
+              "summary": "Two ideas behind the cloud: pooling distributed machines for big jobs, and running code without managing servers."
+            },
+            {
+              "id": "03-roles-and-boundaries",
+              "order": 3,
+              "title": "Cloud Roles and Boundaries",
+              "summary": "Who does what in a cloud arrangement, and where organisational and trust boundaries lie."
+            },
+            {
+              "id": "04-goals-benefits-and-risks",
+              "order": 4,
+              "title": "Goals and Benefits of Cloud Computing",
+              "summary": "Proportional costs, scalability, availability and reliability, plus the matching risks."
+            },
+            {
+              "id": "05-cloud-characteristics",
+              "order": 5,
+              "title": "Cloud Characteristics",
+              "summary": "The properties an environment needs before it counts as a cloud, in both Erl's and NIST's lists."
+            },
+            {
+              "id": "06-service-models-iaas-paas-saas",
+              "order": 6,
+              "title": "Service Models: IaaS, PaaS and SaaS",
+              "summary": "The three cloud delivery models, what each side manages, and how to choose."
+            },
+            {
+              "id": "07-cloud-deployment-models",
+              "order": 7,
+              "title": "Cloud Deployment Models",
+              "summary": "Public, private, community and hybrid clouds, and how to choose between them."
+            },
+            {
+              "id": "08-nist-reference-architecture",
+              "order": 8,
+              "title": "NIST Cloud Computing Reference Architecture",
+              "summary": "The five actors of NIST SP 500-292 and the activities each performs."
+            },
+            {
+              "id": "09-web-services-rest-and-apis",
+              "order": 9,
+              "title": "Web Services, REST and APIs",
+              "summary": "How programs talk to cloud services: APIs, SOAP web services and RESTful design."
+            }
+          ]
+        },
+        {
+          "id": "02-virtualization-and-cloud-infrastructure",
+          "order": 2,
+          "title": "Virtualization and Cloud Infrastructure",
+          "topics": [
+            {
+              "id": "01-data-center-technology",
+              "order": 1,
+              "title": "Data Center Technology",
+              "summary": "What is inside a modern data centre and how availability tiers and PUE are measured."
+            },
+            {
+              "id": "02-service-agents-and-middleware",
+              "order": 2,
+              "title": "Service Agents and Middleware",
+              "summary": "The small event driven programs and the software layer that sit between cloud components."
+            },
+            {
+              "id": "03-logical-network-perimeter",
+              "order": 3,
+              "title": "Logical Network Perimeter",
+              "summary": "Isolating a group of cloud IT resources on the network using virtual networks and firewalls."
+            },
+            {
+              "id": "04-virtualization-fundamentals-and-technology",
+              "order": 4,
+              "title": "Virtualization: Fundamentals and Technology",
+              "summary": "How physical resources become virtual ones, and the types of virtualization."
+            },
+            {
+              "id": "05-virtual-server",
+              "order": 5,
+              "title": "Virtual Server",
+              "summary": "The virtual server mechanism, its images, lifecycle and how it is provisioned."
+            },
+            {
+              "id": "06-hypervisor",
+              "order": 6,
+              "title": "Hypervisor",
+              "summary": "The software that creates and runs virtual machines, its two types and the VIM."
+            },
+            {
+              "id": "07-cloud-storage-device",
+              "order": 7,
+              "title": "Cloud Storage Device",
+              "summary": "Storage levels, storage interfaces, redundancy and AWS storage services."
+            },
+            {
+              "id": "08-cloud-usage-monitor-and-cloudwatch",
+              "order": 8,
+              "title": "Cloud Usage Monitor and Amazon CloudWatch",
+              "summary": "Agent based usage monitoring and how CloudWatch metrics and alarms work."
+            },
+            {
+              "id": "09-resource-replication",
+              "order": 9,
+              "title": "Resource Replication",
+              "summary": "Creating multiple instances of an IT resource for availability and performance."
+            }
+          ]
+        },
+        {
+          "id": "03-containerization-and-orchestration",
+          "order": 3,
+          "title": "Containerization and Orchestration",
+          "topics": [
+            {
+              "id": "01-automated-scaling-listener",
+              "order": 1,
+              "title": "Automated Scaling Listener",
+              "summary": "The service agent that watches workload and triggers scaling."
+            },
+            {
+              "id": "02-load-balancer",
+              "order": 2,
+              "title": "Load Balancer",
+              "summary": "Runtime workload distribution logic, common algorithms and layer 4 versus layer 7."
+            },
+            {
+              "id": "03-failover-system",
+              "order": 3,
+              "title": "Failover System",
+              "summary": "Switching automatically to a redundant resource: active-active and active-passive."
+            },
+            {
+              "id": "04-resource-cluster",
+              "order": 4,
+              "title": "Resource Cluster",
+              "summary": "Grouping IT resources so they operate as one: server, database and dataset clusters."
+            },
+            {
+              "id": "05-containerization-and-containers-vs-vms",
+              "order": 5,
+              "title": "Containerization and Containers versus Virtual Machines",
+              "summary": "Operating system level virtualization and how it differs from virtual machines."
+            },
+            {
+              "id": "06-common-container-technologies",
+              "order": 6,
+              "title": "Common Container Technologies",
+              "summary": "Engines, runtimes, image standards and orchestrators in the container world."
+            },
+            {
+              "id": "07-docker-server-and-components",
+              "order": 7,
+              "title": "Docker Server and Components",
+              "summary": "Docker's client-server architecture, objects, Dockerfile and core commands."
+            },
+            {
+              "id": "08-kubernetes-node-and-kubelet",
+              "order": 8,
+              "title": "Kubernetes Node and Kubelet",
+              "summary": "The worker machine in a cluster and the agent on it that runs pods."
+            },
+            {
+              "id": "09-kubernetes-pod",
+              "order": 9,
+              "title": "Kubernetes Pod",
+              "summary": "The smallest deployable unit, its lifecycle, resources, probes and controllers."
+            },
+            {
+              "id": "10-kubernetes-cluster-and-control-plane",
+              "order": 10,
+              "title": "Kubernetes Cluster and Control Plane",
+              "summary": "Control plane components, the reconciliation loop, quorum and autoscaling."
+            }
+          ]
+        },
+        {
+          "id": "04-architectural-design-patterns-and-composition",
+          "order": 4,
+          "title": "Architectural Design, Patterns and Composition",
+          "topics": [
+            {
+              "id": "01-workload-distribution-architecture",
+              "order": 1,
+              "title": "Workload Distribution Architecture",
+              "summary": "Scaling a resource horizontally with identical copies behind a load balancer."
+            },
+            {
+              "id": "02-resource-pooling",
+              "order": 2,
+              "title": "Resource Pooling Architecture",
+              "summary": "Grouping identical resources into pools and keeping them synchronised, including hierarchical pools."
+            },
+            {
+              "id": "03-dynamic-scalability",
+              "order": 3,
+              "title": "Dynamic Scalability Architecture",
+              "summary": "Allocating IT resources from pools automatically when scaling conditions are met."
+            },
+            {
+              "id": "04-elastic-resource-capacity",
+              "order": 4,
+              "title": "Elastic Resource Capacity Architecture",
+              "summary": "Dynamically adding and reclaiming CPU and RAM for virtual servers."
+            },
+            {
+              "id": "05-service-load-balancing-and-virtual-server-instances",
+              "order": 5,
+              "title": "Service Load Balancing and Load Balanced Virtual Server Instances",
+              "summary": "Balancing copies of a cloud service, and balancing virtual servers across physical hosts."
+            },
+            {
+              "id": "06-cloud-bursting",
+              "order": 6,
+              "title": "Cloud Bursting Architecture",
+              "summary": "Overflowing from on-premise resources into a public cloud at peak load."
+            },
+            {
+              "id": "07-zero-downtime-and-non-disruptive-relocation",
+              "order": 7,
+              "title": "Zero Downtime and Non-Disruptive Service Relocation",
+              "summary": "Moving virtual servers and services without interrupting users, and the live migration arithmetic."
+            },
+            {
+              "id": "08-virtual-private-cloud-and-multi-cloud",
+              "order": 8,
+              "title": "Virtual Private Cloud and Multi Cloud Architectures",
+              "summary": "Designing an isolated network in a public cloud, connecting it and using several providers."
+            },
+            {
+              "id": "09-edge-and-fog-computing",
+              "order": 9,
+              "title": "Edge and Fog Computing Architectures",
+              "summary": "Processing data near where it is produced, and how edge, fog and cloud layers cooperate."
+            }
+          ]
+        },
+        {
+          "id": "05-cloud-security-and-management",
+          "order": 5,
+          "title": "Cloud Security and Management",
+          "topics": [
+            {
+              "id": "01-threat-agents-and-common-threats",
+              "order": 1,
+              "title": "Threat Agents and Common Cloud Threats",
+              "summary": "Who attacks a cloud, how, and which countermeasure answers each threat."
+            },
+            {
+              "id": "02-hashing",
+              "order": 2,
+              "title": "Hashing",
+              "summary": "One way functions for integrity checking and password storage, with salting and HMAC."
+            },
+            {
+              "id": "03-single-sign-on-and-multifactor-authentication",
+              "order": 3,
+              "title": "Single Sign On and Multifactor Authentication",
+              "summary": "One login for many services, security tokens, and requiring more than one factor."
+            },
+            {
+              "id": "04-hardened-images-and-trusted-platform-module",
+              "order": 4,
+              "title": "Hardened Images and Trusted Platform Module",
+              "summary": "Starting servers from locked down templates and anchoring trust in hardware."
+            },
+            {
+              "id": "05-remote-administration-and-resource-management",
+              "order": 5,
+              "title": "Remote Administration System and Resource Management System",
+              "summary": "The portals and APIs consumers use and the system that coordinates resources behind them."
+            },
+            {
+              "id": "06-sla-management-system",
+              "order": 6,
+              "title": "SLA Management System",
+              "summary": "Service level agreements, quality metrics, measuring compliance and computing service credits."
+            },
+            {
+              "id": "07-billing-management-system",
+              "order": 7,
+              "title": "Billing Management System",
+              "summary": "Collecting usage, pricing models, computing a cloud bill and controlling cost."
+            },
+            {
+              "id": "08-compliance-hipaa-and-gdpr",
+              "order": 8,
+              "title": "Compliance: HIPAA and GDPR",
+              "summary": "The two main regulations named for cloud systems, who they cover and what they require of a design."
             }
           ]
         }
@@ -6609,6 +7911,1980 @@
               "order": 5,
               "title": "HR Interview",
               "summary": "What HR rounds assess, how to structure answers, and sample answers to the common questions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BCSE301L",
+      "title": "Software Engineering",
+      "credits": 3,
+      "modules": [
+        {
+          "id": "01-overview-of-software-engineering",
+          "order": 1,
+          "title": "Overview of Software Engineering",
+          "topics": [
+            {
+              "id": "01-nature-of-software-and-software-engineering",
+              "order": 1,
+              "title": "Nature of Software and Software Engineering",
+              "summary": "What software is, why it deteriorates, its categories, and what software engineering means."
+            },
+            {
+              "id": "02-software-process-project-and-product",
+              "order": 2,
+              "title": "Software Process, Project and Product",
+              "summary": "The difference between process, project and product, the framework activities and the umbrella activities."
+            },
+            {
+              "id": "03-classical-process-models",
+              "order": 3,
+              "title": "Classical Process Models: Waterfall, V, Incremental and RAD",
+              "summary": "The prescriptive linear and incremental models, when each fits, and how to justify a choice."
+            },
+            {
+              "id": "04-evolutionary-process-models",
+              "order": 4,
+              "title": "Evolutionary Models: Prototyping, Spiral and Concurrent",
+              "summary": "Models that grow the product through repeated cycles, plus how to choose between all models."
+            },
+            {
+              "id": "05-agility-and-agile-principles",
+              "order": 5,
+              "title": "Agility, the Agile Manifesto and Principles",
+              "summary": "What agile means, the manifesto values, all twelve principles and the cost of change."
+            },
+            {
+              "id": "06-extreme-programming-and-scrum",
+              "order": 6,
+              "title": "Extreme Programming and the Agile Development Framework",
+              "summary": "XP values, process and practices, pair programming, plus the Scrum framework."
+            },
+            {
+              "id": "07-overview-of-system-engineering",
+              "order": 7,
+              "title": "Overview of System Engineering",
+              "summary": "Computer based systems, the system hierarchy, and where software engineering fits."
+            }
+          ]
+        },
+        {
+          "id": "02-software-project-management",
+          "order": 2,
+          "title": "Introduction to Software Project Management",
+          "topics": [
+            {
+              "id": "01-planning-scope-and-wbs",
+              "order": 1,
+              "title": "Planning, Scope, Work Breakdown, Milestones and Deliverables",
+              "summary": "The project plan, software scope, building a WBS, and telling milestones from deliverables."
+            },
+            {
+              "id": "02-project-scheduling-cpm-and-gantt",
+              "order": 2,
+              "title": "Scheduling: Network Diagrams, Critical Path and Gantt Charts",
+              "summary": "Forward and backward pass, slack, critical path and time line charts with a worked network."
+            },
+            {
+              "id": "03-pert-three-point-estimation",
+              "order": 3,
+              "title": "PERT and Three Point Estimation",
+              "summary": "Expected time, variance, standard deviation and the probability of meeting a date."
+            },
+            {
+              "id": "04-software-size-estimation-loc-and-function-points",
+              "order": 4,
+              "title": "Size Estimation: LOC and Function Points",
+              "summary": "Lines of code, function point counting, the value adjustment factor and productivity measures."
+            },
+            {
+              "id": "05-cost-and-effort-estimation-cocomo",
+              "order": 5,
+              "title": "Cost and Effort Estimation with COCOMO",
+              "summary": "Human resources, time scale and cost from basic and intermediate COCOMO, with worked numericals."
+            },
+            {
+              "id": "06-risk-management-and-rmmm-plan",
+              "order": 6,
+              "title": "Risk Management and the RMMM Plan",
+              "summary": "Risk types, identification, the risk table, risk exposure, RMMM and the risk information sheet."
+            },
+            {
+              "id": "07-case-tools-agile-management-and-team-dynamics",
+              "order": 7,
+              "title": "CASE Tools, Agile Project Management and Team Dynamics",
+              "summary": "CASE tool types, agile estimation and tracking, and how to manage teams and communication."
+            },
+            {
+              "id": "08-metrics-and-measurement",
+              "order": 8,
+              "title": "Metrics and Measurement in Projects",
+              "summary": "Measure, metric and indicator, size and function oriented metrics, and GQM."
+            }
+          ]
+        },
+        {
+          "id": "03-modelling-requirements",
+          "order": 3,
+          "title": "Modelling Requirements",
+          "topics": [
+            {
+              "id": "01-software-requirements-and-types",
+              "order": 1,
+              "title": "Software Requirements and Their Types",
+              "summary": "User and system requirements, functional, non-functional and domain requirements, and stakeholders."
+            },
+            {
+              "id": "02-requirements-engineering-process",
+              "order": 2,
+              "title": "Requirements Engineering Process",
+              "summary": "The seven tasks of requirements engineering, feasibility, and managing change."
+            },
+            {
+              "id": "03-requirements-elicitation-and-techniques",
+              "order": 3,
+              "title": "Requirements Elicitation and Its Techniques",
+              "summary": "Why elicitation is hard and how interviews, workshops, observation, prototypes, scenarios and QFD work."
+            },
+            {
+              "id": "04-system-modelling-context-and-data-flow-diagrams",
+              "order": 4,
+              "title": "System Modelling: Context and Data Flow Diagrams",
+              "summary": "Kinds of system models, DFD notation, levels, balancing and a worked food delivery model."
+            },
+            {
+              "id": "05-use-case-class-and-data-models",
+              "order": 5,
+              "title": "Use Case, Class and Data Models",
+              "summary": "Use case diagrams and descriptions, class relationships and multiplicity, and ER modelling."
+            },
+            {
+              "id": "06-behavioural-models-sequence-activity-and-state",
+              "order": 6,
+              "title": "Behavioural Models: Sequence, Activity and State Diagrams",
+              "summary": "Showing message order, workflow and state changes, with worked diagrams and event tables."
+            },
+            {
+              "id": "07-requirements-specification-and-validation",
+              "order": 7,
+              "title": "Requirements Specification and Validation",
+              "summary": "Structure of an SRS, ways of writing requirements, validation checks and techniques."
+            },
+            {
+              "id": "08-requirements-management-in-agile",
+              "order": 8,
+              "title": "Requirements Management in Agile",
+              "summary": "Product backlog, user stories, acceptance criteria, refinement and handling mid sprint change."
+            }
+          ]
+        },
+        {
+          "id": "04-software-design",
+          "order": 4,
+          "title": "Software Design",
+          "topics": [
+            {
+              "id": "01-design-concepts-abstraction-and-refinement",
+              "order": 1,
+              "title": "Design Concepts: Abstraction, Refinement and Principles",
+              "summary": "What design produces, the core design concepts, abstraction and stepwise refinement, and design principles."
+            },
+            {
+              "id": "02-modularity-cohesion-and-coupling",
+              "order": 2,
+              "title": "Modularity, Cohesion and Coupling",
+              "summary": "Why modules, the levels of cohesion and coupling from best to worst, and how to identify them."
+            },
+            {
+              "id": "03-architectural-design-and-styles",
+              "order": 3,
+              "title": "Architectural Design and Styles",
+              "summary": "Architecture decisions, the main styles, control styles and how to pick and justify one."
+            },
+            {
+              "id": "04-detailed-design-transform-and-transaction-mapping",
+              "order": 4,
+              "title": "Detailed Design: Transform and Transaction Mapping",
+              "summary": "Turning a data flow diagram into a structure chart, plus notations for detailed design."
+            },
+            {
+              "id": "05-refactoring",
+              "order": 5,
+              "title": "Refactoring of Designs",
+              "summary": "Refactoring, code and design smells, common refactorings and doing it safely."
+            },
+            {
+              "id": "06-object-oriented-design",
+              "order": 6,
+              "title": "Object Oriented Design",
+              "summary": "OO concepts, finding classes, CRC cards, design steps and a worked ride sharing model."
+            },
+            {
+              "id": "07-user-interface-design",
+              "order": 7,
+              "title": "User Interface Design",
+              "summary": "Golden rules, design process, usability principles, response time and a sample screen."
+            }
+          ]
+        },
+        {
+          "id": "05-validation-and-verification",
+          "order": 5,
+          "title": "Validation and Verification",
+          "topics": [
+            {
+              "id": "01-testing-strategy-fundamentals-plan-and-execution",
+              "order": 1,
+              "title": "Testing Strategy, Fundamentals, Test Plan and Execution",
+              "summary": "Levels of testing, core terms, the test plan, running tests and managing defects."
+            },
+            {
+              "id": "02-test-design-black-box-testing",
+              "order": 2,
+              "title": "Test Design: Black Box Techniques",
+              "summary": "Equivalence partitioning, boundary value analysis, decision tables and state based testing with tables."
+            },
+            {
+              "id": "03-test-design-white-box-and-cyclomatic-complexity",
+              "order": 3,
+              "title": "Test Design: White Box and Cyclomatic Complexity",
+              "summary": "Coverage criteria, control flow graphs, cyclomatic complexity, basis paths and test cases."
+            },
+            {
+              "id": "04-reviews-inspections-and-audits",
+              "order": 4,
+              "title": "Reviews, Inspections and Audits",
+              "summary": "Static verification: walkthroughs, technical reviews, Fagan inspection, audits and review metrics."
+            },
+            {
+              "id": "05-regression-and-mutation-testing",
+              "order": 5,
+              "title": "Regression Testing and Mutation Testing",
+              "summary": "Choosing what to retest after change, and measuring test strength with mutants."
+            },
+            {
+              "id": "06-object-oriented-testing",
+              "order": 6,
+              "title": "Object Oriented Testing",
+              "summary": "How testing changes for classes, inheritance and polymorphism, with class integration strategies."
+            },
+            {
+              "id": "07-web-and-mobile-testing-and-automation",
+              "order": 7,
+              "title": "Testing Web and Mobile Applications, Automation Tools",
+              "summary": "Web and mobile test types, their differences, automation and common tools."
+            },
+            {
+              "id": "08-devops-cloud-and-big-data-testing",
+              "order": 8,
+              "title": "DevOps Testing, Cloud Testing and Big Data Testing",
+              "summary": "Testing inside a delivery pipeline, in cloud environments and over large data."
+            }
+          ]
+        },
+        {
+          "id": "06-software-evolution",
+          "order": 6,
+          "title": "Software Evolution",
+          "topics": [
+            {
+              "id": "01-software-maintenance-and-types",
+              "order": 1,
+              "title": "Software Maintenance and Its Types",
+              "summary": "Why software changes, the four maintenance types, the process, costs and maintainability."
+            },
+            {
+              "id": "02-software-configuration-management-and-tools",
+              "order": 2,
+              "title": "Software Configuration Management and SCM Tools",
+              "summary": "Configuration items, baselines, change control, audits, version control and SCM tools."
+            },
+            {
+              "id": "03-reengineering-reverse-engineering-and-reuse",
+              "order": 3,
+              "title": "Re-engineering, Reverse Engineering and Software Reuse",
+              "summary": "Recovering design from code, restructuring legacy systems, and reusing software at many levels."
+            }
+          ]
+        },
+        {
+          "id": "07-quality-assurance",
+          "order": 7,
+          "title": "Quality Assurance",
+          "topics": [
+            {
+              "id": "01-product-and-process-metrics",
+              "order": 1,
+              "title": "Product and Process Metrics",
+              "summary": "Product, process and reliability metrics, their relationship, with computed examples."
+            },
+            {
+              "id": "02-quality-control-assurance-and-management",
+              "order": 2,
+              "title": "Quality Control, Quality Assurance and Quality Management",
+              "summary": "What quality means, quality factors, QA against QC, and methods of managing quality."
+            },
+            {
+              "id": "03-quality-standards-iso-tqm-and-six-sigma",
+              "order": 3,
+              "title": "Quality Standards: ISO 9000, TQM and Six Sigma",
+              "summary": "ISO 9001 principles and certification, total quality management and Six Sigma with DPMO."
+            },
+            {
+              "id": "04-process-improvement-cmm-and-cmmi",
+              "order": 4,
+              "title": "Process Improvement Models: CMM and CMMI",
+              "summary": "Maturity and capability levels, process areas, and how to move an organisation to level 3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BCSE305L",
+      "title": "Embedded Systems",
+      "credits": 3,
+      "modules": [
+        {
+          "id": "01-introduction",
+          "order": 1,
+          "title": "Introduction",
+          "topics": [
+            {
+              "id": "01-overview-of-embedded-systems",
+              "order": 1,
+              "title": "Overview of Embedded Systems",
+              "summary": "What an embedded system is, its parts, characteristics, classification and how it differs from a desktop computer."
+            },
+            {
+              "id": "02-design-challenges-and-metrics",
+              "order": 2,
+              "title": "Design Challenges and Design Metrics",
+              "summary": "The competing metrics of embedded design, NRE cost and unit cost trade-offs, time to market, and how challenges are met."
+            },
+            {
+              "id": "03-embedded-processor-technology",
+              "order": 3,
+              "title": "Embedded Processor Technology",
+              "summary": "General-purpose, single-purpose and application-specific processors, plus DSPs and SoCs, with their trade-offs."
+            },
+            {
+              "id": "04-hardware-design",
+              "order": 4,
+              "title": "Hardware Design",
+              "summary": "The embedded design flow, IC and design technologies, and a worked design of a custom single-purpose processor."
+            },
+            {
+              "id": "05-8051-architecture",
+              "order": 5,
+              "title": "8051 Microcontroller Architecture",
+              "summary": "Features, block diagram, pins, registers, clock, ports, timers, serial port and interrupts of the 8051."
+            },
+            {
+              "id": "06-8051-memory-sfr-and-programming",
+              "order": 6,
+              "title": "8051 Memory Organisation, SFRs and Port Programming",
+              "summary": "Internal RAM map, special function registers, addressing modes, core instructions and simple port programs."
+            },
+            {
+              "id": "07-pic-microcontroller",
+              "order": 7,
+              "title": "PIC Microcontroller Architecture",
+              "summary": "Harvard RISC design of the PIC16F877A: memory, registers, pipeline, ports, oscillator and peripherals."
+            },
+            {
+              "id": "08-arm-architecture",
+              "order": 8,
+              "title": "ARM Architecture",
+              "summary": "ARM RISC features, programmer's model, operating modes, CPSR, pipeline, exceptions and instruction examples."
+            }
+          ]
+        },
+        {
+          "id": "02-io-interfacing-techniques",
+          "order": 2,
+          "title": "I/O Interfacing Techniques",
+          "topics": [
+            {
+              "id": "01-memory-interfacing",
+              "order": 1,
+              "title": "Memory Interfacing",
+              "summary": "Memory types, address, data and control lines, address decoding and a full 8051 external ROM and RAM design."
+            },
+            {
+              "id": "02-encoders-and-decoders",
+              "order": 2,
+              "title": "Encoders and Decoders",
+              "summary": "Combinational decoders, encoders and priority encoders, their 8051 interfacing, and rotary shaft encoders."
+            },
+            {
+              "id": "03-analog-to-digital-converters",
+              "order": 3,
+              "title": "Analog to Digital Converters",
+              "summary": "Sampling, resolution, flash, successive approximation and dual slope ADCs, and ADC0808 interfacing with the 8051."
+            },
+            {
+              "id": "04-digital-to-analog-converters",
+              "order": 4,
+              "title": "Digital to Analog Converters",
+              "summary": "Weighted resistor and R-2R ladder DACs with a worked output calculation and 8051 waveform generation."
+            },
+            {
+              "id": "05-timers",
+              "order": 5,
+              "title": "8051 Timers",
+              "summary": "TMOD and TCON, timer modes 0, 1 and 2, reload value calculations and delay programs in assembly and C."
+            },
+            {
+              "id": "06-counters-and-watchdog-timer",
+              "order": 6,
+              "title": "Counters and Watchdog Timer",
+              "summary": "Using the 8051 timers as event counters, an object counter design, and how watchdog timers recover a hung system."
+            },
+            {
+              "id": "07-uart-serial-communication",
+              "order": 7,
+              "title": "UART and 8051 Serial Communication",
+              "summary": "Asynchronous framing, SCON and SBUF, baud rate with Timer 1, and programs to send and receive strings."
+            },
+            {
+              "id": "08-sensor-interfacing",
+              "order": 8,
+              "title": "Sensor Interfacing",
+              "summary": "Sensor types and characteristics, and interfacing of switches, temperature, ultrasonic, PIR and other sensors with the 8051."
+            },
+            {
+              "id": "09-actuator-interfacing",
+              "order": 9,
+              "title": "Actuator Interfacing",
+              "summary": "Driving relays, DC motors with PWM, stepper motors, servos, LEDs and LCD displays from the 8051."
+            }
+          ]
+        },
+        {
+          "id": "03-architecture-of-special-purpose-computing-system",
+          "order": 3,
+          "title": "Architecture of Special Purpose Computing System",
+          "topics": [
+            {
+              "id": "01-challenges-and-constraints",
+              "order": 1,
+              "title": "Special Purpose Computing Systems: Challenges and Constraints",
+              "summary": "What makes a computing system special purpose, its constraints and challenges, and a method for analysing any given system."
+            },
+            {
+              "id": "02-atm",
+              "order": 2,
+              "title": "Automated Teller Machine",
+              "summary": "ATM requirements, hardware and software architecture, transaction state machine and design constraints."
+            },
+            {
+              "id": "03-handheld-devices",
+              "order": 3,
+              "title": "Handheld Devices",
+              "summary": "Architecture of smartphones and other handhelds, why ARM SoCs are used, power management and design constraints."
+            },
+            {
+              "id": "04-data-compressor",
+              "order": 4,
+              "title": "Data Compressor",
+              "summary": "Architecture of an embedded data compressor, run length, Huffman and dictionary coding with worked examples and requirements."
+            },
+            {
+              "id": "05-image-capturing-devices",
+              "order": 5,
+              "title": "Image Capturing Devices",
+              "summary": "Digital camera architecture, the image pipeline, JPEG compression, requirements and data rate calculations."
+            }
+          ]
+        },
+        {
+          "id": "04-programming-tools",
+          "order": 4,
+          "title": "Programming Tools",
+          "topics": [
+            {
+              "id": "01-evolution-of-tools-and-programming-environment",
+              "order": 1,
+              "title": "Embedded Programming Tools and Environment",
+              "summary": "Evolution from machine code to modern IDEs, the build process from source to hex file, and the host and target environment."
+            },
+            {
+              "id": "02-modelling-programs-dfg-and-cdfg",
+              "order": 2,
+              "title": "Program Models: DFG and CDFG",
+              "summary": "Basic blocks, data flow graphs, control data flow graphs for if, switch, while and for, and their uses."
+            },
+            {
+              "id": "03-state-machine-models",
+              "order": 3,
+              "title": "State Machine Models (FSM)",
+              "summary": "Finite state machines, Moore and Mealy forms, design steps, transition tables, C implementation and worked controllers."
+            },
+            {
+              "id": "04-code-optimization-techniques",
+              "order": 4,
+              "title": "Code Optimisation Techniques",
+              "summary": "Why optimise, expression simplification, dead code, loop transformations, inlining, strength reduction and a before and after example."
+            },
+            {
+              "id": "05-register-allocation-and-scheduling",
+              "order": 5,
+              "title": "Register Allocation and Operator Scheduling",
+              "summary": "Variable lifetimes, lifetime graphs, conflict graph colouring, spilling and reordering to use fewer registers."
+            },
+            {
+              "id": "06-logic-analyzers-and-debugging",
+              "order": 6,
+              "title": "Logic Analysers and Debugging Tools",
+              "summary": "How logic analysers work, state and timing modes, comparison with oscilloscopes, and ICE, JTAG and software debugging."
+            }
+          ]
+        },
+        {
+          "id": "05-real-time-operating-system",
+          "order": 5,
+          "title": "Real Time Operating System",
+          "topics": [
+            {
+              "id": "01-real-time-systems-classification-and-issues",
+              "order": 1,
+              "title": "Real Time Systems: Classification, Issues and Challenges",
+              "summary": "Hard, firm and soft real time, task parameters and states, RTOS services, and challenges such as jitter and priority inversion."
+            },
+            {
+              "id": "02-rate-monotonic-scheduling",
+              "order": 2,
+              "title": "Rate Monotonic Scheduling",
+              "summary": "Fixed priority by period, utilisation bound test, response time analysis, timelines, failures and remedies."
+            },
+            {
+              "id": "03-earliest-deadline-first",
+              "order": 3,
+              "title": "Earliest Deadline First Scheduling",
+              "summary": "Dynamic priority by absolute deadline, the utilisation and demand tests, timelines with arrival times, and comparison with RMS."
+            },
+            {
+              "id": "04-hybrid-scheduling-techniques",
+              "order": 4,
+              "title": "Hybrid Real Time Scheduling",
+              "summary": "Least slack time, cyclic executive, round robin, multi level queues and combined fixed and dynamic schemes."
+            },
+            {
+              "id": "05-ecos",
+              "order": 5,
+              "title": "eCos Real Time Operating System",
+              "summary": "eCos features, component architecture, configuration, schedulers, kernel API and an example with threads and a semaphore."
+            },
+            {
+              "id": "06-posix-processes-and-ipc",
+              "order": 6,
+              "title": "POSIX: Processes and Inter Process Communication",
+              "summary": "The POSIX standard, fork, exec, wait, pipes, copy on write, message queues and shared memory."
+            },
+            {
+              "id": "07-posix-threads-and-synchronisation",
+              "order": 7,
+              "title": "POSIX Threads and Synchronisation",
+              "summary": "Creating and joining pthreads, mutexes, semaphores, condition variables and priority settings with worked programs."
+            },
+            {
+              "id": "08-protothreads",
+              "order": 8,
+              "title": "Protothreads",
+              "summary": "Stackless lightweight threads in C, how the switch based implementation works, API, example and limitations."
+            }
+          ]
+        },
+        {
+          "id": "06-embedded-networking-protocols",
+          "order": 6,
+          "title": "Embedded Networking Protocols",
+          "topics": [
+            {
+              "id": "01-i2c",
+              "order": 1,
+              "title": "Inter Integrated Circuit (I2C) Bus",
+              "summary": "Two wire bus, start and stop, addressing, acknowledge, clock stretching, arbitration, address conflicts and timing."
+            },
+            {
+              "id": "02-controller-area-network",
+              "order": 2,
+              "title": "Controller Area Network (CAN)",
+              "summary": "CAN bus architecture, standard and extended frames, arbitration, bit stuffing, error handling and automotive use."
+            },
+            {
+              "id": "03-embedded-ethernet-controller",
+              "order": 3,
+              "title": "Embedded Ethernet Controller",
+              "summary": "Ethernet frame, CSMA/CD, MAC and PHY, controller architecture, interfacing over SPI and performance calculations."
+            },
+            {
+              "id": "04-rs232",
+              "order": 4,
+              "title": "RS232 Serial Standard",
+              "summary": "RS232 voltage levels, DB9 pins, handshaking, MAX232 interfacing, limits and comparison with RS422 and RS485."
+            },
+            {
+              "id": "05-bluetooth-and-zigbee",
+              "order": 5,
+              "title": "Bluetooth and Zigbee",
+              "summary": "Bluetooth piconets, stack and BLE, Zigbee roles, topologies and stack, module interfacing and comparison."
+            },
+            {
+              "id": "06-wifi",
+              "order": 6,
+              "title": "Wi-Fi in Embedded Systems",
+              "summary": "IEEE 802.11 standards, architecture, CSMA/CA, connection steps, security, ESP modules and power trade-offs."
+            }
+          ]
+        },
+        {
+          "id": "07-applications-of-embedded-systems",
+          "order": 7,
+          "title": "Applications of Embedded Systems",
+          "topics": [
+            {
+              "id": "01-agriculture",
+              "order": 1,
+              "title": "Embedded Systems in Agriculture and the Case Study Method",
+              "summary": "A method for any design case study, applied to a smart irrigation system and other agricultural uses."
+            },
+            {
+              "id": "02-automotive-electronics",
+              "order": 2,
+              "title": "Automotive Electronics",
+              "summary": "Vehicle ECUs and networks, engine management, ABS, airbags, parking assistance and safety requirements."
+            },
+            {
+              "id": "03-consumer-electronics",
+              "order": 3,
+              "title": "Consumer Electronics",
+              "summary": "Design features of consumer products, with washing machine, smart vending machine and smart home case studies."
+            },
+            {
+              "id": "04-industrial-control",
+              "order": 4,
+              "title": "Industrial Controls",
+              "summary": "Closed loop control, PID, PLCs, SCADA, and case studies of temperature control and a sorting robot."
+            },
+            {
+              "id": "05-medical-electronics",
+              "order": 5,
+              "title": "Medical Electronics",
+              "summary": "Requirements of medical devices, heart rate monitor, insulin pump and ICU patient monitor designs, and security concerns."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BCSE309L",
+      "title": "Cryptography and Network Security",
+      "credits": 3,
+      "modules": [
+        {
+          "id": "01-fundamentals-of-number-theory",
+          "order": 1,
+          "title": "Fundamentals of Number Theory",
+          "topics": [
+            {
+              "id": "01-modular-arithmetic-and-finite-fields",
+              "order": 1,
+              "title": "Modular Arithmetic and Finite Fields",
+              "summary": "Congruences, fast exponentiation, groups, rings, fields, GF(p) and GF(2^n) arithmetic."
+            },
+            {
+              "id": "02-euclidean-and-extended-euclidean-algorithm",
+              "order": 2,
+              "title": "Euclidean and Extended Euclidean Algorithm",
+              "summary": "Finding the GCD, Bezout coefficients and modular inverses with a table."
+            },
+            {
+              "id": "03-fermat-and-euler-theorems",
+              "order": 3,
+              "title": "Fermat's and Euler's Theorems",
+              "summary": "Prime numbers, Euler's totient function and using the two theorems to reduce large powers."
+            },
+            {
+              "id": "04-primality-testing",
+              "order": 4,
+              "title": "Primality Testing",
+              "summary": "Trial division, the Fermat test, Carmichael numbers and the Miller-Rabin test."
+            },
+            {
+              "id": "05-chinese-remainder-theorem",
+              "order": 5,
+              "title": "Chinese Remainder Theorem",
+              "summary": "Solving simultaneous congruences, including ones with coefficients, and why CRT speeds up RSA."
+            },
+            {
+              "id": "06-primitive-roots-and-discrete-logarithms",
+              "order": 6,
+              "title": "Primitive Roots and Discrete Logarithms",
+              "summary": "Order of an element, finding primitive roots, the discrete logarithm problem and baby-step giant-step."
+            }
+          ]
+        },
+        {
+          "id": "02-symmetric-encryption-algorithms",
+          "order": 2,
+          "title": "Symmetric Encryption Algorithms",
+          "topics": [
+            {
+              "id": "01-symmetric-ciphers-feistel-and-hill",
+              "order": 1,
+              "title": "Symmetric Ciphers: Block, Stream, Feistel and Hill",
+              "summary": "The symmetric model, stream against block ciphers, the Feistel structure and the Hill cipher."
+            },
+            {
+              "id": "02-des-structure-and-round-function",
+              "order": 2,
+              "title": "DES: Structure and Round Function",
+              "summary": "The 16 round Feistel network, expansion, S-boxes, P permutation and a full worked first round."
+            },
+            {
+              "id": "03-des-key-schedule",
+              "order": 3,
+              "title": "DES: Key Generation",
+              "summary": "Parity drop, left circular shifts, compression permutation and three round keys computed bit by bit."
+            },
+            {
+              "id": "04-aes-structure-and-round-transformations",
+              "order": 4,
+              "title": "AES: Structure and Round Transformations",
+              "summary": "The state array, SubBytes, ShiftRows, MixColumns, AddRoundKey and a full worked round."
+            },
+            {
+              "id": "05-aes-key-expansion",
+              "order": 5,
+              "title": "AES Key Expansion",
+              "summary": "RotWord, SubWord and Rcon, with round keys 1 and 2 of AES-128 computed step by step."
+            },
+            {
+              "id": "06-idea",
+              "order": 6,
+              "title": "IDEA",
+              "summary": "The International Data Encryption Algorithm: three group operations, 52 subkeys and one round worked in hex."
+            },
+            {
+              "id": "07-block-cipher-modes-of-operation",
+              "order": 7,
+              "title": "Block Cipher Modes of Operation",
+              "summary": "ECB, CBC, CFB, OFB and CTR with formulas, diagrams, error behaviour and a toy worked example."
+            },
+            {
+              "id": "08-stream-ciphers-and-random-bit-generation",
+              "order": 8,
+              "title": "Stream Ciphers and Random Bit Generation",
+              "summary": "Keystreams, one time pad, true and pseudo random generators, LCG, Blum Blum Shub and CTR based DRBG."
+            },
+            {
+              "id": "09-rc4",
+              "order": 9,
+              "title": "RC4 Stream Cipher",
+              "summary": "Key scheduling, pseudo random generation and a complete 3 bit worked example."
+            }
+          ]
+        },
+        {
+          "id": "03-asymmetric-encryption-and-key-exchange",
+          "order": 3,
+          "title": "Asymmetric Encryption Algorithm and Key Exchange",
+          "topics": [
+            {
+              "id": "01-principles-of-public-key-cryptography",
+              "order": 1,
+              "title": "Principles of Public Key Cryptography",
+              "summary": "Two keys, trapdoor one way functions, confidentiality against authentication, and requirements."
+            },
+            {
+              "id": "02-rsa",
+              "order": 2,
+              "title": "RSA Algorithm",
+              "summary": "Key generation, encryption, decryption, CRT speed up, message encoding and the known attacks."
+            },
+            {
+              "id": "03-elgamal-encryption",
+              "order": 3,
+              "title": "ElGamal Encryption",
+              "summary": "Discrete logarithm based public key encryption with key generation, randomised encryption and worked examples."
+            },
+            {
+              "id": "04-elliptic-curve-arithmetic",
+              "order": 4,
+              "title": "Elliptic Curve Arithmetic",
+              "summary": "Curves over prime fields, listing points, point addition, doubling and scalar multiplication."
+            },
+            {
+              "id": "05-elliptic-curve-cryptography",
+              "order": 5,
+              "title": "Elliptic Curve Cryptography",
+              "summary": "ECDLP, key generation, ECDH key exchange and elliptic curve encryption with a full worked example."
+            },
+            {
+              "id": "06-homomorphic-encryption",
+              "order": 6,
+              "title": "Homomorphic Encryption",
+              "summary": "Computing on ciphertexts, with RSA and ElGamal multiplication, Paillier addition and the levels of homomorphism."
+            },
+            {
+              "id": "07-secret-sharing",
+              "order": 7,
+              "title": "Secret Sharing",
+              "summary": "XOR and additive sharing and Shamir's (k, n) threshold scheme with Lagrange reconstruction."
+            },
+            {
+              "id": "08-key-distribution",
+              "order": 8,
+              "title": "Key Distribution and Key Exchange Protocols",
+              "summary": "Delivering symmetric keys with a key distribution centre, hierarchies, and distributing public keys."
+            },
+            {
+              "id": "09-diffie-hellman-and-man-in-the-middle",
+              "order": 9,
+              "title": "Diffie-Hellman and the Man-in-the-Middle Attack",
+              "summary": "Agreeing a shared key over a public channel, why it is secure against eavesdroppers, and how an active attacker breaks it."
+            }
+          ]
+        },
+        {
+          "id": "04-message-digest-and-hash-functions",
+          "order": 4,
+          "title": "Message Digest and Hash Functions",
+          "topics": [
+            {
+              "id": "01-hash-function-requirements-and-security",
+              "order": 1,
+              "title": "Hash Functions: Requirements and Security",
+              "summary": "What a cryptographic hash must do, its uses, the three resistance properties and the Merkle-Damgard construction."
+            },
+            {
+              "id": "02-birthday-attack",
+              "order": 2,
+              "title": "Birthday Attack",
+              "summary": "The birthday paradox, collision probability estimates and how collisions defeat digital signatures."
+            },
+            {
+              "id": "03-md5",
+              "order": 3,
+              "title": "MD5",
+              "summary": "MD5 padding, length field, registers, the four round functions, the step operation and worked examples."
+            },
+            {
+              "id": "04-sha-secure-hash-algorithm",
+              "order": 4,
+              "title": "Secure Hash Algorithm (SHA)",
+              "summary": "The SHA family and SHA-512 in detail: padding, message schedule, round function and worked values."
+            },
+            {
+              "id": "05-hmac",
+              "order": 5,
+              "title": "HMAC",
+              "summary": "Keyed hashing with inner and outer pads, structure, worked pad computation and security."
+            }
+          ]
+        },
+        {
+          "id": "05-digital-signature-and-authentication-protocols",
+          "order": 5,
+          "title": "Digital Signature and Authentication Protocols",
+          "topics": [
+            {
+              "id": "01-authentication-requirements-functions-and-mac",
+              "order": 1,
+              "title": "Authentication Requirements, Functions and MACs",
+              "summary": "Attacks that authentication stops, the three authentication functions and message authentication codes."
+            },
+            {
+              "id": "02-digital-signatures-and-authentication-protocols",
+              "order": 2,
+              "title": "Digital Signatures and Authentication Protocols",
+              "summary": "Signature requirements and types, mutual and one way authentication, replay attacks and nonces."
+            },
+            {
+              "id": "03-rsa-and-elgamal-digital-signatures",
+              "order": 3,
+              "title": "RSA and ElGamal Digital Signatures",
+              "summary": "Signing and verification for both schemes with full numerical examples."
+            },
+            {
+              "id": "04-digital-signature-standard",
+              "order": 4,
+              "title": "Digital Signature Standard (DSS/DSA)",
+              "summary": "DSA parameters, signing and verification with a full worked example."
+            },
+            {
+              "id": "05-kerberos",
+              "order": 5,
+              "title": "Kerberos",
+              "summary": "Kerberos version 4 and 5: the authentication server, ticket granting server, tickets, authenticators and message exchange."
+            },
+            {
+              "id": "06-x509-and-public-key-infrastructure",
+              "order": 6,
+              "title": "X.509 Authentication Service and PKI",
+              "summary": "Certificate format, chains of trust, revocation, X.509 authentication procedures and PKI components."
+            }
+          ]
+        },
+        {
+          "id": "06-transport-layer-security-and-ip-security",
+          "order": 6,
+          "title": "Transport Layer Security and IP Security",
+          "topics": [
+            {
+              "id": "01-transport-layer-security-and-ssl",
+              "order": 1,
+              "title": "Transport Layer Security and SSL Architecture",
+              "summary": "Where TLS sits, the SSL protocol stack, sessions and connections, the Record, Change Cipher Spec and Alert protocols."
+            },
+            {
+              "id": "02-tls-handshake-and-key-derivation",
+              "order": 2,
+              "title": "TLS Handshake and Key Derivation",
+              "summary": "The four phase handshake, key exchange methods, master secret, TLS against SSL and TLS 1.3."
+            },
+            {
+              "id": "03-ip-security-architecture",
+              "order": 3,
+              "title": "IP Security Architecture",
+              "summary": "IPsec services, AH and ESP, transport and tunnel modes, Security Associations, SPD, SAD and IKE."
+            },
+            {
+              "id": "04-encapsulating-security-payload",
+              "order": 4,
+              "title": "Encapsulating Security Payload",
+              "summary": "ESP packet format, encapsulation and decapsulation, padding, anti replay window and the two modes."
+            }
+          ]
+        },
+        {
+          "id": "07-email-web-and-system-security",
+          "order": 7,
+          "title": "E-mail, Web and System Security",
+          "topics": [
+            {
+              "id": "01-email-security-and-pgp",
+              "order": 1,
+              "title": "Electronic Mail Security and PGP",
+              "summary": "Email threats, PGP authentication, confidentiality, compression, radix-64, key rings and trust."
+            },
+            {
+              "id": "02-smime",
+              "order": 2,
+              "title": "S/MIME",
+              "summary": "RFC 822, MIME headers and content types, S/MIME functions, algorithms, certificates and comparison with PGP."
+            },
+            {
+              "id": "03-web-security-and-secure-electronic-transaction",
+              "order": 3,
+              "title": "Web Security and Secure Electronic Transaction",
+              "summary": "Web threats and countermeasures, SET participants, dual signature and the purchase flow."
+            },
+            {
+              "id": "04-intruders-and-intrusion-detection",
+              "order": 4,
+              "title": "Intruders and Intrusion Detection",
+              "summary": "Classes of intruders, intrusion techniques, statistical and rule based detection, IDS types, base rate fallacy and honeypots."
+            },
+            {
+              "id": "05-password-management",
+              "order": 5,
+              "title": "Password Management",
+              "summary": "Password storage with salt and slow hashing, attacks, selection strategies and Bloom filters."
+            },
+            {
+              "id": "06-firewalls-and-trusted-systems",
+              "order": 6,
+              "title": "Firewalls and Trusted Systems",
+              "summary": "Firewall design principles, types, configurations, the DMZ, access control models, reference monitor and Bell-LaPadula."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BCSE313L",
+      "title": "Fundamentals of Fog and Edge Computing",
+      "credits": 3,
+      "modules": [
+        {
+          "id": "01-iot-and-new-computing-paradigms",
+          "order": 1,
+          "title": "Internet of Things (IoT) and New Computing Paradigms",
+          "topics": [
+            {
+              "id": "01-iot-and-cloud-centric-iot",
+              "order": 1,
+              "title": "IoT and the Limits of Cloud-Centric IoT",
+              "summary": "What the Internet of Things is, how cloud-centric IoT works, and why it struggles with bandwidth, latency and reliability."
+            },
+            {
+              "id": "02-relevant-technologies",
+              "order": 2,
+              "title": "Relevant Technologies: Cloudlet, MEC, MCC, Mist, Fog and Edge",
+              "summary": "The family of near-user computing paradigms, what each means, and how they differ."
+            },
+            {
+              "id": "03-how-fog-completes-the-cloud",
+              "order": 3,
+              "title": "Fog and Edge Completing the Cloud: SCALE and SCANC",
+              "summary": "The five advantages of fog and edge computing (SCALE) and the five mechanisms that deliver them (SCANC)."
+            },
+            {
+              "id": "04-hierarchy-of-fog-and-edge-computing",
+              "order": 4,
+              "title": "Hierarchy of Fog and Edge Computing",
+              "summary": "Inner-edge, middle-edge and outer-edge layers, the equipment in each, and how to place functions across them."
+            },
+            {
+              "id": "05-business-models",
+              "order": 5,
+              "title": "Business Models of Fog and Edge Computing",
+              "summary": "X as a Service, support service and application service, including IndieFog, with examples and a cost comparison."
+            },
+            {
+              "id": "06-edge-computing-platforms",
+              "order": 6,
+              "title": "Edge Computing Platforms",
+              "summary": "Commercial and open platforms for running fog and edge applications, and how to choose between them."
+            },
+            {
+              "id": "07-opportunities-and-challenges",
+              "order": 7,
+              "title": "Opportunities and Challenges of Fog and Edge Computing",
+              "summary": "Out-of-box experience, open platforms and system management, with the challenges paired to each opportunity."
+            }
+          ]
+        },
+        {
+          "id": "02-challenges-in-federating-edge-resources",
+          "order": 2,
+          "title": "Challenges in Federating Edge Resources",
+          "topics": [
+            {
+              "id": "01-federation-and-networking-challenges",
+              "order": 1,
+              "title": "Federating Edge Resources: Introduction and Networking Challenges",
+              "summary": "Why edge deployments should be federated, the networking challenges this creates, and how SDN addresses them."
+            },
+            {
+              "id": "02-management-resource-and-modelling-challenges",
+              "order": 2,
+              "title": "Management, Resource and Modelling Challenges",
+              "summary": "Discovery, deployment, migration and load balancing in a federated edge, plus resource and simulation challenges."
+            },
+            {
+              "id": "03-c2f2t-and-review-methodology",
+              "order": 3,
+              "title": "Integrated C2F2T: Introduction and Review Methodology",
+              "summary": "The cloud-to-fog-to-thing system, why it must be modelled, and how literature on it is systematically reviewed."
+            },
+            {
+              "id": "04-c2f2t-modelling-techniques",
+              "order": 4,
+              "title": "C2F2T Literature by Modelling Technique",
+              "summary": "Analytical models, Petri nets, integer linear programming and other approaches, each with a worked example."
+            },
+            {
+              "id": "05-c2f2t-by-use-case-scenarios",
+              "order": 5,
+              "title": "C2F2T Literature by Use-Case Scenarios",
+              "summary": "Common application scenarios for cloud-fog-thing models and how to analyse each by technique, metric and objective."
+            },
+            {
+              "id": "06-c2f2t-by-metrics",
+              "order": 6,
+              "title": "C2F2T Literature by Metrics",
+              "summary": "Energy, performance, resource consumption, cost, quality of service and security metrics with formulas."
+            },
+            {
+              "id": "07-threads-and-standards",
+              "order": 7,
+              "title": "Open Research Threads and Standards",
+              "summary": "Open lines of work in C2F2T modelling and the standards bodies and protocols that matter for fog and edge."
+            }
+          ]
+        },
+        {
+          "id": "03-orchestration-of-network-slices",
+          "order": 3,
+          "title": "Orchestration of Network Slices in Fog, Edge, and Clouds",
+          "topics": [
+            {
+              "id": "01-background-and-network-slicing",
+              "order": 1,
+              "title": "Network Slicing: Introduction and Background (5G, SDN, NFV)",
+              "summary": "What a network slice is, the 5G service families, SDN and NFV as building blocks, and the layered slicing framework."
+            },
+            {
+              "id": "02-slicing-in-software-defined-clouds",
+              "order": 2,
+              "title": "Network Slicing in Software-Defined Clouds",
+              "summary": "Network-aware VM management, VM migration planning and VNF management, with the classification of objectives and techniques."
+            },
+            {
+              "id": "03-slicing-management-in-edge-and-fog",
+              "order": 3,
+              "title": "Network Slicing Management in Edge and Fog",
+              "summary": "How SDN and NFV support slicing near the edge, key research architectures, and open problems."
+            },
+            {
+              "id": "04-iov-architecture-and-protocols",
+              "order": 4,
+              "title": "Internet of Vehicles: Architecture and Protocols",
+              "summary": "What IoV is, its communication types, layered architectures and the radio and messaging protocols used."
+            },
+            {
+              "id": "05-iov-seven-layer-security-model",
+              "order": 5,
+              "title": "Seven-Layer Security Model Architecture for IoV",
+              "summary": "The seven layers of the IoV model architecture, their functions, the cross-cutting security layer and threats with defences."
+            },
+            {
+              "id": "06-iov-network-models-challenges-future",
+              "order": 6,
+              "title": "IoV: Network Models, Challenges and Future Aspects",
+              "summary": "The entities and interaction types of IoV network models, the main technical challenges, and future directions."
+            }
+          ]
+        },
+        {
+          "id": "04-optimization-problems",
+          "order": 4,
+          "title": "Optimization Problems in Fog and Edge Computing",
+          "topics": [
+            {
+              "id": "01-preliminaries-and-the-case-for-optimization",
+              "order": 1,
+              "title": "Optimization Preliminaries and the Case for Optimization in Fog",
+              "summary": "Variables, domains, constraints and objectives, multi-objective handling, and why fog systems need optimization."
+            },
+            {
+              "id": "02-formal-modelling-framework",
+              "order": 2,
+              "title": "Formal Modelling Framework for Fog Computing",
+              "summary": "The three-layer model with cloud, edge resources and end devices, their parameters, and how to formulate a problem with it."
+            },
+            {
+              "id": "03-metrics-and-quality-attributes",
+              "order": 3,
+              "title": "Metrics and Further Quality Attributes",
+              "summary": "Performance, resource usage, energy, cost, and the harder-to-measure reliability, security and privacy attributes."
+            },
+            {
+              "id": "04-optimization-along-the-fog-architecture",
+              "order": 4,
+              "title": "Optimization Opportunities along the Fog Architecture",
+              "summary": "Which layers an optimization problem involves, what is being distributed (data, code, tasks), and distributed optimization."
+            },
+            {
+              "id": "05-optimization-along-the-service-life-cycle",
+              "order": 5,
+              "title": "Optimization Opportunities along the Service Life Cycle",
+              "summary": "Design-time, deployment-time and run-time optimization, what is known at each stage and what algorithms fit."
+            },
+            {
+              "id": "06-taxonomy-of-optimization-problems",
+              "order": 6,
+              "title": "Toward a Taxonomy of Optimization Problems in Fog Computing",
+              "summary": "Classifying problems by context, metrics, layers, life-cycle phase and algorithm, with worked classifications and scenario analysis."
+            },
+            {
+              "id": "07-computation-offloading-calculations",
+              "order": 7,
+              "title": "Computation Offloading: Latency and Energy Calculations",
+              "summary": "When to offload a task, with time, energy, break-even bandwidth and partial offloading worked out."
+            }
+          ]
+        },
+        {
+          "id": "05-middleware",
+          "order": 5,
+          "title": "Middleware for Fog and Edge Computing",
+          "topics": [
+            {
+              "id": "01-need-for-middleware",
+              "order": 1,
+              "title": "Need for Fog and Edge Computing Middleware",
+              "summary": "What middleware is, why fog and edge applications need it, and the functions it takes off the developer."
+            },
+            {
+              "id": "02-design-goals",
+              "order": 2,
+              "title": "Design Goals of Fog and Edge Middleware",
+              "summary": "Ad-hoc device discovery, run-time execution environment, minimal task disruption, low overhead, context-aware adaptive design and QoS."
+            },
+            {
+              "id": "03-state-of-the-art-middleware",
+              "order": 3,
+              "title": "State-of-the-Art Middleware Infrastructures",
+              "summary": "Representative middleware for fog and edge, how they differ, and what gaps remain."
+            },
+            {
+              "id": "04-system-model",
+              "order": 4,
+              "title": "Middleware System Model",
+              "summary": "The entities, execution environment, task types and the modules of a fog and edge middleware architecture."
+            },
+            {
+              "id": "05-case-study",
+              "order": 5,
+              "title": "Middleware Case Study: Context-Aware Smart Applications",
+              "summary": "A worked walk-through of middleware in a crowdsensing search, a smart thermostat and an emergency traffic response."
+            }
+          ]
+        },
+        {
+          "id": "06-technologies-in-fog-computing",
+          "order": 6,
+          "title": "Technologies in Fog Computing",
+          "topics": [
+            {
+              "id": "01-fog-data-management",
+              "order": 1,
+              "title": "Fog Data Management",
+              "summary": "The data life cycle in fog, data characteristics, filtering, aggregation, fusion, storage placement and privacy."
+            },
+            {
+              "id": "02-smart-building",
+              "order": 2,
+              "title": "Smart Building: A Fog Deployment Example",
+              "summary": "A smart building with fire alarm, climate and lighting services, its application modules, infrastructure and deployment requirements."
+            },
+            {
+              "id": "03-predictive-analysis-with-fogtorch",
+              "order": 3,
+              "title": "Predictive Analysis with FogTorch",
+              "summary": "How FogTorch estimates QoS assurance and fog resource consumption of deployments using Monte Carlo simulation."
+            },
+            {
+              "id": "04-machine-learning-in-fog",
+              "order": 4,
+              "title": "Machine Learning in Fog Computing",
+              "summary": "Where to train and infer, ML for security and prediction, lightweight models, and a healthcare numerical example."
+            },
+            {
+              "id": "05-data-analytics-in-the-fog",
+              "order": 5,
+              "title": "Data Analytics in the Fog",
+              "summary": "Big data characteristics, kinds of analytics, stream and batch processing, and which analytics belong in the fog."
+            },
+            {
+              "id": "06-data-analytics-in-the-fog-architecture",
+              "order": 6,
+              "title": "Data Analytics in the Fog Architecture",
+              "summary": "Layered architecture for fog big data analytics, functions of a fog node, the processing pipeline and sizing it."
+            }
+          ]
+        },
+        {
+          "id": "07-applications",
+          "order": 7,
+          "title": "Applications of Fog and Edge Computing",
+          "topics": [
+            {
+              "id": "01-fog-computing-in-health-monitoring",
+              "order": 1,
+              "title": "Exploiting Fog Computing in Health Monitoring",
+              "summary": "Three-layer health monitoring architecture, fog services, early warning scoring, and how to present a fog design."
+            },
+            {
+              "id": "02-smart-surveillance-video-processing",
+              "order": 2,
+              "title": "Smart Surveillance: Real-Time Human Object Tracking at the Edge",
+              "summary": "Edge video pipeline, human detection with Haar cascades, HOG with SVM and lightweight CNN, tracking and latency budget."
+            },
+            {
+              "id": "03-fog-computing-for-smart-transportation",
+              "order": 3,
+              "title": "Fog Computing Model for Evolving Smart Transportation",
+              "summary": "Data-driven intelligent transportation, fog architecture, intelligent traffic light case study and orchestration challenges."
+            },
+            {
+              "id": "04-testing-fog-based-iot-applications",
+              "order": 4,
+              "title": "Testing Perspectives of Fog-Based IoT Applications",
+              "summary": "What to test in smart home, health and transport applications, test levels and approaches, and evaluation criteria."
+            },
+            {
+              "id": "05-legal-aspects-of-iot-in-the-fog",
+              "order": 5,
+              "title": "Legal Aspects of Operating IoT Applications in the Fog",
+              "summary": "GDPR concepts applied to fog and IoT: roles, principles, rights, security duties, breaches and fines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BCSE403L",
+      "title": "Digital Image Processing",
+      "credits": 3,
+      "modules": [
+        {
+          "id": "01-digital-image-fundamentals",
+          "order": 1,
+          "title": "Digital Image Fundamentals",
+          "topics": [
+            {
+              "id": "01-introduction-steps-and-components",
+              "order": 1,
+              "title": "Digital Image, Applications, Steps and System Components",
+              "summary": "What a digital image is, where image processing is used, the fundamental processing steps and the parts of an image processing system."
+            },
+            {
+              "id": "02-visual-perception-sensing-and-acquisition",
+              "order": 2,
+              "title": "Visual Perception, Image Sensing and Acquisition",
+              "summary": "How the eye forms and perceives images, and how sensors capture them."
+            },
+            {
+              "id": "03-image-sampling-and-quantization",
+              "order": 3,
+              "title": "Image Sampling and Quantisation",
+              "summary": "Turning a continuous scene into a pixel grid: sampling, quantisation, resolution, storage size and resampling."
+            },
+            {
+              "id": "04-relationships-between-pixels",
+              "order": 4,
+              "title": "Relationships Between Pixels",
+              "summary": "Neighbourhoods, adjacency, paths, connectivity, regions and distance measures."
+            },
+            {
+              "id": "05-mathematical-tools",
+              "order": 5,
+              "title": "Mathematical Tools for Image Processing",
+              "summary": "Elementwise and matrix operations, linearity, arithmetic, set and logical operations, spatial and geometric operations."
+            }
+          ]
+        },
+        {
+          "id": "02-intensity-transformations-and-spatial-filtering",
+          "order": 2,
+          "title": "Intensity Transformations and Spatial Filtering",
+          "topics": [
+            {
+              "id": "01-intensity-transformation-functions",
+              "order": 1,
+              "title": "Basic Intensity Transformations: Negative, Log and Power Law",
+              "summary": "Point operations s = T(r): negative, logarithmic, gamma correction and when to use each."
+            },
+            {
+              "id": "02-piecewise-linear-slicing-and-bit-planes",
+              "order": 2,
+              "title": "Contrast Stretching, Intensity Slicing and Bit Plane Slicing",
+              "summary": "Piecewise linear transformations for stretching contrast, highlighting a range and separating bits."
+            },
+            {
+              "id": "03-histogram-processing-and-equalization",
+              "order": 3,
+              "title": "Histogram Processing and Histogram Equalisation",
+              "summary": "Histograms, the equalisation transform, its derivation and worked numerical examples."
+            },
+            {
+              "id": "04-histogram-matching",
+              "order": 4,
+              "title": "Histogram Matching (Specification)",
+              "summary": "Reshaping an image histogram to a desired one using two equalisations and an inverse mapping."
+            },
+            {
+              "id": "05-spatial-filtering-and-smoothing",
+              "order": 5,
+              "title": "Fundamentals of Spatial Filtering and Smoothing Filters",
+              "summary": "Masks, correlation and convolution, padding, box and Gaussian filters and the median filter."
+            },
+            {
+              "id": "06-sharpening-spatial-filters",
+              "order": 6,
+              "title": "Sharpening Spatial Filters",
+              "summary": "Derivatives, the Laplacian, unsharp masking, high boost filtering and the gradient operators."
+            },
+            {
+              "id": "07-combining-spatial-enhancement-methods",
+              "order": 7,
+              "title": "Combining Spatial Enhancement Methods",
+              "summary": "Chaining sharpening, smoothing, masking and gamma correction when one operation is not enough."
+            }
+          ]
+        },
+        {
+          "id": "03-image-transforms-and-frequency-domain-filtering",
+          "order": 3,
+          "title": "Image Transforms and Filtering in the Frequency Domain",
+          "topics": [
+            {
+              "id": "01-discrete-fourier-transform",
+              "order": 1,
+              "title": "Discrete Fourier Transform",
+              "summary": "1D and 2D DFT, spectrum and phase, key properties and a 4x4 computation by separability."
+            },
+            {
+              "id": "02-discrete-cosine-transform",
+              "order": 2,
+              "title": "Discrete Cosine Transform",
+              "summary": "DCT definition, the 4x4 kernel matrix, computing a transform and why DCT compacts energy."
+            },
+            {
+              "id": "03-smoothing-in-the-frequency-domain",
+              "order": 3,
+              "title": "Frequency Domain Filtering and Smoothing Filters",
+              "summary": "The filtering procedure and ideal, Butterworth and Gaussian low pass filters with worked matrices."
+            },
+            {
+              "id": "04-sharpening-in-the-frequency-domain",
+              "order": 4,
+              "title": "Sharpening in the Frequency Domain",
+              "summary": "High pass filters, choosing order and cut off, the Laplacian, high frequency emphasis and homomorphic filtering."
+            },
+            {
+              "id": "05-wavelet-transform-haar",
+              "order": 5,
+              "title": "Wavelet Transformation: the Haar Transform",
+              "summary": "Haar averaging and differencing, level 1 subbands, reconstruction, denoising and the Haar matrix."
+            }
+          ]
+        },
+        {
+          "id": "04-image-restoration-and-color-image-processing",
+          "order": 4,
+          "title": "Image Restoration and Color Image Processing",
+          "topics": [
+            {
+              "id": "01-degradation-model-and-noise-models",
+              "order": 1,
+              "title": "Degradation and Restoration Model, Noise Models",
+              "summary": "The restoration model and the PDFs of Gaussian, Rayleigh, gamma, exponential, uniform, impulse and Poisson noise."
+            },
+            {
+              "id": "02-spatial-filtering-for-noise",
+              "order": 2,
+              "title": "Restoration in the Presence of Noise Only: Spatial Filtering",
+              "summary": "Mean, order statistic and adaptive filters with numerical comparisons."
+            },
+            {
+              "id": "03-inverse-and-wiener-filtering",
+              "order": 3,
+              "title": "Inverse Filtering and Wiener Filtering",
+              "summary": "Restoring blurred noisy images, estimating the degradation and why the Wiener filter is stable."
+            },
+            {
+              "id": "04-color-fundamentals-and-rgb-cmy-models",
+              "order": 4,
+              "title": "Colour Fundamentals, RGB, CMY and CMYK",
+              "summary": "Primaries, chromaticity, the RGB cube, pigment models, pseudocolour and colour depth."
+            },
+            {
+              "id": "05-hsi-and-hsv-color-models",
+              "order": 5,
+              "title": "HSI and HSV Colour Models and Conversions",
+              "summary": "Conversion formulas between RGB and HSI or HSV, with the three hue sectors worked."
+            },
+            {
+              "id": "06-color-image-smoothing-and-sharpening",
+              "order": 6,
+              "title": "Colour Image Smoothing and Sharpening",
+              "summary": "Per channel and intensity only processing of colour images and how the two differ."
+            }
+          ]
+        },
+        {
+          "id": "05-segmentation-and-morphological-image-processing",
+          "order": 5,
+          "title": "Image Segmentation and Morphological Image Processing",
+          "topics": [
+            {
+              "id": "01-point-line-and-edge-detection",
+              "order": 1,
+              "title": "Point, Line and Edge Detection",
+              "summary": "Segmentation by discontinuity: point and line masks, gradient and Laplacian of Gaussian edges, Canny and edge linking."
+            },
+            {
+              "id": "02-thresholding-based-segmentation",
+              "order": 2,
+              "title": "Thresholding: Global, Otsu and Adaptive",
+              "summary": "Iterative global thresholding and Otsu's method worked step by step, plus variable thresholds."
+            },
+            {
+              "id": "03-region-growing-splitting-and-merging",
+              "order": 3,
+              "title": "Region Growing and Region Splitting and Merging",
+              "summary": "Similarity based segmentation with a worked grow from a seed and a quadtree split and merge."
+            },
+            {
+              "id": "04-segmentation-using-morphological-watersheds",
+              "order": 4,
+              "title": "Segmentation Using Morphological Watersheds",
+              "summary": "Flooding a topographic surface, dam construction, the gradient image and marker control."
+            },
+            {
+              "id": "05-erosion-and-dilation",
+              "order": 5,
+              "title": "Erosion and Dilation",
+              "summary": "Set definitions, structuring elements, worked matrices, duality and boundary extraction."
+            },
+            {
+              "id": "06-opening-and-closing",
+              "order": 6,
+              "title": "Opening and Closing",
+              "summary": "Compound operations that smooth shapes: definitions, properties and worked examples."
+            },
+            {
+              "id": "07-hit-or-miss-transform",
+              "order": 7,
+              "title": "Hit or Miss Transform",
+              "summary": "Exact shape detection using a foreground and a background structuring element, worked on an 8x8 image."
+            },
+            {
+              "id": "08-thinning-thickening-and-skeletonization",
+              "order": 8,
+              "title": "Thinning, Thickening and Skeletonisation",
+              "summary": "Peeling shapes to lines with hit or miss, the dual thickening and the morphological skeleton formula."
+            }
+          ]
+        },
+        {
+          "id": "06-feature-extraction",
+          "order": 6,
+          "title": "Feature Extraction",
+          "topics": [
+            {
+              "id": "01-boundary-preprocessing",
+              "order": 1,
+              "title": "Boundary Preprocessing",
+              "summary": "Boundary following, chain codes, polygon approximation, signatures and skeletons."
+            },
+            {
+              "id": "02-boundary-feature-descriptors",
+              "order": 2,
+              "title": "Boundary Feature Descriptors",
+              "summary": "Length, diameter, curvature, shape numbers, Fourier descriptors and boundary moments."
+            },
+            {
+              "id": "03-homogeneous-region-extraction-and-representation",
+              "order": 3,
+              "title": "Homogeneous Region Extraction, Representation and Descriptors",
+              "summary": "Connected components, run lengths and quadtrees, regional descriptors, moments and principal components."
+            },
+            {
+              "id": "04-histogram-features-and-texture-descriptors",
+              "order": 4,
+              "title": "Histogram Based Features and Texture Descriptors",
+              "summary": "Statistical moments of the histogram and the statistical, structural and spectral views of texture."
+            },
+            {
+              "id": "05-gray-level-co-occurrence-matrix",
+              "order": 5,
+              "title": "Gray Level Co-occurrence Matrix (GLCM)",
+              "summary": "Building GLCMs for the four directions and computing contrast, correlation, energy, homogeneity and entropy."
+            },
+            {
+              "id": "06-local-binary-patterns",
+              "order": 6,
+              "title": "Local Binary Patterns (LBP)",
+              "summary": "The 3x3 LBP code, histograms, uniform and rotation invariant variants."
+            },
+            {
+              "id": "07-sift",
+              "order": 7,
+              "title": "SIFT: Scale Invariant Feature Transform",
+              "summary": "Scale space, difference of Gaussians, keypoint filtering, orientation and the 128 value descriptor."
+            },
+            {
+              "id": "08-surf",
+              "order": 8,
+              "title": "SURF: Speeded Up Robust Features",
+              "summary": "Integral images, box filter Hessian detection, Haar wavelet orientation and descriptor, compared with SIFT."
+            }
+          ]
+        },
+        {
+          "id": "07-image-compression-and-watermarking",
+          "order": 7,
+          "title": "Image Compression and Watermarking",
+          "topics": [
+            {
+              "id": "01-lossless-and-lossy-compression",
+              "order": 1,
+              "title": "Lossless and Lossy Compression",
+              "summary": "Redundancy, compression ratio, entropy, fidelity criteria and the general codec."
+            },
+            {
+              "id": "02-huffman-coding",
+              "order": 2,
+              "title": "Huffman Coding",
+              "summary": "Building optimal prefix codes, computing average length, entropy and efficiency, and decoding."
+            },
+            {
+              "id": "03-arithmetic-coding",
+              "order": 3,
+              "title": "Arithmetic Coding",
+              "summary": "Encoding a whole message as one number by narrowing an interval, and decoding it."
+            },
+            {
+              "id": "04-block-truncation-coding",
+              "order": 4,
+              "title": "Block Truncation Coding (BTC)",
+              "summary": "A lossy block coder that keeps each block's mean and standard deviation using one bit per pixel."
+            },
+            {
+              "id": "05-jpeg",
+              "order": 5,
+              "title": "JPEG Compression",
+              "summary": "The baseline JPEG pipeline with level shift, DCT, quantisation, zigzag scan and entropy coding."
+            },
+            {
+              "id": "06-digital-image-watermarking",
+              "order": 6,
+              "title": "Digital Image Watermarking: Visible and Invisible",
+              "summary": "Purpose, requirements, visible blending, invisible LSB embedding and attacks."
+            },
+            {
+              "id": "07-dwt-based-watermarking",
+              "order": 7,
+              "title": "Digital Watermarking Based on DWT",
+              "summary": "Embedding and extracting a watermark in Haar wavelet subbands, with a full numerical example."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BCSE409L",
+      "title": "Natural Language Processing",
+      "credits": 3,
+      "modules": [
+        {
+          "id": "01-introduction-to-nlp",
+          "order": 1,
+          "title": "Introduction to NLP",
+          "topics": [
+            {
+              "id": "01-what-is-nlp-and-its-applications",
+              "order": 1,
+              "title": "Introduction to NLP and Its Applications",
+              "summary": "What NLP is, understanding versus generation, the processing pipeline and real-life applications."
+            },
+            {
+              "id": "02-ambiguity-in-language",
+              "order": 2,
+              "title": "Ambiguity in Natural Language",
+              "summary": "Lexical, syntactic, semantic, anaphoric and pragmatic ambiguity, with ways to resolve each."
+            },
+            {
+              "id": "03-stages-of-language-analysis",
+              "order": 3,
+              "title": "Morphological, Syntactic, Semantic, Discourse and Pragmatic Analysis",
+              "summary": "What each level of language analysis takes as input, produces and struggles with."
+            },
+            {
+              "id": "04-corpora",
+              "order": 4,
+              "title": "Introduction to Corpora",
+              "summary": "What a corpus is, its types, annotation and the design choices that decide its quality."
+            },
+            {
+              "id": "05-corpus-analysis",
+              "order": 5,
+              "title": "Corpus Analysis",
+              "summary": "Tokens and types, type-token ratio, Zipf's law, concordances and collocations with PMI."
+            }
+          ]
+        },
+        {
+          "id": "02-morphological-analysis-and-pos-tagging",
+          "order": 2,
+          "title": "Morphological Analysis and POS Tagging",
+          "topics": [
+            {
+              "id": "01-sentence-segmentation-and-language-issues",
+              "order": 1,
+              "title": "Sentence Segmentation and Language Specific Issues",
+              "summary": "Finding sentence boundaries and the tokenization problems posed by different languages."
+            },
+            {
+              "id": "02-text-normalization",
+              "order": 2,
+              "title": "Text Normalization",
+              "summary": "Cleaning, tokenization with regular expressions, case folding, lemmatization, stop words and byte pair encoding."
+            },
+            {
+              "id": "03-minimum-edit-distance",
+              "order": 3,
+              "title": "Minimum Edit Distance",
+              "summary": "Levenshtein distance by dynamic programming, with the full table, backtrace and uses."
+            },
+            {
+              "id": "04-stemming-and-porter-stemmer",
+              "order": 4,
+              "title": "Stemming and the Porter Stemmer",
+              "summary": "Rule based suffix stripping, the measure of a word and the Porter steps traced on examples."
+            },
+            {
+              "id": "05-inflectional-and-derivational-morphology",
+              "order": 5,
+              "title": "Inflectional and Derivational Morphology",
+              "summary": "Morphemes, the two kinds of affixation, other word formation processes and how to analyse words."
+            },
+            {
+              "id": "06-finite-state-automata-and-transducers",
+              "order": 6,
+              "title": "Finite State Automata and Transducers",
+              "summary": "FSAs for word formation and FSTs that map between two strings, with formal definitions and ambiguity."
+            },
+            {
+              "id": "07-morphological-analysis-and-generation-with-fsts",
+              "order": 7,
+              "title": "Morphological Analysis and Generation with FSTs",
+              "summary": "Two level morphology, orthographic rule transducers such as e-insertion and k-insertion, and traces."
+            },
+            {
+              "id": "08-introduction-to-pos-tagging",
+              "order": 8,
+              "title": "Introduction to POS Tagging",
+              "summary": "Parts of speech, tagsets, tagging approaches and a maximum entropy tagger."
+            },
+            {
+              "id": "09-hmm-pos-tagging",
+              "order": 9,
+              "title": "Hidden Markov Models for POS Tagging",
+              "summary": "HMM components, the two assumptions, estimating transition and emission tables and scoring a sequence."
+            },
+            {
+              "id": "10-viterbi-decoding",
+              "order": 10,
+              "title": "Viterbi Decoding for HMM",
+              "summary": "The Viterbi recurrence with backpointers, two fully worked trellises and the forward comparison."
+            }
+          ]
+        },
+        {
+          "id": "03-syntax-analysis",
+          "order": 3,
+          "title": "Syntax Analysis",
+          "topics": [
+            {
+              "id": "01-context-free-grammars-and-syntactic-ambiguity",
+              "order": 1,
+              "title": "Context Free Grammars and Syntactic Ambiguity",
+              "summary": "CFG definition, derivations and parse trees, and the kinds of ambiguity that arise in parsing."
+            },
+            {
+              "id": "02-issues-in-cfg-parsing-and-cyk",
+              "order": 2,
+              "title": "Issues with CFG Based Parsing and the CYK Algorithm",
+              "summary": "Limits of CFGs, top down and bottom up problems, Chomsky normal form and a filled CYK chart."
+            },
+            {
+              "id": "03-probabilistic-cfg-and-probabilistic-cyk",
+              "order": 3,
+              "title": "Probabilistic CFGs and Probabilistic CYK",
+              "summary": "Rule probabilities, tree probability and a full probabilistic CYK that resolves an ambiguity."
+            },
+            {
+              "id": "04-shallow-parsing",
+              "order": 4,
+              "title": "Shallow Parsing",
+              "summary": "Chunking with IOB tags, regular expression chunkers, classifier chunkers and evaluation."
+            },
+            {
+              "id": "05-conditional-random-fields",
+              "order": 5,
+              "title": "Conditional Random Fields",
+              "summary": "Linear chain CRFs, feature functions, the normaliser, decoding and a worked calculation."
+            },
+            {
+              "id": "06-dependency-grammar",
+              "order": 6,
+              "title": "Dependency Grammar",
+              "summary": "Head and dependent relations, dependency trees, common relation labels, projectivity and parsing families."
+            },
+            {
+              "id": "07-transition-based-dependency-parsing",
+              "order": 7,
+              "title": "Transition Based Dependency Parsing",
+              "summary": "Arc-standard parsing with stack and buffer, full transition tables, the oracle and arc-eager."
+            },
+            {
+              "id": "08-neural-dependency-parser",
+              "order": 8,
+              "title": "Neural Network Dependency Parser",
+              "summary": "The sparse feature problem, dense inputs, the network with cube activation and a forward pass."
+            }
+          ]
+        },
+        {
+          "id": "04-semantic-analysis",
+          "order": 4,
+          "title": "Semantic Analysis",
+          "topics": [
+            {
+              "id": "01-semantics-and-word-senses",
+              "order": 1,
+              "title": "Semantics, Lexical Semantics and Word Senses",
+              "summary": "Meaning at word and sentence level, lemmas and senses, meaning representations and WordNet."
+            },
+            {
+              "id": "02-relations-between-senses",
+              "order": 2,
+              "title": "Relations Between Word Senses",
+              "summary": "Synonymy, antonymy, hypernymy, meronymy, homonymy, polysemy and related relations."
+            },
+            {
+              "id": "03-word-sense-disambiguation-and-lesk",
+              "order": 3,
+              "title": "Word Sense Disambiguation and the Lesk Algorithm",
+              "summary": "Choosing the right sense: supervised, nearest neighbour and dictionary based methods."
+            },
+            {
+              "id": "04-thesaurus-based-word-similarity",
+              "order": 4,
+              "title": "Word Similarity Using a Thesaurus",
+              "summary": "Path, Leacock-Chodorow, Wu-Palmer, Resnik, Lin and Jiang-Conrath measures over a hierarchy."
+            },
+            {
+              "id": "05-distributional-word-similarity",
+              "order": 5,
+              "title": "Word Similarity Using Distributional Methods",
+              "summary": "Co-occurrence matrices, PPMI, cosine, Jaccard, Dice and overlap, with worked calculations."
+            },
+            {
+              "id": "06-word2vec",
+              "order": 6,
+              "title": "Word2vec",
+              "summary": "CBOW and skip-gram architectures, training pairs, softmax, negative sampling and worked updates."
+            },
+            {
+              "id": "07-fasttext",
+              "order": 7,
+              "title": "fastText Word Embeddings",
+              "summary": "Character n-gram embeddings, how they handle unseen words, training and comparison."
+            },
+            {
+              "id": "08-thematic-roles-and-semantic-role-labelling",
+              "order": 8,
+              "title": "Thematic Roles and Semantic Role Labelling",
+              "summary": "Roles such as agent and theme, selectional restrictions, PropBank, FrameNet and the SRL pipeline."
+            },
+            {
+              "id": "09-pragmatics-and-anaphora-resolution",
+              "order": 9,
+              "title": "Pragmatics and Anaphora Resolution",
+              "summary": "Pragmatic analysis, reference types, constraints, Hobbs' algorithm and coreference models."
+            }
+          ]
+        },
+        {
+          "id": "05-n-gram-modeling-and-word-embeddings",
+          "order": 5,
+          "title": "N Gram Modeling & Word Embeddings",
+          "topics": [
+            {
+              "id": "01-vector-space-representation-and-tf-idf",
+              "order": 1,
+              "title": "Vector Space Representation",
+              "summary": "Bag of words, term-document matrices, TF, IDF, TF-IDF and cosine similarity with a worked example."
+            },
+            {
+              "id": "02-language-models-and-n-grams",
+              "order": 2,
+              "title": "Language Models, N-grams and Parameter Estimation",
+              "summary": "The role of language models, the chain rule, Markov assumption and maximum likelihood estimation."
+            },
+            {
+              "id": "03-evaluating-language-models",
+              "order": 3,
+              "title": "Evaluating Language Models",
+              "summary": "Extrinsic and intrinsic evaluation, perplexity, cross entropy and worked comparisons."
+            },
+            {
+              "id": "04-laplace-and-basic-smoothing",
+              "order": 4,
+              "title": "Basic Smoothing and Laplace Smoothing",
+              "summary": "Add-one and add-k smoothing, reconstituted counts, backoff and interpolation."
+            },
+            {
+              "id": "05-bert",
+              "order": 5,
+              "title": "BERT",
+              "summary": "Transformer encoder, self-attention, input representation, pretraining objectives and fine tuning."
+            }
+          ]
+        },
+        {
+          "id": "06-applications-of-nlp-i",
+          "order": 6,
+          "title": "Applications Of NLP-I",
+          "topics": [
+            {
+              "id": "01-text-categorization-with-naive-bayes",
+              "order": 1,
+              "title": "Text Categorization and Naive Bayes",
+              "summary": "Classification setup, multinomial and binary Naive Bayes with smoothing, a categorical example and metrics."
+            },
+            {
+              "id": "02-sentiment-analysis",
+              "order": 2,
+              "title": "Sentiment Analysis",
+              "summary": "Levels of sentiment, the full pipeline, lexicon and learned methods, negation, aspects and ethics."
+            },
+            {
+              "id": "03-named-entity-recognition",
+              "order": 3,
+              "title": "Named Entity Recognition",
+              "summary": "Entity types, BIO tagging, sequence models, evaluation and adapting to custom entities."
+            },
+            {
+              "id": "04-neural-machine-translation",
+              "order": 4,
+              "title": "Neural Machine Translation and BLEU",
+              "summary": "Encoder-decoder, attention with numbers, decoding, rare terms, personalisation and BLEU."
+            }
+          ]
+        },
+        {
+          "id": "07-applications-of-nlp-ii",
+          "order": 7,
+          "title": "Applications Of NLP-II",
+          "topics": [
+            {
+              "id": "01-text-summarization-and-extractive-methods",
+              "order": 1,
+              "title": "Text Summarization and Extractive Summarization",
+              "summary": "Types of summarization, frequency scoring, TextRank, redundancy control and neural extractive models."
+            },
+            {
+              "id": "02-abstractive-summarization",
+              "order": 2,
+              "title": "Abstractive Summarization",
+              "summary": "Sequence to sequence models, pointer generator, pretrained models, hallucination and hybrid design."
+            },
+            {
+              "id": "03-evaluating-summaries-with-rouge",
+              "order": 3,
+              "title": "Evaluating Summaries with ROUGE",
+              "summary": "ROUGE-1, ROUGE-2 and ROUGE-L with single and multiple references, and their limits."
+            },
+            {
+              "id": "04-information-retrieval-based-question-answering",
+              "order": 4,
+              "title": "Question Answering and IR Based QA",
+              "summary": "QA types, the retrieve and read pipeline, BM25 ranking, span extraction and QA metrics."
+            },
+            {
+              "id": "05-knowledge-based-question-answering",
+              "order": 5,
+              "title": "Knowledge Based Question Answering",
+              "summary": "Triple stores, semantic parsing, entity and relation linking and how it compares with IR based QA."
+            },
+            {
+              "id": "06-question-answering-with-gpt-models",
+              "order": 6,
+              "title": "Question Answering Systems Using GPT Models",
+              "summary": "Autoregressive generation, prompting, decoding settings, retrieval augmented generation, bias and safety."
             }
           ]
         }
