@@ -1,0 +1,83 @@
+{
+  "code": "BITL101L",
+  "title": "Italian",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "Communicate in Italian in their day-to-day life.",
+    "Describe in simple terms (both in written and oral form) aspects of their background, immediate environment and needs.",
+    "Learn crucial aspects of Italian culture and civilization, as well as the role of the Italian economy in the global market."
+  ],
+  "outcomes": [
+    "Use Italian language in everyday conversation.",
+    "Analyze the evolution of Modern European languages, understanding the important connections between English and Neo-Latin languages by using Italian language in written form, thus becoming more conscious of English vocabulary which is derived from Latin and Italian.",
+    "Understand important cultural aspects and socio-economic issues in contemporary Europe, developing their aptitude for critical thinking and adopting an internationally oriented approach in learning.",
+    "Understand the concept of Made in Italy, concerning the world-renowned Italian design, fashion, food, manufacturing, craftsmanship, and engineering industries."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Primicontatti- Basic interaction",
+      "hours": 4,
+      "topics": "Communicative functions:\nSalutare (greetings); chiedere il nome (asking someone’s name); presentarsi (introducing yourself); chiedere e indicare la provenienza (asking and talking about one’s provenance); congedarsi (leaving from a conversation); chiedere il numero di telefono e l’indirizzo e rispondere (sharing personal details such as telephone numbers and addresses); chiedere di ripetereun’informazione (asking someone to repeat a sentence or a piece of information). Grammar and vocabulary skills: pronomi soggetto (subjectpronouns io, tu, Lei); il presente di essere, avere, chiamarsi al singolare (simplepresent tense of the verbs essere, avere, chiamarsi); l'alfabeto (the alphabet); gli articoli determinativi (definite articles il & la); gli aggettivi di nazionalità al singolare (adjectives of nationality - singular); gli interrogativi: come, di dove, quale (interrogatives come, dove, qual); gli aggettivi numerali cardinali da 1 a 20 (numeral cardinal adjectives from one to twenty)."
+    },
+    {
+      "n": 2,
+      "title": "Persone e professioni – People and professions",
+      "hours": 4,
+      "topics": "Communicative functions:\nChiedere e dire l’età(asking and telling someone’s age); indicareoccupazione e luogo di lavoro (share information about one’s profession and work place); chiedere e fornireinformazionipersonali (sharing personal details, such as email, phone number etc.); informarsidelleconoscenzelinguistichealtrui e fornire le proprie (sharing information about one’s spoken languages); scusarsi e ringraziare (excusing oneself, thanking someone); chiedere e dire l'età (asking and telling about someone’s age).\nGrammar and vocabulary skills: verbi regolari in -are (regular verbs - first conjugation); i verbi essere, avere, fare e stare (auxiliaryverbs avere and essere, irreguarverbs fare and stare); i sostantivi al singolare (singularnouns); la negazione (negative clauses); articoli determinativi e indeterminativi (definite and indefinite articles); dimostrativi questo e questa (demonstratives); le preposizioni a e in (prepositions a, in); gli interrogativi che, chi, dove, quanti (interrogatives: what, who, where, howmany); gli aggettivi numerali cardinali fino a 100 (numeral cardinal adjectives up to 100)."
+    },
+    {
+      "n": 3,
+      "title": "Cibi e bevande - Gastronomic culture in Italy",
+      "hours": 4,
+      "topics": "Communicative functions: ordinare al bar e al ristorante (placing an order at a restaurant/café/bar); chiedere e ordinarequalcosa in modo cortese (asking something politely); chiederequalcosachemancasultavolo (making special requests to a waiter); chiedere il conto (requesting the bill); fare una prenotazionetelefonica (making a reservation over phone); compitare (spelling a name/address).\nGrammar and vocabulary skills: i verbi regolari in -ere (regular verbs - second conjugation); i verbi volere e preferire (irreguarverbs volere and preferire); il plurale dei sostantivi (pluralnouns); articoli determinativi plurali (plural definite articles); bene e buono (adverb bene and adjective buono); gli interrogativi che cosa, quali, quante (interrogative forms: what, which one, howmany)."
+    },
+    {
+      "n": 4,
+      "title": "Tempo libero, attivitaabituali - Free time and routine activities",
+      "hours": 4,
+      "topics": "Communicative functions: parlare del tempo libero (discussing about free time and leisure); parlaredellafrequenza con cui si fa qualcosa (talking about the frequency of a certain activity). Grammar and vocabulary skills: i verbi regolari in -ire (regular verbs - thirdconjugation); i verbi andare, giocare, leggere e uscire (verbs andare, giocare, leggere and uscire); gli avverbi di frequenza (adverbs of frequency)."
+    },
+    {
+      "n": 5,
+      "title": "La casa e la stanza d’albergo - Describing a room and everyday objects",
+      "hours": 4,
+      "topics": "Communicative functions:\nDescrivereun’abitazione (describing a home); descrivereiservizi di un albergo (describing a hotel room and the services available); recensire un albergo (writing a simple hotel review); chiedereassistenza (asking for someone’s assistance).\nGrammar and vocabulary skills: iverbiregolari in -ire con -isc (regular verbs - third conjugation in -isc)c’ / ci sono (usage of there is / there are); iverbipotere / venire (to be able to, to come); le preposizioni di tempo da... a (prepositions da... a); le preposizioniarticolate (articulated prepositions); imesidell’anno (months of the year); aggettivinumeraliordinali (ordinal numeral adjectives): l'interrogativoquanto (usage of quanto); i numeri cardinalimaggiori di 100 (cardinal numerals above 100); la data (date and time)."
+    },
+    {
+      "n": 6,
+      "title": "Spazio e tempo – Space and Time",
+      "hours": 4,
+      "topics": "Communicative functions: descriverela propria citta(describing one’s city); chiedereun’informazione e reagire (asking for directions in an interactive way); descrivere un percorso (describing a route); rammaricarsi/scusarsi (expressing regret/apologizing); indirizzarequalcunoadaltrepersone (giving directions); parlaredegliorari di apertura e chiusura (talking about opening hours); parlare del tempo atmosferico (talking about weather).\nGrammar and vocabulary skills: ci e il verbo andare (usage of the particle ci in combination with the verb to go); la concordanza degli aggettivi con i sostantivi (adjective-noun agreement); gli aggettivi in -co/- ca (adjectivesending in -co and -ca); il partitivo - l’articolo indeterminativo al plurale (partitives and quantitatives); molto (usage of molto); i verbi dovere e sapere (the verbs dovere and sapere); un...? / dov’ il...? (usage of isthere a...? / whereis the...?); gli interrogativi quando e dove (interrogatives: when&where); l'orario - a che ora...? (usage of a cheora...? - at what time...?)."
+    },
+    {
+      "n": 7,
+      "title": "Parliamo di me – Habits and Preferences",
+      "hours": 4,
+      "topics": "Communicative functions: parlare di gusti e preferenze (talking about preferences and one’s tastes); esprimereaccordo e disaccordo (expressing agreement and disagreement); chiedere e dire l'ora (asking and telling the time).\nGrammar and vocabulary skills: preposizioni in, a, con (prepositions in, a, con); i giorni della settimana (days of the week); mi piace/mi piacciono (usage of mi piace); l'interrogativo perché (the interrogative perché)."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "L. Ziglio, G. Rizzo, Nuovo Espresso 1: Libro dello studente e esercizi, 2018(under license of ALMA, Italy), ISBN: 978-9386862853,Goyal Publishing House, New Delhi."
+  ],
+  "references": [
+    "C.M. Naddeo, E. Orlandino, Dieci lezioni di italiano – Corso di lingua italiana per stranieri A1, 2020, ALMA edizioni, Florence (Italy)."
+  ],
+  "evaluation": [
+    "CAT, Digital Assignment, Quiz, FAT."
+  ],
+  "scanned": true
+}

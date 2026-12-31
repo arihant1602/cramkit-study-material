@@ -1,0 +1,88 @@
+{
+  "code": "BCSE405L",
+  "title": "Advanced Java Programming",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To demonstrate the use of Object Oriented Programming and threads concepts in Java.",
+    "To familiarize students with Graphical user interface, networking, distributed application, web development using servlet and JSP.",
+    "To impart the core features of spring and hibernate framework."
+  ],
+  "outcomes": [
+    "Choose the appropriate OOP technique for solving the given problem and use multithreads when required.",
+    "Design Graphical User Interface using JavaFX.",
+    "Build applications using java networking concepts and Deploy distributed applications using RMI.",
+    "Design, Develop and Deploy dynamic web applications using Servlets with JDBC.",
+    "Design and Develop applications using JSP and Enterprise Java Bean.",
+    "Recognize the capabilities of java framework to facilitate solving industrial applications using Spring and Hibernate framework."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Java Fundamentals and Multithreading",
+      "hours": 7,
+      "topics": "Java Fundamentals- Class, Packages and Interface. Multi threading: thread life-cycle, thread creation, thread priorities, thread scheduler, thread pool, thread group, synchronization and Inter thread communication."
+    },
+    {
+      "n": 2,
+      "title": "Java FX",
+      "hours": 6,
+      "topics": "JavaFX architecture, life cycle, collections, event, utilities, scene control, FXML and Webview."
+    },
+    {
+      "n": 3,
+      "title": "Java Networking and RMI",
+      "hours": 6,
+      "topics": "Java Networking – TCP - UDP - InetAddress and Ports - Socket Programming. Java Remote Method Invocation – Invocation concept – Remote Interface – Passing Objects - Client Side and Server side RMI Process."
+    },
+    {
+      "n": 4,
+      "title": "Servlets with Database Connectivity",
+      "hours": 5,
+      "topics": "Java Servlets - MVC Architecture - Container Architecture - Controller Components – Dynamic Forms – Servlet Context - The JDBC API: The API components, database operations like creating tables, CRUD(Create, Read, Update, Delete) operations using SQL – JDBC Drivers."
+    },
+    {
+      "n": 5,
+      "title": "Java Server Pages and Enterprise Java Beans",
+      "hours": 7,
+      "topics": "JSP Scripting Elements – Tags - Variables and Objects – Methods – Control Statements – User Sessions – Cookies – Session Objects – JSTL and Servlets with JSP. Enterprise JavaBeans: Deployment Descriptors – Session JavaBean – Entity JavaBean – Message and Driven Bean."
+    },
+    {
+      "n": 6,
+      "title": "Spring Framework",
+      "hours": 6,
+      "topics": "Introduction to Spring – Bean scope and lifecycle —Bean Definition Inheritance - Dependency injection – Spring MVC: Building spring web Apps - Creating controllers and views. Introduction to docker, deploying spring boot with docker."
+    },
+    {
+      "n": 7,
+      "title": "Hibernate Framework",
+      "hours": 6,
+      "topics": "Introduction to Hibernate – Architecture, Lifecycle, Configuration, Session and Persistent class, Hibernate Query Languages and Criteria queries. Spring Hibernate Integrations."
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Herbert Schildt, \"Java: The Complete Reference”, 11th Edition, McGraw-Hill Publishers, 2019.",
+    "Santosh Kumar K \"JDBC 4.2, Servlet 3.1, and JSP 2.3 Includes JSF 2.2 and Design Patterns, Black Book”, 2nd Edition, DT Editorial Services, 2016."
+  ],
+  "references": [
+    "Santosh Kumar K \"Spring and Hibernate\"”, Mc.Graw Hill Education, 2017.",
+    "Dreamtech Press \"Core and Advanced Java, Black Book\", DT Editorial Services, 2018."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ],
+  "scanned": true
+}

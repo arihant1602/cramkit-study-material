@@ -1,0 +1,76 @@
+{
+  "code": "BAHUM106",
+  "title": "Micro Economics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the basic principles, concepts, and tools of microeconomics that explain consumer and producer behavior",
+    "To integrate theoretical knowledge with quantitative and qualitative evidence for effective decision making",
+    "To evaluate the consequences of market structure, pricing and competition at the domestic and global levels"
+  ],
+  "outcomes": [
+    "Explain the core concepts and principles of microeconomics, including scarcity, choice, and opportunity cost.",
+    "Apply the concepts of demand, supply, and elasticity to determine market equilibrium and price changes.",
+    "Interpret consumer and producer equilibrium using indifference curves, isoquants, and isocost analysis.",
+    "Analyze production, cost, and revenue relationships to identify optimal output and efficiency levels.",
+    "Compare and analyze the behavior of firms under different market structures such as perfect competition, monopoly, and oligopoly."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Microeconomic Principles",
+      "hours": 8,
+      "topics": "Introduction to Economics - Definition (Wealth, Welfare, Scarcity and Growth); Central Problems of an Economy; Ten Principles of Economics; Positive versus Normative Approaches; Production Possibility Frontier."
+    },
+    {
+      "n": 2,
+      "title": "Consumer Behavior",
+      "hours": 9,
+      "topics": "Utility- Cardinal versus Ordinal approach - Law of Diminishing Marginal Utility - Consumer Equilibrium-Indifference curve analysis -Demand Analysis - Law of Demand - Shift in Demand - Supply Analysis- Law of supply- Shift in Supply - Market equilibrium - Elasticity of Demand - Elasticity of supply."
+    },
+    {
+      "n": 3,
+      "title": "Production Function",
+      "hours": 8,
+      "topics": "Production Function- Law of Variable Proportion and Law of Returns to Scale - Scale of Production - Economies and Diseconomies of Scale - Cobb Douglas and CES production function - Producer Equilibrium- Iso-quant and Iso-cost."
+    },
+    {
+      "n": 4,
+      "title": "Cost and Revenue Function",
+      "hours": 9,
+      "topics": "Cost Functions - Short Run and Long Run cost - Traditional and Modern theory of Costs - Revenue Functions: Types - Perfect and Imperfect Markets - Break-even analysis."
+    },
+    {
+      "n": 5,
+      "title": "Market Structure",
+      "hours": 9,
+      "topics": "Market Characteristics - Perfect Competition - Equilibrium of firm and Industry - Imperfect Competition-Monopoly and Monopolistic competition - Equilibrium of firm and Industry - Duopoly - Oligopoly- Kinked Demand Curve - Game theory - Nash Equilibrium."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest Lecture by Academic / Industry Experts"
+    }
+  ],
+  "textbooks": [
+    "N. Gregory Mankiw , \"Principles of Microeconomics\", South-western Cengage Learning Publisher, 10th Edition, 2025",
+    "H.L.Ahuja, \"Modern Micro Economics – Theory and Applications\", S.Chand Publication, 19th Edition, 2022"
+  ],
+  "references": [
+    "Jeffrey M Perloff , \"Microeconomics\", Pearson Education, 17th Edition, 2019 Dominick Salvatore , \"Managerial Economics Principles and World Wide Applications\", Oxford University Press, 9th Edition, 2020",
+    "Varian H.R. , \"Intermediate Microeconomics: A Modern Approach \", East West Press Pvt., Ltd, New Delhi , 9th Edition, 2015",
+    "Campbell R., Stanley L. Brue, Sean Masaki Flynn, Bibek Ray Chaudhuri , \"Microeconomics\", McGraw Hill, India, 22th Edition, 2021",
+    "Robert S Pindyck, Daniel L Rubinfeld, Prem L Mehta , \"Microeconomics\", Pearson Education, 7th Edition, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Group Discussion, Presentation"
+  ]
+}

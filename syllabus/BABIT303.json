@@ -1,0 +1,74 @@
+{
+  "code": "BABIT303",
+  "title": "Biochemical Engineering",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Understand and apply reaction kinetics and thermodynamics",
+    "Explore the principles of enzyme kinetics and evaluate the impact of environmental factors on enzyme activity and performance",
+    "Investigate the operation and design of different types of reactors"
+  ],
+  "outcomes": [
+    "Understand and apply the fundamental concepts of chemical reaction kinetics",
+    "Demonstrate knowledge of thermodynamic principles in various reactions",
+    "Analyze reaction rates and apply the integral method in different type of reactions",
+    "Interpret the mechanisms and kinetics of enzyme-substrate reactions",
+    "Evaluate the design and performance of various reactors for effective reactor operation and optimization"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Kinetic Theory and Applications",
+      "hours": 8,
+      "topics": "Classification of reactions, Rate of reaction; Elementary and non-elementary reactions; Molecularity and order of reaction; Rate constant; Kinetic theory of non- elementary reactions; Temperature dependency from Arrhenius law; Applications in agricultural, bioprocesses, Biopharmaceuticals, Food, dairy, and Environmental applications."
+    },
+    {
+      "n": 2,
+      "title": "Chemical Reaction Thermodynamics",
+      "hours": 9,
+      "topics": "Work and heat; Concept of internal energy; Laws of thermodynamics; Enthalpy; Entropy; Gibbs free energy; Chemical equilibrium; Relationship between Gibbs free energy and equilibrium constant."
+    },
+    {
+      "n": 3,
+      "title": "Chemical Reaction Kinetics",
+      "hours": 9,
+      "topics": "Constant-volume batch reactor; Integral method of analysis of data; Irreversible zero-order reactions; Unimolecular reactions; Second order reaction; Empirical rate equations of nth order; Half-life period; Reactions in parallel; Series reaction."
+    },
+    {
+      "n": 4,
+      "title": "Enzymatic Reaction Kinetics",
+      "hours": 9,
+      "topics": "Characteristics of an enzyme; Application of enzymes; Kinetics of enzyme substrate reaction: Michaelis–Menten approach; Estimation of the kinetic parameters; Differential method of analysis for enzyme kinetics; Enzyme inhibition; Types of reversible inhibition; Non-competitive inhibition; Un-competitive inhibition; Mixed inhibition, Determination of inhibitor constants; Factors affecting enzymatic reactions: Effect of pH, Temperature and Shear."
+    },
+    {
+      "n": 5,
+      "title": "Reactor Analysis",
+      "hours": 8,
+      "topics": "Isothermal batch reactor; Batch reactor sizing; Space-time; Space-velocity; Continuous stirred tank reactor; Plug flow reactor; Design equation; Graphical solutions of batch, PFR and CSTR using batch concentration/conversion data."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Industry Expert Lectures"
+    }
+  ],
+  "textbooks": [
+    "Debabrata Das and Debayan Das, \"Biochemical Engineering: An Introductory Textbook\", Jenny Stanford, 2019"
+  ],
+  "references": [
+    "Wei-Shou Hu, \"Engineering Principles in Biotechnology\", John Wiley & Sons, 2017",
+    "Octave Levenspiel, \"Chemical Reaction Engineering\", Wiley, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Presentaion"
+  ]
+}

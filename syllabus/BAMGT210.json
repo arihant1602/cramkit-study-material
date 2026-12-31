@@ -1,0 +1,72 @@
+{
+  "code": "BAMGT210",
+  "title": "Consumerism: Consumption Culture, and Consumer Rights",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Provide students with a comprehensive understanding of the evolution, foundations, and key concepts in consumerism and consumption culture.",
+    "Learn the psychological, sociological, economic, and legal dimensions influencing consumer behavior and rights in contemporary society.",
+    "Understand critical perspectives on digital consumption, data privacy, ethical and sustainable consumption, and the legal frameworks protecting consumer rights."
+  ],
+  "outcomes": [
+    "Explain foundational concepts of consumerism, materialism, and culture in historical and modern contexts.",
+    "Interpret consumer psychology in relation to emerging real-world issues.",
+    "Use the evolution of consumer rights, protection, legal frameworks, and regulatory enforcement mechanisms.",
+    "Analuze of digital consumption trends, data rights, and challenges of privacy in a tech-driven world.",
+    "Assess ethical and sustainable consumption models, including fair trade and corporate social responsibility."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Consumerism and Consumption Culture",
+      "hours": 9,
+      "topics": "Historical development-Key concepts (needs vs. wants, materialism, mass production) -Theories in Consumerism Economic, Sociological and Psychological, Advertising/Marketing role in consumerism"
+    },
+    {
+      "n": 2,
+      "title": "Consumer Psychology and Decision Making",
+      "hours": 9,
+      "topics": "Consumer Psychology and Decision-Making - Social and cultural influences - Cognitive biases, risk perception, mental accounting - Qualitative/Quantitative approaches, big data analytics for Decision-Making"
+    },
+    {
+      "n": 3,
+      "title": "Consumer Rights Protection and Legal Frameworks",
+      "hours": 8,
+      "topics": "Evolution of consumer rights - Legal frameworks and regulations - Enforcement and Regulatory bodies, Dispute and Resolution policies -online complaints and grievance handling guidelines"
+    },
+    {
+      "n": 4,
+      "title": "Digital Consumption and Data Rights",
+      "hours": 9,
+      "topics": "E-commerce evolution, platform economies, subscription models, VR/AR - Post-pandemic changes in consumerism - Influence of AI, IoT, cryptocurrency and digital payment platforms - Data rights: privacy, personal data, algorithmic influence, surveillance capitalism"
+    },
+    {
+      "n": 5,
+      "title": "Ethical and Sustainable Consumption",
+      "hours": 8,
+      "topics": "Lifecycle, circular economy, climate change - Fair trade, ethical sourcing, labor rights - Corporate social responsibility, consumer activism, minimalism - Policy interventions and role of organizations"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Guest Lecture and Recent Trends"
+    }
+  ],
+  "textbooks": [
+    "Jean Baudrillard , \"The Consumer Society: Myths and Structures\", SAGE Publications, 1st Edition, 2017"
+  ],
+  "references": [
+    "Mark Burdon , \"Digital Data Collection and Information Privacy Law\", Cambridge University Pres, 1st Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Group Discussion, Course Project"
+  ]
+}

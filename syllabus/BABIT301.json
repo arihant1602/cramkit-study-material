@@ -1,0 +1,75 @@
+{
+  "code": "BABIT301",
+  "title": "Environmental Biotechnology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BABIT102 - Microbiology",
+  "objectives": [
+    "Build a basic knowledge on environmental pollution and to develop microbes for biodegradation and inculcate fundamental concepts for understanding microbial sustainable technologies to remove the pollutants.",
+    "Apply scientific and technological concepts for industrial waste water treatment.",
+    "Inculcate recent technological advancements in bioremediation.and understanding the importance of bioenergy and bioproducts in sustainable development goals"
+  ],
+  "outcomes": [
+    "Describe biological treatment process to treat solid waste.",
+    "Conceive the basic concepts of microbial potential for degradation of organic pollutants.",
+    "Outline the type of bioremediation involved in wastewater treatment.",
+    "Interpret the role of microbes in specific pollution problems and in producing bioproducts.",
+    "Identify the importance of plant biomass which can be converted to fermentable substances and transformed into biofuels."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Waste Management and microbes for degradation",
+      "hours": 9,
+      "topics": "Sources of pollution: Pollutants in solid and liquid waste; Types and characterization; Biodegradation of xenobiotic compounds; Hydrocarbon: Biodegradation of In-situ and Ex situ; Testing for biodegradability; Effective Microbe Technology; Biofilms."
+    },
+    {
+      "n": 2,
+      "title": "Technologies in Bioremediation",
+      "hours": 8,
+      "topics": "Technologies in bioremediation – Advantages and Limitations: Phytoremediation; Phycoremediation; Mycoremediation; Genetically Engineered Microbes (GEM’S) in treatment of waste; Biosafety."
+    },
+    {
+      "n": 3,
+      "title": "Waste Water Treatment and Disposal",
+      "hours": 8,
+      "topics": "Large scale processes: Activated sludge process (suspended growth); Trickling filters (Attached growth); Rotating biological contactors; Anaerobic processes; Removal of nitrogen and phosphorous."
+    },
+    {
+      "n": 4,
+      "title": "Emerging Techniques in Specific Pollution Problems",
+      "hours": 9,
+      "topics": "Metal microbe interaction; Biosensors in environmental analysis; Biopulping; Treatment of industrial wastewater; Bioreactors in bioremediation; Metagenomics in microbial diversity."
+    },
+    {
+      "n": 5,
+      "title": "Bioenergy and Eco friendly Bioproducts",
+      "hours": 9,
+      "topics": "Biomass resources for fuel generation; Biogas and biodiesel as energy source; Alcohol as fuel; Biological hydrogen generation; Microbial fuel cell; Biopesticides; Biofertilizers (PGPR); Recent advances in environmental biotechnology."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Alok Kumar Srivastav and Priyanka Das, \"Environmental Biotechnology (Approach To Sustainable Development) \", Namya press, 1st Edition, 2023",
+    "Rajendran P and Gunasekaran , \"Microbial Bioremediation\", MJP Publishers, 1st Edition, 2024"
+  ],
+  "references": [
+    "Kumar R, Sharma A K, \"Advances in Environmental Biotechnology\", Springer, 1st Edition, 2017",
+    "Gupta RK and Singh SS, \"Environmental Biotechnology: A new Approach\", Daya Publishing House, 1st Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentaion"
+  ]
+}

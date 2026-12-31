@@ -1,0 +1,78 @@
+{
+  "code": "BACSE109",
+  "title": "Foundations of Quantum Mechanics and Technologies",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BACSE108",
+  "objectives": [
+    "To build a working understanding of the postulates, mathematical tools, and physical interpretation of quantum mechanics at an introductory-rigorous level.",
+    "To develop familiarity with density operators, quantum statistics, and the distinction between classical and quantum information.",
+    "To provide a conceptually accurate, hardware-aware survey of quantum computation, communication, and sensing technologies."
+  ],
+  "outcomes": [
+    "Explain the postulates of quantum mechanics and analyze quantum systems using Dirac notation and time evolution.",
+    "Represent quantum states using density operators and explain entanglement, no-cloning, and quantum statistics.",
+    "Describe qubits, quantum gates, hardware platforms, and quantum computational complexity.",
+    "Discuss quantum communication and quantum sensing principles and applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Conceptual Foundations of Quantum Mechanics",
+      "hours": 9,
+      "topics": "Classical mechanics recap: description of system, state, phase-space, and state evolution - Classical mechanics and its limitations, why classical physics fails - blackbody radiation and the ultraviolet catastrophe, the photoelectric effect - Experiments revealing quantum nature - Wave-Particle Duality: De-Broglie's Hypothesis and Electron Diffraction, The Double-Slit Experiment - Quantisation and Discreteness: The Stern-Gerlach Experiment - Quantum Entanglement and Non-locality: The EPR Paradox, Bell's Theorem - Key distinction between classical and quantum systems: superposition, Tunnelling, entanglement, measurement, and probabilistic interpretation."
+    },
+    {
+      "n": 2,
+      "title": "Quantum Dynamics Measurement and Model Systems",
+      "hours": 10,
+      "topics": "Postulates of quantum mechanics: state space, observables, measurement, time evolution, and composite systems - Unitary evolution; Schrodinger, Heisenberg, and interaction pictures - Density operator formalism: pure states, mixed states, and reduced density matrix - Superposition - entanglement - the no-cloning theorem - Applications of the postulates: Particle in a box, Quantum harmonic oscillator, Hydrogen atom, Spin-half systems."
+    },
+    {
+      "n": 3,
+      "title": "Quantum Statistics Information and Complexity",
+      "hours": 9,
+      "topics": "Thermal Physics: Review of thermodynamic laws, thermal equilibrium and Gibbs principle, classical and quantum harmonic oscillators in equilibrium, Bose-Einstein and Fermi-Dirac distributions - Quantum Information Foundations: Shannon entropy and classical information theory, introduction to quantum information, decoherence and noise in quantum systems, Kraus operators as an introductory concept - Computational Complexity Overview: Qualitative model of computation and Turing machines, time and space complexity, P vs NP, quantum complexity classes BQP and QMA at a conceptual level, post-quantum cryptography overview."
+    },
+    {
+      "n": 4,
+      "title": "Quantum Computation and Hardware Platforms",
+      "hours": 8,
+      "topics": "Qubits versus classical bits: superposition, measurement, and the Bloch sphere revisited - Review of classical logic gates - quantum gates and circuits: X, Y, Z, H, CNOT, and Toffoli - DiVincenzo criteria for physical qubit realization - Physical platforms: qualitative survey with key distinguishing features - Solid-state: semiconductor quantum dots and spins, superconducting charge, flux, and phase qubits - Atomic and ionic: trapped ions, neutral atoms, and Rydberg atoms - Photonic and NMR-based: linear optical qubits and NV centres - Topological qubits: proposal and advantage - quantum advantage, current error correction strategies - Quantum simulation as a near-term application."
+    },
+    {
+      "n": 5,
+      "title": "Quantum Communication Sensing and Applications",
+      "hours": 7,
+      "topics": "Quantum Communication: Basics of digital and quantum communication, quantifying information; security - eavesdropping, and key ideas of QKD including BB84 - terrestrial fibre-based, free-space, and satellite-based implementations, current achievements in the field - Quantum Sensing: Principles of quantum sensing and the role of entanglement and squeezing, photon generation and detection including single and entangled photons, selected applications: gravimetry, atomic clocks, and magnetometry - overview of the current quantum sensing ecosystem."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Griffiths, D. J, \"Introduction to Quantum Mechanics\", Cambridge University Press, 3rd Edition, 2024",
+    "Shankar, R, \"Principles of Quantum Mechanics\", Springer, 2nd Edition, 2014",
+    "Manenti, R. and Motta, M., \"Quantum Information Science\", Oxford University Press, 1st Edition, 2023",
+    "Nielsen, M. A. and Chuang, I. L, \"Quantum Computation and Quantum Information\", Cambridge University Press, 10th Edition, 2010"
+  ],
+  "references": [
+    "Pathak, A., \"Elements of Quantum Computation and Quantum Communication\", CRC Press, 1st Edition, 2015",
+    "Kaye, P., Laflamme, R. and Mosca, M, \"An Introduction to Quantum Computing\", Oxford University Press, 1st Edition, 2006",
+    "Ash, R. B, \"Information Theory\", Dover Publications, 1st Edition, 2003",
+    "Sipser, M., \"Introduction to the Theory of Computation\", Cengage Learning, 3rd Edition, 2014",
+    "Pathria, R. K. and Beale, P. D, \"Statistical Mechanics\", Academic Press, 4th Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

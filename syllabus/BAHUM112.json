@@ -1,0 +1,77 @@
+{
+  "code": "BAHUM112",
+  "title": "Psychology in Everyday Life",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce principles of psychology for enhancing holistic well-being.",
+    "To instill self-awareness and inculcate strategies to enhance self-esteem, self-confidence, problem-solving skills and overcome self-defeating behaviours.",
+    "To facilitate understanding of occupational well-being and maintain work life balance."
+  ],
+  "outcomes": [
+    "Explore the nature of the self and appreciate its importance in achieving personal and social adjustment.",
+    "Strengthen communication competence and promote harmonious interactions with others.",
+    "Articulate the factors contributing to stress, evaluate its effects on health and behaviour.",
+    "Evaluate various coping mechanisms and apply them effectively to manage stress and adversity.",
+    "Utilize positive personality attributes to maintain personal work life balance and create virtuous institutions."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Adjustment in modern life and the concept of Self",
+      "hours": 9,
+      "topics": "Adjustment-definition, Adjutment and technology - Improving Academic performance-Nature of self-concept - factors shaping the self-concept - self-discrepancies - coping with self-discrepancies - Self-esteem: importance of self-esteem - development of self-esteem - building self-esteem - Self-regulation: self-efficacy - developing self-efficacy - self-defeating behaviour and strategies to overcome - self-presentation - Self-care."
+    },
+    {
+      "n": 2,
+      "title": "Interpersonal Communication",
+      "hours": 8,
+      "topics": "Interpersonal communication: Definition - Social media, technology and communication - Effective Communication: conversational skills - self-disclosure - effective listening - Communication Problems: communication apprehension- Barriers to Effective Communication - Interpersonal conflict: styles of managing conflict - dealing constructively with conflict - Communication styles: Aggressive/Passive/Passive-Aggressive/ Assertive - developing an assertive communication style."
+    },
+    {
+      "n": 3,
+      "title": "Stress, lifestyle and health",
+      "hours": 9,
+      "topics": "Nature of stress - major Sources of Stress: frustration - internal conflict, change, pressure- adjustment and technology - Potential effects of stress: impaired task performance - disruption of cognitive functioning - burnout - psychological problems and disorders - physical illness - Factors influencing stress tolerance: social support - hardiness & optimism - reducing stress through self-control- Stress, Personality and Illness - Habits, Lifestyles, and Health: smoking, Drinking, Overeating and obesity - Binge eating and binge watching-poor nutrition - Digital health."
+    },
+    {
+      "n": 4,
+      "title": "Coping Processes",
+      "hours": 8,
+      "topics": "Concept of coping - Common coping patterns of limited value: giving up, Fight and flight-acting aggressively - indulging yourself- blaming yourself - using defensive coping - Nature of constructive coping: appraisal-focused constructive coping - problem-focused constructive coping - emotion-focused constructive coping - using time more effectively."
+    },
+    {
+      "n": 5,
+      "title": "Work life balance",
+      "hours": 9,
+      "topics": "Coping with occupational hazards: job stress - sexual harassment - POSH Act 2013 - unemployment - Work-life balance: workaholism - work and family roles - leisure and recreation - beyond the screen time - winning strategies for career success - Positive Individual traits: Hope, Resilience, Grit and Gratitude - Positive Institutions: Positive workplaces, Virtuous Institutions-vision-Mission of life"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lectures by industry experts"
+    }
+  ],
+  "textbooks": [
+    "Weiten, W., Dunn, D. S., & Hammer, E. Y., \"Psychology applied to modern life: Adjustment in the 21st century\", United States, Cengage, 13th Edition, 2023",
+    "DeWall, C. N., & Myers, D. G., \"Psychology in everyday life \", Worth Publishers, 4th Edition, 2016"
+  ],
+  "references": [
+    "Rathus,S.A., \"Psychology Principles in Practice\", Holt Mcdougal (Corporate), 1st Edition, 1998",
+    "Bolles, R. N., & Brooks, K., \"What color is your parachute? 2022: Your guide to a lifetime of meaningful work and career success. \", Ten Speed Press., 1st Edition, 2022",
+    "Sapolsky, R. M., \"Why zebras don’t get ulcers: The acclaimed guide to stress, stress-related diseases, and coping\", W. H. Freeman., 3rd Edition, 2004",
+    "Suzuki, W., \"Good anxiety: Harnessing the power of the most misunderstood emotion. \", Simon & Schuster, 1st Edition, 2021",
+    "Baumeister, R. F., \"The self explained: Why and how we become who we are.\", Guilford Press., 1st Edition, 1999"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

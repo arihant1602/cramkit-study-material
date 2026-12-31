@@ -1,0 +1,124 @@
+{
+  "code": "BAMEE310",
+  "title": "Fundamentals of Mechatronics Systems",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To provide a foundational understanding of mechatronics by integrating principles from mechanical, electrical, electronics, and computer engineering.",
+    "To develop the skills to design, model, and analyze mechatronic systems using appropriate sensors, actuators, and control components.",
+    "To apply mechatronic concepts in real-world scenarios through problem-solving, system integration, and practical implementation."
+  ],
+  "outcomes": [
+    "Explain the fundamental concepts of mechatronics, system components, and modeling techniques.",
+    "Analyze the characteristics and applications of sensors, actuators, and signal conditioning circuits.",
+    "Apply data acquisition methods and control strategies for effective system integration.",
+    "Design and simulate mechatronic subsystems using appropriate tools and methodologies.",
+    "Develop and evaluate a basic mechatronic system prototype for industrial or real-world applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Mechatronics and measurement system",
+      "hours": 8,
+      "topics": "Basic definitions - Key elements of mechatronics - Example: Automobile as a Mechatronic System - Historical Development and Definition of Mechatronic Systems - Functions of Mechatronic Systems - Ways of Integration - Information Processing Systems (Basic Architecture and HW/SW Trade-offs) - Concurrent Design Procedure for Mechatronic Systems - Element of measurement system - Static characteristics of measurement system element."
+    },
+    {
+      "n": 2,
+      "title": "Sensing element I",
+      "hours": 8,
+      "topics": "Resistive sensing principle, Example: Potentiometers for linear and angular displacement measurement, Resistive metal (RTD) and semiconductor (Thermistor) sensor for temperature measurement, strain gauges, and Semiconductor resistive gas sensors. Capacitive sensing principle - Example: capacitive pressure sensor, touch sensor, proximity, MEMS accelerometer - Inductive sensing principle, Example: LVDT - Electromagnetic sensing principle - Example: Thermocouple - Elastic sensing principle - Example: Strain gauge pressure sensor, acoustic emission (AE) sensors."
+    },
+    {
+      "n": 3,
+      "title": "Sensing element II",
+      "hours": 8,
+      "topics": "Piezoelectric sensing principle , Example: Accelerometers (vibration sensor), Piezoelectric pressure sensors - Piezoresitive sensing principle , Example: piezoresitive strain gauge sensor, piezoresitive accelerometer, piezoresitive pressor sensor - Electrochemical sensing principle - Example: pH sensor, Electrochemical gas sensors, chemically sensitive field effect transistor (CHEMFET) - Ultrasonic sensing principle: Distance sensor (proximity) - Laser sensing principle: LiDAR 2D and 3D - other sensors: Hall effect sensor - flow senor."
+    },
+    {
+      "n": 4,
+      "title": "Actuator and drives",
+      "hours": 9,
+      "topics": "Electromagnetic principle - solenoid valve - relay - DC motor: Brushed and Brushless motor and types, DC motor electrical equation, DC motor and drives - Stepper motor: Operation principle, construction and types, operation characteristics and parameters, drives and control - Hydraulic: Components of hydraulic system, actuators and its types, direction control valve, pumps, flow control valve. Pneumatics: Components of pneumatics system, actuators and types, Direction control valve (DCV), compressor, FRL unit, flow control and pressure relief valve."
+    },
+    {
+      "n": 5,
+      "title": "Programmable Logic controller",
+      "hours": 10,
+      "topics": "Part of PLC - PLC's Vs. computers - Input-output modules: (I/O) section, Discrete I/O modules, Aanlog I/O module - special I/O modules - PLC programming and types - Program scan - relay type instructions, Instruction addressing, branch instructions, internal relay instructions - Programming trimers: Timer instruction, on-delay time, off-delay time, retentive timer, cascading timer. Programming counter: Counter instruction, Up-counter, down-counter, cascading counter - combining counter and timer functions. - Program control instructions - Data manipulation instructions - math instructions."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Measurement of Displacement- Linear Variable Differential Transformer (LVDT)",
+      "hours": 2
+    },
+    {
+      "text": "Temperature measurement using RTD and thermocouple.",
+      "hours": 2
+    },
+    {
+      "text": "Pressure measurement systems using sensors.",
+      "hours": 2
+    },
+    {
+      "text": "Force and Torque measurement using strain gauge",
+      "hours": 2
+    },
+    {
+      "text": "Speed and direction control of DC motor.",
+      "hours": 2
+    },
+    {
+      "text": "Speed and direction control of stepper motor using.",
+      "hours": 2
+    },
+    {
+      "text": "Develop PLC program for the given logic functions",
+      "hours": 3
+    },
+    {
+      "text": "Develop PLC program with timer instructions (On-delay, off-delay and retentive)",
+      "hours": 3
+    },
+    {
+      "text": "Develop PLC program with counter instructions (Up-counter and down-counter)",
+      "hours": 3
+    },
+    {
+      "text": "Pneumatic circuit simulation and experiment of the given sequence.",
+      "hours": 3
+    },
+    {
+      "text": "Hydraulic circuit simulation and experiment of the given sequence.",
+      "hours": 3
+    },
+    {
+      "text": "Programming Variable frequency controller (VFD) using PLC",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Bishop, R. H, \"The Mechatronics Handbook\", CRC Press, 1st Edition, 2017",
+    "Alciatore, D. & Histand, M, \"Introduction to Mechatronics and Measurement Systems\", McGraw Hill, 6th Edition, 2023"
+  ],
+  "references": [
+    "Robert H. Bishop, \"Mechatronic Systems, Sensors, and Actuators Fundamentals and Modeling\", Routledge, 1st Edition, 2007",
+    "Devdas Shetty (Author), Richard A. Kolk , \"Mechatronics System Design\", Cl Engineering, 2nd Edition, 2010"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentation, Course Project, Case Study"
+  ]
+}

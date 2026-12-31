@@ -1,0 +1,120 @@
+{
+  "code": "BAMEE405",
+  "title": "Automotive Electrical and Electronics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To impart the knowledge on batteries, starting, charging, lighting systems and other electrical accessories",
+    "To familiarise the students with the principles of the electronic engine and chassis controls.",
+    "To provide insight into the vehicle diagnostics of automotive vehicles."
+  ],
+  "outcomes": [
+    "Analyse the construction and functional characteristics of automotive batteries, starting systems, and charging systems.",
+    "Evaluate the working principles of vehicle lighting systems and electrical accessories related to safety, comfort, and convenience.",
+    "Apply the concepts of electronic sensors, actuators, and control strategies in the operation of modern powertrain systems.",
+    "Examine and interpret the role of electronic control systems in enhancing braking, steering, suspension, and overall vehicle dynamics.",
+    "Use diagnostic tools and techniques to detect, troubleshoot, and predict faults in automotive electrical and electronic systems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Automotive Electrical Systems",
+      "hours": 8,
+      "topics": "Automotive Stand-By Battery: Introduction, Design and Functional Requirements, Positioning of Batteries in Vehicles, Battery Selection, Types of Batteries: Conventional Acid and Alkaline Batteries, Maintenance-Free Batteries, Hybrid Batteries, and Rechargeable Batteries. Starting System: Introduction, Functional Requirements, Selection of Starter Motor, Starter Drives, Starter-Mounted Solenoids. Charging System: Introduction, Functional Requirements, Major Components, DC and AC Generators - Construction and Working, Differences, Relative Merits and Demerits, Water-cooled Alternators, AC Generator Circuits, Regulators - Types, Construction and Working."
+    },
+    {
+      "n": 2,
+      "title": "Lighting System and Electrical Accessories",
+      "hours": 8,
+      "topics": "Lighting System: Headlamps, Tail Lamps, Auxiliary Lamps, Signal and Safety Lamps, Interior Lighting, Adaptive Front Lighting System (AFS) Electrical Accessories: Horn, Wiper, Heaters for Seats, Mirrors and Steering Wheel, Power Windows & Central Locking Systems, Smart Keyless entry, Smart Mirrors and Rain Sensors, Defogger & Demister Systems, Body control module (BCM) working and architecture."
+    },
+    {
+      "n": 3,
+      "title": "Electronic Control Unit ECU Fundamentals",
+      "hours": 9,
+      "topics": "Electronic Control Unit: Introduction, types (open, close and semi-open) generalized architecture, internal components, working, Various Inputs, Outputs, Design & Safety, Software architecture, firmware, Communication protocols, AUTOSAR, ECU calibration and its hardware, Over the Air Updates (OTA), Types of ECU based on application, Cybersecurity in ECUs and Functional Safety (ISO 26262). Sensors and Actuators of ECU: Interface, architecture and Construction and working of the various types if sensor and actuators applied to vehicle powertrain, chassis, infotainment, safety, etc."
+    },
+    {
+      "n": 4,
+      "title": "Electronic Controls for Chassis and Safety",
+      "hours": 9,
+      "topics": "Chassis: Antilock Braking, Electronic Braking Force Distribution, Traction Control, Electronic Stability Program, Adaptive Suspension Control, Electronic Steering, X-by-Wire Controls for Braking and Steering, Electronic Control of Airbags, Seat Belt Tensioners, Collision Avoidance, Adaptive Suspension system, Advanced Driver Assistance, Tyre Pressure Monitoring, Infotainment and Telematic, Drowsiness alert system, Blind Spot Detection, Parking Assist."
+    },
+    {
+      "n": 5,
+      "title": "Automotive Diagnostics Systems",
+      "hours": 9,
+      "topics": "Electrical Diagnostic Techniques - Fault Codes - On and Off-Board Diagnostics - Data Sources, Basic Equipment - Oscilloscopes - Scanners - Fault Code Readers - Engine Analysers - Sensors - Actuators - Other Components, Warning System, Driver Information System, Instrument Cluster ECU, Types Of Indication in the Cluster, Diagnostic Tools and Equipment, Fault Detection and Troubleshooting, On- Board Diagnostics (OBD) Systems, Predictive Maintenance and Remote Diagnostics."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Battery Testing",
+      "hours": 2
+    },
+    {
+      "text": "Study of Lighting System with a Trainer Kit",
+      "hours": 2
+    },
+    {
+      "text": "Crank and Camshaft Speed Measurement",
+      "hours": 2
+    },
+    {
+      "text": "Analysis with Sensors: TPS, MAF, MAP, EGO",
+      "hours": 3
+    },
+    {
+      "text": "Testing of Electronic Fuel Pump and Injector",
+      "hours": 3
+    },
+    {
+      "text": "Testing of Antilock Braking System",
+      "hours": 3
+    },
+    {
+      "text": "Demonstration on Electronic Air Bag Activation",
+      "hours": 3
+    },
+    {
+      "text": "Performance Study on an Electrical Motor",
+      "hours": 3
+    },
+    {
+      "text": "Demonstration on Electric Power Steering",
+      "hours": 3
+    },
+    {
+      "text": "Simulation of Simple ECU Control using Microcontroller Boards",
+      "hours": 3
+    },
+    {
+      "text": "Diagnostic system study of vehicle functions",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "James D. Halderman, \"Automotive Electrical and Electronics\", Pearson, 6th Edition, 2025",
+    "Robert Bosch, \"Bosch Automotive Electrics and Automotive Electronics: Systems and Components, Networking and Hybrid Drive\", Springer vieweg, 6th Edition, 2026"
+  ],
+  "references": [
+    "William B Ribbens, \"Understanding Automotive Electronics\", Butterworth Heinemann Oxford, 8th Edition, 2017",
+    "Tom Denton, \"Automobile Electrical and Electronic Systems\", Routledge, 5th Edition, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentation"
+  ]
+}

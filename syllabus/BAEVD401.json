@@ -1,0 +1,116 @@
+{
+  "code": "BAEVD401",
+  "title": "FPGA based System Design and Prototyping",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "Introducing the various FPGA architecture and prototyping guidelines",
+    "Provide insight to the hardcore and softcore processor architecture",
+    "Design the system using hardcore and softcore processor"
+  ],
+  "outcomes": [
+    "Demonstrate the various FPGA Architecture and prototyping methods",
+    "Illustrate the architecture of hardcore and softcore processor",
+    "Apply the system design flow to design applications using softcore Processor",
+    "Apply the system design flow to design applications using softcore Processor",
+    "Experiment the system design using FPGA"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "FPGA Architecture and Prototyping",
+      "hours": 8,
+      "topics": "Generic Structure of FPGA - Configurable Logic and Adaptive Logic Module Architecture - Routing Architecture - I/O Architecture and Standard - Intel and Xilinx FPGA Architecture - Design for Prototyping - Design Guidelines - IP and prototyping"
+    },
+    {
+      "n": 2,
+      "title": "Hardcore and Softcore Processor Architectures in FPGA",
+      "hours": 7,
+      "topics": "Introduction to Soft-core and Hard-core Processors - Need for Embedded Processors in FPGA - Softcore Processor Architecture - Instruction Set and Features - Hardcore Processor Architecture - Processor Features - Instruction Set Architecture - Comparison of Soft-core and Hard-core Processors."
+    },
+    {
+      "n": 3,
+      "title": "Configurable SoC Design and Hardware Software Codesign",
+      "hours": 8,
+      "topics": "Hardware/Software Co-design Flow - Functional Modeling and HW/SW Partitioning- System Design using Soft-core Processor -System Design using Hard-core Processor-Configurable SoC Architectures - Case Study: EDA Design Flow for FPGA-based SoC Systems."
+    },
+    {
+      "n": 4,
+      "title": "System Design using softcore Processor",
+      "hours": 12,
+      "topics": "Softcore Processor System Design -Hardware-Software Co-design Methodology - On-chip Interconnects (Avalon /AXI) - Interrupts and Peripheral Integration - Real- Time Implementation of Algorithms-FIR Filter, Matrix Multiplication, Image Processing Algorithms: Image Thresholding, Edge Detection using Standard Operators, Pixel-level Arithmetic Operations."
+    },
+    {
+      "n": 5,
+      "title": "System Design using Hardcore Processor",
+      "hours": 8,
+      "topics": "Memory and Cache Considerations-Processing system (PS)- Processing Logic (PL) integration, Hardware acceleration using Programmable Logic-System Performance Considerations - Processing Algorithms: RGB Enhancement - Contrast / color enhancement"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Hello World Application Using Softcore Processor",
+      "hours": 2
+    },
+    {
+      "text": "LED and Switch Interfacing Using Softcore Processor",
+      "hours": 2
+    },
+    {
+      "text": "Display Peripheral Interfacing (Seven Segment /LCD) and Real- Time Clock Display Using Softcore Processor",
+      "hours": 4
+    },
+    {
+      "text": "Hello world application using hardcore Processor",
+      "hours": 2
+    },
+    {
+      "text": "Processing System (PS)-Programmable Logic (PL) Interaction Using hardcore Processor",
+      "hours": 4
+    },
+    {
+      "text": "Simple Hardware accelerator Using Programmable Logic (PL) with hardcore Processor",
+      "hours": 4
+    },
+    {
+      "text": "FIR Filter Implementation using Hardware-Software Co-Design",
+      "hours": 4
+    },
+    {
+      "text": "Matrix Multiplication and Performance Analysis",
+      "hours": 4
+    },
+    {
+      "text": "Image Thresholding Using Hardware Acceleration",
+      "hours": 2
+    },
+    {
+      "text": "Edge Detection Using Programmable Logic",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Wayne Wolf, \"FPGA-Based System Design\", Prentice Hall, 1st Edition, 2004",
+    "Zainalabedin Navabi, \"Embedded Core Design with FPGAs\", TATA McGraw Hill, 2nd Edition, 2011"
+  ],
+  "references": [
+    "Doug Amos, Austion Lesea and Rene Ritcher, \"FPGA Prototyping Methodology Manual\", Synopsys, 1st Edition, 2011",
+    "Joseph Yu, \"System-on-Chip Design with Arm Cortex-M Processors\", ARM Education, 1st Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Course Based Design Project, Course Project, Case Study"
+  ]
+}

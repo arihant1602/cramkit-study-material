@@ -1,0 +1,74 @@
+{
+  "code": "BAMGT216",
+  "title": "Coping Strategies for Wellness",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Develop an understanding of the concept, sources, and physiological and psychological consequences of stress",
+    "Equip learners with the ability to design and implement preventive strategies to manage stress effectively in personal and professional contexts.",
+    "Foster the capacity to formulate and apply appropriate coping mechanisms to enhance overall mental health and well-being."
+  ],
+  "outcomes": [
+    "Explain the concept, nature, and basic conditions of stress and its impact on individuals.",
+    "Demonstrate various types and causes of stress across personal and professional contexts.",
+    "Demonstrate the physical, psychological, and behavioral symptoms of stress and their potential consequences.",
+    "Apply effective coping mechanisms and stress management strategies to real-life situations.",
+    "Evaluate the effectiveness of different therapeutic approaches for managing and reducing stress."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Basic conditions of Stress",
+      "hours": 8,
+      "topics": "Meaning and basic conditions of stress - General Adaptation Syndrome (GAS) - Fight and Flight approach - Impact of stress in human mind and body."
+    },
+    {
+      "n": 2,
+      "title": "Types and Causes",
+      "hours": 8,
+      "topics": "Different types of stress: Eustress and Distress - Causes of stress: Internal and External Stressors"
+    },
+    {
+      "n": 3,
+      "title": "Symptoms and Consequences of Stress",
+      "hours": 9,
+      "topics": "Symptoms of stress: Mental, Emotional, Physical and Behavioral symptoms - Possible signs of stress in young people - Consequences of stress."
+    },
+    {
+      "n": 4,
+      "title": "Coping Strategies",
+      "hours": 9,
+      "topics": "Coping strategies of stress at Individual and Organizational level - Positive and Negative coping strategy to control stress - Change of behavior and change of life style - Cognitive, Behavioral techniques - Problem solving approach and positive thinking."
+    },
+    {
+      "n": 5,
+      "title": "Application of Effective Therapies for Wellness",
+      "hours": 9,
+      "topics": "Behavior therapies: Shaping, Assertiveness and social skills training, Eye movement desensitization and reprocessing (EMDR) - Expressive therapies: Narrative therapy, Storytelling, Biblio therapy, writing therapy, Play therapy, Drama and Dance therapy, Movement therapy, Music/song therapy, Laughter therapy - Individual coping strategies: Time management, Physical exercise, Meditation and Yoga."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Counseling techniques across Generations"
+    }
+  ],
+  "textbooks": [
+    "Jerrold S. Greenberg, \"Comprehensive Stress Management\", McGrawHill, 13th Edition, 2012",
+    "Walt Schafer, \"Stress Management for Wellness\", Cengage Learning, 4th Edition, 2000"
+  ],
+  "references": [
+    "D. M. Pestonjee, \"Stress and Coping: the Indian Experience\", Sage Publications, 2nd Edition, 2008",
+    "Rita Agarwal, \"Stress in Life and Work\", SAGE Publications, 1st Edition, 2001"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation, Case Study"
+  ]
+}

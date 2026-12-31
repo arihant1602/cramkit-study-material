@@ -1,0 +1,55 @@
+{
+  "code": "BITE307P",
+  "title": "Software Engineering Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To understand the concepts of process and product development.",
+    "To elucidate the knowledge of requirement analysis.",
+    "To provide the knowledge of software design and testing."
+  ],
+  "outcomes": [
+    "Demonstrate the various software design concepts and understand different designs like architectural, structured, object oriented and user interface.",
+    "Apply software validation and testing for real time applications."
+  ],
+  "experiments": [
+    {
+      "text": "Study of a requirements management tool (e.g. RequistePro) and Create requirements document for a given application scenario",
+      "hours": 4
+    },
+    {
+      "text": "Study of UML diagramming tool (e.g. ArgoUML) and Create UML models for a given application scenario.",
+      "hours": 6
+    },
+    {
+      "text": "Study of a functional testing tool (e.g. Winrunner) and test a given application software with test scripts.",
+      "hours": 4
+    },
+    {
+      "text": "Study of a web application testing tool (e.g. Selenium) and test a given web application software with test scripts.",
+      "hours": 4
+    },
+    {
+      "text": "Study of a bug tracking tool (e.g. Bugzilla) and use it for tracking outstanding problems of a given application software",
+      "hours": 4
+    },
+    {
+      "text": "Study of a project management tool (e.g. ProjectLibre) and create Gantt chart, PERT chart, WBS chart for a given project scenario",
+      "hours": 4
+    },
+    {
+      "text": "Study of a version control system (e.g. Git) and use it for keeping track of modifications to project source code files",
+      "hours": 4
+    }
+  ],
+  "evaluation": [
+    "Continuous Assessments, Final Assessment Test"
+  ]
+}

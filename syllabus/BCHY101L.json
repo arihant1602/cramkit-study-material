@@ -1,0 +1,92 @@
+{
+  "code": "BCHY101L",
+  "title": "Engineering Chemistry",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To enable students to have fundamental understanding of the basic concepts of different disciplines of chemistry.",
+    "To provide avenues for learning advanced concepts from school to university",
+    "To empower students with emerging concepts in applied chemistry to be useful in addressing societal needs",
+    "To integrate analytical and computational ability with experimental skills to create individuals competent in basic science and its by-product of its application.",
+    "To offer opportunities to create pathways for self-reliant in terms of knowledge and higher learning"
+  ],
+  "outcomes": [
+    "Understand the fundamental concepts in organic, inorganic, physical, and analytical chemistry.",
+    "Analyze the principles of applied chemistry in solving the societal issues.",
+    "Apply chemical concepts for the advancement of materials.",
+    "Appreciate the fundamental principles of spectroscopy and the related applications.",
+    "Design new materials, energy conversion devices and new protective coating techniques."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Chemical thermodynamics and kinetics",
+      "hours": 6,
+      "topics": "Laws of thermodynamics - entropy change (selected processes) – spontaneity of a chemical reaction and Gibbs free energy - heat transfer; Kinetics - Concept of activation energy and energy barrier - Arrhenius equation- effect of catalysts (homo and heterogeneous) – Enzyme catalysis (Michaelis-Menten Mechanism)."
+    },
+    {
+      "n": 2,
+      "title": "Metal complexes and organometallics",
+      "hours": 6,
+      "topics": "Inorganic complexes - structure, bonding and application; Organometallics – introduction, stability, structure and applications of metal carbonyls, ferrocene and Grignard reagent; Metals in biology (haemoglobin, chlorophyll- structure and property)."
+    },
+    {
+      "n": 3,
+      "title": "Organic intermediates and reaction transformations",
+      "hours": 6,
+      "topics": "Organic intermediates - stability and structure of carbocations, carbanions and radicals; Aromatics (aromaticity) and heterocycles (3, 4, 5, 6 membered and fused systems); Organic transformations for making useful drugs for specific disease targets (two examples) and dyes (addition, elimination, substitution and cross coupling reactions)."
+    },
+    {
+      "n": 4,
+      "title": "Energy devices",
+      "hours": 6,
+      "topics": "Electrochemical and electrolytic cells – electrode materials with examples (semi-conductors), electrode-electrolyte interface- chemistry of Li ion secondary batteries, supercapacitors; Fuel cells: H,-O, and solid oxide fuel cell (SOFC); Solar cells - photovoltaic cell (silicon based), photoelectrochemical cells and dye-sensitized cells."
+    },
+    {
+      "n": 5,
+      "title": "Functional materials",
+      "hours": 7,
+      "topics": "Oxides of AB, AB,, ABO; type (specific examples); Composites - types and properties; Polymers - thermosetting and thermoplastic polymers – synthesis and application (TEFLON, BAKELITE); Conducting polymers- polyacetylene and effect of doping – chemistry of display devices specific to OLEDs; Nano materials – introduction, bulk vs nano (quantum dots), top-down and bottom-up approaches for synthesis, and properties of nano Au."
+    },
+    {
+      "n": 6,
+      "title": "Spectroscopic, diffraction and microscopic techniques",
+      "hours": 5,
+      "topics": "Fundamental concepts in spectroscopic and instrumental techniques; Principle and applications of UV-Visible and XRD techniques (numericals); Overview of various techniques such as AAS, IR, NMR, SEM and TEM."
+    },
+    {
+      "n": 7,
+      "title": "Industrial applications",
+      "hours": 7,
+      "topics": "Water purification methods - zeolites, ion-exchange resins and reverse osmosis; Fuels and combustion -LCV, HCV, Bomb calorimeter (numericals), anti-knocking agents); Protective coatings for corrosion control: cathodic and anodic protection - PVD technique; Chemical sensors for environmental monitoring - gas sensors; Overview of computational methodologies: energy minimization and conformational analysis."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary topics",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Theodore E. Brown, H Eugene, LeMay Bruce E. Bursten, Catherine Murphy, Patrick Woodward, Matthew E. Stoltzfus, Chemistry: The Central Science, 2017, 14th edition, Pearson Publishers, 2017. UK"
+  ],
+  "references": [
+    "Peter Vollhardt, Neil Schore, Organic Chemistry: Structure and Function, 2018, 8th ed. WH Freeman, London",
+    "Atkins' Physical Chemistry: International, 2018, Eleventh edition, Oxford University Press; UK",
+    "Colin Banwell, Elaine McCash, Fundamentals for Molecular Spectroscopy, 4th Edition, McGraw Hill, US",
+    "Solid State Chemistry and its Applications, Anthony R. West. 2014, 2nd edition, Wiley, UK.",
+    "AngA'Ie Reinders, Pierre Verlinden, Wilfried van Sark, Alexandre Freundlich, Photovoltaic solar energy: From fundamentals to Applications, 2017, Wiley publishers,",
+    "UK.\nLawrence S. Brown and Thomas Holme, Chemistry for engineering students, 2018, 4th edition – Open access version"
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz and FAT"
+  ],
+  "scanned": true
+}

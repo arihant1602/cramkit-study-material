@@ -1,0 +1,121 @@
+{
+  "code": "BAECE304",
+  "title": "Wireless and Mobile Communications",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAECE207",
+  "objectives": [
+    "Describe the impacts of frequency reuse, handoff strategies, and interference on cellular capacity.",
+    "Apply propagation models to predict wireless signal behavior in different environments.",
+    "Employ diversity, spatial multiplexing, and OFDM to improve the reliability and efficiency of wireless communication systems in 5G and beyond."
+  ],
+  "outcomes": [
+    "Illustrate frequency reuse, handoff strategies, various types of interference, and their impacts on cellular capacity.",
+    "Apply large-scale and small-scale propagation models to predict wireless signal behavior.",
+    "Employ diversity and spatial multiplexing techniques to enhance wireless system reliability",
+    "Illustrate the role of OFDM in handling multipath propagation and the physical layer features of 5G/6G networks",
+    "Apply key wireless communication concepts to address practical challenges"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamental of Cellular System Design",
+      "hours": 9,
+      "topics": "Introduction to Cellular Telephone Systems-Functional Elements, Call Setup Process; Frequency Reuse; Channel Assignment Strategies; Handoff Strategies - Prioritizing Handoffs, Practical Handoff Considerations; Interference and System Capacity - Co-Channel Interference and System Capacity, Adjacent Channel Interference, Power Control for Reducing Interference; Trunking and Grade of Service; Improving Capacity in Cellular Systems - Cell Splitting, Sectoring, Microcell Zone Concept."
+    },
+    {
+      "n": 2,
+      "title": "Mobile Radio Propagation",
+      "hours": 9,
+      "topics": "Large-Scale Path Loss: Free-Space Propagation Model; Ground-Reflection Scenario; Okumura Model; Hata Model; Log-Normal Shadowing; Receiver-Noise Computation; Link-Budget Analysis.\nSmall-Scale Fading and Multipath: Factors Influencing Small-Scale Fading, Parameters of Mobile Multipath Channel- Maximum Delay Spread, RMS Delay Spread, Coherence Bandwidth, Doppler Spread, Coherence Time; Types of Small-Scale Fading due to Delay Spread and Doppler Spread; Jakes Model for Wireless Channel Correlation. Modelling of Wireless Systems: System Model for Narrowband Signals; Rayleigh Fading Wireless Channel; Baseband Model of a Wireless System; BER Performance of Wireless Systems; Modeling Wireless Links with Nakagami-m Distribution"
+    },
+    {
+      "n": 3,
+      "title": "Multiple-Input Multiple-Output Wireless Communications",
+      "hours": 9,
+      "topics": "Diversity: Diversity in Wireless Communications; Multiple Receive Antenna System Model; Selection Diversity; Maximum Ratio Combining (MRC); BER in Multi-Antenna Wireless Systems; Equal Gain Combining (EGC); Diversity Order.\nMIMO: MIMO System Model; Zero Forcing (ZF) Receiver; MMSE Receiver; Singular Value Decomposition (SVD) of the MIMO Channel; Optimal MIMO Capacity; Asymptotic MIMO Capacity; Alamouti and Space-Time Codes; Nonlinear MIMO Receiver-V-BLAST; MIMO Beamforming; Introduction to Massive MIMO."
+    },
+    {
+      "n": 4,
+      "title": "Orthogonal Frequency Division Multiplexing",
+      "hours": 7,
+      "topics": "Issues with Single-Carrier Systems; Multicarrier Transmission; Cyclic Prefix in OFDM; Impact of Cyclic Prefix on Data Rate; BER for OFDM; MIMO-OFDM; Effect of Frequency Offset in OFDM; Peak-to-Average Power Ratio (PAPR)-PAPR Reduction Techniques."
+    },
+    {
+      "n": 5,
+      "title": "Cellular Standards",
+      "hours": 9,
+      "topics": "Evolution of Mobile Communication-AMPS, GSM, CDMA, GPRS, EDGE, UMTS, LTE, LTE-A; 5G NR-Key Capabilities of IMT-2020, Spectrum for 5G, Use Cases, System and Protocol Architectures, NR PHY Key Technology Components, Physical Time-Frequency Resources, Physical Channels, Physical Signals, Duplexing Schemes, NR Frame Structure; 6G Key enablers."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Demonstrate the impact of growing traffic load on call blocking probability in single-cell and multi-cell GSM network environments",
+      "hours": 2
+    },
+    {
+      "text": "Compare the handover behavior in GSM, CDMA, and LTE networks",
+      "hours": 2
+    },
+    {
+      "text": "Comparative study of received signal power across multiple radio propagation models: Friis, two-ray, log-normal shadowing, Okumura, and Hata",
+      "hours": 2
+    },
+    {
+      "text": "Employ ML to predict received signal power in new environments based on learned models",
+      "hours": 2
+    },
+    {
+      "text": "Implement BPSK modulation and analyze its BER behavior across wireline, Rayleigh fading, and Rician fading channels",
+      "hours": 2
+    },
+    {
+      "text": "BER analysis of BPSK with MRC, EGC, and selection diversity across multiple antenna configurations",
+      "hours": 4
+    },
+    {
+      "text": "Performance comparison of ZF and MMSE MIMO detection techniques based on BER under multiple antenna configurations",
+      "hours": 4
+    },
+    {
+      "text": "Comparative BER evaluation of OFDM in wireline and Rayleigh fading scenarios",
+      "hours": 2
+    },
+    {
+      "text": "Compare the PAPR performance of OFDM and SC-FDMA with varying numbers of subcarriers",
+      "hours": 2
+    },
+    {
+      "text": "Real-time transmission of text data through SDR-based communication system",
+      "hours": 4
+    },
+    {
+      "text": "5G waveform generation and over-the-air testing with RF instruments",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Aditya K. Jagannatham, \"Principles of Modern Wireless Communications Systems\", McGraw-Hill Education, India, 1st Edition, 2017",
+    "Theodore S. Rappaport, \"Wireless Communications: Principles and Practice\", Pearson Education, India, 2nd Edition, 2023"
+  ],
+  "references": [
+    "Andreas F. Molisch, \"Wireless Communications: From Fundamentals to Beyond 5G\", John Wiley and Sons, United States, 3rd Edition, 2022",
+    "Zaidi, Ali, Fredrik Athley, Jonas Medbo, Ulf Gustavsson, Giuseppe Durisi, and Xiaoming Chen, \"5G Physical Layer: Principles, Models and Technology Components\", Academic Press, United States, 1st Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

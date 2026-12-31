@@ -1,0 +1,85 @@
+{
+  "code": "BCSE202L",
+  "title": "Data Structures and Algorithms",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To impart basic concepts of data structures and algorithms.",
+    "To differentiate linear, non-linear data structures and their operations.",
+    "To comprehend the necessity of time complexity in algorithms."
+  ],
+  "outcomes": [
+    "Understand the fundamental analysis and time complexity for a given problem.",
+    "Articulate linear, non-linear data structures and legal operations permitted on them.",
+    "Identify and apply suitable algorithms for searching and sorting.",
+    "Discover various tree and graph traversals.",
+    "Explicate hashing, heaps and AVL trees and realize their applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Algorithm Analysis",
+      "hours": 8,
+      "topics": "Importance of algorithms and data structures - Fundamentals of algorithm analysis: Space and time complexity of an algorithm, Types of asymptotic notations and orders of growth - Algorithm efficiency – best case, worst case, average case - Analysis of non-recursive and recursive algorithms - Asymptotic analysis for recurrence relation: Iteration Method, Substitution Method, Master Method and Recursive Tree Method."
+    },
+    {
+      "n": 2,
+      "title": "Linear Data Structures",
+      "hours": 7,
+      "topics": "Arrays: 1D and 2D array- Stack - Applications of stack: Expression Evaluation, Conversion of Infix to postfix and prefix expression, Tower of Hanoi – Queue - Types of Queue: Circular Queue, Double Ended Queue (deQueue) - Applications – List: Singly linked lists, Doubly linked lists, Circular linked lists- Applications: Polynomial Manipulation."
+    },
+    {
+      "n": 3,
+      "title": "Searching and Sorting",
+      "hours": 7,
+      "topics": "Searching: Linear Search and binary search – Applications.\nSorting: Insertion sort, Selection sort, Bubble sort, Counting sort, Quick sort, Merge sort - Analysis of sorting algorithms."
+    },
+    {
+      "n": 4,
+      "title": "Trees",
+      "hours": 6,
+      "topics": "Introduction - Binary Tree: Definition and Properties - Tree Traversals- Expression Trees:- Binary Search Trees - Operations in BST: insertion, deletion, finding min and max, finding the kth minimum element."
+    },
+    {
+      "n": 5,
+      "title": "Graphs",
+      "hours": 6,
+      "topics": "Terminology – Representation of Graph – Graph Traversal: Breadth First Search (BFS), Depth First Search (DFS) - Minimum Spanning Tree: Prim's, Kruskal's - Single Source Shortest Path: Dijkstra’s Algorithm."
+    },
+    {
+      "n": 6,
+      "title": "Hashing",
+      "hours": 4,
+      "topics": "Hash functions - Separate chaining - Open hashing: Linear probing, Quadratic probing, Double hashing - Closed hashing - Random probing – Rehashing - Extendible hashing."
+    },
+    {
+      "n": 7,
+      "title": "Heaps and AVL Trees",
+      "hours": 5,
+      "topics": "Heaps - Heap sort- Applications -Priority Queue using Heaps. AVL trees: Terminology, basic operations (rotation, insertion and deletion)."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Mark A. Weiss, Data Structures & Algorithm Analysis in C++, 4th Edition, 2013, Pearson Education."
+  ],
+  "references": [
+    "Alfred V. Aho, Jeffrey D. Ullman and John E. Hopcroft, Data Structures and Algorithms, 1983, Pearson Education.",
+    "Horowitz, Sahni and S. Anderson-Freed, Fundamentals of Data Structures in C, 2008, 2nd Edition, Universities Press.",
+    "Thomas H. Cormen, C.E. Leiserson, R L. Rivest and C. Stein, Introduction to Algorithms, 2009, 3rd Edition, MIT Press."
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz and FAT"
+  ]
+}

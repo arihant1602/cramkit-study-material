@@ -1,0 +1,58 @@
+{
+  "code": "BCSE102P",
+  "title": "Structured and Object-Oriented Programming Lab",
+  "credits": 2,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lab": 60
+  },
+  "objectives": [
+    "To impart the basic constructs in structured programming and object-oriented programming paradigms.",
+    "To inculcate the insights and benefits in accessing memory locations by implementing real world problems.",
+    "To solve real world problems through appropriate programming paradigms."
+  ],
+  "outcomes": [
+    "Understand different programming language constructs and decision-making statements; manipulate data as a group.",
+    "Recognize the application of modular programming approach; create user defined data types and idealize the role of pointers.",
+    "Comprehend various elements of object-oriented programing paradigm; propose solutions through inheritance and polymorphism; identify the appropriate data structure for the given problem and devise solution using generic programming techniques."
+  ],
+  "experiments": [
+    {
+      "text": "Programs using basic control structures, branching and looping"
+    },
+    {
+      "text": "Experiment the use of 1-D, 2-D arrays and strings and Functions"
+    },
+    {
+      "text": "Demonstrate the application of pointers"
+    },
+    {
+      "text": "Experiment structures and unions"
+    },
+    {
+      "text": "Programs on basic Object-Oriented Programming constructs."
+    },
+    {
+      "text": "Demonstrate various categories of inheritance"
+    },
+    {
+      "text": "Program to apply kinds of polymorphism."
+    },
+    {
+      "text": "Develop generic templates and Standard Template Libraries."
+    }
+  ],
+  "textbooks": [
+    "Robert C. Seacord, Effective C: An Introduction to Professional C Programming, 1st Edition, No Starch Press, 2020."
+  ],
+  "references": [
+    "Vardan Grigoryan and Shunguang Wu, Expert C++: Become a proficient programmer by learning coding best practices with C++17 and C++20's latest features, 1st Edition, Packt Publishing Limited, 2020."
+  ],
+  "evaluation": [
+    "Continuous assessments and FAT."
+  ]
+}

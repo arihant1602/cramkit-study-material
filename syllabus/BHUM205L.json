@@ -1,0 +1,89 @@
+{
+  "code": "BHUM205L",
+  "title": "Development Economics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide students with essential tools and concepts of development economics",
+    "To equip students to critically evaluate different economic development models",
+    "To provide students with an understanding of what helps development succeed"
+  ],
+  "outcomes": [
+    "Describe the central themes and issues of economic development.",
+    "Differentiate between economic growth and development, major theories and their measurement.",
+    "Illustrate the significance of agriculture in developing countries, along with poverty and population related issues.",
+    "Assess the functions of international trade and the importance of foreign aid.",
+    "Analyse empirical evidence in the pattern of economic development.",
+    "Develop an understanding of the ongoing sustainable development agenda and its relevance."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Development Indicators and Issues",
+      "hours": 7,
+      "topics": "The concept of development - Indicators and Issues - Seven dimensions of development - Income, income growth and the Convergence Club - Poverty and hunger - Inequality and inequity - Vulnerability to Poverty - Basic needs: Human Development - Sustainability in the use of natural resources - Quality of life."
+    },
+    {
+      "n": 2,
+      "title": "Impact of Development Policies and Programs",
+      "hours": 6,
+      "topics": "Objectives and overview of impact evaluation - methods of impact evaluation - Experimental design - Randomized Controlled Trials (RCTs) - Matching method to construct control groups: propensity score matching - Difference-in-difference method - Regression discontinuity designs - Event analysis and event - severity analysis - Instrumental variable estimation - Qualitative Methods."
+    },
+    {
+      "n": 3,
+      "title": "Inequality, Inequity, Poverty and Vulnerability Analysis",
+      "hours": 6,
+      "topics": "Describing and measuring inequality - Decomposing inequality - Pro-poor growth and the growth incidence curve - The growth-inequality-poverty development triangle - Equity and development - inclusive growth - Characterize welfare: choice of an indicator of wellbeing - Poverty profile and aggregate indicators - Vulnerability - Other aspects of poverty - Correlates of poverty – poverty maps - behavioral poverty traps - Reducing poverty."
+    },
+    {
+      "n": 4,
+      "title": "International Trade and Industrialisation Strategies",
+      "hours": 5,
+      "topics": "Trade openness - Gains from trade - Absolute, comparative and competitive advantage - Trade policy and indicators of protection - Tariffs and subsidies - Trade and the environment – Trade and food security - WTO and Multilateralism - Exchange trade Policies - regimes."
+    },
+    {
+      "n": 5,
+      "title": "Economic Growth and Human Capital",
+      "hours": 7,
+      "topics": "Growth puzzle - Generic modelling of income growth - Harrod-Domar model - Solow model - Endogenous growth model - Education and Health - Education and Growth - Determinants of levels of Schooling - Estimating the returns to Education - Impact of Health on development."
+    },
+    {
+      "n": 6,
+      "title": "Agriculture, Labour, Migration and Population",
+      "hours": 5,
+      "topics": "The state of world agriculture - Determinants of agricultural growth - food security in developing countries - Role of subsidies – European Union common agricultural policy - The economics of farm households - Farm household behaviour models - Responses to market signals - Labour and employment - Rural-urban migration - Demography - concepts - Some data for world Population - Cause of Population growth - Population Policy."
+    },
+    {
+      "n": 7,
+      "title": "Sustainable Development and Environment",
+      "hours": 7,
+      "topics": "Sustainable development goals - Links between development, Resource conservation, and environmental sustainability - negative externalities - Public goods - Economics of Common Property Rights (CPR) - Discounting: Private Vs Social and Exponential Vs Hyperbolic - the sustainability objective - Dilemmas in environment - development relation - Introducing new markets: payments for environmental services."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Alain de Janvry and Elisabeth Sadoulet (2021), Development Economics: Theory and Practice. Second Edition, Routledge.",
+    "H.L. Ahuja (2016), Development Economics - A Critical Study of Economic Growth, Development and Environment, S. Chand Publishers, New Delhi."
+  ],
+  "references": [
+    "A.P. Thirlwall and Penelope Pacheco - Lopez (2017), Development Economics: Theory and Evidence. Tenth Edition, Springer Nature Limited.",
+    "J. Edward Taylor and Travis J. Lybbert (2015), Essentials of Development Economics. Second Edition, University of California Press, California, USA.",
+    "Gerard Roland (2014), Development Economics, Routledge, USA.",
+    "Claudia Sunna and Davide Gualerzi (2016), Development Economics in the Twenty-First Century, Routledge.\nRobert J.Barro, Xavier Sala I Martein (2003), Economic Growth, MIT Press,",
+    "Cambridge, London."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT"
+  ]
+}

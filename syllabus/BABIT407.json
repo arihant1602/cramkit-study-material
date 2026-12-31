@@ -1,0 +1,75 @@
+{
+  "code": "BABIT407",
+  "title": "Developmental Biology and Regenerative Medicine",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BABIT103 - Cell and Molecular Biology",
+  "objectives": [
+    "Relate the principles of developmental biology, relevance of model organisms, and assistive reproduction",
+    "Inculcate knowledge of early developmental processes, from gametogenesis to germ layers formation, in model organisms",
+    "Impart knowledge about the molecular controls of body patterning and regeneration, the role of stem cells, and recent advances in the field"
+  ],
+  "outcomes": [
+    "Rewrite the overview of developmental biology, its approaches, the process of gametogenesis, fertilization and the modern techniques involved in assisted reproduction",
+    "Summarize the early developmental process and concepts of polarity in Drosophila, fish and amphibians",
+    "Identify the early and late developmental stages of birds and mammals amniotes",
+    "Rephrase the homeotic factors associated with segmentation and molecular control of sex determination in animal embryos",
+    "Identify various aspects of regenerative biology and medicine, vis-a-vis track the contemporary issues in developmental biology"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Overview and details of Gametogenesis and Fertilization",
+      "hours": 9,
+      "topics": "Definition and introduction to developmental biology; Mathematical modelling of development, growth, and biological patterns; Approaches of developmental biology (anatomical, experimental, and molecular); Model organisms; Gametogenesis- formation and structure of the gametes, types of sperm; Fertilization- recognition of egg and sperm, gamete fusion, and the prevention of polyspermy in sea urchin and humans; Assistive reproductive technology."
+    },
+    {
+      "n": 2,
+      "title": "Early Development in Drosophila and Amphibians",
+      "hours": 9,
+      "topics": "Early development of Drosophila embryo: the origins of anterior-posterior polarity. The generation of dorsal-ventral polarity; Early development of amphibian embryo: Development of germ layers, axis formation in amphibians; Cytoplasmic determinants; Conserved molecular pathways in axis specification, and gastrulation in zebrafish."
+    },
+    {
+      "n": 3,
+      "title": "Early and Late Development in Birds and Mammals",
+      "hours": 9,
+      "topics": "Early development, axis specification in birds (chick) and mammal (mouse); role of cerberus in chick head formation; Tetrapod limb development (role of FGF); Neurulation (neural tube formation); Developmental anomalies in humans and scopes of artificial intelligence (AI) in fetal medicine."
+    },
+    {
+      "n": 4,
+      "title": "Homeotic Genes and Sex Determination",
+      "hours": 7,
+      "topics": "Homeotic genes; Chromosomal sex determination in mammals; Primary and secondary sex characteristics; Chromosomal sex determination in Drosophila; Environmental sex determination."
+    },
+    {
+      "n": 5,
+      "title": "Regeneration and Regenerative Medicine",
+      "hours": 9,
+      "topics": "Injury and healing; Types of regeneration; Popular regenerative models (salamander limbs/ mammalian liver/ bone regeneration); Stem cells in regenerative medicine, therapeutic tissue engineering–tissues and organs; Approaches for specific tissues and organs regeneration: (nervous system, eye, heart, lung, liver, pancreas and kidney)."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Barresi MJF and Gilbert SF, \"Developmental Biology\", Oxford University Press, 13th Edition, 2023",
+    "El-Badri N, \"Regenerative Medicine and Stem Cell Biology\", Springer Verlag, 1st Edition, 2020"
+  ],
+  "references": [
+    "Slack JMW, \"Essential Developmental Biology\", Blackwell Publishing, 3rd Edition, 2012",
+    "Gardiner DM, \"Regenerative Engineering and Developmental Biology\", CRC press, 1st Edition, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentaion"
+  ]
+}

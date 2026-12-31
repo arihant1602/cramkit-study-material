@@ -1,0 +1,84 @@
+{
+  "code": "BCSE330L",
+  "title": "Public Key Infrastructure and Trust Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide the knowledge on Public Key Cryptography techniques and Public Key infrastructure.",
+    "To study about the Digital Certificates and the security challenges.",
+    "To understand the various trust models and the trust management systems."
+  ],
+  "outcomes": [
+    "Analyze and design Public Key cryptographic algorithms.",
+    "Evaluate the components of PKI and design & integrate PKI services",
+    "Design the Digital Certificates with PKI considerations",
+    "Identify the access control mechanism and provide solution for the security challenges",
+    "Analyze and select suitable trust model and manage with operational considerations"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Public Key Cryptography Basics",
+      "hours": 5,
+      "topics": "Public Key Cryptography: Secret key, Public key, public/private key pair, Services of public key cryptography - RABIN Cryptosystem - ElGamal Cryptosystem - Message Integrity and Authentication: Random Oracle model, message authentication, Cryptographic hash functions."
+    },
+    {
+      "n": 2,
+      "title": "Public Key Infrastructure",
+      "hours": 7,
+      "topics": "Components and architecture of fully functional Public key infrastructure(PKI): Certification authority, Certificate repository, Certificate revocation, Key backup and recovery, Automatic key update, Key history management, Cross-certification, Support for non-repudiation, Time stamping, Client software, Core PKI Services, PKI-Enabled Services, PKI interoperability, deployment and assessment PKI data structures - PKI architectures: Single CA, Hierarchical PKI, Mesh PKI, Trust Lists, Bridge Certification Authority (CA), Registration Authority (RA), Simple PKI (SPKI), PKI application : Smart card integration with PKI’s."
+    },
+    {
+      "n": 3,
+      "title": "Digital Certificates",
+      "hours": 7,
+      "topics": "Introduction to Digital Certificate - Certificate Structure and Semantics - Alternative Certificate Formats - Certificate Policies - Object Identifiers - Policy Authorities - Certification Authority - Key/Certificate Life Cycle Management - Certificate Revocation - Representing certificates in terms of S-Expressions - Certificate Chain."
+    },
+    {
+      "n": 4,
+      "title": "Access Control Mechanisms and Security Challenges",
+      "hours": 7,
+      "topics": "Access Control Mechanisms: Discretionary Access Control (DAC) – Mandatory Access Control (MAC) – Role Based Access Control (RBAC) - Issues : Revocation- Anonymity- Privacy issues - Entity Authentication - Passwords and Challenge Response - zero-knowledge and bio-metrics - Key management - security key distribution – Kerberos - Symmetric Key agreement - Public Key Distribution and Hi-jacking - Issues of revocation - Anonymity and Privacy."
+    },
+    {
+      "n": 5,
+      "title": "Trust Models",
+      "hours": 7,
+      "topics": "Distributed Trust Architecture - Mesh Configuration - Hub-and-Spoke Configuration – Four- Corner Trust Model - Web Model - User-Centric Trust - Cross-Certification - Entity Naming - Certificate Path Processing - Path Construction - Path Validation - Trust Anchor Considerations - Multiple Key Pairs - Key Pair Uses - Relationship between Key Pairs and Certificates."
+    },
+    {
+      "n": 6,
+      "title": "Trust Management Systems",
+      "hours": 5,
+      "topics": "Social network based Trust Management System- Reputation based Trust Management System (DMRep, EigenRep, P2Prep) - Framework for Trust Establishment - Risks Impact on E-Commerce and E- Business: Information Risk and Technology Business Risk."
+    },
+    {
+      "n": 7,
+      "title": "Operational Considerations",
+      "hours": 5,
+      "topics": "Client-Side Software - Off-line Operations - Physical Security - Hardware Components - User Key Compromise - Disaster Preparation and Recovery - Relying Party Notification – Preparation – Recovery - Electronic Signature Legislation and Considerations."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "John R. Vacca, Public Key Infrastructure: Building Trusted Applications and Web Services, 2019, 1st edition. Auerbach Publications, US.",
+    "Carlisle Adams, Steve Lloyd, Understanding PKI: Concepts, Standards, and Deployment Considerations, 2011, 2nd Edition, Addison-Wesley, US."
+  ],
+  "references": [
+    "Buchmann J, Karatsiolis E, Wiesmaier A, Karatsiolis E., Introduction to public key infrastructures, 2013, Berlin: Springer."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ]
+}

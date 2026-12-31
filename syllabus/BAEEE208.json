@@ -1,0 +1,76 @@
+{
+  "code": "BAEEE208",
+  "title": "Probability and Stochastic Processes",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To provide a strong foundation in probability theory and random variables, enabling students to model and analyze random phenomena encountered in communication and signal processing systems.",
+    "To develop the ability to characterize and analyze random processes and their spectral properties, and to understand their behaviour in linear systems.",
+    "To introduce estimation techniques used in engineering applications, emphasizing statistical inference, parameter estimation, and noise analysis in practical systems."
+  ],
+  "outcomes": [
+    "Apply fundamental probability concepts to compute the probabilities and moments for various discrete and continuous random variables.",
+    "Characterize and analyze two and multi-dimensional random variables and their distributions.",
+    "Analyze the random processes and their spectral characteristics including autocorrelation, power spectral density, etc",
+    "Apply the principles of LTI systems with random inputs and narrowband noise.",
+    "Design and implement estimation techniques for variables and systems to estimate parameters from noisy observations."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Probability and Random Variables",
+      "hours": 14,
+      "topics": "Sample space and events - Axioms of probability - Conditional probability and independence - Bayes' theorem. One-dimensional random variables -PMF, PDF, and CDF - Expectation, moments, mean, and variance. Distributions: Bernoulli, Binomial, Poisson, Uniform, Exponential, Gaussian - Moment generating functions and characteristic functions - Moments of distributions - Probability bounds - Applications of distributions in communication systems and machine learning."
+    },
+    {
+      "n": 2,
+      "title": "Two- and Multi-Dimensional Random Variables",
+      "hours": 10,
+      "topics": "Joint PMF - PDF - CDF - Marginal and conditional distributions - Covariance - Correlation - Operations on two-dimensional random variables - Statistical independence - Transformation of random variables - multi-dimensional Gaussian distributions -chi square distribution - Central Limit Theorem"
+    },
+    {
+      "n": 3,
+      "title": "Random Processes",
+      "hours": 12,
+      "topics": "Classification of Random Processes: SSS, WSS, Ergodic, Joint stationary process; Correlation functions: Autocorrelation and their properties, Autocovariance, Cross-covariance function, Spectral Characteristics: Power spectral density and its properties, Cross Spectral density-properties.\nSpecial processes: Poisson process, Gaussian process, Markov chains"
+    },
+    {
+      "n": 4,
+      "title": "LTI system with Random Inputs",
+      "hours": 10,
+      "topics": "LTI system response to random inputs - Narrowband noise and its properties - Basics of noise sources – Noise temperature and Noise Figure - Performance of different detectors in the presence of Gaussian noise- Half-wave, Full-wave and Quadratic detectors."
+    },
+    {
+      "n": 5,
+      "title": "Estimation",
+      "hours": 12,
+      "topics": "Bayes Estimation: Maximum a posteriori (MAP) estimation, Minimum Mean Square Error\n(MMSE) Estimate: Linear MMSE Estimation, Maximum Likelihood Estimation"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Lectures from Industry / Academic experts"
+    }
+  ],
+  "textbooks": [
+    "Peebles Jr, P.Z.,, \"Probability, random variables, and random signal principles\", McGraw Hill, 4th Edition, 2017",
+    "Geoffrey R. Grimmett C David R. Stirzaker, \"Probability and Random Processes\", Oxford University Press, 1st Edition, 2020"
+  ],
+  "references": [
+    "Stark, H., & Woods, J. (2012). ., \"Random Processes. Probability, Statistics, and Random Variables for Engineers\", Pearson, 4th Edition, 2012",
+    "Ludeman, L. C., \"Random processes: filtering, estimation, and detection.\", John Wiley and Sons Inc, 2nd Edition, 2010",
+    "Papoulis, A., & Pillai, S. U., \"Probability, random variables, and stochastic processes\", Tata McGraw Hill Education, 4th Edition, 2014"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Presentation"
+  ]
+}

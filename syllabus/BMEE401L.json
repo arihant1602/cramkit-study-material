@@ -1,0 +1,89 @@
+{
+  "code": "BMEE401L",
+  "title": "Computer Integrated Manufacturing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMHA202L, BMHA202P / BMEE306L, BMEE306P",
+  "objectives": [
+    "To impart knowledge of CIM, various concepts of automation and applications.",
+    "To provide in-depth knowledge on digital manufacturing, IoT and Industry 4.0."
+  ],
+  "outcomes": [
+    "Differentiate the concepts of automation, CIM, CAD, and CAM.",
+    "Develop CNC part programs.",
+    "Interface real-time simulation with intelligent CNC machine tools using Digital Twins.",
+    "Apply CAM software tools for solving real time component machining.",
+    "Analyze the automated flow lines through FMS.",
+    "Visualize the concepts of future automated factory environments to digital transformation."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Basics of CIM and Automation",
+      "hours": 6,
+      "topics": "Introduction to Automation, Basic elements of automated systems- levels of automation, Advanced automation functions, Automation to Autonomy. Introduction to Computer Integrated Manufacturing, computerized elements of a CIM system, Evolution of Computer Integrated Manufacturing, Nature and role of the elements of CIM System, Product life cycle Management and Collaborative Product Development."
+    },
+    {
+      "n": 2,
+      "title": "Computer Numerical Control",
+      "hours": 6,
+      "topics": "Principles elements of CNC system, Typical CNC Machine Tools, Designation of Axis and Motion of CNC Machines, Practical design considerations for CNC machined parts, CNC Controllers-Open architecture, PC based, Look ahead functions, Parallel kinematic Machine Tools, Multitasking CNC machines."
+    },
+    {
+      "n": 3,
+      "title": "CAM Programming",
+      "hours": 7,
+      "topics": "Manual part programming, Computer assisted part programming, Automated programming of CNC-machine tools, Machining of Free form surfaces, Tolerance based Machining, Automatic Feature Recognition in CAM Programming, Knowledge based machining,"
+    },
+    {
+      "n": 4,
+      "title": "Intelligent Manufacturing systems",
+      "hours": 6,
+      "topics": "Artificial Intelligence and Machine Learning impact on CNC Machining, Intelligent fully autonomous CNC Machine tool, Real-Time Machine Monitoring, Real-time CAM simulation for Digital Manufacturing and Digital Twins."
+    },
+    {
+      "n": 5,
+      "title": "Computerized Manufacture Planning and Control System",
+      "hours": 6,
+      "topics": "Computer Aided Process Planning, Retrieval and Generative Systems, benefits of CAPP, computer integrated production management system, Integration CAD/CAPP/CAM/CNC based on STEP Standards, ISO14649 STEPNC in Machining, Computer Aided Quality Control, Shop floor control."
+    },
+    {
+      "n": 6,
+      "title": "Group Technology and Flexible Manufacturing Systems",
+      "hours": 6,
+      "topics": "Fundamentals of Group Technology-types of part families and Flexible Manufacturing Systems, types of FMS, FMS components, Material handling and storage system, applications, benefits, computer control systems."
+    },
+    {
+      "n": 7,
+      "title": "Future of Automated Factory",
+      "hours": 6,
+      "topics": "Digital Transformation in manufacturing-Trends and Challenges, Industry 4.0, functions, applications and benefits. Internet of Things (IOT), IOT applications in manufacturing, Big- Data and Data Analytics in manufacturing, Blockchain in Manufacturing, cyber-physical manufacturing systems."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Mikell P Groover, Automation, Production Systems and Computer-Integrated Manufacturing, 2019, 5th edition, Pearson.",
+    "Xun Xu, Integrating Advanced Computer-Aided Design, Manufacturing, and Numerical Control: Principles and Implementations, 2015, IGI Global.",
+    "Radhakrishnan P, CADC/CAM/CIM, 2018, New Age International (P) Ltd."
+  ],
+  "references": [
+    "Kant Vajpayee S, Principles of Computer Integrated Manufacturing, 1999, Prentice Hall of India, New Delhi.",
+    "Rao P.N, Tewari N. K. Computer Aided Manufacturing Tata McGraw Hill Pub, 2017, New Delhi.",
+    "Ercan Oztemel, Intelligent Manufacturing Systems, Smart Factories and Industry",
+    "0: A General Overview, 2019, 1st Edition.\n4. Yáñez, Fran, and Brea, Francisco Yáñez. The 20 Key Technologies of Industry 4. 0 and Smart Factories: The Road to the Digital Factory of the Future. 2017, Independently Published."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

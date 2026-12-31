@@ -1,0 +1,75 @@
+{
+  "code": "BAITE303",
+  "title": "Full Stack Data Engineering",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To provide a comprehensive knowledge of the data engineering lifecycle from data ingestion to processing, storage, and delivery",
+    "To build data pipelines that provide reliable, accurate, and consistent data flow",
+    "To use contemporary data engineering techniques for solving real-world data challenges effectively and efficiently"
+  ],
+  "outcomes": [
+    "Comprehend the stages of the data engineering lifecycle",
+    "Identify quality metrics and explore strategies for efficient data handling",
+    "Specialize in creating and managing data pipeline patterns",
+    "Acquire and manage data transformation techniques for serving data",
+    "Utilize modern tools to implement data engineering phases in real-world scenarios"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Data Engineering Fundamentals",
+      "hours": 9,
+      "topics": "Notion of Data Engineering – Data Engineering Lifecycle – Data Architecture and its Principles – Examples and Data Architecture Types – Choosing Technologies across the Data Engineering Lifecycle – Source Systems – Data Storage Systems – Data Engineering Storage Abstractions – Data Ingestion – Batch Ingestion – Message and Stream Ingestion – Ways to Ingest Data"
+    },
+    {
+      "n": 2,
+      "title": "Data Quality Management",
+      "hours": 9,
+      "topics": "Data Quality – Data Quality Metrics – Designing and Building Data Catalog - Data Quality for Stream Processing - Normalizing Data - Handling Heterogeneous Data Sources - Schema Checking and Type Coercion - Syntactic Versus Semantic Ambiguity in Data - Measuring and Maintaining High Data Reliability at Ingestion - Prioritizing Data Governance and Compliance"
+    },
+    {
+      "n": 3,
+      "title": "Data Pipeline and Orchestration Patterns",
+      "hours": 9,
+      "topics": "Data Pipelines – Workflow Orchestration Platforms - Common Data Pipeline Patterns – ETL (Extract, Transform, Load) and ELT (Extract, Load, Transform) – Emergence of ELT over ETL- ELT for Data Analysis - ETLT (Extract, Transform, Load, Transform) sub pattern - Orchestrating Pipelines - Measuring and Maintaining Data Quality in the Pipeline"
+    },
+    {
+      "n": 4,
+      "title": "Transformation and Data Serving",
+      "hours": 9,
+      "topics": "Techniques for Modelling Batch Analytical Data - Modelling Streaming Data - Transformations - Batch Transformations - Streaming Transformations and Processing - Serving Data for Analytics - Machine Learning and Reverse ETL - Understanding Data Quality Downstream."
+    },
+    {
+      "n": 5,
+      "title": "Data Engineering Usecases",
+      "hours": 7,
+      "topics": "Data Engineering Tools - Architecting Data Engineering Pipelines - Ingesting Batch and Streaming Data - Transforming Data for Analytics - Identifying and Enabling Data Consumers - Artificial Intelligence Services - Machine Learning Services."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Reis, J., & Housley, M. , \"Fundamentals of Data Engineering\", O'Reilly Media, Inc., 1st Edition, 2022",
+    "Moses, B., Gavish, L., & Vorwerck, M. , \"Data Quality Fundamentals: A Practitioner's Guide to Building Trustworthy Data Pipelines\", O'Reilly Media, 1st Edition, 2022"
+  ],
+  "references": [
+    "Densmore, J., \"Data Pipelines Pocket Reference: Moving and Processing Data for Analytics \", O'Reilly Media, 1st Edition, 2021",
+    "Gareth Eager, \"Data Engineering with AWS: Acquire the skills to design and build AWS-based data transformation pipelines like a pro \", Packt Publishing Ltd, 2nd Edition, 2023",
+    "Paul Crickard, \"Data Engineering with Python\", Packt Publishing Ltd, 1st Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion"
+  ]
+}

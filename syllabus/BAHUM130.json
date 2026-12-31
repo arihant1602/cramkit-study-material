@@ -1,0 +1,77 @@
+{
+  "code": "BAHUM130",
+  "title": "The Art of Public Speaking and Presentation",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce students to the conceptual foundations of oral communication, rhetoric, and public discourse",
+    "To train students in the design and delivery of academic and professional presentations using appropriate visual and digital aids",
+    "To enable students to plan and deliver effective public speeches in academic, civic, and professional contexts"
+  ],
+  "outcomes": [
+    "Explain key concepts, models, and ethical principles related to oral communication and public speaking",
+    "Prepare well-structured speeches using appropriate research methods, organization, and rhetorical strategies.",
+    "Demonstrate effective verbal and non-verbal delivery techniques in public speaking situations",
+    "Deliver informative, persuasive, and impromptu speeches adapted to diverse audiences and communicative contexts"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Public Speaking",
+      "hours": 9,
+      "topics": "Nature and scope of public speaking; Models of oral communication; Audience, Purpose and Context; Ethics of Public Speaking; Listening as a communicative skill; Public speaking in academic and civic contexts"
+    },
+    {
+      "n": 2,
+      "title": "Types of Public Speaking",
+      "hours": 9,
+      "topics": "Informative speaking; Persuasive speaking - ethos, logos, pathos; Ceremonial and special-occasion speeches; Impromptu and extemporaneous speaking; Storytelling as a public speaking strategy; Handling questions and audience interaction"
+    },
+    {
+      "n": 3,
+      "title": "Language Voice and Nonverbal Communication",
+      "hours": 8,
+      "topics": "Voice modulation and vocal variety; Pronunciation, articulation, and fluency; Body language, gestures, and posture; Eye contact and audience engagement; Managing stage fright and anxiety; Self and peer evaluation techniques"
+    },
+    {
+      "n": 4,
+      "title": "Speech Preparation and Language Use",
+      "hours": 8,
+      "topics": "Topic selection and narrowing; Research strategies for speeches; Supporting materials and evidence; Organizational patterns in speeches; Language clarity and rhetorical style; Introductions, conclusions, and transitions"
+    },
+    {
+      "n": 5,
+      "title": "Academic and Professional Presentations",
+      "hours": 9,
+      "topics": "Principles of presentation design; Visual rhetoric and slide aesthetics; Use of charts, graphs, and data visuals; Integrating visuals with spoken delivery; Group presentations and panel discussions; Academic presentation etiquette"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest Lecture"
+    }
+  ],
+  "textbooks": [
+    "Steven A. Beebe and Susan J. Beebe, \"Public Speaking: An Audience- Centered Approach\", Pearson, 10th Edition, 2018",
+    "Kory Floyd, \"Public Speaking Matters: ISE\", McGraw Hill, 3rd Edition, 2022",
+    "Rudolph F. Verderber, Kathleen S. Verderber and Deanna D. Sellnow , \"The Challenge of Effective Speaking in a Digital Age\", Cengage Learning, 17th Edition, 2017",
+    "David Zarefsky, \"Public speaking: Strategies for success\", Pearson, 8th Edition, 2017",
+    "Sanjay Kumar, Pushpa Lata, \"Communication Skills\", Oxford, 3rd Edition, 2024"
+  ],
+  "references": [
+    "Ronald B. Adler, George Rodman, Athena du Pré and Barbara Cook Overton, \"Understanding Human Communication\", Oxford University Press, 15th Edition, 2022",
+    "Stephen E. Lucas and Paul Stob, \"The Art of Public Speaking\", McGraw Hill, 13th Edition, 2020",
+    "Sangeeta Sharma and Binod Mishra, \"Communication skills for Engineers and Scientists \", Phi Learning, 2nd Edition, 2023"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation, Case Study"
+  ]
+}

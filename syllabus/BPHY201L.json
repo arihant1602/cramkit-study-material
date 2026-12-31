@@ -1,0 +1,89 @@
+{
+  "code": "BPHY201L",
+  "title": "Optics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "This course provides basics of geometrical optics to understand the properties of lenses and their uses in imaging applications.",
+    "This course provides basics of wave optics to understand wave properties of light; diffraction, polarization, interference and their applications."
+  ],
+  "outcomes": [
+    "Ability to understand and interpret the wave properties of light.",
+    "Acquire significant understanding of the role of optical elements such as lens, mirrors, etc.",
+    "Understand the principle of optical phenomena such as interference, diffraction and polarization.",
+    "Analyze interferometric techniques and its applications.",
+    "Realize the importance of scattering mechanisms."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Light Waves",
+      "hours": 5,
+      "topics": "Theories of light - Electromagnetic nature of light waves - Properties of light wave - Huygens principle - Fermat Principle and its applications"
+    },
+    {
+      "n": 2,
+      "title": "Geometrical Optics",
+      "hours": 8,
+      "topics": "Optical Elements - Lens - Mirrors - Prism - Compound lens - Ray transfer matrix analysis - Reflection and Refraction by spherical spheres - The principle of focal length - Newton's formula - Aberrations - Optical Microscope"
+    },
+    {
+      "n": 3,
+      "title": "Diffraction",
+      "hours": 9,
+      "topics": "Fraunhofer diffraction - Huygens-Fresnel Principle - Single slit - Double slit - Multiple slits - Diffraction grating - Fresnel Diffraction - Zone plate - Fresnel Diffraction pattern of a straight edge, a slit and a wire using half-period zone analysis"
+    },
+    {
+      "n": 4,
+      "title": "Polarisation",
+      "hours": 6,
+      "topics": "Polarization states of light - Transverse nature of light waves - Plane polarized light - production and analysis - Circular and elliptical polarization - Dichroism - Polarization by reflection - Birefringence - Polaroid – Sunglasses"
+    },
+    {
+      "n": 5,
+      "title": "Interference",
+      "hours": 7,
+      "topics": "Interference - Young's Double Slit experiment - Lloyd’s Mirror and Fresnel's mirror experiment - Interference in thin films - Fringes in wedge shaped films – Reflected and anti-reflected coating - Newton’s Rings - Measurement of wavelength and refractive index"
+    },
+    {
+      "n": 6,
+      "title": "Interferometry",
+      "hours": 4,
+      "topics": "Michelson Interferometer - Fabry-Perot interferometer - Applications of interferometer"
+    },
+    {
+      "n": 7,
+      "title": "Scattering",
+      "hours": 4,
+      "topics": "Rayleigh scattering - Mie scattering - Geometric scattering - Raman scattering - Stokes and Antistokes - Tyndal effect"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lecture from industry and R & D organisations"
+    }
+  ],
+  "textbooks": [
+    "Eugene Hecht, Optics, 2017, 5th Edition, Pearson.",
+    "Ajay Ghatak, Optics, 2020, 7th Edition, McGraw Hill, India."
+  ],
+  "references": [
+    "F. A. Jenkins and H. E. White, Fundamentals of Optics, 2017, 4th Edition, Tata McGraw-Hill.",
+    "B.K. Mathur, Principles of Optics, 1995, Gopal Printing.",
+    "H.R. Gulati and D.R. Khanna, Fundamentals of Optics, 2016, R. Chand & Co., India.",
+    "F.W Sears, M\\W Zemansky, H.D Young, University Physics. 2015, Student Edition, Addison-Wesley.",
+    "Alessandro Bettini, A Course in Classical Physics 4 – Waves and Light, 2016, 1st Edition, Springer."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz and FAT"
+  ],
+  "scanned": true
+}

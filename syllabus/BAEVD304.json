@@ -1,0 +1,125 @@
+{
+  "code": "BAEVD304",
+  "title": "VLSI Technology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAEVD101 Electronic Devices",
+  "objectives": [
+    "Introduce the fundamentals of VLSI manufacturing processes and technology",
+    "Understand the various patterning techniques and their limitations.",
+    "Gain a stronger grasp of thin film deposition and etching methods and understand the fundamental principles of metals used in gate and packaging applications"
+  ],
+  "outcomes": [
+    "Illustrate crystal structure, lithography techniques, wafer exposure system concepts, types of resists etc.",
+    "Interpret thermal oxidation, diffusion and ion implantation techniques.",
+    "Apply thin film deposition and etching techniques.",
+    "Apply back-end technology to define contacts, interconnect, gates, source and drain, and measurement techniques to ensure the quality of designs.",
+    "Interpret process variations on the material/device properties"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 9,
+      "topics": "Introduction to Semiconductor Manufacturing and fabrication (Si, III-V devices), Clean Room types and standards, Crystal structure, Czochralski growth method, Wafer preparation, and defects, Photolithographic Process, Photomask Fabrication, Comparison between positive and negative Photoresists, Exposure Systems"
+    },
+    {
+      "n": 2,
+      "title": "Lithography and oxidation",
+      "hours": 10,
+      "topics": "Characteristics of Exposure Systems, Baking, and development, Mask making, E-beam Lithography, Nano imprint lithography. The Oxidation Process, Nitridation, Masking Properties of Silicon Dioxide, Technology of Oxidation, Characterization methods, Segregation, Interfacial dopant pileup, oxidation-enhanced diffusion, and dopant-defect interaction"
+    },
+    {
+      "n": 3,
+      "title": "Diffusion and Ion Implantation",
+      "hours": 8,
+      "topics": "Basic concepts, Diffusion process and models, High energy and ultralow energy implantation, shallow junction formation & modeling, Electronic stopping, Damage production and annealing, RTA Process and dopant activation, Ion Implantation."
+    },
+    {
+      "n": 4,
+      "title": "Thin film deposition techniques",
+      "hours": 10,
+      "topics": "Thermal and e-beam evaporation, DC Sputtering, RF sputtering Atomic Layer Deposition (ALD), Chemical Vapour Deposition (CVD) and its types (thermal, plasma-enhanced, metal-organic), Electrodeposition, Wet etching, Plasma etching, RIE, Etching of materials used in VLSI."
+    },
+    {
+      "n": 5,
+      "title": "Metallization and packaging",
+      "hours": 6,
+      "topics": "Contacts, Vias, Multi-level Interconnects, Silicide gates and S/D regions, Reflow & planarization, Multi-chip modules, packaging and its types."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Contemporary Issues"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Silicon wafer dicing, pre-cleaning",
+      "hours": 2
+    },
+    {
+      "text": "Oxidation of silicon wafer",
+      "hours": 4
+    },
+    {
+      "text": "Evaporation of metal onto a substrate",
+      "hours": 4
+    },
+    {
+      "text": "DC sputtering of metal onto a substrate",
+      "hours": 2
+    },
+    {
+      "text": "Optical microscopy characterization of the deposited materials",
+      "hours": 2
+    },
+    {
+      "text": "C-V characteristics of fabricated MOSFET/MOS Capacitor",
+      "hours": 2
+    },
+    {
+      "text": "Introduction to oxidation modeling",
+      "hours": 2
+    },
+    {
+      "text": "Modeling for SiO2 growth of various processes.",
+      "hours": 2
+    },
+    {
+      "text": "Simulation study on diode/ BJT device structure",
+      "hours": 3
+    },
+    {
+      "text": "Simulating the device characteristics of MOSFET",
+      "hours": 3
+    },
+    {
+      "text": "Modeling the material structures and predicting their properties",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "R.C. Jaeger, \"Introduction to microelectronic fabrication\", Pearson, 1st Edition, 2013",
+    "J.D. Plummer, M. Deal, P.D. Griffin, \"Silicon VLSI Technology: Fundamentals, Practice, Modeling\", Prentice Hall, 2nd Edition, 2009",
+    "Wang Yangyuan, Jesse Jen-Chung Lou, Min-Hwa Chi, Chun-Zhang Chen, \"Handbook of Integrated Circuit Industry\", Springer Nature Singapore, 1st Edition, 2023"
+  ],
+  "references": [
+    "S.A. Campbell, \"Fabrication Engineering at the Micro- and Nanoscale\", Oxford University Press, 1st Edition, 2013",
+    "S.K. Ghandhi, \"VLSI fabrication principles\", John Wiley, 2nd Edition, 2009",
+    "S.M. Sze, \"VLSI Technology\", Tata McGraw Hill, 2nd Edition, 2017",
+    "Shubham Kumar, Ankaj Gupta, \"Integrated Circuit Fabrication\", CRC Press, 1st Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Final Assessment, Presentaion"
+  ]
+}

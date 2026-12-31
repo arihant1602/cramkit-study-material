@@ -1,0 +1,85 @@
+{
+  "code": "BMEE411L",
+  "title": "Society 5.0",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the reasons and impacts of Society 5.0 and the kind of society it portrays.",
+    "To inculcate the students in taking up society problems and use technology with knowledge to address them.",
+    "To demonstrate the future of a data driven society."
+  ],
+  "outcomes": [
+    "Understand the four parallel key concepts of the society and the opportunities for cutting edge technologies to solve social issues without affecting individual’s interest.",
+    "Demonstrate the importance of citizen oriented sustainable and smart cities to Society 5.0.",
+    "Examine the impact of technological advancement (from IoT to IoH) on Society 5.0 to attain happiness.",
+    "Apply the methodologies to solve the societal problems through industry and academia collaboration.",
+    "Comprehend the future of the data-driven society that Society 5.0 espouses.",
+    "Interpret how various agencies collaborates to forge a richer society."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Society 5.0",
+      "hours": 6,
+      "topics": "Our Approach to Society 5.0 - Merging Cyberspace with Physical Space - Knowledge-Intensive Society - Data-Driven Society - Industry 4.0 and Society 5.0"
+    },
+    {
+      "n": 2,
+      "title": "Habitat Innovation",
+      "hours": 6,
+      "topics": "The Social Issues - Habitat Innovation Framework - Using the Habitat Innovation Framework to Solve Key Social Issues"
+    },
+    {
+      "n": 3,
+      "title": "Smart City to Society 5.0",
+      "hours": 6,
+      "topics": "Introduction to Smart City - Smart Energy Management Systems - Japan’s Smart Communities/Cities - Sustainable Cities and Smart Cities - From Citizen-Led Smart City to Society 5.0"
+    },
+    {
+      "n": 4,
+      "title": "Integrating Urban Data with Urban Services",
+      "hours": 6,
+      "topics": "Architecture for Integrating Urban Information - Symbiosis of Urban Systems- Symbiotic Autonomous Decentralized System - Personal Data Protection- Anonymous Analysis Technology - Measuring Happiness-Internet of things-Internet of Humans transition- IoT driven digitization-Internet of Humans-Concept benefits and challenges."
+    },
+    {
+      "n": 5,
+      "title": "Impact of Industry–Academia Collaboration",
+      "hours": 8,
+      "topics": "Transformation of Cities using Society 5.0 - Building a Habitat to Support the 100- Year Life - Carbon-Free Society: “Energy” × “Life” Management - Local Co-creation and Data-Driven Urban Planning"
+    },
+    {
+      "n": 6,
+      "title": "Monetary to Nonmonetary Society",
+      "hours": 8,
+      "topics": "Data-Driven and Nonmonetary Society - Digital Platforms in Society 5.0 - Role of Cash in a Data-Driven Society - Private Ownership to Collaborative Commons: Wealth in a Post-capitalist Society - Society 5.0 and “Human Co-becoming”"
+    },
+    {
+      "n": 7,
+      "title": "Collaborative knowledge management for a richer society",
+      "hours": 3,
+      "topics": "Common Goal of Society 5.0 - Fostering the Mind-Set to Try Something New - Innovation from Melting Pot of Ideas - Industry–Academia–Government Collaboration for Building an Innovation Ecosystem - Linking Research Activities to Sustainable development goals (SDG)"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Hitachi-UTokyo Laboratory (H-UTokyo Lab.) Tokyo, Japan, Society 5.0- A People-centric Super-smart Society, 1st edition, Springer, 2020."
+  ],
+  "references": [
+    "Salgues, Bruno - Society 5.0- Industry of the future, technologies, methods and tools, 1st edition, ISTE Ltd. Hoboken, 2018.",
+    "Mahdi Fathi, M KhakiFirooz, P M Pardalos- Optimization in Large Scale Problems: Industry 4.0 and Society 5.0 Applications, 1st edition, Springer, 2019."
+  ],
+  "evaluation": [
+    "CAT / Assignment / Quiz / FAT / Project / Seminar"
+  ]
+}

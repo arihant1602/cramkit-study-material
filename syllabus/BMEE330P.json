@@ -1,0 +1,73 @@
+{
+  "code": "BMEE330P",
+  "title": "Microcontrollers and Interfacing Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To expose the students to fundamentals of Microcontrollers.",
+    "To understand the functions of microcontroller programming and interfacing.",
+    "To enable the students to design appropriate microcontroller-based systems."
+  ],
+  "outcomes": [
+    "Demonstrate and interface microcontroller with sensors and actuators.",
+    "Develop speed control techniques using microcontroller.",
+    "Construct the simulation model using control system tool box."
+  ],
+  "experiments": [
+    {
+      "text": "Study of embedded systems using microcontrollers and its architectural features."
+    },
+    {
+      "text": "Push button, Keypad and Display Interfacing with microcontroller."
+    },
+    {
+      "text": "Programming Traffic Light Control using microcontroller."
+    },
+    {
+      "text": "Interfacing Ultrasonic Sensor with microcontroller."
+    },
+    {
+      "text": "Open loop Speed and direction control of a DC motor using microcontroller."
+    },
+    {
+      "text": "Closed loop Speed control of a DC motor based on PID Controller using microcontroller."
+    },
+    {
+      "text": "Interfacing Stepper motor with microcontroller."
+    },
+    {
+      "text": "Microcontroller Interfacing and Data transmission using RF/Bluetooth/WIFI."
+    },
+    {
+      "text": "Development of a line following robot."
+    },
+    {
+      "text": "Development of IoT enabled data transmission from sensors."
+    },
+    {
+      "text": "Creating linear models of your control system using transfer function, state-space, and other representations using MATLab Control System toolbox."
+    },
+    {
+      "text": "Interface and visualize system behaviour in the time domain and frequency domain using MATLab control system toolbox."
+    }
+  ],
+  "textbooks": [
+    "Nagrath I.J., and Gopal M., Control Systems Engineering, 2017, 6th edition New Age International Publishers.",
+    "K. Ogata, Modern Control Engineering, 2015, 5th Edition, Prentice Hall of India Pvt. Ltd.",
+    "Lab Manual prepared by course faculty members."
+  ],
+  "references": [
+    "Norman S Nise, Control Systems Engineering, 2018, 7th edition John Wiley and Sons, Inc",
+    "Benjamin C. Ku and Farid Golnaraghi, “Automatic Control Systems”, 2017, 10th edition McGraw-Hill Education."
+  ],
+  "evaluation": [
+    "Viva-voce examination, Lab performance & FAT"
+  ]
+}

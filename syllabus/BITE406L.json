@@ -1,0 +1,83 @@
+{
+  "code": "BITE406L",
+  "title": "Parallel Computing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the parallelization of basic mathematical and engineering algorithms.",
+    "To learn the contemporary parallel architectures and their programming."
+  ],
+  "outcomes": [
+    "Investigate the applicability of the basic parallel algorithms in solving complex problems",
+    "Design efficient algorithms for a given parallel architecture and processor network",
+    "Analyse the different algorithm designs for performing the key compute-intensive operations",
+    "Use OpenMP, MPI libraries to implement the parallel algorithms",
+    "Engage in individual study to write abstract of research paper related to parallel algorithms."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "PRAM Algorithms",
+      "hours": 6,
+      "topics": "Basics of Parallel Processing - Introduction to Flynn's Taxonomy - PRAM Model of Parallel Computation - EREW, CREW, CRCW - Mapping Theorem - Parallel Reduction - Prefix Sums - List Ranking - Preorder Tree Traversal - Merging Two Sorted Lists - Graph Coloring - Reducing Processors - Brent's Theorem."
+    },
+    {
+      "n": 2,
+      "title": "Processor Networks and Processor-Task Mapping",
+      "hours": 7,
+      "topics": "Mesh Networks - Binary Tree - Hyper Tree – Pyramid – Butterfly – Hypercube - Cube Connected Cycles and Shuffle Exchange Networks - De Brujin networks - Mapping Data to Processors: Embedding, Dilation, Ring to 2D mesh, 2D mesh to 2D mesh, Binary tree to 2D mesh, Binomial tree to 2D mesh - Embedding Graphs to Hypercubes: Binary Tree to Hypercubes, Binomial Tree to Hypercubes, Rings and Mesh to Hypercubes."
+    },
+    {
+      "n": 3,
+      "title": "Summation Algorithms",
+      "hours": 6,
+      "topics": "Hypercube SIMD M odel – Shuffle Exchange SIMD Summation Algorithm - 2D Mesh SIMD Summation Algorithm - UMA Summation Model – Broadcast - Binomial Tree C ommunication Pattern."
+    },
+    {
+      "n": 4,
+      "title": "Matrix Multiplication Algorithms",
+      "hours": 6,
+      "topics": "Matrix Multiplication on 2D Mesh SIMD Model - Hypercube SIMD Model — Shuffle-Exchange SIMD Model - UMA Multiprocessor - Block Matrix M ultiplication - Algorithms for Multicomputer - Row-column and Block-oriented Algorithms."
+    },
+    {
+      "n": 5,
+      "title": "Sorting",
+      "hours": 6,
+      "topics": "Enumeration Sort - Lower Bounds on Parallel Sorting - Odd Even Transposition Sort - Bitonic Merge - Sequence, Bitonic Merge on Shuffle Exchange Network - Two-dimensional Mesh Network - Hypercube Network - Parallel Quicksort - Hyperquick Sort."
+    },
+    {
+      "n": 6,
+      "title": "Graph and Search Algorithms",
+      "hours": 6,
+      "topics": "Minimum-spanning Tree - Single-source Shortest Path - All-pairs Shortest Path - Sequential Search Algorithms - Parallel Depth-First Search - Parallel Breadth-First Search."
+    },
+    {
+      "n": 7,
+      "title": "Parallel Computing Platforms",
+      "hours": 6,
+      "topics": "Programming Shared-Memory Multiprocessors with OpenMP - Programming Distributed-Memory Multiprocessors with MPI - Programming Massively Parallel Processors with CUDA."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Michael Quinn, Parallel Computing: Theory and Practice, 2017, 2nd Edition, McGraw Hill Education."
+  ],
+  "references": [
+    "David B. Kirk, Wen-mei W. Hwu, Programming Massively Parallel Processors: A Hands-on Approach, 2012, Edition, Morgan Kaufmann."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ],
+  "scanned": true
+}

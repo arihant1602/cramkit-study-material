@@ -1,0 +1,87 @@
+{
+  "code": "BBIT100N",
+  "title": "Biology",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To build a basic understanding of origin and evolution of biological beings",
+    "To inculcate fundamental concepts of organization and principles of living systems",
+    "To demonstrate applications of biology in engineering disciplines"
+  ],
+  "outcomes": [
+    "Conceive the basic concepts of biology including diversity, evolution, and ecology",
+    "Outline the design principles of cell, its biochemistry, and biophysics",
+    "Interpret and analyze biological flow of information at molecular and hereditary level",
+    "Describe the organismal complexities in animals and plants",
+    "ldentify the importance of biology in different engineering disciplines"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to biology and evolution",
+      "hours": 7,
+      "topics": "Bioscience fundamentals; diversification of life including viruses; Chemical basis of life, early origin of life experiments; Concept of evolution and natural selection; Levels of ecological study; Biotic and abiotic factors in ecosystem"
+    },
+    {
+      "n": 2,
+      "title": "Cell structure and functions",
+      "hours": 5,
+      "topics": "Cell as fundamental unit of life; prokaryotic cell structures; Eukaryotic cell structures; Nuclear transport; Endomembrane system; Dynamic cytoskeleton"
+    },
+    {
+      "n": 3,
+      "title": "Chemistry and complexity of life",
+      "hours": 6,
+      "topics": "Structure and functions of bio macromolecules – carbohydrates, proteins, lipids, and nucleic acids"
+    },
+    {
+      "n": 4,
+      "title": "Metabolism and energy transformation",
+      "hours": 5,
+      "topics": "Driving force for metabolic reactions, ATP energy-coupling; Electrochemical processes-ATP-synthesis and electron transport chain"
+    },
+    {
+      "n": 5,
+      "title": "Molecular information",
+      "hours": 6,
+      "topics": "DNA and gene; DNA synthesis; Cell division- mitosis and meiosis; Central dogma of molecular biology; Transcription, RNA processing, and translation; Post-translational modifications"
+    },
+    {
+      "n": 6,
+      "title": "Overview of animal and plant systems",
+      "hours": 6,
+      "topics": "Plant forms and functions; Plant cells and tissue systems; Animal tissues, organs, and systems; Animal forms and functions; Animal homeostasis"
+    },
+    {
+      "n": 7,
+      "title": "Genetics and genomics",
+      "hours": 5,
+      "topics": "Mendel’s experiment-monohybrid cross and dihybrid cross; Linkage and crossing-over; Mendel’s rules and human diseases; Gene sequencing and genomics"
+    },
+    {
+      "n": 8,
+      "title": "Engineering in biology",
+      "hours": 5,
+      "topics": "Biology and engineering needs; Bio-inspired design and bio-robotics; Biology and wellness e.g. retinal prosthetics and biosensor, bio-chips, bio-pesticides, nanoparticles."
+    }
+  ],
+  "textbooks": [
+    "Biological Science. By Scott Freeman, Kim Quillin, Lizabeth Allison, Michael Black, Emily Taylor, 6th edition 2017, Prentice Hall, NJ, USA.",
+    "Biology for Engineers, by G. K. Suraishkumar, 1st Edition, 2019, Oxford University Press, India."
+  ],
+  "references": [
+    "Campbell Biology. By Lisa A. Urry, Michael L. Cain, Steven A. Wasserman, Peter V. Minorsky, Rebecca Orr. 12th edition, 2021. Pearson publisher, USA",
+    "Concepts in Biology. By Eldon D. Enger, Frederick C. Ross, David B. Bailey, Edition 14% 2017 (Indian Edition). Tata McGraw-Hill publication, India"
+  ],
+  "evaluation": [
+    "CAT, Application oriented assignment, Quiz, and FAT"
+  ],
+  "scanned": true
+}

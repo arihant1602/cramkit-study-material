@@ -1,0 +1,87 @@
+{
+  "code": "BCSE410L",
+  "title": "Cyber Security",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the need for cybersecurity for solving the real word problems",
+    "To aware of ethical hacking methodologies for protecting cyber-physical systems.",
+    "To familiarize the defensive mechanisms, countermeasures, and best practices."
+  ],
+  "outcomes": [
+    "Understand the emerging cybersecurity attacks and their adversarial risk",
+    "ldentify the emerging vulnerabilities and attacks, and countermeasures in cyber-physical systems.",
+    "Comprehend the need for ethical hacking to minimize the security risk",
+    "Know the emerging security solutions using automated tools and techniques"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundation for Cyber Security",
+      "hours": 4,
+      "topics": "Hacker - Ethical hacker - Cyber-attacks: Network infrastructure attacks, Operating system attacks, Application and other specialized attacks - Security Assessment Principles"
+    },
+    {
+      "n": 2,
+      "title": "Hacking Methodology",
+      "hours": 5,
+      "topics": "Methodology: Scanning the Systems and Network - Attack tree analysis - Assessing Vulnerabilities - Penetration Testing - Security Testing tools"
+    },
+    {
+      "n": 3,
+      "title": "Social Engineering",
+      "hours": 7,
+      "topics": "Social Engineering Implications - Performing Social Engineering Attacks - Social Engineering Countermeasures: Policies, User awareness and training - Social Engineering Tool kit - Physical Security"
+    },
+    {
+      "n": 4,
+      "title": "Password Security",
+      "hours": 7,
+      "topics": "Password Vulnerabilities - Passwords Cracking Tools - Brute-force attacks - Rainbow attack - Password Cracking Countermeasures - Password Policy - Securing Operating Systems - Keyloggers tools"
+    },
+    {
+      "n": 5,
+      "title": "Wireless and Mobile Security",
+      "hours": 7,
+      "topics": "Wireless and mobile Vulnerabilities and Attacks - Encrypted Traffic and countermeasures - Rogue wireless devices and countermeasures - MAC spoofing and countermeasures - Securing wireless workstations, Wi-Fi and Internet of Things"
+    },
+    {
+      "n": 6,
+      "title": "Operating System Security",
+      "hours": 6,
+      "topics": "OS Vulnerabilities: Windows, Linux and Mac - Detecting Null Sessions - Exploiting Missing Patches – Metasploit - Burp suite - Countermeasures against Buffer overflow and NFS attacks"
+    },
+    {
+      "n": 7,
+      "title": "Web Application and Databases Security",
+      "hours": 7,
+      "topics": "Web App Security: Seeking out Web Vulnerabilities - Directory traversal - Input-filtering attacks - Code injection, SQL injection, Cross-site scripting Counter measures - Database Security: Database vulnerabilities - Minimizing Database Security Risks and Storage Security Risks – Counter measures and tools"
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Kevin Beaver CISSP, Hacking for Dummies, 2022, John Wiley & Sons, Inc, 7th Edition"
+  ],
+  "references": [
+    "Nina Godbole, SunitBelapure, Cyber Security, Understanding cybercrimes, computer forensics and legal perspectives, Reprint 2016, Wiley Publications",
+    "Brooks, Charles J., Christopher Grow, Philip Craig, and Donald Short, Cybersecurity essentials, 2018, John Wiley & Sons,",
+    "Sammons, John, and Michael Cross. The basics of cyber safety: computer and mobile device safety made easy, 2016, Elsevier.",
+    "Charles P. Pfleeger, Shari Lawrence, Pfleeger Jonathan Margulies; Security in Computing, 2015, Pearson Education Inc., 5th Edition."
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz, FAT"
+  ],
+  "scanned": true
+}

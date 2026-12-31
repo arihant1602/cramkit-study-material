@@ -1,0 +1,88 @@
+{
+  "code": "BHUM214L",
+  "title": "Political Science",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To describe the salient features of Indian politics",
+    "To understand political phenomena, and to explore their ethical and normative dimensions",
+    "To identify and reflect on the major issues confronting politics"
+  ],
+  "outcomes": [
+    "Develop basic understanding of the Constitution.",
+    "Examine the working of the political system and institutions in India.",
+    "Understand different political theories and ideologies.",
+    "Critically analyze the issues and concerns of political life surrounding them.",
+    "Analyse the challenges for contemporary India.",
+    "Provide policy level solutions for the issue in world politics."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Indian Constitution at Work",
+      "hours": 5,
+      "topics": "Nation and State - Salient Features of the Constitution of India - Regimes - Fundamental Rights."
+    },
+    {
+      "n": 2,
+      "title": "The Bases of Politics",
+      "hours": 6,
+      "topics": "Politics - Political Science - Political Theory - Political ideologies - Liberalism - Conservatism - Marxism - Nationalism - Totalitarianism."
+    },
+    {
+      "n": 3,
+      "title": "Political Attitudes",
+      "hours": 5,
+      "topics": "Political culture - Subculture - Political Socialization - Public Opinion - Opinion Polls."
+    },
+    {
+      "n": 4,
+      "title": "Political Interactions",
+      "hours": 6,
+      "topics": "Political Communication - the Mass Media and Politics - Social Media - Media and Government - Interest Groups."
+    },
+    {
+      "n": 5,
+      "title": "Parties – Elections",
+      "hours": 7,
+      "topics": "Parties - Parties in Democracies - Classification – Party systems - Elections – People Vote - Electoral System - Electoral Realignment - Democracy - Changing Positions."
+    },
+    {
+      "n": 6,
+      "title": "Political Institutions",
+      "hours": 8,
+      "topics": "Legislature - the origin of Parliament system - modern day politics. Executive and Bureaucracies - Presidents and Prime ministers - Executive Leadership - Cabinets - issues and challenges. Judiciaries - Types of Law - the Court - the Bench and the Bar - Common Law vs Code Law – role of Courts - Indian Judicial System."
+    },
+    {
+      "n": 7,
+      "title": "Political System Rule",
+      "hours": 6,
+      "topics": "Political Economy - Welfare of the state - the costs of Welfare - Poverty - the role of big governments - Violence and Revolution - International Relations - Power and National Interest - War and Peace - Foreign Policy."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Michael G. Roskin, Robert L. Cord, James A. Medeiros and Walter S. Jones (2019), Political Science: An Introduction, 14th Edition, Pearson Education."
+  ],
+  "references": [
+    "Basu, Durga Das (2022), Introduction to the Constitution of India, 26th Edition, Nagpur: Lexis Nexis Butterworths Wadhwa.",
+    "M Laxmikanth (2021), Indian Polity, 6th Edition, McGraw Hill Education (India) Private Limited, Noida.",
+    "O.P. Gauba (2019), An Introduction to Political Theory, 7th Edition, Mayur Paperbacks.",
+    "Robert Garner, Peter Ferdinand and Stephanie Lawson (2023), Introduction to Politics, 5th Edition, OUP Oxford.",
+    "Peter Ferdinand, Robert Garner and Stephanie Lawson (2018), Politics, Oxford University Press."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT."
+  ]
+}

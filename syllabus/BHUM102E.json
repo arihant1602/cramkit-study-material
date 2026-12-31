@@ -1,0 +1,134 @@
+{
+  "code": "BHUM102E",
+  "title": "Indian Classical Music",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "objectives": [
+    "Bring in awareness of Music and understand the basics",
+    "Bring in awareness of Indian Classical Music",
+    "Developing skills to sing with talarh and Sruti"
+  ],
+  "outcomes": [
+    "Acquire basic knowledge on sound, music and history of Indian Music",
+    "Interpret the structure of hindusthani, karnataka sangitarh and the musical forms in both styles",
+    "Practice different aspects in music",
+    "Attain skills in different genres of music",
+    "Explain the advanced scientific aspects of music",
+    "Sing songs with perfection"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "The World of Music",
+      "hours": 4,
+      "topics": "Sound-Music – Rhythm - Introduction to Different Genres of Music."
+    },
+    {
+      "n": 2,
+      "title": "History of Indian Classical Music",
+      "hours": 4,
+      "topics": "Indian Classical music History and evolution from Sanskrit tradition to modern era (hindusthani and karnataka sangitam), Folk Music."
+    },
+    {
+      "n": 3,
+      "title": "Carnatic Classical Music",
+      "hours": 4,
+      "topics": "nadam-svaram-Ssruti-ragam, taam-sinkarnalakasangitamn.Compositions (gitamsvarajati varnamkirttanampadamtillana) – Legends of karnalaka sangitarm."
+    },
+    {
+      "n": 4,
+      "title": "Hindustani Music",
+      "hours": 4,
+      "topics": "Origin-Evolution-musical forms (khayal,dhrupad,tappa andtarana) - Tendhat-s. Majorgharana-sinhindusthani Music - Legends in hindusthani Music."
+    },
+    {
+      "n": 5,
+      "title": "Film Music",
+      "hours": 4,
+      "topics": "Contemporary music, Western music, Background Music- Music Composing."
+    },
+    {
+      "n": 6,
+      "title": "Music and Mind",
+      "hours": 4,
+      "topics": "Emotions – Conditioning -Therapeutic Effects of Music, Science and Music, science in music. Artificial intelligence used in music."
+    },
+    {
+      "n": 7,
+      "title": "Music as a Profession",
+      "hours": 4,
+      "topics": "Concert Platforms, Different Types of Shows, New avenues in Music industry."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest Lectures by Academician/ Industrial Experts"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Swara exercises (sarali variSai, janta variSai, madhyasthayi varisai, dhatu varisai) listening to music.",
+      "hours": 6
+    },
+    {
+      "text": "Talaexercises(alankaram-sRipakataam.ékataiam, triputataiam)",
+      "hours": 4
+    },
+    {
+      "text": "Compositions: (gitarn-s.)",
+      "hours": 2
+    },
+    {
+      "text": "Compositions: kirttanarh in Telugu",
+      "hours": 2
+    },
+    {
+      "text": "Compositions: kirttanaminTamil",
+      "hours": 2
+    },
+    {
+      "text": "Compositions: kirttanam in Kannada",
+      "hours": 2
+    },
+    {
+      "text": "Compositions: kirttanam in Malayalam",
+      "hours": 2
+    },
+    {
+      "text": "Compositions: kabeer ke dohe and abhang",
+      "hours": 2
+    },
+    {
+      "text": "Music composing techniques",
+      "hours": 4
+    },
+    {
+      "text": "Basics of audio recording",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Prof. P. Sambamoorthi (2021), South Indian Music, Volume – Indian Music 1 *",
+    "Publishing House",
+    "Vijay Prakash Singha (2018), An Introduction to Hindustani Classical Music: A 9 *",
+    "Guidebook for Beginners, Roli Books."
+  ],
+  "references": [
+    "Sangeetha Widwan A.S. Panchapakesa lyer (2014), Ganamrutha Bodhini, Ganamrutha Prachuram. g. Dr. PT Chelladurai (2010), The Splendor of South Indian Music, Vaigarai Publishers, Dindigul.",
+    "Lakshminarayana Subramaniam (2018), Classical Music of India: A Practical Guide, Tranquebar Publisher.\nB.Subbarao (1979), Raganidhi, Music Academy, Madras."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Quizzes, Assignment, Final Assessment Test",
+    "Lab Experiments and Lab Final Assessment Test"
+  ],
+  "scanned": true
+}

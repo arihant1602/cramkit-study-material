@@ -1,0 +1,91 @@
+{
+  "code": "BPHY402L",
+  "title": "Electromagnetic Theory",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Understand the need of mathematics in electromagnetism.",
+    "Attain fundamental knowledge of electric and magnetic fields.",
+    "Understand propagation of electromagnetic waves.",
+    "Acquire knowledge on waveguides.",
+    "Apply for different electromagnetic applications."
+  ],
+  "outcomes": [
+    "Understand the importance of vector calculus and their applications in the field of Electromagnetism.",
+    "Apply the knowledge of fields and potentials associated with electromagnetism in real world problems.",
+    "Derive Maxwell's equation and understand their importance in practical applications.",
+    "Understand different types of waveguides and their applications in propagation."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Electrostatics",
+      "hours": 6,
+      "topics": "Introduction - Review of vector calculus - Gradient, Divergence and Curl - Gauss and Stokes theorem - Examples - Electric charges - Properties - Coulomb’s law - Electric field - Electric field lines - Electric flux - Gauss' Law"
+    },
+    {
+      "n": 2,
+      "title": "Electric Potential",
+      "hours": 6,
+      "topics": "Conservative nature of Electrostatic Field - Electrostatic Potential - Laplace’s and Poisson equations - Uniqueness theorem - Potential and Electric Field of a dipole - Force and Torque on a dipole"
+    },
+    {
+      "n": 3,
+      "title": "Magnetostatics",
+      "hours": 6,
+      "topics": "Magnetic field - Magnetic Vector potential - Magnetization - Biot-Savart's Law and its simple applications - Straight wire and circular loop - Ampere's law for a magnetized material - Magnetic field due to solenoid and toroid - energy density"
+    },
+    {
+      "n": 4,
+      "title": "Electrodynamics",
+      "hours": 8,
+      "topics": "Electromagnetic Induction: Faraday's Law - Maxwell's equations - Boundary conditions - Scalar and vector potentials - Gauge invariance - Electromagnetic energy - Poynting's theorem - Newton’s third law in electrodynamics - Maxwell's stress tensor"
+    },
+    {
+      "n": 5,
+      "title": "EM Waves and their propagation",
+      "hours": 7,
+      "topics": "Electromagnetic wave equation - Propagation of EM waves in non - conducting media and conducting media - Reflection and refraction at the boundary of non-conducting media -Fresnel's coefficients - Brewster's angle and critical angle - Reflection from a conducting plane"
+    },
+    {
+      "n": 6,
+      "title": "Wave Guides and electromagnetic radiation",
+      "hours": 6,
+      "topics": "Wave guide; TE, TM and TEM modes - Rectangular wave guide - Dynamics of charged particles in static and uniform electromagnetic fields"
+    },
+    {
+      "n": 7,
+      "title": "Applications of Electromagnetics",
+      "hours": 4,
+      "topics": "Radiation from moving point charges and dipoles - Electromagnetic interference- Electromagnetic compatibility"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lecture from industry and R & D organisations"
+    }
+  ],
+  "textbooks": [
+    "Edward M Purcell and David Morin, Electricity & Magnetism – Berkeley Physics Course: Vol.2, 2013, 39 Edition, Cambridge University Press, India.",
+    "David J. Griffiths, Introduction to Electrodynamics, 2015, Edition, Pearson, India."
+  ],
+  "references": [
+    "R. Murugesan, Electricity and Magnetism, 2019, 10th Edition S. Chand & Co., India.",
+    "Nelkon and Parker, Advanced level Physics, 1995, 7th Edition, CBS Publishers, India.",
+    "J. H. Fewkes and J. Yarwood, Electricity and Magnetism, 1991, Oxford University Press.",
+    "Arthur F. Kip, Fundamentals of Electricity and Magnetism, 1968, McGraw Hill.",
+    "John R. Reitz, Frederick J. Milford, Robert W. Christy, Foundations of Electromagnetic Theory, 2008, 4t Edition, Addison-Wesley."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz and FAT"
+  ],
+  "scanned": true
+}

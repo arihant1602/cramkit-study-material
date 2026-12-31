@@ -1,0 +1,84 @@
+{
+  "code": "BCLE215L",
+  "title": "Waste Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Understand the different sources of the waste.",
+    "Analyse the socio-economic and environmental factors for waste management.",
+    "Imply the shift of waste management in the closed loop approach."
+  ],
+  "outcomes": [
+    "Understand the potential impacts of waste management.",
+    "Develop the environmental, social and economic framework towards sustainable development.",
+    "Apply sustainable development tools in regulating the waste management.",
+    "Implement life cycle analysis in waste management.",
+    "Involve in the concepts of closed loop approach and circular economy."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Waste Management",
+      "hours": 5,
+      "topics": "Perspective of waste generation–Sources, impacts, characteristics, segregation and disposal of waste-Linear economy –Urbanization and new challenges in waste management–Problems associated with the waste-Relevant Regulations."
+    },
+    {
+      "n": 2,
+      "title": "Municipal Solid Waste Management",
+      "hours": 7,
+      "topics": "Sources; composition; generation-Rates; collection of waste; separation-Transfer and transport of waste-Treatment and disposal options-Landfill-Bio-mining-Incineration- Biomedical waste-Source, generation and classification-Waste management and reduction techniques."
+    },
+    {
+      "n": 3,
+      "title": "Hazardous Waste Management",
+      "hours": 6,
+      "topics": "Characterization of waste-Compatibility and flammability of chemicals-Storage-Transport- Secured Landfills-Treatment techniques-Fundamental concepts on fate and transport of chemicals-Health effects."
+    },
+    {
+      "n": 4,
+      "title": "Radioactive Waste Management",
+      "hours": 6,
+      "topics": "Sources, measures and health effects-Nuclear power plants and fuel production-Waste generation from nuclear power plants–Low level and high level waste-Management- Radiation standard by ICRP and AERB-Regulatory framework."
+    },
+    {
+      "n": 5,
+      "title": "Wastewater Management",
+      "hours": 5,
+      "topics": "Sources and characteristics of wastewater–Primary wastewater treatment–Secondary wastewater treatment–Sludge treatment alternatives–Industrial wastewater treatment–Zero Liquid Discharge–Wastewater disposal methods."
+    },
+    {
+      "n": 6,
+      "title": "Emerging waste",
+      "hours": 9,
+      "topics": "Sources and Characteristics of Plastic waste, marine plastic waste, microplastic, E-waste, Agriculture waste, Glass waste, Metal waste, Oil and gas exploration and production of waste, Space waste, Construction material waste-Recycling non-biodegradable waste, Tyre recycling, End of life textiles, Recovery of value added products, Reuse of waste."
+    },
+    {
+      "n": 7,
+      "title": "Closed Loop Approach Towards Circular Economy",
+      "hours": 5,
+      "topics": "Introduction to the Circular Economy-Transition from Linear to Circular Economy-Closed loop supply chain–Integrated waste refinery-Sustainable Development Goals (SDGs)- Circular Economy policies towards Sustainable Development."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Salah M. El-Haggar, Sustainable Industrial Design and Waste Management Cradle-to-cradle for Sustainable Development, 2007, Elsevier Academic Press, USA."
+  ],
+  "references": [
+    "Trevor M. Letcher and Daniel A. Vallero, Waste- A Handbook for Management, 2019, Second Edition, Elsevier Academic Press, USA.",
+    "Alexandros Stefanakis and Ioannis Nikolaou, Circular Economy and Sustainability Volume 2: Environmental Engineering, 2021, First Edition, Elsevier Academic Press, USA."
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz, FAT."
+  ]
+}

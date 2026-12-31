@@ -1,0 +1,117 @@
+{
+  "code": "BAMAT208",
+  "title": "Operations Research",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "The application of Operations Research for critically analyze a problem, identify, formulate and solve problems in any engineering field using operations research principles, considering current and future trends.",
+    "The students will develop problem modeling and solving skills and learn how to make intelligent decisions from the point of view of optimization.",
+    "The students will use optimization techniques to enhance systems and to manage enterprise resources using current tools, frameworks and reusable resources."
+  ],
+  "outcomes": [
+    "Apply operations research techniques like L.P.P, scheduling and sequencing in industrial optimization problems.",
+    "Solve allocation problems using various OR methods.",
+    "Analyze various OR models like Inventory, Network, Queuing, Decision etc., and apply them for optimization.",
+    "Understand the concepts of integer linear programming.",
+    "Gain knowledge on current topics and advanced techniques of Operations Research in a wide range of applications in industries."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Linear Programming Problems",
+      "hours": 11,
+      "topics": "An overview and scope of Operations Research and Introduction to Linear Programming (LP) - Illustration of LP Problems - Formulation exercises on LP Problems - Graphical Method of solving LPP - Simplex Method - Unboundedness - Multiple Optimum Solutions - Degeneracy. Primal and Dual problem -Dual problem properties-Solution techniques of Dual problem -Dual Simplex method - Artificial Variables: Big-M Method - Sensitivity Analysis."
+    },
+    {
+      "n": 2,
+      "title": "Special Types of Linear Programming Problems",
+      "hours": 10,
+      "topics": "Introduction: Transportation Problem-Balanced-Unbalanced-Methods of basic feasible solution - Optimal solution-MODI method. Assignment problem-Hungarian Method -Sensitivity Analysis. Formulation of IPP, Method of solving IPP - Cutting Plane Method - Branch and Bound Method - Applications."
+    },
+    {
+      "n": 3,
+      "title": "Network Analysis",
+      "hours": 7,
+      "topics": "Basic concepts-Construction of Network-Rules and precautions-CPM and PERT Networks-Obtaining of critical path. Probability and cost consideration. Advantages of Networks."
+    },
+    {
+      "n": 4,
+      "title": "Theory of Games",
+      "hours": 7,
+      "topics": "Introduction-Terminology-Two Person Zero-Sum game-Solution of games with saddle points and without saddle points-2 X2 games-dominance principle - mX2 and 2Xn games-Graphical method."
+    },
+    {
+      "n": 5,
+      "title": "Queuing Theory",
+      "hours": 8,
+      "topics": "Queuing theory Basic characteristics of queuing models Arrival and service distribution steady state solution of M/M/1 and M/M/C models with associated distribution of queue length and waiting time - M/G/1 queue-steady results using embedded Markov chain Methods - Concepts, Transition Probabilities - Steady-State Probabilities - Applications."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Research and Analytical problems on various applications of the industrial issues. Case studies are involving the application of Artificial Intelligence and Machine Learning."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Introduction to the software (R/LINGO/CPLEX/ or any suitable software packages) and general Syntaxes",
+      "hours": 3
+    },
+    {
+      "text": "Plotting and visualizing curves and surfaces - Symbolic computations",
+      "hours": 3
+    },
+    {
+      "text": "Evaluating LPP using Simplex Method",
+      "hours": 3
+    },
+    {
+      "text": "Evaluating LPP using Big M Method and Sensitivity Analysis",
+      "hours": 3
+    },
+    {
+      "text": "Evaluating Transportation Problems and Sensitivity Analysis in Transportation Problems",
+      "hours": 3
+    },
+    {
+      "text": "Evaluating Assignment Problems",
+      "hours": 3
+    },
+    {
+      "text": "Evaluating Integer Programming Problems",
+      "hours": 3
+    },
+    {
+      "text": "Evaluating problems about transition probabilities and steady-state probabilities",
+      "hours": 3
+    },
+    {
+      "text": "Evaluating problems about Game theory",
+      "hours": 3
+    },
+    {
+      "text": "Applying optimization techniques to real world problems",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Kanti Swarup, P.K.Gupta and Man Mohan , \"Operations Research\", Sultan Chand and Sons, 20th Edition, 2022",
+    "Hillier FS and Libermann GJ , \"Introduction to Operations Research\", McGraw Hill, 12th Edition, 2024"
+  ],
+  "references": [
+    "Hamdy A. Taha, \"Operations Research\", Pearson Education, 10th Edition, 2019",
+    "P. K. Gupta and D. S. Hira, \"Operations Research\", S Chand Publishing, 7th Edition, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar, Presentation"
+  ]
+}

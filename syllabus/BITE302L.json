@@ -1,0 +1,85 @@
+{
+  "code": "BITE302L",
+  "title": "Database Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BITE201L, BITE201P",
+  "objectives": [
+    "To understand, analyze and design databases.",
+    "To emphasize on the understanding of data models, architecture and administration",
+    "To appreciate the internal functioning of database management systems."
+  ],
+  "outcomes": [
+    "Identify the basic concepts of database and various data models used in DB design",
+    "Design conceptual models to represent simple database application scenarios",
+    "Convert high-level conceptual model to relational data model and to improve a database design by normalization",
+    "Populate and query a database using SQL and PL/SQL. Also apply Query processing and indexing techniques to optimize the database system performance",
+    "Apply and relate the concept of transaction, concurrency control and security control in data"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Basics of databases",
+      "hours": 5,
+      "topics": "Introduction to Database - Purpose and Applications - Data Models - Data Abstraction - Instance and Schemas - Database Languages - Database Users and User Interfaces - Database Architecture - Classification"
+    },
+    {
+      "n": 2,
+      "title": "Conceptual database design",
+      "hours": 5,
+      "topics": "High-Level Conceptual Data Models for Database Design - Entity Types - Entity Sets - Attributes and Keys - Relationship Types - Relationship Sets - Roles and Structural Constraints - Weak Entity Types - ER Diagrams - Naming Conventions and Design Issues - Relationship Types of Degree Higher than Two - EER diagrams"
+    },
+    {
+      "n": 3,
+      "title": "Relational database design",
+      "hours": 7,
+      "topics": "Relational Model Constraints - Update Operations - Dealing with Constraint Violations - Relational Algebra - Unary and Binary Relational Operations - Additional Relational Operations - Database Design Using ER - EER-to-Relational Mapping"
+    },
+    {
+      "n": 4,
+      "title": "Design using Normalization Theory",
+      "hours": 6,
+      "topics": "Informal Design Guidelines for Relation Schemas - Functional Dependencies - Inference Rules - Equivalence and Minimal Cover - Properties of Relational Decompositions - Algorithms for Relational Database Schema Design - Normal Forms Based on Primary Keys - Boyce-Codd Normal Form - 4NF - 5NF"
+    },
+    {
+      "n": 5,
+      "title": "SQL and PL/SQL",
+      "hours": 7,
+      "topics": "Data Definition and Data Types - Specifying Constraints in SQL - Basic Retrieval Queries in SQL - INSERT, DELETE, and UPDATE Statements in SQL - Virtual Tables - In-built functions - Complex Queries-nested – Correlated - PL/SQL block – Cursor – Function – Procedure – Trigger"
+    },
+    {
+      "n": 6,
+      "title": "Query Processing and Indexing",
+      "hours": 6,
+      "topics": "Query Execution plan - Basic algorithms for query execution - Heuristic Query Optimization technique - Sparse and Dense Index - Primary, Secondary and Clustered Index - B Tree Vs. Hash Index"
+    },
+    {
+      "n": 7,
+      "title": "Transaction Processing, Concurrency Control and Recovery",
+      "hours": 7,
+      "topics": "Introduction to Transaction Processing - Desirable Properties of Transactions - Characterizing Schedules Based on Serializability – Concurrency - Two-Phase Locking Techniques for Concurrency Control - Multi-version Techniques - Recovery Concepts - NO- UNDO/REDO Recovery Based on Deferred Update - Recovery Techniques Based on Immediate Update - Shadow Paging - ARIES Recovery Algorithm."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Ramez Elmasri and Shamkant B. Navathe, “Fundamentals of Database Systems”, 2016, 7th Edition, Pearson Education, Delhi."
+  ],
+  "references": [
+    "Abraham Silberschatz, Henry F. Korth and S. Sudarshan, “Database System Concepts”, 2020, 7th Edition, McGraw Hill, Delhi.",
+    "Raghu Ramakrishnan and Johannes Gehrke, “Database Management Systems”, 2007, 3rd Edition, McGraw Hill, Delhi."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ]
+}

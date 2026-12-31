@@ -1,0 +1,89 @@
+{
+  "code": "BMEE322L",
+  "title": "Engineering Failure Analysis",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE202L, BMEE202P",
+  "objectives": [
+    "To familiarize the importance of failure analysis of mechanical components.",
+    "To provide insight on various material characterization tools.",
+    "To impart knowledge on design against failures and skills required for failure analysis."
+  ],
+  "outcomes": [
+    "Differentiate types of failure of engineering materials and their characteristic features.",
+    "Apply various theories of failure to the components subjected to multidirectional loading.",
+    "Determine the life of a mechanical component subjected to variable loading.",
+    "Design for failure against corrosion, wear, creep and fracture.",
+    "Develop expertise on the experimental techniques and simulations used for failure analysis of various components and interpret the probable reasons for failure.",
+    "Apply concepts of statistics for failure analysis."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Analysis of a Mechanical Failure",
+      "hours": 4,
+      "topics": "Preliminary Analysis, Microscopic Analysis-Fractography, Mechanisms of Damage and Failure, Case-studies involving failures."
+    },
+    {
+      "n": 2,
+      "title": "Statistical Analysis of Failure",
+      "hours": 6,
+      "topics": "Industrial Engineering Tools, Basics of statistics, Normal, Weibull and log-normal distribution, Statistical modelling of failure"
+    },
+    {
+      "n": 3,
+      "title": "Mechanical aspects of Failure",
+      "hours": 7,
+      "topics": "Tensile Deformation of Ductile Metal, Combined stress, Principal stresses, Theories of failure, Tri-axial stresses and constraint, Plane stress, Plane strain, Stress concentration factors and notch sensitivity. Shock and impact loading."
+    },
+    {
+      "n": 4,
+      "title": "Fatigue",
+      "hours": 7,
+      "topics": "Loading under high cycle fatigue conditions, Test methods, S-N curves, endurance diagrams, influence factors - Low cycle fatigue, fretting fatigue; Fatigue design for combined stress; cumulative damage and life prediction, statistical interpretation of fatigue test data."
+    },
+    {
+      "n": 5,
+      "title": "Environmentally-Induced, Temperature Failures",
+      "hours": 7,
+      "topics": "Failures related to corrosion, hot corrosion and stress corrosion cracking; Damages due to hydrogen; Creep of materials, service failures during high temperature; Failures due to wear."
+    },
+    {
+      "n": 6,
+      "title": "Fracture Mechanics",
+      "hours": 7,
+      "topics": "Fracture processes, Ductile and brittle fracture, Effect of strain rate and temperature. Fracture mechanics and Failures, Linear elastic fracture mechanics, fracture mechanics principles in design practice, Elastic Plastic Fracture Mechanics, Examples of crack-growth Analysis for cyclic loading."
+    },
+    {
+      "n": 7,
+      "title": "Damage and Failure Mechanisms in Machinery",
+      "hours": 5,
+      "topics": "Modes of Failure in Shafts, Failures of Bearings, Failure of Transmission Elements: Gears and Coupling, Failure of Fasteners, Bolts, and Other Threaded Elements, Characteristic Failures in Turbo Machines"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Jose Luis Otegui, Failure Analysis, Springer International Publishing, Switzerland, 2014"
+  ],
+  "references": [
+    "Jones. D.R.H, , Failure Analysis Case Studies II,2001, ELSEVIER SCIENCE Ltd, UK",
+    "Best Practice Guide on Statistical Analysis of Fatigue Data, Schneide C.R.A and Maddox S J, 2015, TWI, Granta Park, Great Abington, Cambridge, UK",
+    "George. E. Dieter, Mechanical Metallurgy, 2017, 3rd Edition, McGrawHill,",
+    "Anderson T.L. Fracture Mechanics, 2005, 3rd Edition, CRC Press, Taylor & Francis Group,",
+    "Suresh S, Fatigue of Materials, 1998(Print), 2nd Edition, Cambridge University Press 2012(Online)"
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

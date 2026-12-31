@@ -1,0 +1,79 @@
+{
+  "code": "BAHUM226",
+  "title": "Indian Classical Music",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To develop a foundational awareness and appreciation of music as an art form and its cultural significance.",
+    "To understand the fundamental principles and structures of Indian Classical Music. To gain familiarity with diverse music genres and traditions from around the world, identifying their distinctive features and stylistic elements."
+  ],
+  "outcomes": [
+    "Acquire knowledge of the fundamentals of sound, music, and the history of Indian music.",
+    "Differentiate and understand the structure of Hindustani and Carnatic music, including their musical forms.",
+    "Apply concepts of music in practical exercises and listening activities. Build skills in performing various genres of music.",
+    "Analyse the scientific and theoretical aspects of music."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Music Sound Rhythm and Genre",
+      "hours": 4,
+      "topics": "The concept of Sound and its transformation into Music. Understanding Rhythm as the foundation of musical expression. Introduction to various Genres of Music across cultures and traditions."
+    },
+    {
+      "n": 2,
+      "title": "Chronicles of Indian Classical Music",
+      "hours": 4,
+      "topics": "Origins and Classical Foundations of Indian Music – Historical Evolution and the Emergence of Hindustani and Carnatic Traditions"
+    },
+    {
+      "n": 3,
+      "title": "Carnatic Music",
+      "hours": 5,
+      "topics": "Evolution and Theoretical Foundations of Carnatic Music: Śruti, Swara, Rāga, Tāla, Musical Forms, and the Legacy of Great Composers"
+    },
+    {
+      "n": 4,
+      "title": "Hindustani Music",
+      "hours": 5,
+      "topics": "Evolution and Structural Framework of Hindustani Music: Musical Forms, Ten Dhāts, Gharana System, and the Legacy of Great Maestros"
+    },
+    {
+      "n": 5,
+      "title": "Various Domains in Music",
+      "hours": 10,
+      "topics": "Contemporary Trends in Music: Film, Western, and Background Composition with the Role of Artificial Intelligence, Therapeutic Effects of Music, Psychological Effects of Music Genres, Impact of Music on Mental Resilience, Music and social cognition. Music Careers and Industry Practices: Platforms, Opportunities, and Digital Innovation."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest Lectures by Academic/ Industry Experts"
+    },
+    {
+      "n": 7,
+      "title": "Tutorial",
+      "hours": 15,
+      "topics": "Tutorials\nPractice Indian Classical Music by students in every 1 hour of tutorial Class per week. The topics given is as follows:\nSwara exercises from Sarali varisai ,Janta varisai, Dhatu varisai, Shruthi and sound modulations exercises: 4\nTala exercises Triputa talam, Rupaka talam and Eka talam: 2\nCompositions Geethams in Malahari and Mohanam:2\nCompositions Kirthanams In Tamil and Telugu:2\nCompositions:kirthanams in Malayalam, Kannada and Hindi:3\nCompositions: kabeer ke dohe and abhang:2"
+    }
+  ],
+  "textbooks": [
+    "Sambamoorthi, P. , \"South Indian Music, Volume I.\", Indian Music Publishing House, 18th Edition, 2021",
+    "Singha, Vijay Prakash. (2018). An Introduction to Hindustani Classical Music: A Guidebook for Beginners. Roli Books., \"An Introduction to Hindustani Classical Music: A Guidebook for Beginners\", Roli Books, 6th Edition, 2018"
+  ],
+  "references": [
+    "A.S. Panchapakesa Iyer, \"Ganamrutha Bodhini\", Ganamrutha Prachuram and Paper back, 20th Edition, 2014",
+    "Chelladurai, P.T. (2010). The Splendor of South Indian Music, \"The Splendor of South Indian Music\", Vaigarai Publishers, 18th Edition, 2023 Burgess, Richard James. (2017). The Art of Music Production: The Theory and Practice. Oxford University Press., \"The Art of Music Production: The Theory and Practice.\", Oxford University Press, 4th Edition, 2017"
+  ],
+  "evaluation": [
+    "Digital Assignment, Final Assessment Test"
+  ]
+}

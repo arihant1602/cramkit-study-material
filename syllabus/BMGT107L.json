@@ -1,0 +1,86 @@
+{
+  "code": "BMGT107L",
+  "title": "Business Analytics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To summarize, analyze, and report the data for effective business decision-making.",
+    "To comprehend the advanced analytical tools available for various business problems.",
+    "To evaluate various analytical tools and choose the appropriate tool(s) for the given problem and data."
+  ],
+  "outcomes": [
+    "Compare various BA tools and evaluate various data types and scales.",
+    "Examine the characteristics of data to summarize it effectively.",
+    "Apply various supervised and unsupervised learning algorithms to business problems.",
+    "Use different techniques of BA to any one of the management domains.",
+    "Create and interpret the data analysis report to make business decisions."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Overview to Business Analytics (BA)",
+      "hours": 5,
+      "topics": "Need for business analytics, BA Vs data science, BA Vs big data, terminologies - business intelligence, machine learning algorithms - supervised and unsupervised learning, and data mining, pillars of BA, roadmap for analytics, data types and scales, data cleansing and data preparation."
+    },
+    {
+      "n": 2,
+      "title": "Descriptive Analytics",
+      "hours": 9,
+      "topics": "Descriptive analytics - measures of central tendency and dispersion, data visualization and exploration - histogram, bar chart, scatter plot, pie chart, box plot, and tree plot, probability, probability distributions, hypotheses testing, significance value (p-value) and relationship among variables."
+    },
+    {
+      "n": 3,
+      "title": "Regression Techniques",
+      "hours": 6,
+      "topics": "Simple linear regression and multiple linear regression (MLR), - theory, assumptions, goodness of fit, and model comparison. Applications of simple linear regression, MLR, using business problem and data."
+    },
+    {
+      "n": 4,
+      "title": "Classification Techniques",
+      "hours": 8,
+      "topics": "Binary logistic regression, decision tree, KNN, Naïve Bayes, LDA - theory and evaluations of classifiers (ROC and confusion matrix). Applications of binary logistic regression decision tree, KNN, Naïve Bayes, and LDA using business problem and data."
+    },
+    {
+      "n": 5,
+      "title": "Clustering and Dimensionality Reduction",
+      "hours": 6,
+      "topics": "Basics and uses of cluster analysis (K-means and Hierarchical clustering), and dimensionality reduction (FA and PCA). Interpretations to the outputs of K-means clustering, Hierarchical clustering, FA, and PCA."
+    },
+    {
+      "n": 6,
+      "title": "Applications of BA",
+      "hours": 6,
+      "topics": "Domain Applications of BA: HR analytics / marketing and retail analytics / web and social media analytics / financial analytics."
+    },
+    {
+      "n": 7,
+      "title": "Report Writing",
+      "hours": 3,
+      "topics": "Report writing - summary, problem identification, objectives, data visualization and exploration, methodology, interpretations, findings, and conclusions."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Dinesh Kumar U, Business Analytics: The Science of Data-Driven Decision Making, 2017, 1st Edition, Wiley, India.",
+    "Jeffrey D. Camm, James J. Cochran, Michael J. Fry, Jeffrey W. Ohlmann, and David R. Anderson, Essentials of Business Analytics, 2017, 2nd Edition, Cengage Learning Inc., USA."
+  ],
+  "references": [
+    "Evans, J. R., Business Analytics: Methods, Models and Decisions, 2021, 3rd Edition, Pearson Education, USA.",
+    "Albright, S. C., and Winston, W. L.., Business Analytics: Data Analysis and Decision Making, 2020, 7th Edition, Cengage Learning India Pvt. Ltd, India.",
+    "Shmueli, G., Bruce, P. C., Yahav, I., Patel, N. R., and Lichtendahl, K. C., Data Mining for Business Analytics: Concepts, Techniques, and Applications in R, 2017, 1st Edition, Wiley, USA."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz, Project, Seminar, Group Discussion, Case Study, and FAT"
+  ]
+}

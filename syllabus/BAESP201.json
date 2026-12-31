@@ -1,0 +1,111 @@
+{
+  "code": "BAESP201",
+  "title": "Spanish Level II",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "prerequisite": "BAESP101/BESP101L",
+  "objectives": [
+    "To understand the conversation on familiar matters regularly encountered in work, school, leisure, and traveling to Spanish-speaking countries.",
+    "To produce simple connected text in the target language on topics that are familiar or of personal interest.",
+    "To describe experiences and events, plans, hopes, and ambitions, and briefly give reasons and explanations for opinions and plans in the target language."
+  ],
+  "outcomes": [
+    "To understand topics related to day-to-day life encountered in work, school, and leisure.",
+    "To develop listening and speaking ability with an understanding of the target country's culture in real situations, such as at home, city, market, workplace, restaurant, hospital, and holidays",
+    "To converse on various day-to-day topics by expressing their feelings, opinions, and ideas.",
+    "To write formal letters, emails, and CVs and correspond professionally."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Lo que ya sabemos",
+      "hours": 3,
+      "topics": "Recursos Comunicativos- Saludos y Presentaciones, Descripciones de lugares y de personas, Hablar de hábitos y de dificultades, hablar de sentimientos, hablar de vida cotidiana, preguntar y responder sobre motivaciones, ¿Dónde quieres trabajar? Recursos Gramaticales- Presente de indicativo de verbos regulares e irregulares, verbos reflexivos, ser/estar, Interrogativos ¿qué?, ¿cuál?, ¿quién?, ¿cómo?, ¿cuánto?, ¿dónde?, ¿cuándo?, ¿Por qué?\nRecursos Léxicos- sentimientos, profesiones, actividades para aprender idiomas, Recurso Cultural- Lugares de interés turístico en el mundo hispano"
+    },
+    {
+      "n": 2,
+      "title": "Expresar los planes futuros",
+      "hours": 4,
+      "topics": "Recursos Comunicativos- hablar de planes de futuro, plan de viaje, plan de actividades, hablar de horarios.\nRecursos Gramaticales- Ir +a+ Infinitivo, Futuro, Por y Para, Recursos Léxicos- Actividades y lugar de ocio, viajes. Recursos Culturales- La educación en el mundo hispano"
+    },
+    {
+      "n": 3,
+      "title": "Escribir un correo electrónico formal e informal.",
+      "hours": 4,
+      "topics": "Recursos Comunicativos- Hablar de actividades, hablar de intenciones, hablar de proyectos, relatar experiencias profesionales pasadas\nRecursos Gramaticales- El pretérito perfecto, Ya/ todavía no, Querer/Pensar + Infinitivo, Estar + Gerundio\nRecursos Léxicos- palabras profesionales, actividades\nRecursos culturales- La sociedad y la economía española, Relación económica entre\nIndia y España."
+    },
+    {
+      "n": 4,
+      "title": "Currículo Vitae. Presentarse en una entrevista formal",
+      "hours": 4,
+      "topics": "Recursos Comunicativos- 1. Hablar de experiencias interesantes, 2. Valorar personas y cosas, 3. expresar el deseo de hacer algo, Recursos Gramaticales- Los pronombres personales definido e indefinido, Superlativo y comparativo, Recursos Léxicos – Más que/ menos que, Palabras formales, técnicas. Recursos culturales- La sociedad y economía de G20 países hispánicos (Argentina y\nMéxico) y su relación con la India"
+    },
+    {
+      "n": 5,
+      "title": "Hogar, sitios y personas: expresar gustos/disgustos",
+      "hours": 4,
+      "topics": "Recursos Comunicativos- Hablar de experiencias de la vida, expresar los deseos, Pedir cosas, favores, pedir permiso, dar excusas y justificar Recursos Gramaticales- frases exclamativas, verbos- Gustar, Encantar, interesar, preferir, Querer.\nRecursos Léxicos- caer bien/mal, lugar de interés, espectáculos, Recursos culturales- La sociedad y la economía de América Central"
+    },
+    {
+      "n": 6,
+      "title": "El pasado: Cuando yo era Niño/a Ayer disfruté mucho con la familia",
+      "hours": 5,
+      "topics": "Recursos Comunicativos- Hablar de hábitos, y costumbres y circunstancias en el pasado, Situar acciones en el pasado y en el presente, Argumentar y debatir, Relatar en pasado, Secuenciar acciones\nRecursos Gramaticales- El pretérito imperfecto, Marcadores temporales para el imperfecto, El pretérito indefinido, la diferencia ente pretérito imperfecto e indefinido, Marcadores temporales para indefinido.\nRecurso Léxicos- Viajes del pasado, etapas de la vida, Acontecimientos de la vida, emociones.\nRecursos culturales- La sociedad y la economía de Venezuela, Colombia, Ecuador y\nPerú, Chile"
+    },
+    {
+      "n": 7,
+      "title": "Solicitar o dar órdenes: Imperativos",
+      "hours": 4,
+      "topics": "Recursos comunicativos- dar consejos, dar órdenes, conversaciones en restaurante, tienda, describir dolores, molestias y síntomas. Conversaciones con el médico. Recursos gramaticales- Imperativo afirmativo, Imperativo negativo, verbo- doler, Recursos léxicos- vocabulario de restaurante, comida, bebida, Partes del cuerpo, enfermedades.\nRecursos culturales-La lengua y la cultura hispana en la India"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest Lectures"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Reading",
+      "hours": 3
+    },
+    {
+      "text": "Comprehension",
+      "hours": 2
+    },
+    {
+      "text": "Listening",
+      "hours": 3
+    },
+    {
+      "text": "Roleplay",
+      "hours": 3
+    },
+    {
+      "text": "Writing",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Álvarez Martínez, Mª Ángeles, \"Nuevo Sueña 1 (A1-A2), Libro del alumno + Cuaderno de ejercicios\", ANAYA, S.A. Madrid, 2nd Edition, 2023"
+  ],
+  "references": [
+    "Ma Angeles Palomino, \"Chicos chicas, nivel 1, Libro del alumno + cuaderno de ejercicios\", Eldesa Grupo de Didascalia, S.A. Madrid, 1 st Edition, 2010",
+    "Shalu Chopra, \"Viva latino 1 curso de español\", Goyal Publishers and Distributors Pvt. Ltd, New Delhi, India, 1st Edition, 2016",
+    "Jaime Corpas, Eva Garcia, Agustin Garmendia, \"Aula internacional, nueva edición\", Goyal Publishers and Distributors Pvt. Ltd, New Delhi, India, 2 nd Edition, 2016",
+    "Ernesto Puertas, Nitzia Tudela., \"Dale al Dele A1\", En Clave-ELE, 1st Edition, 2018",
+    "Ernesto Puertas., \"Dale al Dele A2\", Goyal Publishers and Distributors Pvt. Ltd, New Delhi, India, 1st Edition, 2013"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

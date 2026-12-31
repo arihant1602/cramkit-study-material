@@ -1,0 +1,119 @@
+{
+  "code": "BAMEE319",
+  "title": "Autonomous Vehicles",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To impart the required fundamentals of autonomous vehicles design and test",
+    "To provide an exposure to sensors and sensor fusion technology in automotive systems.",
+    "To develop design skills in autonomous vehicle systems"
+  ],
+  "outcomes": [
+    "Explain the architecture of autonomous driving systems, including sensing, perception, decision-making, and control modules.",
+    "Describe the working principles, calibration methods, and integration of key sensors such as LiDAR, RADAR, IMU, GNSS, and cameras for environment perception and localization.",
+    "Apply sensor fusion techniques and localization algorithms using GNSS, LiDAR, and visual odometry for accurate vehicle positioning.",
+    "Analyze perception and prediction methods, including object detection, tracking, and trajectory generation using deep learning-based approaches.",
+    "Design and assess motion planning and control strategies using decision-making frameworks for autonomous navigation."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Autonomous Driving Technologies",
+      "hours": 8,
+      "topics": "Autonomous Driving Technologies Overview - Autonomous Driving Algorithms - Sensing, Perception, Object Recognition and Tracking, and Action - Autonomous Driving Client System - Robot Operating System (ROS) and Hardware - Autonomous Driving Cloud Platform –Simulation, HD Map Production and Deep Learning Model Training."
+    },
+    {
+      "n": 2,
+      "title": "Sensors and Sensor Fusion Technology",
+      "hours": 8,
+      "topics": "Sensors - LiDAR, RADAR, IMU Sensors, GNSS and Cameras – Sensors Calibration– Intrinsic Calibration, Photogrammetric Calibration and Self-Calibration – Extrinsic Calibration- Temporal Calibration – Sensor Fusion – High, Low and Mid-level fusion - classical sensor fusion algorithms and deep learning sensor fusion algorithms."
+    },
+    {
+      "n": 3,
+      "title": "Autonomous Vehicle Localization",
+      "hours": 9,
+      "topics": "GNSS – Overview, error analysis, augmentation systems, RTK, DGPS, PPP, GNSS- INS integration, LiDAR and HD maps – Overview and integration for localization. Visual odometry – Stereo, monocular, visual-inertial, Wheel odometry – Dead reckoning, wheel encoders, error sources and reduction methods."
+    },
+    {
+      "n": 4,
+      "title": "Perception Prediction and Routing",
+      "hours": 9,
+      "topics": "Introduction – Datasets – Detection – Segmentation – Stereo, Optical Flow, and Scene Flow – Tracking – Deep Learning in Autonomous Driving Perception. Planning and control overview – Traffic Prediction – Behaviour prediction as classification and Vehicle Trajectory Generation – Lane Level Routing – Route construction using weighted directed graph, typical routing algorithms and Routing Graph cost: Weak or Strong Routing."
+    },
+    {
+      "n": 5,
+      "title": "Decision Planning and Control",
+      "hours": 9,
+      "topics": "Behavioral decisions – MDP, scenario-based methods. Motion planning – vehicle/road models, SL-coordination, path, speed, longitudinal and lateral planning. Feedback control – bicycle model, PID. Complex environments – architecture, localization, HD maps, perception, prediction, planning. Safety and security, simulation, verification, monitoring, deployment, model-based development."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Execution and Analysis of Fundamental Image Processing Operations",
+      "hours": 3
+    },
+    {
+      "text": "Execution and Analysis of Advanced Image Processing Operations",
+      "hours": 3
+    },
+    {
+      "text": "Implementation and Evaluation of Image Compression Techniques",
+      "hours": 3
+    },
+    {
+      "text": "Implementation of number plate recognition using image processing",
+      "hours": 3
+    },
+    {
+      "text": "Implementation of vehicle data transfer between two remote embedded systems using IP address, using different wireless transfer protocols.",
+      "hours": 3
+    },
+    {
+      "text": "Implementation of LIDAR sensor perception for an Autonomous vehicle",
+      "hours": 3
+    },
+    {
+      "text": "Implementation of Data Fusion using LIDAR and Camera",
+      "hours": 3
+    },
+    {
+      "text": "Implementation of Path Planning for Autonomous Vehicles",
+      "hours": 3
+    },
+    {
+      "text": "Implementation of RADAR sensor perception for an Autonomous Vehicle",
+      "hours": 3
+    },
+    {
+      "text": "Investigation of Intel RealSense Depth Camera Perception",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Liu, Shaoshan; Li, Liyun; Tang, Jie; Wu, Shuang; Gaudiot, Jean-Luc, \"Creating Autonomous Vehicle Systems \", Morgan and Claypool Publishers, 2nd Edition, 2020",
+    "Tim Schulze, Beate Müller, Gereon Meyer, \"Advanced Microsystems for Automotive Applications: Smart Systems for Green and Automated Driving\", Springer International Publishing, 1st Edition, 2015"
+  ],
+  "references": [
+    "O. Vermesan, Peter Friess, \"Internet of Things: Converging Technologies for Smart Environments and Integrated Ecosystems\", River Publishers, 1st Edition, 2013",
+    "O. Vermesan, P. Friess, \"Digitizing the Industry: Internet of Things – Connecting the Physical, Digital and Virtual Worlds\", River Publishers, 1st Edition, 2016",
+    "Daniel Minoli, \"Building the Internet of Things with IPv6 and IPv4\", John Wiley and Sons USA, 1st Edition, 2015",
+    "Marko Wolf, \"Secure In-Vehicle Communication Systems: Building Security from Scratch\", Springer USA, 1st Edition, 2012",
+    "Hewlett Packard Enterprise (HPE), \"The Internet of Things and Connected Cars Business White Paper\", Hewlett Packard Enterprise , 1st Edition, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentation"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "code": "BMEE410L",
+  "title": "Industrial Revolution 4.0",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the basics of the relevant technologies used within Industry 4.0.",
+    "To explore the architectures, and various frameworks used in Industrial Revolution 4.0",
+    "To understand the applications of selected technologies for manufacturing.",
+    "To understand various protocols for network security to protect against the threats in the networks."
+  ],
+  "outcomes": [
+    "Knowledge of theory and practice related to Industrial IoT System",
+    "Understand the existing IoT, Frameworks in Industrial Revolution 4.0 and Cloud manufacturing.",
+    "Design an IoT system for intelligent manufacturing.",
+    "Analyze and resolve security issues in networks and Industrial Revolution 4.0 to secure an IT infrastructure.",
+    "Share data and information in the digital thread across enterprise-level information system.",
+    "Ability to implement real field problem by gained knowledge of Industrial applications with IoT capability."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Industry 4.0",
+      "hours": 6,
+      "topics": "Industry 4.0 -Introduction to the industrial internet- Industry 4.0 components – Industry 4. 0 principles- Impact of industry 4.0 -Designing industrial internet systems"
+    },
+    {
+      "n": 2,
+      "title": "Frameworks",
+      "hours": 6,
+      "topics": "Reference Architecture - Reference architecture model industry 4.0- Purdue Enterprise Reference Architecture - IIoT reference architecture -Cloud Manufacturing - Architecture, models, and frameworks."
+    },
+    {
+      "n": 3,
+      "title": "Digital Twin Technology",
+      "hours": 6,
+      "topics": "Implementing Manufacturing Execution System- Digital twin modeling - Cyber- Physical systems - Digital Twin Shop-floor - digital twin and virtual Reality, Augmented Reality and Mixed Reality"
+    },
+    {
+      "n": 4,
+      "title": "Intelligent Manufacturing",
+      "hours": 6,
+      "topics": "Intelligent Manufacturing Platforms-GE:Predix, PTC: ThingWorx, Smart factory, Predictive analytics for Intelligent manufacturing- Cloud ML platform."
+    },
+    {
+      "n": 5,
+      "title": "Network technology and protocols",
+      "hours": 6,
+      "topics": "Examining the access network technology and protocols- Examining the middleware transport protocols – Middleware software patterns - IIoT WAN technologies and protocols"
+    },
+    {
+      "n": 6,
+      "title": "Security Framework",
+      "hours": 6,
+      "topics": "Software design concepts – Middleware industrial internet of things platforms – Securing the industrial internet"
+    },
+    {
+      "n": 7,
+      "title": "Future Factories",
+      "hours": 7,
+      "topics": "Blockchain, smart contracts, Cognitive computing, Metaverse, OpenAI platforms API and cloud based integration for Industrial Applications - Big Data and Cloud Computing - ML algorithms, AI applications in manufacturing"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Gilchrist, Alasdair. Industry 4.0: The Industrial Internet of Things. United States: Apress, 2016.",
+    "Ackerman, Pascal. Industrial Cybersecurity: Efficiently Secure Critical Infrastructure Systems. United Kingdom: Packt Publishing, 2017.",
+    "Zindani, Divya., Davim, J. Paulo., Kumar, Kaushik. Industry 4.0: Developments Towards the Fourth Industrial Revolution. Germany: Springer Singapore, 2019.",
+    "Tao, Fei., Nee, A.Y.C.., Zhang, Meng. Digital Twin Driven Smart Manufacturing. United Kingdom: Elsevier Science, 2019."
+  ],
+  "references": [
+    "Knapp, Eric D.., Langill, Joel. Industrial Network Security: Securing Critical Infrastructure Networks for Smart Grid, SCADA, and Other Industrial Control Systems. Netherlands: Elsevier Science, 2014.",
+    "Macaulay, Tyson, Singer, Bryan L. Cybersecurity for Industrial Control Systems: SCADA, DCS, PLC, HMI, and SIS. United States: CRC Press, 2016.",
+    "Blokdyk, Gerardus. Cloud Manufacturing a Complete Guide - 2020 Edition. N.p.: Emereo Pty Limited, 2020."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ]
+}

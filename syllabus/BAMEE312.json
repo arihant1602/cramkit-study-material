@@ -1,0 +1,119 @@
+{
+  "code": "BAMEE312",
+  "title": "Electronics and Embedded Systems",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To develop a strong foundation in operational amplifiers, signal conditioning, and digital electronics for effective sensor signal processing and interfacing in mechatronic systems.",
+    "To impart comprehensive knowledge of microcontrollers and embedded systems for the design and implementation of real-time control and automation solutions.",
+    "To integrate hardware and software concepts for developing intelligent mechatronic systems with efficient signal acquisition, processing, and control capabilities."
+  ],
+  "outcomes": [
+    "Understand and analyse operational amplifier circuits for linear application.",
+    "Understand and implement signal conditioning circuits, including ADC/DAC interfacing, bridge circuits, and noise reduction techniques",
+    "Apply digital electronics principles, including combinational and sequential logic",
+    "Program and utilize microcontrollers for basic control, timing, and sensor-actuator interfacing.",
+    "Develop embedded system solutions for mechatronic applications, integrating sensors, actuators, communication protocols, and real-time task management."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Operational amplifier and integrated circuit",
+      "hours": 9,
+      "topics": "Overview of Electronic Devices – Introduction to Operational Amplifiers: Block diagram, equivalent circuit, schematic representation, and symbol – Characteristics and parameters of an ideal and practical Op-Amp – Op-Amp with negative feedback: Voltage series feedback amplifier, voltage shunt feedback amplifier, and differential amplifier – Frequency response and bandwidth considerations – General linear applications: DC and AC amplifiers, summing, scaling, and averaging amplifiers, instrumentation amplifier, voltage-to-current and current-to-voltage converter circuits – Overview of integrated circuit (IC): Types and package types –IC’s for study:LM741 – LM324 / LM358 – OP07 / TL081"
+    },
+    {
+      "n": 2,
+      "title": "Signal conditioning",
+      "hours": 9,
+      "topics": "Attenuators – amplitude modulation and demodulation – Filters: Types, Passive filters: Low pass filter, High pass filter, Band pass filter, Band rejection filter – Filters with cascade, LC filter, active filters – Resolution and Quantization – Aperture time – sampling – Digital-to-Analog conversion – Analog-to-digital conversion – clipping circuits – Isolation and protection circuits – Bridge circuits for sensors – Noise reduction and shielding methods – IC’s for study: AD620, INA128, ADC0804, DAC0808, ISO124"
+    },
+    {
+      "n": 3,
+      "title": "Digital electronics",
+      "hours": 8,
+      "topics": "Number systems and Boolean algebra – Logic gates and their implementation – Combinational logic circuits: adders, subtractors, multiplexers, encoders, decoders – Sequential logic circuits: flip-flops, counters, shift registers – Timing circuits and clock generation – Introduction to memory elements (RAM, ROM, EEPROM) – Logic families and voltage levels (TTL, CMOS) – Interfacing analog and digital systems – Some IC’s for study: 7400 (NAND), 7402 (NOR), 7408 (AND), 7474 (D Flip-Flop), 7490 (Decade Counter), 74193 (Up/Down Counter), NE555, (Timer)"
+    },
+    {
+      "n": 4,
+      "title": "Microcontroller",
+      "hours": 8,
+      "topics": "Architecture and feature of controllers: 8051 / AVR / ARM Cortex-M (choose based on level) – Memory organization and addressing modes – I/O ports and data handling techniques – Instruction set and basic assembly programming – Timers, counters, and interrupt systems. Some controller’s for study: AT89C51, ATmega328P, STM32F103C8T6, ESP32."
+    },
+    {
+      "n": 5,
+      "title": "Embedded system and application",
+      "hours": 9,
+      "topics": "Embedded system components and architecture – Sensors and actuators interfacing (temperature, proximity, motor drivers) – Communication protocols: UART, I2C, SPI, CAN – Real-time operating concepts (RTOS) and task scheduling – Case studies: Automated temperature control, motor position control, and IoT integration basics – Introduction to embedded C programming and debugging – Safety, reliability, and power management in embedded systems"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Design and test a differential amplifier using LM324/LM358 for sensor signal measurement.",
+      "hours": 3
+    },
+    {
+      "text": "Implementation of summing and scaling amplifiers for multiple sensor inputs",
+      "hours": 3
+    },
+    {
+      "text": "Design and implement bridge circuits (e.g., Wheatstone bridge) for strain gauge or LVDT sensor measurement",
+      "hours": 3
+    },
+    {
+      "text": "Verification of basic logic gates (AND, OR, NOT, NAND, NOR) and combinational circuits",
+      "hours": 3
+    },
+    {
+      "text": "Study sequential circuits, such as counters (7490/74193) and flip-flops (7474), including timing measurements with NE555",
+      "hours": 3
+    },
+    {
+      "text": "LED blinking and switch interfacing using a microcontroller",
+      "hours": 3
+    },
+    {
+      "text": "Generate delays and handle external interrupts to trigger events in microcontroller IDE.",
+      "hours": 3
+    },
+    {
+      "text": "Read analog sensor values using ADC and display on the serial monitor or LCD.",
+      "hours": 3
+    },
+    {
+      "text": "Transmit and receive serial data between microcontroller and PC terminal",
+      "hours": 3
+    },
+    {
+      "text": "Develop a small embedded system (e.g., smart home device, wearable sensor)",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "R. A. Gayakwad, \"Op-Amps and Linear Integrated Circuits\", Pearson Education, 4th Edition, 2015",
+    "Morris Mano, \"Digital Design\", Pearson Education, 6th Edition, 2022",
+    "Raj Kamal, \"Embedded Systems: Architecture, Programming and Design\", McGraw Hill, 3rd Edition, 2017"
+  ],
+  "references": [
+    "Muhammad Ali Mazidi, \"The 8051 Microcontroller and Embedded Systems\", Pearson, 2nd Edition, 2011",
+    "Jonathan Valvano, \"Embedded Systems: Real-Time Operating Systems for ARM Cortex-M Microcontrollers\", CreateSpace, 3rd Edition, 2015",
+    "Sedra & Smith, \"Microelectronic Circuits\", Oxford University Press, 7th Edition, 2020",
+    "A.K. Sawhney, \"A Course in Electrical Machine Design\", Dhanpat Rai Co Ltd, 10th Edition, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentation, Course Project, Case Study"
+  ]
+}

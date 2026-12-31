@@ -1,0 +1,85 @@
+{
+  "code": "BHUM211L",
+  "title": "Behavioral Economics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To impart knowledge on current ideas and concepts regarding decision making in Economics, Particularly from a behavioral science perspective.",
+    "The course will explore key departures and the consequences of behavior of firms, householdsand other economics entities",
+    "To provide an overview of how behavioral principles have been applied to economic problems."
+  ],
+  "outcomes": [
+    "Identify and evaluate evidence for systematic departures of economic behavior from the traditional economic models.",
+    "Predictions of the neoclassical model, and psychological explanations for these anomalies.",
+    "Incorporate psychologically motivated assumptions into economic models, and interpret the implications of these assumptions.",
+    "Explain how these models change the predictions for equilibrium behavior and welfare analysis, and assess the implications for optimal policy.",
+    "Compare the predictions of neoclassical and behavioral models, and evaluate the best method for approaching a given topic.",
+    "Apply Behavioral principles in economic problems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 6,
+      "topics": "The neoclassical/standard model and behavioral economics in contrast; historical background; behavioral economics and other social sciences; theory and evidence in the social sciences and in behavioral economics; applications gains and losses, money illusion, charitable donation."
+    },
+    {
+      "n": 2,
+      "title": "Basics of Choice Theory",
+      "hours": 6,
+      "topics": "Revisiting the neoclassical model; utility in economics and psychology; models of rationality; connections with evolutionary biology and cognitive neuroscience; policy analysis consumption and addiction, environmental protection, retail therapy; applications pricing, valuation, public goods, choice anomalies."
+    },
+    {
+      "n": 3,
+      "title": "Beliefs, Heuristics and Biases",
+      "hours": 6,
+      "topics": "Revisiting rationality; causal aspects of irrationality; different kinds of biases and beliefs; self- evaluation and self-projection; inconsistent and biased beliefs; probability estimation; trading applications trade in counterfeit goods, financial trading behavior, trade in memorabilia."
+    },
+    {
+      "n": 4,
+      "title": "Choice under Uncertainty",
+      "hours": 6,
+      "topics": "Background and expected utility theory; prospect theory and other theories; reference points; loss aversion; marginal utility; decision and probability weighting; applications ownership and trade, income and consumption, performance in sports."
+    },
+    {
+      "n": 5,
+      "title": "Intertemporal Choice",
+      "hours": 6,
+      "topics": "Geometric discounting; preferences over time; anomalies of inter-temporal decisions; hyperbolic discounting; instantaneous utility; alternative concepts future projection, mental accounts, heterogeneous selves, procedural choice; policy analysis mobile calls, credit cards, organization of government; applications consumption and savings, clubs and membership, consumption planning."
+    },
+    {
+      "n": 6,
+      "title": "Game and Strategy Behavior",
+      "hours": 6,
+      "topics": "Review of game theory and Nash equilibrium strategies, information, equilibrium in pure and mixed strategies, iterated games, bargaining, signaling, learning; applications competitive sports, bargaining and negotiation, monopoly and market entry."
+    },
+    {
+      "n": 7,
+      "title": "Social Preference",
+      "hours": 7,
+      "topics": "Individual preferences; choice anomalies and inconsistencies; social preferences; altruism; fairness; reciprocity; trust; learning; communication; intention; demographic and cultural aspects; social norms; compliance and punishment; inequity aversion; policy analysis norms and markets, labor markets, market clearing, public goods; applications logic and knowledge, voluntary contribution, compensation design."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "N.Wilkinson and M.Klaes (2017), An Introduction to Behavioral Economics”, 3rd Edition, Red Globe Press."
+  ],
+  "references": [
+    "Bazerman, Max and Don Moore (2012), Judgment in Managerial Decision Making, 8th Edition, John Wiley & Sons.",
+    "Kahneman, Daniel (2011), Thinking, Fast and Slow, New York: Farrar, Straus and Giroux."
+  ],
+  "evaluation": [
+    "CAT /Quiz / Assignment / FAT."
+  ]
+}

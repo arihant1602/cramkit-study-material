@@ -1,0 +1,105 @@
+{
+  "code": "BAMGT223",
+  "title": "Advanced Decision Analytics and Forecasting Techniques",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "objectives": [
+    "Introduce students to advanced multi-criteria and multi-attribute decision-making (MCDM/MADM) frameworks, including fuzzy and group decision models.",
+    "Equip learners with analytical and modelling competencies in time series forecasting, emphasizing ACF/PACF interpretation and Excel-based applications.",
+    "Facilitate the application of integrated decision-making and forecasting approaches in managerial and strategic contexts"
+  ],
+  "outcomes": [
+    "Explain the concepts and applications of MCDM and MADM techniques.",
+    "Analyze multi-criteria decision-making techniques to decision problems.",
+    "Analyze multi-attribute decision-making methods for evaluation and selection.",
+    "Analyze forecating using time series techniques",
+    "Evaluate advanced forecasting models (machine learning) for strategic decision-making."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Advanced MCDM and MADM",
+      "hours": 5,
+      "topics": "Overview of decision analytics—classification of methods—introduction to MCDM and MADM—quantitative vs. qualitative criteria—developing alternatives and criteria matrix—brief on applications."
+    },
+    {
+      "n": 2,
+      "title": "Multi Criteria Decision Making Techniques",
+      "hours": 6,
+      "topics": "Concept and steps of DEMATEL for modeling causal relationships—Fuzzy DEMATEL theory and implementation for uncertainty—WINGS method for interdependence and influence among criteria—Fuzzy WINGS extension and computational tools—GINA method: foundational principles, advantages, and practical example."
+    },
+    {
+      "n": 3,
+      "title": "Multi Attribute Decision Making Techniques",
+      "hours": 6,
+      "topics": "Classical TOPSIS and its assumptions—Extending TOPSIS to the fuzzy environment—Best-Worst Method (BWM): steps, pairwise comparison, consistency checking, —Comparative study with real-world cases."
+    },
+    {
+      "n": 4,
+      "title": "Forecasting Foundations and Time Series Analysis",
+      "hours": 5,
+      "topics": "Fundamentals of forecasting—time series components—auto-correlation—partial auto-correlation functions (ACF/PACF) —moving averages—exponential smoothing—ARIMA."
+    },
+    {
+      "n": 5,
+      "title": "Advanced Forecasting",
+      "hours": 6,
+      "topics": "Machine learning-based forecasting methods-regression trees- random forests-support vector regression —scenario-based forecasting—model validation—MAE-MSE- RMSE-MAPE"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Recent Trends; Guest lecture by Industry Experts"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "DEMATEL and Fuzzy DEMATEL application in Excel/Python/R",
+      "hours": 5
+    },
+    {
+      "text": "WINGS and Fuzzy WINGS for criteria impact modeling in Excel/Python/R",
+      "hours": 5
+    },
+    {
+      "text": "TOPSIS (crisp and fuzzy) implementation and comparison in Excel/Python/R",
+      "hours": 5
+    },
+    {
+      "text": "Single/Double/Triple exponential smoothing in Excel",
+      "hours": 5
+    },
+    {
+      "text": "ARIMA in Excel",
+      "hours": 5
+    },
+    {
+      "text": "Regression using Excel/R",
+      "hours": 5
+    }
+  ],
+  "textbooks": [
+    "Nguyen, V. T., Nguyen, N. V., & Truong, V. C. , \"Multi-Criteria Decision-Making and Optimum Design with Machine Learning: A Practical Guide\", Routledge, 1st Edition, 2024",
+    "Hyndman, R.J., & Athanasopoulos, G., \"Forecasting: principles and practice\", OTexts, 3rd Edition, 2021",
+    "Nguyen, V. T., Nguyen, N. V., & Truong, V. C., \"Multi-Criteria Decision-Making and Optimum Design with Machine Learning: A Practical Guide\", Routledge, 1st Edition, 2024",
+    "Hyndman, R.J., & Athanasopoulos, G.,, \"Forecasting: principles and practice\", OTexts, 3rd Edition, 2021"
+  ],
+  "references": [
+    "Chakraborty, S., Chatterjee, P., & Das, P. P. , \"Multi-Criteria Decision-Making Methods in Manufacturing and Service Environments\", Taylor and Francis, 1st Edition, 2023",
+    "James, G., Witten, D., Hastie, T., & Tibshirani, R. , \"An Introduction to Statistical Learning: with Applications in R\", Springer, 2nd Edition, 2021",
+    "Chakraborty, S., Chatterjee, P., & Das, P. P., \"Multi-Criteria Decision-Making Methods in Manufacturing and Service Environments\", Taylor and Francis, 1st Edition, 2023",
+    "James, G., Witten, D., Hastie, T., & Tibshirani, R., \"An Introduction to Statistical Learning: with Applications in R\", Springer, 2nd Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar, Course Project"
+  ]
+}

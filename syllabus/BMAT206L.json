@@ -1,0 +1,91 @@
+{
+  "code": "BMAT206L",
+  "title": "Numerical Analysis",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMAT101L, BMAT102L, BMAT102P",
+  "objectives": [
+    "To familiarize theory and application of numerical methods for most common mathematical problems.",
+    "Clearly bring out role of approximation theory in the process of developing a numerical method for solving an engineering problem.",
+    "To provide the approximation techniques work with emphasis on accuracy and efficiency of the developed methods."
+  ],
+  "outcomes": [
+    "Examine errors in numerical procedures and assess the accuracy of the calculated results.",
+    "Solve system of nonlinear equations numerically using direct and iterative methods.",
+    "Compute approximations of functions and data using elementary functions.",
+    "Apply iterative techniques to solve linear systems and Eigenvalue problems.",
+    "Use numerical techniques to estimate derivatives and integrals of functions.",
+    "Apply numerical methods to solve initial value problems and boundary value problems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Preliminaries on computing",
+      "hours": 6,
+      "topics": "Basic concepts: Numerical algorithms and errors, round-off errors, floating point arithmetic, rounding, error analysis, conditioning, measuring efficiency of numerical procedures - consistency, stability and convergence analysis;"
+    },
+    {
+      "n": 2,
+      "title": "Numerical solution of nonlinear equations",
+      "hours": 6,
+      "topics": "Solutions of equations in one variable – Bisection method, Secant method, Fixed-point iteration, Newton’s method and its variations for simple and multiple roots; Polynomial roots; System of nonlinear equations – Fixed-Point iteration, Newton’s method and its variations for system; Steepest Descent method, Convergence analysis and order of convergence;"
+    },
+    {
+      "n": 3,
+      "title": "Interpolation and Approximation",
+      "hours": 6,
+      "topics": "Interpolating polynomials; Finite differences, Newton’s forward and Backward interpolation, Divided differences – Lagrange and Newton’s divided difference interpolations and error analysis; Interpolation by Spline functions; Orthogonal polynomials and Least squares approximation, Chebyshev polynomials; Rational function approximation; Trigonometric polynomial approximation, Fourier series;"
+    },
+    {
+      "n": 4,
+      "title": "Numerical solutions of linear system of equations",
+      "hours": 6,
+      "topics": "Linear systems of equations, Solution by direct methods – Gauss elimination, Gauss-Jordan method and pivoting strategies, Matrix decompositions – LU and Cholesky factorizations; Matrix conditioning - Ill and well-conditioned systems, Condition numbers and norms; Norms of vectors and Matrices, Solution by Iterative methods – Jacobi, Gauss-Siedel, SOR methods; Error bounds and iterative refinement;"
+    },
+    {
+      "n": 5,
+      "title": "Eigenvalues and Eigenvectors",
+      "hours": 6,
+      "topics": "The Matrix Eigenvalue Problem, Characteristic polynomial, Gerschgorin’s theorems, Reduction of matrices to simpler form - Diagonalization; Tridiagonalization and QR- Factorization, Methods for determination of Eigenvalues and Eigen vectors – Power method, Householder’s method, QR method; Singular value decomposition; Applications of Eigenvalue Problems;"
+    },
+    {
+      "n": 6,
+      "title": "Numerical differentiation and Integration",
+      "hours": 6,
+      "topics": "Approximating derivatives by difference equations, error and instability; Richardson extrapolation; Derivatives of unequally spaced data; Partial derivatives; Elements of numerical integration, Newton-Cotes quadrature formulae; Romberg integration, Adaptive integration, Gaussian quadrature, Error estimation, Multiple integrals;"
+    },
+    {
+      "n": 7,
+      "title": "Numerical methods for differential equations",
+      "hours": 7,
+      "topics": "Existence of solutions for ordinary differential equations, uniqueness; Solving IVPs by Taylor-Series method, Euler’s method and its modifications, Runga-Kutta methods, Multistep Methods; Higher-order equations and systems; Stability; Solving BVPs by Shooting methods, Difference methods, Variational methods; Introduction to numerical solutions for partial differential equations;"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Gerald C.F, Wheatley P.O, Applied Numerical Analysis, 2004, 7th Edition, Pearson Education.",
+    "Burden R.L, Faires J.D, Numerical Analysis, 2011, 9th Edition, Cengage Learning.",
+    "Chapra S.C, Canale R.P, Numerical methods for Engineers, 2010, 6th Edition, McGraw- Hill Education.",
+    "Stoer J, Bulirsch R, Introduction to Numerical Analysis, 2009, Springer (India)."
+  ],
+  "references": [
+    "Hildebrand F.B, Introduction to Numerical Analysis, 2003, 2nd Edition, Dover Publications.",
+    "Endre Suli, Mayers D.F, An Introduction to Numerical Analysis, 2003, Cambridge University Press.",
+    "Atkinson K.E, Han W, Elementary Numerical Analysis, 2006, 3rd Edition, Wiley International.",
+    "Conte S.D, De Boor C, Elementary Numerical Analysis, 2010, TATA McGraw-Hill."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT."
+  ]
+}

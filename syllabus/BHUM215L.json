@@ -1,0 +1,88 @@
+{
+  "code": "BHUM215L",
+  "title": "International Relations",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand India’s bilateral relationships and its role in global economic, security and political regimes",
+    "To analyse the issues and developments pertaining to India’s foreign policy",
+    "To update the knowledge on contemporary issues and challenges at the global level"
+  ],
+  "outcomes": [
+    "Trace the historical development of India’s foreign policy.",
+    "Describe social, economic and political institutions (regional and global).",
+    "Critically evaluate the role of India as emerging super power.",
+    "Examine Sustainable Developmental goals of contemporary Indian society and the world.",
+    "Identify the opportunities and challenges between India and rest of the world.",
+    "Provide policy level solutions for the major challenges faced by India in the 21st century."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "India’s International Relations: A Historical Perspective",
+      "hours": 7,
+      "topics": "A Historical Perspective of diplomatic relations - Genesis of India’s Foreign Policy – Objectives and Principles - Determinants - Internal and External Dimension - Non-Alignment: Concepts, Policy and Relevance - Evolution of India’s Foreign Policy - Neo-Colonialism."
+    },
+    {
+      "n": 2,
+      "title": "India and the Global Economic and Political Scenario",
+      "hours": 5,
+      "topics": "India and the United Nations: Security Council Reforms - India and World Trade Organization (WTO) -World Bank - IMF - G7 - G20."
+    },
+    {
+      "n": 3,
+      "title": "Emerging India",
+      "hours": 5,
+      "topics": "Globalization- SWOT-Asian Century- India’s Role in the World Today-Strategic Challenges."
+    },
+    {
+      "n": 4,
+      "title": "India’s Foreign Policy towards Neighboring Countries",
+      "hours": 5,
+      "topics": "Pakistan - Afghanistan - Sri Lanka - Bangladesh - Nepal - Bhutan - Maldives."
+    },
+    {
+      "n": 5,
+      "title": "India’s Policy towards Major Powers",
+      "hours": 6,
+      "topics": "USA - Russia - China - Japan - UK."
+    },
+    {
+      "n": 6,
+      "title": "India’s Multilateral Engagement",
+      "hours": 9,
+      "topics": "Association of South East Asian Nations (ASEAN) - South Asian Association for Regional Cooperation (SAARC) - East Asia Summit (EAS) - European Union (EU) - The African Union (AU) - BRICS - Shanghai Cooperation Organization - The Indian Ocean Rim Association (IORA) - The Asia-Pacific Economic Cooperation (APEC) - The North Atlantic\nTreaty Organization (NATO)."
+    },
+    {
+      "n": 7,
+      "title": "India’s Domestic and External Challenges",
+      "hours": 6,
+      "topics": "Poverty – Education – Health - Terrorism - Climate Change - Energy and Food Security."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Peu Ghosh (2020), International Relations, PHI Learning; 5th Edition."
+  ],
+  "references": [
+    "Deepanshu Singh (2021), International Relations -Interests & Challenges, Disha Publication.\nAparna Pande (2020), From Chanakya to Modi: The Evolution of India’s Foreign",
+    "Policy New Delhi: Harper.\nAlyssa Ayres (2018), Our Time Has Come: How India is Making Its Place in the",
+    "World, Oxford University Press.\nArvind Gupta and Anil Wadhwa (2020), India's Foreign Policy: Surviving in a",
+    "Turbulent World, SAGE Publications Pvt Ltd.\nAdluri Subramanyam Raju and R. Srinivasan (ed.) (2023), The Routledge",
+    "Handbook of South Asia: Region, Security and Connectivity, Routledge India."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT"
+  ]
+}

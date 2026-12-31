@@ -1,0 +1,68 @@
+{
+  "code": "BITE403P",
+  "title": "Embedded Systems and IoT Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BITE301L",
+  "objectives": [
+    "Impart the embedded programming for real world problems.",
+    "Explore IoT devices for physical world and cyber space integration."
+  ],
+  "outcomes": [
+    "Build a hardware platform encompassing a microcontrollers, sensors and peripherals.",
+    "Apply programming skills and IT tools necessary for embedded product development.",
+    "Analyze complex problems through challenges posed by IoT design leading to new low-cost architectural models."
+  ],
+  "experiments": [
+    {
+      "text": "8051 Microcontroller I/O operations: Embedded C programs",
+      "hours": 2
+    },
+    {
+      "text": "8051 Embedded C programs for Servo motor interfacing",
+      "hours": 2
+    },
+    {
+      "text": "Familiarization with Arduino Uno /Raspberry Pi to get the values from sensors and turn on/ off the actuators",
+      "hours": 2
+    },
+    {
+      "text": "Program to retrieve the sensor data using Arduino/Raspberry Pi and monitor the values through a web application",
+      "hours": 2
+    },
+    {
+      "text": "Program to control the actuators using Arduino/Raspberry Pi through a web application.",
+      "hours": 2
+    },
+    {
+      "text": "Program to control appliances using BLE",
+      "hours": 4
+    },
+    {
+      "text": "Program to implement different topologies using Zigbee protocol",
+      "hours": 4
+    },
+    {
+      "text": "Program using NFC/RFID for tracking systems",
+      "hours": 4
+    },
+    {
+      "text": "Program to implement Face Recognition using Raspberry Pi",
+      "hours": 4
+    },
+    {
+      "text": "Program to implement Voice Recognition using Raspberry Pi.",
+      "hours": 4
+    }
+  ],
+  "evaluation": [
+    "Continuous Assessments, Final Assessment Test"
+  ]
+}

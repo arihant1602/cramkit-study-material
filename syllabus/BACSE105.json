@@ -1,0 +1,117 @@
+{
+  "code": "BACSE105",
+  "title": "Data Structures and Algorithms",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 43,
+    "lab": 30
+  },
+  "objectives": [
+    "Analyze algorithm efficiency using asymptotic notation to compare the complexities in various problem-solving scenarios.",
+    "Understand and implement core data structures and their applications in solving computational problems",
+    "Design and apply appropriate algorithmic strategies and data structures to solve real-world problems using suitable techniques"
+  ],
+  "outcomes": [
+    "Design and analyze efficient algorithms using complexity analysis and formal development techniques",
+    "Implement and utilize linear and non-linear data structures for effective data management and algorithmic problem-solving",
+    "Apply various design strategies to solve real-world problems efficiently",
+    "Analyze and solve complex computational problems using advanced algorithmic techniques and optimization methods",
+    "Demonstrate the ability to implement and apply fundamental and advanced algorithms using various data structures to solve computational problems"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Algorithm Analysis",
+      "hours": 8,
+      "topics": "Importance of algorithms and data structures - Fundamentals of algorithm analysis: Space and time complexity of an algorithm, Types of asymptotic notations and orders of growth - Algorithm efficiency – best case, worst case, average case - Analysis of non-recursive and recursive algorithms - Asymptotic analysis for recurrence relation: Iteration Method, Substitution Method, Master Method and Recursive Tree Method, Proof of Correctness of the algorithm."
+    },
+    {
+      "n": 2,
+      "title": "Data Structures Linear and Non Linear",
+      "hours": 14,
+      "topics": "Arrays: 1D and 2D array- Stack, Queue - Types of Queue: Circular Queue, Double Ended Queue (deQueue), List: Singly linked lists, Doubly linked lists, Circular linked lists. Binary Tree: Definition and Properties - Tree Traversals- Binary Search Trees, Application, Balanced Binary Trees-AVL Tree, Graphs: representation, Traversal: BFS & DFS, Hashing"
+    },
+    {
+      "n": 3,
+      "title": "Algorithm Strategies Divide Conquer Back tracking Branch and Bound",
+      "hours": 7,
+      "topics": "Divide and Conquer: Quick sort, Merge Sort, Karatsuba faster integer multiplication algorithm\nBacktracking: N-Queens problem, Graph Coloring, 0/1 knapscak Branch & Bound: LIFO-BB and FIFO BB methods: Job Selection problem, Subset Sum"
+    },
+    {
+      "n": 4,
+      "title": "Algorithm Strategies Greedy and Dynamic Programming",
+      "hours": 7,
+      "topics": "Greedy Technique: Huffman Coding, Minimum Spanning Tree: Prims & Kruskal’s, Shortest Path : Dijkstra’s, Dynamic programming: Matrix Chain Multiplication, Longest Common Subsequence"
+    },
+    {
+      "n": 5,
+      "title": "Classes of Complexity and Approximation Algorithms",
+      "hours": 7,
+      "topics": "The Class P - The Class NP - Reducibility and NP-completeness – SAT (Problem Definition and statement), 3SAT, Independent Set, Clique, Approximation Algorithm – Vertex Cover, Set Cover and Travelling salesman"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Arrays: 1D,2D, functions\nTentative Scenario:\nAssume that you are a game developer designng a multiplayer battle game called \" Battle of Legends\". This game involves five players in real time. Each player has the following score : Health score (starts from 1000), Magic score (starts from 50) and Status (A-Active, KO- Knocked Out, D-Disconnected).\nWrite a program to to perform / monitor: Health score and Magic score of each player, Update the values during the game play, Display the current statistics.",
+      "hours": 2
+    },
+    {
+      "text": "Pointers\nTentative Scenario:\nA college auditorium is used for various events like workshops, seminars, and fests. For each event, the seating arrangement may vary in terms of Number of rows, Number of seats per row, Dynamic seat availability (booked vs. empty).\nThe administration needs a flexible program to configure the seat layout dynamically and simulate real-time seat booking and cancellation. Use the pointers to design this dynamic seat management system.",
+      "hours": 2
+    },
+    {
+      "text": "Stacks and Applications: a) Infix to postfix conversion, b) Expression Evaluation c) Tower of Hanoi\nTentative Scenario:\nIn programming languages, expressions and code blocks often use grouping symbols like (), {}, and []. Ensuring these symbols are properly nested and balanced is crucial for: Compiling code correctly, Preventing runtime or syntax errors, Assisting with code auto-completion and formatting in IDEs. This checking is performed during lexical and syntactic analysis in compilers and interpreters — a task that is ideally solved using stacks due to their LIFO (Last-In, First- Out) nature.\nWrite a C program that checks whether all opening and closing brackets in an input expression are correctly matched and properly nested.",
+      "hours": 2
+    },
+    {
+      "text": "Queue: Bounded Queue, Priority Queue\nTentative Scenario:\nIn a busy call center, incoming customer calls are handled in the exact order they arrive to ensure fairness and efficiency. When all agents are occupied, incoming calls wait in a queue until an agent becomes available. Since the call center has a limited number of agents and finite queue capacity, calls may have to wait or sometimes be rejected when the queue is full.\nDemonstrates the concept of a bounded queue where the queue has a maximum size to implement this scenario.",
+      "hours": 2
+    },
+    {
+      "text": "Linked list: Polynomial Manipulation\nTentative Scenario:\nIn mathematical computing, polynomials are often represented as a series of terms, each consisting of a coefficient and exponent. The number of terms and their order may vary dynamically based on operations like addition, multiplication, or simplification. Create a program to represent two polynomials using singly linked lists and perform addition / multiplication.",
+      "hours": 4
+    },
+    {
+      "text": "Trees: Binary Search tree: Expression trees, Finding Kth Min and Max element, Binary tree traversals\nTentative Scenario:\nDesign a program that parses and analyzes a mathematical expression using both Expression Trees and Binary Search Trees (BSTs). The goal is to build an expression tree from an arithmetic expression, evaluate it, and store all constants in a BST to perform analysis like finding the K-th smallest and largest constants.",
+      "hours": 2
+    },
+    {
+      "text": "AVL trees – Rotations\nTentative Scenario:\nImagine you're building a real-time leaderboard system for a competitive coding platform like HackerRank or Codeforces. Thousands of participants submit solutions, and their scores keep changing dynamically. The leaderboard must: Insert new users quickly, Update scores efficiently, Maintain ranking in sorted order, Always provide balanced search performance.\nA regular binary search tree may become imbalanced after multiple insertions, leading to inefficient lookups (O(n) time). To prevent this, we use AVL Trees — a type of self-balancing binary search tree.\nCreate a program that builds an AVL Tree for storing user scores. Each node stores a user ID and their score. After each insertion, apply necessary rotations to keep the tree height-balanced.",
+      "hours": 2
+    },
+    {
+      "text": "Graphs\nTentative Scenario:\nYou are tasked with designing a water-pipeline system for a town. The town layout is represented by an undirected, weighted graph G = (V, E), where: |V| = n represents pipeline junctions, |E| = m represents possible pipe segments, each edge (u, v) ∈ E has a weight w(u, v) indicating the pipe installation cost or distance.\nTasks:\nTraverse the Network\n(a) Use Breadth-First Search (BFS) starting from a given junction s to determine if all junctions are reachable and record the order of discovery.\n(b) Use Depth-First Search (DFS) from the same source s to produce a traversal order.\n(Algorithms should run in O(n + m) time.)\n(c)Compute Shortest Pipeline Routes\nApply Dijkstra’s algorithm from source s to calculate the minimum-cost path from s to every other junction. Specify the resulting distance and predecessor arrays.\n(Assume non-negative edge weights; the time complexity is O(m + n log n).)\nDesign the Overall Pipeline Network\nConstruct a Minimum Spanning Tree (MST) of the graph using Kruskal’s or Prim’s algorithm.\nProvide the set of edges chosen and the total installation cost of the MST.\n(Highlight that MST ensures full connectivity with minimal total weight.)",
+      "hours": 6
+    },
+    {
+      "text": "Use Dynamic Programming to solve Matrix Chain Multiplication, LCS, 0/1 Knapsack problems.",
+      "hours": 4
+    },
+    {
+      "text": "Demonstrate the following sorting techniques: Quick Sort, Merge Sort, Heap Sort.",
+      "hours": 2
+    },
+    {
+      "text": "Write a program to solve the subset sum problem using the branch & bound strategy.",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C., \"Introduction to algorithms\", MIT press, 4th Edition, 2022",
+    "Horowitz, Sahni and S. Anderson-Freed, \"Fundamentals of Data Structures in C\", Universities Press, 2nd Edition, 2008"
+  ],
+  "references": [
+    "Kleinberg, J., & Tardos, E, \"Algorithm design\", Pearson Education India, 1st Edition, 2006",
+    "Mark A. Weiss, \"Data Structures & Algorithm Analysis in C++\", Pearson Education, 4th Edition, 2013",
+    "Horowitz, Sahni and S. Anderson-Freed, \"Fundamentals of Data Structures in C\", Universities Press, 2nd Edition, 2008",
+    "Karumanchi, N, \"Data Structures and Algorithms Made Easy: Data Structures and Algorithmic Puzzles\", VISIONIAS, 5th Edition, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar, Presentaion"
+  ]
+}

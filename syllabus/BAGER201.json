@@ -1,0 +1,109 @@
+{
+  "code": "BAGER201",
+  "title": "German Level II",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "prerequisite": "BAGER101/BGER101L",
+  "objectives": [
+    "Improve reading, writing and communication skills in the target language by including intermediate level texts.",
+    "Improve listening and comprehension capability in everyday real-life situations.",
+    "Develop better understanding of the usages of the target language and culture."
+  ],
+  "outcomes": [
+    "Develop listening and speaking ability in real situations, such as, at home, university, market, work, hospital, holidays.",
+    "Converse on various day to day topics by expressing their feelings, opinions and ideas.",
+    "Write formal letters, emails, CV and correspond officially in professional life.",
+    "Be able to translate some basic technical texts from the target language into English and vice-versa."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Landeskunde",
+      "hours": 4,
+      "topics": "Kultur, Sitten und Bräuche der deutschsprachigen Länder, allegemine Informationen über das Leben der Studenten und Kosten des Lebens in Deutschland\nWortschatz: Kultur, Sitten, Bräuche, Leben in deutschsprachigen Ländern Grammatik: Wiederholung der Grammatik der Grundstufe"
+    },
+    {
+      "n": 2,
+      "title": "Kontakte",
+      "hours": 4,
+      "topics": "Termine absprechen, Anleitungen verstehen und beantworten, Informationen in Texten finden, Gespräche verstehen und an den Gesprächen teilnehmen\nWortschatz: Büro, Telefon, Brief\nGrammatik: Dativ (Artikel und Präposition), Possessivartikel (Akkusativ)"
+    },
+    {
+      "n": 3,
+      "title": "Meine Wohnung",
+      "hours": 4,
+      "topics": "Wohnungsanzeigen verstehen, eine Wohnung beschreiben, über eine Wohnungseinrichtung sprechen, einen Text über eine Wohnung schreiben\nWortschatz:Wohnung, Zimmer, Wohnformen, Möbel und Geräte, Farben Grammatik: Adjektiv mit ‘sein’ (+ sehr/zu), Wechselpräpositionen"
+    },
+    {
+      "n": 4,
+      "title": "Studium und Beruf",
+      "hours": 4,
+      "topics": "einen Tagesablauf beschreiben, Stellenanzeigen verstehen, ein Telefongespräch vorbereiten, Blogs über Jobs verstehen, über Arbeit sprechen\nWortschatz: Beruf, Arbeistort, Studium, Job\nGrammatik: Perfekt, Partizip II: regelmäβige und unregelmäβige Verben, Sätze verbinden: und, oder, aber"
+    },
+    {
+      "n": 5,
+      "title": "Kleidung und Mode",
+      "hours": 4,
+      "topics": "über Kleidung sprechen, Kleidung kaufen, Farben und Gröβen angeben, sich im Kaufhaus orientieren\nWortschatz: Kleidung, Stockwerke und Waren im Kaufhaus, Geschäfte und Läden Grammatik: Welcher, Welches, Welche/ Dieser, Dieses, Diese, Personalpronomen im Dativ, Verben mit Dativ"
+    },
+    {
+      "n": 6,
+      "title": "Körper und Gesundheit",
+      "hours": 4,
+      "topics": "Persönliche Angaben machen, Körperteile nennen, eine Sportübung verstehen und erklären, Gespräche beim Arzt führen, Anweisungen verstehen und geben, Gesundheitstipps verstehen und geben\nWortschatz: Körperteile, Körperpflege, Krankheiten, Medikamente\nGrammatik: Imperativ, Aufforderungssätze, sollen, müssen, dürfen"
+    },
+    {
+      "n": 7,
+      "title": "Urlaub",
+      "hours": 4,
+      "topics": "Vorschläge für eine Stadttour verstehen, einen Weg beschreiben, eine Postkarte schreiben, das Wetter beschreiben, Reiseberichte verstehen, Probleme im Hotel beschreiben, über Reiseziele sprechen\nWortschatz: Urlaubsorten und Reiseziele, Sehenswürdigkeiten, Wetter Grammatik: Pronomen: man, Fragewörter: wer, wen, wem, was, Zeitadverbien: zuerst, dann, später, zum Schluss"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Invited Talk: Contemporary issues (Cultural History of German Speaking Countries; Experiences in working in German cultural environment in industries)"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Hörverstehen – Telefongespräche, Gespräch führen – Termin vereinbaren",
+      "hours": 2
+    },
+    {
+      "text": "Video:Wohnungssuche, Wohnungbeschreiben, Gespräche führen – Meine Wohnung",
+      "hours": 2
+    },
+    {
+      "text": "Video – Tagesablauf, Im Büro, Interview Gespräche führen – Arbeit, Studium, Tagesablauf",
+      "hours": 2
+    },
+    {
+      "text": "Video: Gespräch im Kaufhaus, Orrientierung im Kaufhaus, Dialog üben- im Geschäft, im Laden, im Kaufhaus",
+      "hours": 2
+    },
+    {
+      "text": "Video: Beim Arzt, die Körperteile nennen, Krankheit Gespräche führen – Beim Arzt, über die Krankheit sprechen",
+      "hours": 2
+    },
+    {
+      "text": "Video – Orientierung in der Stadt, Wegbeschreibung Sich äuβern: Weg beschreiben\nFilm: Nico’s Weg, A1, A2",
+      "hours": 5
+    }
+  ],
+  "textbooks": [
+    "Stefanie Dengler, Paul Rusch, Helen Schmitz, Tanja Sieber, \"Netzwerk neu A1.2\", Goyal Publisher, 2024",
+    "Stefanie Dengler, Paul Rusch, Helen Schmitz, Tanja Sieber, \"Netzwerk A1\", Goyal Publisher, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "code": "BAENG101",
+  "title": "Technical English Communication",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To enable learners to decipher the tenets of general and interpersonal communication",
+    "To facilitate application of grammar skills in academic and general situations",
+    "To help foster learning of productive skills for communicative competence"
+  ],
+  "outcomes": [
+    "Enhance writing skills for better publication",
+    "Identify the basic concepts related to various aspects of communication",
+    "Apply grammatical rules in academic and real-life contexts",
+    "Demonstrate analytical reading skills in terms of deciphering research articles",
+    "Illustrate qualitative writing skills by drafting emails and academic documents"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Technical Communication",
+      "hours": 6,
+      "topics": "The Nature of Technical Communication\nTaxonomy of Technical Writing-Scientific Writing, Technical Reporting Business Communication\n5Cs of Technical Writing\nActivity: Applying these concepts to answer conceptual questions"
+    },
+    {
+      "n": 2,
+      "title": "Grammar",
+      "hours": 9,
+      "topics": "Concord\nTense\nConditionals\nVoice\nTransitions and Linking words Activity: Error Detection"
+    },
+    {
+      "n": 3,
+      "title": "Reading",
+      "hours": 10,
+      "topics": "Analysing definitions – Types of definitions, Methods for Expanding Definitions Reading Comprehension – Drawing Inferences from Scientific Texts Structure of a Research Article\nAnalysing a Research Article\nActivity: Reading a research article"
+    },
+    {
+      "n": 4,
+      "title": "Writing",
+      "hours": 12,
+      "topics": "Research Writing: Structure of a Review Paper Types of Reviews\nLiterature Review\nReferencing Style - IEEE, APA\nActivity: Writing a literature review"
+    },
+    {
+      "n": 5,
+      "title": "Interpersonal Communication",
+      "hours": 6,
+      "topics": "Cross-cultural Communication\nInterpersonal Communication\nLeadership Styles\nBelbin’s Team Roles\nNegotiation Skills\nThomas-Kilmann Modes of Conflict Management Statement of Purpose\nActivity: Case study Analysis"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Activity: Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Vocabulary and Proof Reading\nVerbal Traps in Technical Communication: Cliches- Malapropisms- Erroneous Heterographs- The Laziness of “very” Proofreading Symbols\nProofreading a Short Passage\nActivity: Interactive Worksheets, Proof Reading",
+      "hours": 4
+    },
+    {
+      "text": "Intensive Listening\nListening to Podcasts\nViewing Documentaries\nActivity: Listening and Note-taking/ Summarising",
+      "hours": 8
+    },
+    {
+      "text": "Speaking\nRole Play\nStorytelling\nGroup Discussion\nVideo Resume\nPresentations\nActivity: Individual and group presentations",
+      "hours": 8
+    },
+    {
+      "text": "Reading\nElements of Fiction-Plot-Character-Setting-Theme-Point of View Appreciation of a text-The Ant and the Grasshopper by Somerset Maugham Activity: Story/ Book Review",
+      "hours": 6
+    },
+    {
+      "text": "Writing\nBlog Writing\nTranscoding\nStatement of Purpose\nCreating a Portfolio\nActivity: Blog/ Portfolio Design",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Lannon, J.M. & Gurak, L.J., \"Technical communication\", Pearson, 7th Edition, 2025",
+    "Shoba, K.N. & Sam, P., \"Technical English: A workbook\", Cambridge University Press, 2018"
+  ],
+  "references": [
+    "Alred, G.J., Brusaw, C.T., & Oliu, W.E., \"Handbook of technical writing\", Bedford St Martins, 11th Edition, 2015",
+    "Gross, A., Hamlin, A., Merck, B., Rubio, C., Naas, J., Savage, M., & Desilva, M. , \"Technical writing. \", Open Oregon Educational Resources, 2017",
+    "Laplante, T.A. , \"Technical writing: A practical guide for engineers, scientists, and nontechnical professionals.\", CRC Press, 2nd Edition, 2019",
+    "Markel, M. & Selber, S.A. , \"Technical communication.\", Bedford St Martins , 12th Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

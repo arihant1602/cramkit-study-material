@@ -1,0 +1,77 @@
+{
+  "code": "BAHUM107",
+  "title": "Macro Economics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the basic concepts, scope, and significance of macroeconomic theory in explaining aggregate economic behavior",
+    "To apply macroeconomic models to analyze the determination of income, output, employment, and general price levels",
+    "To analyze the role of consumption, investment, and policy instruments in achieving macroeconomic stability and growth"
+  ],
+  "outcomes": [
+    "Explain the nature, scope, and importance of macroeconomics and describe key macroeconomic variables and models of national income measurement.",
+    "Analyze the Classical and Keynesian theories of income and employment, and examine the causes and effects of inflation, deflation, and the Phillips Curve relationship between inflation and unemployment.",
+    "Explain the general principles of the consumption, investment, and saving functions and analyze their interconnected role in influencing economic growth and development.",
+    "Apply the Concept of Multiplier, Accelerator theories to analyse the real world problems.",
+    "Evaluate how government fiscal policy and central bank monetary policy influence economic growth, employment, and financial markets."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Macroeconomic Principles",
+      "hours": 9,
+      "topics": "Nature and scope of macroeconomics - Meaning and definition of key macroeconomic variables - Macroeconomic issues - Importance of Macroeconomics - Circular flow of income - Two sector, Three sector and Four Sector models. Importance of circular flow model - Measurement of National Income- Product or Value-added Method, Income Method and Expenditure Method - Difficulties in the measurement of National Income - Real vs nominal GDP - GDP deflator."
+    },
+    {
+      "n": 2,
+      "title": "Determination of Output, Employment and Inflation",
+      "hours": 9,
+      "topics": "Classical Theory of Income and Employment - Say's law of market - Pigou's Wage price Flexibility - Keynesian theory of income, output and employment - Keynesian wage price rigidity theory - Inflation: Demand Pull Inflation and Cost Push Inflation - The cost of Inflation - Effects of Inflation - Deflation and stagflation; The Phillips Curve - short-run and long-run."
+    },
+    {
+      "n": 3,
+      "title": "Consumption, Investment and Saving Functions",
+      "hours": 9,
+      "topics": "The concept of Consumption Function: Average and Marginal propensity to consume - Keynes Psychological Law of Consumption - Investment Function: Types of investment - Determinants of Investment: Marginal Efficiency of Capital - Business Expectations and Economic Fundamentals - Savings Function: Average Propensity to Save and Marginal Propensity to Save - Applications."
+    },
+    {
+      "n": 4,
+      "title": "Multiplier and Accelerator",
+      "hours": 8,
+      "topics": "Multiplier: Investment multiplier - Working of multiplier - Leakages of multiplier - Importance of the concept of multiplier - The Impact of multiplier - Static and Dynamic multiplier - Applications - Principles of Acceleration: Working of accelerator."
+    },
+    {
+      "n": 5,
+      "title": "IS and LM Models and Macro Economic policy",
+      "hours": 8,
+      "topics": "IS and LM functions: the product and money market Equilibrium - General Equilibrium of product and money market - Macro Economic policy: Meaning -Targets - instruments - objectives of macroeconomic policy - Monetary Policy - Fiscal policy: meaning - the role of monetary and fiscal policy in a developing economy."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest Lecture by Academic / Industry Experts"
+    }
+  ],
+  "textbooks": [
+    "Mankiw, G., \"Macroeconomics\", Worth Publishers, 10th Edition, 2019",
+    "M. L. Seth , \"Macro Economics\", Lakshmi Narain Agarwal Publication, 20th Edition, 2020"
+  ],
+  "references": [
+    "Frederic S. Mishkin , \"The Economics of Money Banking and Financial Markets\", Pearson Education, 12th Edition, 2017",
+    "Blanchard, O., \"Macroeconomics\", Pearson Education Inc., 17th Edition, 2016",
+    "Paul A Samuelson Williamson, \"Macroeconomics\", Gaurav- APM2NBMGSCY9L, 19th Edition, 2017",
+    "Stephen D Williamson , \"Stephen D Williamson \", Pearson Education, 6th Edition, 2017",
+    "David Romer , \"Advanced Macroeconomics\", McGraw-Hill Education, 5th Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Group Discussion, Presentation"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "code": "BCSE418L",
+  "title": "Explainable Artificial Intelligence",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To familiarize concepts related to Explainable Artificial Intelligence (XAI) and interpretable methods, with emphasis on how to build a trustworthy AI system.",
+    "To understand the performance of a machine learning model and its ability to produce explainable and interpret able predictions."
+  ],
+  "outcomes": [
+    "Understand the methods and terminologies involved in Explainable AI,",
+    "Differentiate the methods used in XAI and apply suitable XAI Models or approaches for given application.",
+    "Design and develop XAI use cases for real time applications.",
+    "Design of test procedures to assess the efficiency of the developed model"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Explainable Artificial Intelligence",
+      "hours": 4,
+      "topics": "Fundamentals of XAI - Categorization of XAI - Taxonomy of XAI methods for Machine Learning - Machine Learning Interpretability - Causal Model Induction - Causality learning - XAI techniques and limitations."
+    },
+    {
+      "n": 2,
+      "title": "Interpretability",
+      "hours": 5,
+      "topics": "Difference between Interpretability and Explainability - Interpretability methods to explain Black-Box Model - Scope of Interpretability - Apply interpretability on Regression, Logistic regression, Generalized Additive Models, Decision Tree - Neural network interpretation - Evaluation of Interpretability"
+    },
+    {
+      "n": 3,
+      "title": "Deep Explanation",
+      "hours": 4,
+      "topics": "Attention Mechanisms - Modular Networks - Feature Identification - Learn to Explain - Feature Visualization - Deep Visualization- gradcam and Activation maps - Sensitivity analysis -"
+    },
+    {
+      "n": 4,
+      "title": "XAI Models",
+      "hours": 5,
+      "topics": "Ante-hoc Explainability (AHE) models - Post-hoc Explainability (PHE) models - Interactive Machine Learning (IML) - Black Box Explanation through Transparent Approximation (BETA) models - Hybrid Models."
+    },
+    {
+      "n": 5,
+      "title": "XAI Methods",
+      "hours": 5,
+      "topics": "XAI Techniques - Local Interpretable Model-Agnostic Explanations (LIME) - Understanding Mathematical representation of LIME - Shapley Additive exPlanations (SHAP) - Diverse Counterfactual Explanations (DiCE) - Layer wise Relevance Propagation (LRP)."
+    },
+    {
+      "n": 6,
+      "title": "Trust and acceptance",
+      "hours": 3,
+      "topics": "Metrics to evaluate XAI, Trustworthy Explainability Acceptance, Power Quality Disturbance (PQD) classification, Methods for measuring human intelligence. Evaluating AI system."
+    },
+    {
+      "n": 7,
+      "title": "Building Trustworthy Model with Explainable AI",
+      "hours": 3,
+      "topics": "Medical diagnosis- Making AI Decisions Trustworthy for Physicians and Patients Sales predictions on the house sale."
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 1
+    }
+  ],
+  "textbooks": [
+    "https://christophm.github.io/interpretable-ml-book/.",
+    "Explainable Artificial Intelligence: An Introduction to Interpretable Machine Learning, Uday Kamath: John Liu, Springer, ISBN 9783030833558"
+  ],
+  "references": [
+    "Tim Miller Explanation in Artificial Intelligence: Insight from Social Science, https://arxiv.org/abs/1706.07269",
+    "A Guide for making black-box machine learning models https://christophm.github.io/interpretable-ml-book/",
+    "Explainable AI: A Review of Machine Learning Interpretability Methods https://www.mdpi.com/1099-4300/23/1/18",
+    "Lötsch, J.; Kringel, D.; Ultsch, A. Explainable Artificial Intelligence (XAI) in Biomedicine: Making AI Decisions Trustworthy for Physicians and Patients. BioMedInformatics 2022, 2, 1-17. https://doi.org/10.3390/biomedinformatics2010001"
+  ],
+  "evaluation": [
+    "CAT / Written Assignment / Quiz / FAT"
+  ]
+}

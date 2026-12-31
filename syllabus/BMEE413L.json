@@ -1,0 +1,88 @@
+{
+  "code": "BMEE413L",
+  "title": "Design of Chassis Components",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE213E",
+  "objectives": [
+    "To make the students familiar with the design of the front axle and steering system",
+    "To make students get familiar with the complete design exercise and arrive at important dimensions of the frame, springs etc.",
+    "To enable students with an understanding of the entire design process of clutch, gearbox, and driveline.",
+    "To make the students acquainted with the axle design and latest design trends in the automotive industries."
+  ],
+  "outcomes": [
+    "Acquire knowledge on the design of the front axle and steering system.",
+    "Design and develop frame of automobiles as per the standard",
+    "Propose the detailed design procedure of clutch, gearbox and axle.",
+    "Prepare the suitable driveline system for automotive application",
+    "Construct the desirable braking system as per vehicle standard"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Design of Front Axle and Steering",
+      "hours": 7,
+      "topics": "Analysis of loads - moments and stresses at different sections of front axle. Determination of bearing loads at Kingpin bearings. Wheel spindle bearings. Choice of Bearings. Determination of optimum dimensions and proportions for steering linkages, ensuring minimum error in steering. Design of front axle beam."
+    },
+    {
+      "n": 2,
+      "title": "Design of Frames and Springs",
+      "hours": 7,
+      "topics": "Design of frame for passenger and commercial vehicle - Design of Helical – Leaf - Disc springs under Constant and Varying loads."
+    },
+    {
+      "n": 3,
+      "title": "Clutch Design",
+      "hours": 7,
+      "topics": "Design of single plate clutch, multiplate clutch and cone clutch- Torque capacity of clutch - Design of clutch components, Design details of roller and sprag type of clutches."
+    },
+    {
+      "n": 4,
+      "title": "Gearbox Design",
+      "hours": 7,
+      "topics": "Gear train calculations, layout of gearboxes. Calculation of bearing loads and selection of bearings. Design of three-speed and four-speed gearboxes."
+    },
+    {
+      "n": 5,
+      "title": "Driveline Design",
+      "hours": 6,
+      "topics": "Design of propeller shaft. Design details of final drive gearing. Design details of full floating, semi-floating and three-quarter floating rear shafts."
+    },
+    {
+      "n": 6,
+      "title": "Braking System Design",
+      "hours": 6,
+      "topics": "Braking force, stopping distance calculation, mechanical drum and disc brake design – hydraulic braking system design"
+    },
+    {
+      "n": 7,
+      "title": "Axles Design",
+      "hours": 3,
+      "topics": "Design of rear axle housings and design aspects of the final drive."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Juvinall, R.C. and Marshek, K.M., Fundamentals of Machine Component Design, 7th ed. Hoboken, NJ: Wiley, 2019",
+    "N. K. Giri, Automobile Mechanics, 5th Edition, Khanna Publishers, 2014."
+  ],
+  "references": [
+    "Norton R.L., Machine Design: An Integrated Approach, 6th ed., Pearson, 2019 Dr. Kirpal Singh, Automobile Engineering, 13th Edition, Vol 1 & 2, Standard Publishers,",
+    "New Delhi, 2020",
+    "James D. Halderman, Automotive Chassis Systems, 7th Edition, Pearson Publishers, US, 2016"
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

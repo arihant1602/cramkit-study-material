@@ -1,0 +1,75 @@
+{
+  "code": "BABIT307",
+  "title": "Pharmaceutical Biotechnology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BABIT101 - Biochemistry",
+  "objectives": [
+    "Understand the pharmacology of drugs and its impact on human health",
+    "Develop the basic skills necessary for employing biotechnology principles in medicine",
+    "Equip with the skillset for clinical research organizations"
+  ],
+  "outcomes": [
+    "Understand the basics involved in human-drug interactions",
+    "Delineate the process involved in drug formulations",
+    "Evaluate the pharmacokinetics and dynamics of protein drugs",
+    "Compare the various biologics and its mechanisms",
+    "Gain knowledge on clinical trials and regulatory affairs"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Pharmacokinetics and Pharmacodynamics",
+      "hours": 9,
+      "topics": "Pharmacokinetics and Pharmacodynamics; Routes of drug administration; Bioavailability curve; Drug receptor interaction; Adverse drug reaction; Mechanism of action of local and general anesthetics; Opioid analgesics and antagonists; NSAIDs; Antihistamines; Pharmacotherapy of hypertension; peptic ulcer, cough."
+    },
+    {
+      "n": 2,
+      "title": "Drug Formulations",
+      "hours": 9,
+      "topics": "Manufacturing; Quality control and packaging of tablets, capsules; hard and soft gelatin; Parenterals; Aerosols; Solutions; Transdermal patches."
+    },
+    {
+      "n": 3,
+      "title": "Protein Drug Delivery",
+      "hours": 8,
+      "topics": "Pharmacokinetics and pharmacodynamics of peptide and protein drugs; Excipients used in Biotech products; Shelf-life of protein-based drugs; Controlled and site-specific delivery of protein drugs; Peptide nano-materials in drug delivery; Liposomes; Dendrimers."
+    },
+    {
+      "n": 4,
+      "title": "Biologics",
+      "hours": 9,
+      "topics": "Cytokines; Interleukins and interferons; Insulin; Insulin and its analogues; Growth hormone; Progesterone; Modern vaccines - Subunit vaccines; r-DNA vaccines; Monoclonal antibody; Humanized antibody and engineered antibodies; Development of antibody based targeted drug therapy."
+    },
+    {
+      "n": 5,
+      "title": "Clinical Trials and Regulatory Affairs",
+      "hours": 8,
+      "topics": "Clinical trials - Classification, Phases of clinical trials, Clinical trials design, Double blind studies, Placebo effects, Informed consent; Drug regulations - FDA regulations (General) and Indian drug regulations (CDSCO); Adulterated, Spurious, and Misbranded drugs; GCP, NDA and ANDA, BIOSIMILARS regulations."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Contemporary Topics"
+    }
+  ],
+  "textbooks": [
+    "Satoskar RS, Bhandarkar SD, Rege NN, \"Pharmacology and Pharmacotherapeutics\", Elsevier New Delhi, 26th Edition, 2020",
+    "Allen V Loyd, Howard C Ansel, \"Ansel's Pharmaceutical Dosage Forms and Drug Delivery Systems\", Lippincott Williams and Wilkins Philadelphia, 11 th Edition, 2018"
+  ],
+  "references": [
+    "Laurence Brunton, Bruce Chabner, Bjorn Knollman, \"Goodman and Gilman's The Pharmacological Basis of Therapeutics\", McGraw Hill New York USA, 13th Edition, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Presentaion"
+  ]
+}

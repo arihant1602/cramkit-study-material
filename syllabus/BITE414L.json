@@ -1,0 +1,85 @@
+{
+  "code": "BITE414L",
+  "title": "Blockchain Technology",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To impart an in-depth understanding of Blockchain technologies",
+    "To apply and analyze the concepts, tools, and frameworks for building blockchain decentralized applications",
+    "To articulate the technical aspects of Blockchain networks and explore application areas, current practices, and research activity"
+  ],
+  "outcomes": [
+    "Analyze and determine the decentralization and cryptographic concepts",
+    "Determine different crypto transaction in blockchain",
+    "Apply and implement various applications using Proof of Stake Blockchain",
+    "Investigate the Hyperledger Fabric development environment",
+    "Design blockchain based solutions for the real time problems"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Blockchain Technology",
+      "hours": 7,
+      "topics": "Introduction of Blockchain - History of Blockchain - Features of a Blockchain- Tier of Blockchain – Types of Blockchain – Architectures - Base technologies – Hashing - Benefits and Limitations of Blockchain"
+    },
+    {
+      "n": 2,
+      "title": "Decentralization and Cryptography",
+      "hours": 6,
+      "topics": "Decentralization using Blockchain - Methods of Decentralization - Routes to Decentralization -Decentralized Organizations - Cryptography and Technical Foundations: Cryptographic Primitives - Asymmetric Cryptography - Public and Private keys"
+    },
+    {
+      "n": 3,
+      "title": "Proof of Work Blockchain",
+      "hours": 6,
+      "topics": "Fundamentals - Properties of Proof of work - Proof of work Transactions - Transaction Life Cycle - Types of Transaction – Block Generation at Proof of works - Consensus Algorithms"
+    },
+    {
+      "n": 4,
+      "title": "Proof of Stake",
+      "hours": 7,
+      "topics": "Introduction to Proof of Stake -The Proof of Stake Stack - Proof of Stake Blockchain — Cryptocurrency - Transactions - Elements of Proof of Stake Blockchain - Transaction Validation and Execution – Mining/Staking – Applications"
+    },
+    {
+      "n": 5,
+      "title": "Hyperledger",
+      "hours": 6,
+      "topics": "Introduction to Hyperledger - Reference Architecture - Blockchain Services - Distributed Ledger Technology – Challenges - Hyperledger Fabric - Hyperledger Composer - Fabric Architecture —Implementation —Networking - Fabric Transactions - Demonstration"
+    },
+    {
+      "n": 6,
+      "title": "Solidity Programming",
+      "hours": 7,
+      "topics": "Solidity - Language of Smart Contracts - Installing Solidity and Proof of Stake Wallet - Basics of Solidity - Layout of a Solidity Source File - Structure of Smart Contracts - General Value Types - Control Structures – Events – Libraries -Functions"
+    },
+    {
+      "n": 7,
+      "title": "Blockchain Applications",
+      "hours": 4,
+      "topics": "Blockchain Applications - e-Governance -Smart Cities -Smart Industries - Anomaly Detections -Use Cases -Trends on Blockchains -Serverless Blocks -Scalability Issues -Blockchain on Clouds"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Bashir, I. (2017). Mastering blockchain Distributed ledgers, Decentralization and Smart Contracts Explained. Packt Publishing Ltd."
+  ],
+  "references": [
+    "Narayanan, A., Bonneau, J., Felten, E., Miller, A., and Goldfeder, S. (2016). Proof of work and cryptocurrency technologies: a comprehensive introduction. Princeton University Press.",
+    "Josh Thompson (2017), 'Blockchain: The Blockchain for Beginnings, Guild to Blockchain Technology and Blockchain Programming’, Create Space Independent Publishing Platform."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ],
+  "scanned": true
+}

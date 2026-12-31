@@ -1,0 +1,90 @@
+{
+  "code": "BHUM202L",
+  "title": "Rural Development",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To make the students to understand the concepts and approaches to rural development",
+    "To sensitize students about the role of state and various institutions",
+    "To assess, interpret and evaluate the various policies and programmes"
+  ],
+  "outcomes": [
+    "Understand the elementary concepts of rural development.",
+    "Outline the historical perspectives of rural development.",
+    "Critically analyse the issues and challenges in the rural society, business and economy.",
+    "Interpret the role and responsibilities of rural institutions and governance.",
+    "Apply rural development Planning and management.",
+    "Design, develop and implement rural centric policies and programmes."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Rural Development",
+      "hours": 4,
+      "topics": "Definition, Concept, Nature, Elements - Determinants of rural development - Need for rural development in India and components of rural development. Scope of rural development – approaches. Significance of rural development in Indian context."
+    },
+    {
+      "n": 2,
+      "title": "Historical Perspectives of Rural Development",
+      "hours": 6,
+      "topics": "History of rural development in India. Pre-colonial and Post-Colonial rural development. Land reform - Green revolution - WTO regimes. MDGs – SDGs - Sustainable rural development."
+    },
+    {
+      "n": 3,
+      "title": "Rural Business",
+      "hours": 4,
+      "topics": "Rural small business management - process of Management - meaning organizing - Leading, Co- ordinating, and controlling, Training Programmes for entrepreneurship development, Entrepreneurial motivation and motives for entrepreneurship, Guidelines for entrepreneurship programme."
+    },
+    {
+      "n": 4,
+      "title": "Rural Development Institutions",
+      "hours": 6,
+      "topics": "Cooperative Institutions: Types and Working of Rural Cooperatives - Community Based Organizations: Watershed Committees - Village Forest Committees - Role of CBOs in Rural Development - Rural Banking and Credit: Types and sources of rural credit- Training Institutions NIRD & PR, NABARD, RRB, CAPART, FTCs, KVKs."
+    },
+    {
+      "n": 5,
+      "title": "Rural Governance",
+      "hours": 5,
+      "topics": "Rural Governance: Panchayat raj - Meaning - Origin – Objectives – PRI’s the Gram Panchayats and Power and Functions - Decentralized Governance and Women Empowerment, SHG, and Community Organization. Impact of Decentralized Governance on Rural Development."
+    },
+    {
+      "n": 6,
+      "title": "Issues and Challenges for Rural Development",
+      "hours": 8,
+      "topics": "Education and Rural Development – Formal and Non-formal education- Educational facilities in rural areas - Rural Health care - Primary health care – Development of health care services in rural India-Rural Housing: Shelter as a basic requirement - Types of rural houses – Housing as social security – Dimensions of rural housing problems - Sources of Drinking Water – National water Policy, Water Rights: Excess and underutilization of water. Access to sanitation: Sanitation and environment sanitation. Technology and Innovation in Rural Development. Involvement of youth in Rural Development."
+    },
+    {
+      "n": 7,
+      "title": "Rural Development Programs and Policies",
+      "hours": 10,
+      "topics": "Rural Development during the Five-year plan period. Major RD Programs in India - CDP, IRDP, MGNREGS, PMAY (IAY), NRLM, TRYSEM - Success and Failures. Rural Development Policies: Need for Rural Development policies - Rural Development Legislations and Policies in India - National Forest Policy - National Water Policy - Land Reforms Policy - Agricultural Price Policy - Rural Credit Policy - National Agricultural Policy - National Policy in Cooperatives - National Policy for Farmers."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Tahir Hussain Mary Tahir and Riya Tahir (2020), Fundamentals of Rural Development, Dreamtec Press.",
+    "Abdul Azeez NP and S. M. Jawed Akhtar (2016), Rural Development in India: Policies and Programmes, Kalpaz Publications.",
+    "Katar Singh, Anil Shishodia (2019), Rural Development Principles, Policies and Management, 4th Edition, SAGE Publications."
+  ],
+  "references": [
+    "Krishna Prasada Rao and Suresh Vadranam (2020), Dynamics of sustainable Rural Development: Issues and trends, Raj Publications.",
+    "Sujit Kumar Paul (2015), Rural Development: Concept and Recent Approaches, Concept Publishing Company.",
+    "Willem Van Eekelen (2020), Rural Development in Practice Evolving Challenges and Opportunities, Routledge Publisher.",
+    "Journal of Rural Development, NIRDPR, Hyderabad.",
+    "Journal of Economic and Political Weekly."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT."
+  ]
+}

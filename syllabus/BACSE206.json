@@ -1,0 +1,73 @@
+{
+  "code": "BACSE206",
+  "title": "Foundations of Artificial Intelligence",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To provide a foundational understanding of the principles, techniques and approaches used in Artificial Intelligence (AI).",
+    "To develop an understanding of reasoning and knowledge representation based on mathematical logic.",
+    "To equip with techniques for solving complex problems using search algorithms and probabilistic reasoning in the context of modern AI advancement."
+  ],
+  "outcomes": [
+    "Demonstrate the fundamental components of an AI system, such as agents, environments and problem-solving architectures.",
+    "Analyze and illustrate the significance of search algorithms in problem-solving.",
+    "Apply logic-based methods for representing knowledge and drawing inferences in AI systems.",
+    "Design appropriate reasoning frameworks for various real-world AI scenarios.",
+    "Design and evaluate planning systems that incorporate constraints related to time, schedules and resource management."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Artificial Intelligence",
+      "hours": 6,
+      "topics": "Artificial and Natural Intelligence - History of AI - Applications of AI - Types of AI- Intelligent Agents - Nature of Environment - Structure of Agents – Classification of Agents - Designing Agents - Agent Architectures - Autonomous and Multi-Agent Systems."
+    },
+    {
+      "n": 2,
+      "title": "Problem Solving by Search",
+      "hours": 13,
+      "topics": "State Space Search - Uninformed Search Strategies - Breadth First Search , Depth First Search , Iterative Deepening , Bi-directional , Uniform Cost - Heuristic - Informed Search Strategies, Greedy Best First , A* Search, Iterative Deepening A* Search - Adversarial Search - Minimax Algorithm, Alpha-Beta Pruning - Constraint Satisfaction Problem - Local Search Algorithms - Hill-climbing, Simulated Annealing, Genetic algorithms - Problems involving Search - Board Games, Graph Colouring Problem- Job-Shop Scheduling- Travelling Salesman Problem"
+    },
+    {
+      "n": 3,
+      "title": "Knowledge Representation and Inference",
+      "hours": 8,
+      "topics": "Knowledge Based Systems - Propositional Logic - Syntax, Semantics, Inference - Forward Chaining(FC) - Backward Chaining(BC) - Modus Ponens(MP) - First-Order Predicate Logic - Syntax, Semantics, Inference - Unification, FC, BC, MP, Horn Clause, Resolution by Refutation - Problems on Inference - Knights and Knaves, Curiosity-Cat problem"
+    },
+    {
+      "n": 4,
+      "title": "Reasoning under Uncertainty",
+      "hours": 8,
+      "topics": "Uncertainty - Representation, Basic Probability Notation, Probability axioms, Full Joint Distributions, Conditional Independence, Bayes' Rule, Anterior and Posterior Probabilities and its Use - Bayesian Belief Networks – Exact Inference- Approximate Inference - Problems involving Uncertainty- Coloured Ball Problem - Burglar / Earthquake Alarm Problem"
+    },
+    {
+      "n": 5,
+      "title": "Automated Planning",
+      "hours": 8,
+      "topics": "Classical Planning - Algorithms for Classical Planning - Heuristics for Planning - Hierarchical Planning - Planning graphs, Planning in Nondeterministic Domains - Time, Schedules and Resources- Analysis of Planning Approaches- Problems in Planning- Blocks World Problem – Tour Planning problem."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Stuart J. Russell and Peter Norvig, \"Artificial Intelligence: A Modern Approach\", Pearson, 4th Edition, 2022"
+  ],
+  "references": [
+    "David L. Poole and Alan K. Mackworth, \"Artificial Intelligence: Foundations of Computational Agents\", Cambridge University Press, 3rd Edition, 2023",
+    "Deepak Khemani , \"A First Course in Artificial Intelligence\", Tata McGraw Hill Education, 1st Edition, 2013"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

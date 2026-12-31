@@ -1,0 +1,72 @@
+{
+  "code": "BITE302P",
+  "title": "Database Systems Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BITE201L, BITE201P",
+  "objectives": [
+    "To understand, analyze and design databases",
+    "To work on existing database system, and create new relational database and analyse the design."
+  ],
+  "outcomes": [
+    "Use of SQL interface of a RDBMS package to create, secure, populate and query of DB",
+    "Formulate query using SQL, solutions to a usage of query and data update problem",
+    "Use procedural language to develop comprehensive solutions for all type of applications"
+  ],
+  "experiments": [
+    {
+      "text": "Database creation\nViewing all databases - Creating a Database - Viewing all Tables in a Database - Creating Tables - Dropping / Truncating/Renaming Tables.",
+      "hours": 2
+    },
+    {
+      "text": "Schema Refinement\nAlter table for new column - new domain size - rename a column with new domain type - set the new constraints to the table - drop the constraints/modify constraints, etc.",
+      "hours": 4
+    },
+    {
+      "text": "Database manipulation\nInserting / Updating / Deleting Records in a Table - Using transaction control commands – commit, rollback and save point",
+      "hours": 2
+    },
+    {
+      "text": "For a given set of relational schemas, perform the following Simple Queries - Simple Queries with Aggregate functions - Queries with Aggregate functions (group by and having clause).",
+      "hours": 4
+    },
+    {
+      "text": "SET Operators and Built-in Functions\nUnion, Intersection, Minus, and Queries involving Date Functions - String Functions and Math Functions",
+      "hours": 4
+    },
+    {
+      "text": "Complex Queries (Nested and Join Queries)\nJoin Queries-Inner Join, Outer Join - Subqueries-With IN clause - With EXISTS clause",
+      "hours": 6
+    },
+    {
+      "text": "Views\nCreating Views (with and without check option) - Dropping views - Selecting from a view.",
+      "hours": 2
+    },
+    {
+      "text": "PL/SQL Programs\nVariables, Constants, loops, conditionals, etc. Sample program using FOR loop to insert ten rows into a database table.",
+      "hours": 2
+    },
+    {
+      "text": "PL/SQL\nBlock, Cursor, Procedure, and Functions",
+      "hours": 2
+    },
+    {
+      "text": "PL/SQL – Trigger",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Bob Bryla, Kevin Loney, “Oracle Database 12c The Complete Reference”, 2013, Illustrated Edition, McGraw-Hill Education, (Oracle Press).",
+    "Steven Feuerstein, Bill Pribyl, “Oracle PL/SQL Programming”, 2014, 6th Edition, O'Reilly Media, Inc."
+  ],
+  "evaluation": [
+    "Continuous Assessments, Final Assessment Test"
+  ]
+}

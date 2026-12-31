@@ -1,0 +1,119 @@
+{
+  "code": "BAMEE320",
+  "title": "Vehicle Dynamics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To enable the students to describe longitudinal, lateral and vertical dynamics and the issues involved in it, such as braking, traction, vehicle control and stability.",
+    "To impart the knowledge on the fundamentals of tyre mechanics and the significance of steering and 2. To impart the knowledge on the fundamentals of tyre mechanics and the significance of steering and suspension systems.",
+    "suspension systems.\n3. To carry out real-time and virtual experimental measurements for the vehicular system and its subsystems."
+  ],
+  "outcomes": [
+    "Analyse vehicle ride comfort using vibration models and suspension characteristics.",
+    "Evaluate vehicle performance through powertrain dynamics, braking systems, and traction control.",
+    "Assess handling behaviour using steering geometry, bi-cycle model, and response analysis.",
+    "Examine vehicle stability through dynamic modelling, suspension geometry, and rollover analysis.",
+    "Interpret tyre mechanics and models to understand force generation and ride behaviour."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Vehicle Ride Dynamics",
+      "hours": 9,
+      "topics": "Human response to vibration, Janeway comfort criterion, ISO2631-whole body vibration, Vehicle ride models - Single degree of freedom model - quarter car model, pitch and bounce model. Frequency response function, evaluation of rms acceleration. Vibration isolation, suspension travel and road holding. Surface elevation profile as a random function on a single DOF model, road and vehicle power spectral density functions, Active and semi- active suspension systems."
+    },
+    {
+      "n": 2,
+      "title": "Vehicle Performance",
+      "hours": 8,
+      "topics": "Vehicle axis system, Vehicle free body diagram and maximum tractive effort, aerodynamic forces and moments. Vehicle power train and transmission characteristics-Manual and automatic transmission- Prediction of vehicle performance-acceleration time and distance, gradability, Braking performance- ideal braking force distribution, wheel locking, braking efficiency and stopping distance. Antilock brake system: working principle and operating characteristics. Traction control system."
+    },
+    {
+      "n": 3,
+      "title": "Vehicle Handling",
+      "hours": 9,
+      "topics": "Ackermann Steering geometry-low speed cornering, Steady state handling characteristics of a two axle vehicle-Bi-cycle model, Neutralsteer, Understeer and Oversteer conditions, handling diagram. State space representation of bi-cycle model for steady state gains and response study- Yaw velocity response, lateral acceleration response and curvature response. Handling tests: constant radius test, constant speed test and constant steer angle test."
+    },
+    {
+      "n": 4,
+      "title": "Vehicle Stability",
+      "hours": 9,
+      "topics": "Yaw plane vehicle stability analysis using bi-cycle model and its state space form, Routh’s stability criterion, characteristic equation, stability factor, Electronic stability control, Solid axle and independent suspension system, Roll axis, Roll center, Roll rate, Effect of suspension on vehicle roll and roll over stability analysis due to side cross wind."
+    },
+    {
+      "n": 5,
+      "title": "Mechanics of Pneumatic Tyres",
+      "hours": 8,
+      "topics": "Tyre construction, Tyre forces and moments, Rolling resistance, Longitudinal slip, skid, slip angle, camber angle-camber. Tyre models based on Julien’s theory. Temple and Von Schlippe methods for tyre cornering force and aligning torque. Friction ellipse concept, Magic Formula basic tyre model. Tyre performance on wet surfaces-hydroplaning. Ride properties of tyres."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Sensor installation and preparation of test set-up for spectral testing & signature testing",
+      "hours": 3
+    },
+    {
+      "text": "Determination of the Frequency response function of a vehicle component using an instrumented hammer and accelerometers",
+      "hours": 3
+    },
+    {
+      "text": "Experimental modal analysis of a simple vehicle component.",
+      "hours": 3
+    },
+    {
+      "text": "Interior noise and vibration measurement in a passenger car during different operating conditions.",
+      "hours": 3
+    },
+    {
+      "text": "Damping force estimation using electromagnetic shaker",
+      "hours": 3
+    },
+    {
+      "text": "Determination of natural frequencies and sprung and unsprung mass responses using a quarter-car test rig.",
+      "hours": 3
+    },
+    {
+      "text": "Braking force estimation using a chassis dynamometer.",
+      "hours": 3
+    },
+    {
+      "text": "Static and Dynamic tests using the test rig.",
+      "hours": 3
+    },
+    {
+      "text": "Mathematical modelling of the vehicle for ride analysis",
+      "hours": 3
+    },
+    {
+      "text": "Virtual vehicle testing & stability analysis using MBD software",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "J.Y. Wong, \"Theory of Ground Vehicle \", John Wiley and Sons Inc New York, 5th Edition, 2022",
+    "Thomas D Gillespie, \"Fundamentals of Vehicle Dynamics\", SAE International Warrendale , 2nd Edition, 2021"
+  ],
+  "references": [
+    "Reza N Jazar, \"Vehicle Dynamics: Theory and Application\", Springer International Publishing AG Switzerland, 3rd Edition, 2017",
+    "Hans Pacejka, \"Tyre and Vehicle Dynamics\", Elsevier Butterworth Heinemann, 3rd Edition, 2012",
+    "Rao V. Dukkipati, Jian Pang, \"Road Vehicle Dynamics problems and solution\", SAE, 1st Edition, 2010",
+    "Singiresu S. Rao,, \"Mechanical Vibrations \", Pearson Education Inc Prentice Hall, 6th Edition, 2018",
+    "Dean Karnopp, \"Vehicle Dynamics, Stability, and Control Second Edition\", CRC Press, 2nd Edition, 2013"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentation"
+  ]
+}

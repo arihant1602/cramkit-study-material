@@ -1,0 +1,106 @@
+{
+  "code": "BABIT305",
+  "title": "Computational Biology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 1,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "tutorial": 15,
+    "lab": 30
+  },
+  "objectives": [
+    "Relate and connect mathematical theories with biological concepts",
+    "Solve problems in emerging areas of genomics using computational approaches",
+    "Gain knowledge on the latest trends in computational analysis of biological data"
+  ],
+  "outcomes": [
+    "Understand the basic biological data and mathematical concepts involved in biology.",
+    "Gain basic knowledge of modern molecular biology, sequencing and genomics.",
+    "Develop an algorithm for analysis of biological sequences",
+    "Apply molecular methods to study genetic variation within and between species",
+    "Explain and evaluate different phylogenetic optimal criteria"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Overview of Biological data and database search algorithms",
+      "hours": 6,
+      "topics": "Studying genomes; maps and sequences; specific techniques; the human genome project; sequence databases; Strings; Graphs; and Algorithms; Comparing two sequences; Global comparison the basic algorithm; Database search; PAM matrices; BLAST, FASTA, other issues; Similarity and distance; Parameter choice in sequence comparison."
+    },
+    {
+      "n": 2,
+      "title": "DNA Sequencing and Fragment Assembly",
+      "hours": 6,
+      "topics": "454-Pyrosequencing; Ion torrent; Reversible dye terminator sequencing and Ion semiconductor sequencing; Nanopore sequencing; Shortest common superstring; Reconstruction; Multicontig; Algorithms; representing overlaps; Paths originating; Superstrings; Shortest superstrings as paths; Finding overlaps; Ordering fragments; Alignment and Consensus; The Maximum Overlap Graph; Graph formulation of Shortest Common Superstrings"
+    },
+    {
+      "n": 3,
+      "title": "Gene Expression Analysis and Transcript Discovery",
+      "hours": 5,
+      "topics": "Expression microarrays; Methods for Measuring Gene Expression; Clustering Algorithms; Classification Techniques: Bayesian; Support Vector Machines; Semi-supervised learning; Epigenomics: Epigenetic information; Epigenomic assays; Primary processing of ChIP data"
+    },
+    {
+      "n": 4,
+      "title": "Biological Networks and Organism Remodelling",
+      "hours": 5,
+      "topics": "Introduction to biological networks; Interactions between networks; Representation; Centrality measures; Communities and modules; Regulatory networks: Introduction; Structural inference; Abstract mathematical representation; Structural properties; Synthetic biology."
+    },
+    {
+      "n": 5,
+      "title": "Phylogeny Construction and Validation",
+      "hours": 6,
+      "topics": "Character states and the perfect phylogeny problem; Binary character states; Two characters; Parsimony and compatibility in phylogenies; Algorithms for distance Matrices; Reconstructing additive trees; Reconstructing ultrametric trees; Agreement between phylogenies; Validation and visualization of phylogeny trees"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Contemporary Topics"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Exploring Biological Data Resources",
+      "hours": 4
+    },
+    {
+      "text": "Computational approaches for DNA Data processing and Analysis",
+      "hours": 5
+    },
+    {
+      "text": "Computational approaches for Protein Data processing and Analysis",
+      "hours": 5
+    },
+    {
+      "text": "Transcriptomics Data Processing and Gene Expression Profiling",
+      "hours": 4
+    },
+    {
+      "text": "Phylogenetic Computation and Mapping of Biological Data",
+      "hours": 4
+    },
+    {
+      "text": "Network-Based Computational Analysis of Biological Systems",
+      "hours": 4
+    },
+    {
+      "text": "Computational Processing and Modeling of Large-Scale Biological Data",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Manolis Kellis, \"Computational Biology: Genomes, Networks, Evolution\", Massachusetts Institute of Technology LibreTexts Online Textbook, 1 st Edition, 2016",
+    "Konopka A K, M James C Crabbe, \"Compact Handbook of Computational Biology\", CRC Press, 1st Edition, 2019"
+  ],
+  "references": [
+    "Phillip Compeau, Pavel Pevzner, \"Bioinformatics Algorithms: An Active Learning Approach\", Active Learning Publishers, 1st Edition, 2018",
+    "Jonathan Pevsner, \"Bioinformatics and Functional Genomics\", Wiley Blackwell, 3rd Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Seminar, Group Discussion, Presentaion"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "code": "BMEE393J",
+  "title": "Laboratory Project",
+  "credits": 3,
+  "objectives": [
+    "The student will be able to conduct experiments on the concepts already learnt.",
+    "Analyse experimental data.",
+    "Present the results with appropriate interpretation."
+  ],
+  "outcomes": [
+    "Design and conduct experiments in order to gain hands-on experience on the concepts already studied.",
+    "Analyse and interpret experimental data.",
+    "Write clear and concise technical reports and research articles"
+  ],
+  "sections": [
+    {
+      "title": "Course content",
+      "text": "Students are expected to perform experiments and gain hands-on experience on the theory courses they have already studied or registered in the ongoing semester. The theory course registered is not expected to have laboratory component and the student is expected to register with the same faculty who handled the theory course. This is mostly applicable to the elective courses. The nature of the laboratory experiments is depended on the course."
+    }
+  ],
+  "evaluation": [
+    "Evaluation involves periodic reviews by the faculty with whom the student has registered. Assessment on the project – Mark weightage of 20:30:50 – Report to be submitted, presentation and project reviews."
+  ]
+}

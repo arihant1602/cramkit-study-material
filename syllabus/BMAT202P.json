@@ -1,0 +1,66 @@
+{
+  "code": "BMAT202P",
+  "title": "Probability and Statistics Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "prerequisite": "BMAT101L, BMAT101P",
+  "objectives": [
+    "To enable the students for having experimental knowledge of basic concepts of statistics using R programming.",
+    "To study the relationship of real-time data and decision making through testing methods using R.",
+    "To make students capable to do experimental research using statistics in various engineering problems."
+  ],
+  "outcomes": [
+    "Demonstrate R programming for statistical data.",
+    "Carry out appropriate analysis of statistical methods through experimental techniques using R."
+  ],
+  "experiments": [
+    {
+      "text": "Introduction: Understanding Data types; importing/exporting data"
+    },
+    {
+      "text": "Computing Summary Statistics /plotting and visualizing data using Tabulation and Graphical Representations"
+    },
+    {
+      "text": "Applying correlation and simple linear regression model to real dataset; computing and interpreting the coefficient of determination Total"
+    },
+    {
+      "text": "Applying multiple linear regression model to real dataset; computing Laboratory and interpreting the multiple coefficients of determination hours: 30"
+    },
+    {
+      "text": "Fitting the probability distributions: Binomial distribution"
+    },
+    {
+      "text": "Normal distribution, Poisson distribution"
+    },
+    {
+      "text": "Testing of hypothesis for one sample mean and proportion from real time problems"
+    },
+    {
+      "text": "Testing of hypothesis for two sample means and proportion from real time problems"
+    },
+    {
+      "text": "Applying the t-test for independent and dependent samples"
+    },
+    {
+      "text": "Applying Chi-square test for goodness of fit test and Contingency test to real dataset"
+    },
+    {
+      "text": "Performing ANOVA for real dataset for Completely randomized design, Randomized Block design, Latin square Design"
+    }
+  ],
+  "textbooks": [
+    "Statistical analysis with R by Joseph Schmuller, John wiley and sons Inc., New Jersey 2017."
+  ],
+  "references": [
+    "The Book of R: A First course in Programming and Statistics, by Tilman M Davies, William Pollock, 2016.",
+    "R for Data Science, by Hadley Wickham and Garrett Grolemund, O’ Reilly Media Inc., 2017."
+  ],
+  "evaluation": [
+    "Continuous assessment, FAT / Oral examination and others"
+  ],
+  "scanned": true
+}

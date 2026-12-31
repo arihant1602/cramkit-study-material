@@ -1,0 +1,86 @@
+{
+  "code": "BMEE302L",
+  "title": "Metal Casting and Welding",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE209L, BMEE209P",
+  "objectives": [
+    "To provide an insight on the casting fundamentals and processes.",
+    "To impart knowledge on the welding processes for developing various joints."
+  ],
+  "outcomes": [
+    "Interpret the solidification characteristics for designing gating system.",
+    "Demonstrate working principle of various casting processes.",
+    "Use various melting practices and explore casting defects.",
+    "Apply suitable welding process for different functional requirements.",
+    "Examine weld defects and suggest suitable methods to assess weld quality."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Casting Fundamentals",
+      "hours": 7,
+      "topics": "Solidification of pure metals and alloys. Mechanism of columnar and dendritic growth. Concept of progressive and directional solidifications. Solidification time and Chvorinov's rule. Principles of fluid flow: Bernoulli’s theorem and law of mass continuity. Gating system-components and functions. Design of the gating System. Different types of gates. Gating ratio and its functions. Definition and functions of the riser. Types of risers and their application. Design of riser. Aspiration effect. Use of insulating material and exothermic compounds in risers."
+    },
+    {
+      "n": 2,
+      "title": "Expendable Mould Casting",
+      "hours": 6,
+      "topics": "Sand casting – Types and properties of sand – Types, features and steps involved in sand mould – Pattern making, pattern allowances – Mould and Core materials – Core making, chaplets – Sand-moulding machines – Procedural steps and applications of Shell mould casting, Plaster and Ceramic mould casting, Lost-foam Casting, Investment mould casting."
+    },
+    {
+      "n": 3,
+      "title": "Permanent Mould Casting",
+      "hours": 5,
+      "topics": "Procedural steps and applications of Vacuum casting, Slush casting, Low-pressure casting, Die-casting – hot chamber and cold chamber, Centrifugal casting, Squeeze casting, Thixomolding and Rheocasting, Casting Techniques for single-crystal components."
+    },
+    {
+      "n": 4,
+      "title": "Melting Technology and Casting Defects",
+      "hours": 6,
+      "topics": "Melting furnaces for ferrous and non-ferrous foundries. Electric and fuel fired furnaces. Induction Furnaces; Types of Furnaces, Electromagnetic Stirring, power supplies; Recent developments in energy considerations. Melting practice – ferrous, non-ferrous metals and alloys and composites. Melting practices; Fluxing, inoculation, degassing and grain refinement treatments. Control of pouring temperature Heat treatments of castings, Shop floor melt quality tests.\nResidual stresses and Casting defects and factors responsible for them. Different inspection and testing methods to evaluate the casting."
+    },
+    {
+      "n": 5,
+      "title": "Joining Processes",
+      "hours": 8,
+      "topics": "Classification of welding processes –Fusion welding: Oxy-fuel gas welding - types of flames and uses, Arc welding: power sources -methods of arc initiation and maintenance, arc stability, duty cycle, metal transfer. Non-consumable electrode - GTAW, PAW, AHW. Consumable electrode - SMAW, SAW, GMAW, FCAW, EGW, ESW. Electrodes and its coatings. Beam welding (EBW & LBW).\nSolid State welding: Cold welding and roll bonding, Ultrasonic welding, Friction welding, Friction stir welding, Resistance welding, Explosion welding, Diffusion welding, Thermit welding.\nBrazing, Soldering and adhesive bonding: Principle of Operation, advantages, Limitations and application."
+    },
+    {
+      "n": 6,
+      "title": "Fundamentals of welding",
+      "hours": 5,
+      "topics": "Solidification of the weld metal, Heat flow in welding, Metallurgical transformation in and around weldment, Implication of cooling rates, Heat affected zone (HAZ), Shielding gases, Classification of Filler metals and Fluxes, Weldability of plain carbon steels, Low Carbon Steels, Stainless steels and Aluminium Alloys."
+    },
+    {
+      "n": 7,
+      "title": "Welding Defects and Testing",
+      "hours": 6,
+      "topics": "Spatter, Under-cutting, and over lapping Crack- Initiation and Propagation - Incomplete Penetration, Inclusions, Porosity and blowholes, Lack of fusion, Distortion (Distortion and residual stresses, Concept of distortion, Types of distortion, Control of welding distortion) causes and remedies for weld defects.\nTesting and Inspection of welding: Visual Inspection, Weldability, Destructive testing of welds, Non-destructive testing of welds and Hot Cracking Tests."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "John K.C, Metal casting and Joining, 2015, PHI publications.",
+    "P. L. Jain, Principles of Foundry Technology, 2009, 5th edition, TMH Publications.",
+    "Parmar R.S, Welding Engineering and Technology, 2013, Khanna Publishers."
+  ],
+  "references": [
+    "Serope Kalpakjian, and Steven Schmid, Manufacturing Engineering and Technology, 2020, 8th edition, Pearson education.",
+    "P.N. Rao, Manufacturing Technology Foundry, Forming and Welding, 2003, 2nd Edition."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

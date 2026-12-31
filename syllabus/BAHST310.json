@@ -1,0 +1,76 @@
+{
+  "code": "BAHST310",
+  "title": "Bioinspired Engineering and Biomimetic Technologies",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To introduce biomimicry as a design methodology that draws from nature’s principles at organism, behavior, and ecosystem levels.",
+    "To analyze natural strategies for materials, surfaces, structures, sensing, and motion, and apply them in engineering contexts.",
+    "To integrate design thinking with bioinspired abstraction for solving healthcare and sustainability challenges. To foster awareness of ethics, sustainability, IP, and entrepreneurship in biomimetic innovations."
+  ],
+  "outcomes": [
+    "Identify biological strategies at form, process, and system levels relevant to engineering.",
+    "Translate biological functions into design principles using biomimicry frameworks.",
+    "Prototype and test bioinspired materials, devices, and systems.",
+    "Evaluate bioinspired solutions for sustainability, manufacturability, and scalability.",
+    "Demonstrate awareness of ethical, regulatory, and entrepreneurial pathways for biomimetic products."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Bioinspired Engineering & Biomimicry",
+      "hours": 7,
+      "topics": "Definition, scope, and evolution of bioinspired engineering; levels of mimicry - form, process, ecosystem; Life’s Principles (Biomimicry 3.8); biological abstraction from function to design; mini-project: “From Biological Observation to Prototype.”"
+    },
+    {
+      "n": 2,
+      "title": "Bioinspired Materials and Surfaces",
+      "hours": 9,
+      "topics": "Natural material strategies - nacre, bone, silk, lotus leaf, gecko adhesion, shark skin; multifunctional surfaces - self-cleaning, antifouling, adhesion, coloration; fabrication via coatings, composites, and nano-texturing; evaluation - wettability, adhesion, toughness; biomedical uses in implants, wound dressings, and bioadhesives."
+    },
+    {
+      "n": 3,
+      "title": "Structures, Mechanics, and Locomotion",
+      "hours": 8,
+      "topics": "Lightweight biological structures - bone, bamboo, cuttlebone; origami/kirigami-inspired deployable designs; biomechanics of locomotion - swimming, flying, crawling; applications in prosthetics, exoskeletons, and tissue-inspired scaffold design."
+    },
+    {
+      "n": 4,
+      "title": "Bioinspired Sensing, Control, and Soft Robotics",
+      "hours": 9,
+      "topics": "Biological sensors - compound eyes, echolocation, lateral line; neuromuscular and swarm control; brain-machine interfaces and neural feedback in rehabilitation; soft actuation - pneumatic, tendon-driven, shape-memory systems; biomedical robotics for surgery, drug delivery, and wearable assistive devices; biomechanics and mechanobiology."
+    },
+    {
+      "n": 5,
+      "title": "Systems-level Biomimicry and Sustainability",
+      "hours": 9,
+      "topics": "Ecosystem-level design - circular economy, closed loops, resource efficiency; examples - termite-mound cooling, Namib beetle water capture, photosynthesis, coral reef networks; bioinspired microfluidics and vascular analogues; life-cycle analysis and biomimicry for SDGs in health and sustainability."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 3,
+      "topics": "Hands-on experience in prototyping bioinspired systems. Talks from industry experts."
+    }
+  ],
+  "textbooks": [
+    "Yoseph Bar-Cohen, \"Biomimetics: biologically inspired technologies\", CRC Press, 1st Edition, 2005",
+    "Marjan Eggermont, Vikram Shyam and Aloysius F. Hepp, \"Biomimicry for materials, design and habitats: Innovations and applications\", Elsevier, 1st Edition, 2022"
+  ],
+  "references": [
+    "Bharat Bhushan, \"Biomimetics: bioinspired hierarchical-structured surfaces for green science and technology\", Springer Cham, 3rd Edition, 2018",
+    "Vincent, Julian, \"Structural biomaterials\", Princeton University Press, 3rd Edition, 2012",
+    "Cohen, Yael Helfman, and Yoram Reich, \"Biomimetic design method for innovation and sustainability\", Springer Cham, 1st Edition, 2016"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Final Assessment Test, Presentation, Course Based Design Project, Course Project, Case Study"
+  ]
+}

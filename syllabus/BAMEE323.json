@@ -1,0 +1,76 @@
+{
+  "code": "BAMEE323",
+  "title": "Operations Research and Decision Analytics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To introduce foundational and advanced optimization techniques, including linear, nonlinear, goal, and dynamic programming, for effective problem modeling and solution strategies",
+    "To develop skills in applying network models, decision analysis, and game theory for effective decision-making in complex systems",
+    "To familiarize students with modern optimization methods, such as evolutionary and metaheuristic algorithms, for handling multi-objective and uncertain scenarios"
+  ],
+  "outcomes": [
+    "Solve linear optimization problems using techniques such as the simplex method, duality theory, and transportation and assignment models",
+    "Apply network optimization algorithms to determine shortest paths, maximum flows",
+    "Analyse nonlinear, goal, and dynamic programming problems using appropriate mathematical models and solution techniques",
+    "Evaluate decision-making scenarios under certainty, risk, and uncertainty using decision trees, game theory, and multi-criteria decision-making methods",
+    "Assess modern metaheuristic optimization algorithms for solving complex real-world problems"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Linear Optimization Algorithms",
+      "hours": 9,
+      "topics": "Introduction to Operations Research – Optimization models, formulation and applications – Linear Programming: Graphical method, Simplex method – Duality and Sensitivity Analysis – Transportation Problem: Types, Mathematical Model, Transportation Algorithm – Assignment Problem: Allocation models and Hungarian method"
+    },
+    {
+      "n": 2,
+      "title": "Network Algorithms",
+      "hours": 9,
+      "topics": "Introduction to Network Models – Shortest Path Algorithms: Dijkstra’s Algorithm, Floyd-Warshall Algorithm – Maximum Flow Algorithms: Flow networks, Ford- Fulkerson method, Edmonds-Karp Algorithm – Network Design and Connectivity: Minimum Spanning Trees (Prim’s and Kruskal’s) – Project Scheduling: CPM and PERT"
+    },
+    {
+      "n": 3,
+      "title": "Nonlinear Optimization and Advanced Programming",
+      "hours": 8,
+      "topics": "Introduction to nonlinear programming problems; Unconstrained optimization: Gradient descent, Newton’s method; Constrained optimization: Lagrange multipliers, Karush-Kuhn-Tucker (KKT) conditions; Convex and non-convex optimization; Applications in engineering. Dynamic Programming - Principle of optimality (Bellman’s Principle); State-space formulation, Deterministic Models - Resource allocation, shortest path, Knapsack problem; Applications in sequential decision-making. Formulating GP models: pre-emptive and non-pre-emptive goal structures, Solution Techniques and Applications in multi-objective decision-making."
+    },
+    {
+      "n": 4,
+      "title": "Decision Analysis and Game Theory",
+      "hours": 9,
+      "topics": "Decision-making under certainty, risk, and uncertainty – Decision Trees and Expected Value – Game Theory: Two-person zero-sum games, pure and mixed strategies – Applications in strategic decision-making – Introduction to Multi-Criteria Decision Making (MCDM)"
+    },
+    {
+      "n": 5,
+      "title": "Modern and Metaheuristics Optimization Algorithms",
+      "hours": 8,
+      "topics": "Evolutionary Algorithms: Genetic Algorithms, Simulated Annealing – Swarm Intelligence: Particle Swarm Optimization, Ant Colony Optimization – Introduction to Fuzzy and ANN-Based Optimization."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Hillier, F. S., & Lieberman, G. J, \" Introduction to Operations Research\", McGraw-Hill Education, 10th Edition, 2021",
+    "Taha, H., \" Operations Research: An Introduction\", London: Pearson, 11th Edition, 2022",
+    "Sharma, V., Jain, V. K., & Kumar, A., \" An introduction to optimization techniques\", CRC, 1st Edition, 2021"
+  ],
+  "references": [
+    "Rashid, T. A., Ahmed, A. M., Hassan, B. A., Yaseen, Z. M., Mirjalili, S., Bacanin, N., & Salih, S. Q. , \"Multi-objective Optimization Techniques: Variants, Hybrids, Improvements, and Applications\", CRC Press., 1st Edition, 2025",
+    "Rao, S. S., \" Engineering optimization: theory and practice\", John Wiley & Sons, 1st Edition, 2019",
+    "Ravindran, A.R., \"Operations Research and Management Science Handbook \", CRC Press, 1st Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Presentation, Course Project, Case Study"
+  ]
+}

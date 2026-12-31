@@ -1,0 +1,87 @@
+{
+  "code": "BHUM224L",
+  "title": "Fixed Income Securities",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To make the students comprehend the specific features of the Indian and Global Fixed Income securities markets",
+    "To make the students learn and use the term structure theories to form fixed income portfolio techniques and to use the appropriate immunization strategies to manage the fixed income portfolio",
+    "To make the students understand Government securities market"
+  ],
+  "outcomes": [
+    "Comprehend the bond market and players in the bond market.",
+    "Value the bonds under changing interest rate market scenario.",
+    "Apply the term structure theory in forecasting the future interest rates.",
+    "Grasp the price sensitivity of bonds to changing interest rate and apply quantitative immunization strategy to mitigate the risk.",
+    "Construct the bond portfolio to accommodate the changing interest rates.",
+    "Explain corporate debt markets."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Instruments and Characteristics",
+      "hours": 7,
+      "topics": "Fixed Income Securities - Bond and Money Markets – Instruments- Bond Features and Types – Risk Associated with Bonds. Pricing of Bonds - Review of Time value of Money – Fixed and Floating Rate Securities. Nominal Vs Real Interest Rates Coupon Rate and Current Yield, Zero Coupon Rate – Supply and Demand of Bonds – Changes in Equilibrium Interest Rates."
+    },
+    {
+      "n": 2,
+      "title": "Volatility and Term Structure of Interest Rates",
+      "hours": 6,
+      "topics": "Term Structure of Interest Rates – Classical Theory of Term Structure. Yield Curve, Zero Coupon Bond Yield Curve. Bond Price Volatility – Price Sensitivity – Immunization – Measurement of Duration, Modified Duration- Convexity Measurement, Factors influencing yield. Term Structure of Interest Rate, Spread, Corporate Debt Instruments."
+    },
+    {
+      "n": 3,
+      "title": "Fixed Income Portfolio Management",
+      "hours": 6,
+      "topics": "Active and Passive Bond Portfolio Construction – Management Strategies. Indexing – Bond Indices. Setting Portfolio Objectives, Interpreting Portfolio Parameters and Performance Measurement."
+    },
+    {
+      "n": 4,
+      "title": "Risk and Risk Management",
+      "hours": 5,
+      "topics": "Interest Rate Risk- Impact on Bonds – Risk Management – Tools and Techniques. Swaps and Futures, Credit Derivatives – Credit Default Swaps, Plain Vanilla Options and Exotic derivatives."
+    },
+    {
+      "n": 5,
+      "title": "Securitization",
+      "hours": 7,
+      "topics": "Mortgage backed securities – Collateral Mortgage Obligations – Asset backed securities – Collateral Debt Obligation."
+    },
+    {
+      "n": 6,
+      "title": "Indian Government - Securities Market",
+      "hours": 5,
+      "topics": "Government Security (G-Sec) – Participants - How they are issued – Auction- Auction Type - Open Market Operation – Repo and Reverse Repo - Liquidity Adjustment Facility. Treasury Bills. Yield Calculation."
+    },
+    {
+      "n": 7,
+      "title": "Corporate Debt Markets",
+      "hours": 7,
+      "topics": "Primary and Secondary Markets- Corporate Debt Instruments – Types – Bond with embedded Options- Sinking Funds – Convertible Bonds- Warrants. Commercial Papers – Preference Shares – High Yield Bonds. Credit Analysis - Credit Rating - Methodology."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Frank J. Fabozzi (2012), Bond Markets, Analysis and Strategies, Pearson India, th\n9 Edition.",
+    "Moorad Choudhry, Masekoldrisch (2012), Fixed Income Market: Instruments, Application, Mathematics. Wiley Finance Series, 2nd Edition."
+  ],
+  "references": [
+    "Fabozzi, F.J (2017), The Handbook of Fixed Income Securities, McGraw Hill Education, 8th Edition.",
+    "Choudhry (2010), Fixed Income Securities and Derivatives Handbook, Wiley, nd\n2 Edition.",
+    "Suresh Sundaresan (2009), Fixed Income Markets and their Derivatives, Academic Press Inc, 3rd Edition."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT."
+  ]
+}

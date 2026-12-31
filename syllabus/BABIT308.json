@@ -1,0 +1,76 @@
+{
+  "code": "BABIT308",
+  "title": "Medical Diagnostics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BABIT205 - Immunology",
+  "objectives": [
+    "Understand the disciplines, diagnostic tools in field of medical diagnostics",
+    "To understand haematology analyses, common infections diagnosis and histology analysis",
+    "To identify the smart and rapid tools for integrated and precision medicine"
+  ],
+  "outcomes": [
+    "Explain the need for diagnostics lab and ethical regulations",
+    "Discuss the various procedures in hematological analysis.",
+    "Diagnose common infections and molecular diagnostics tools",
+    "Examine the tissue using histopathology and signal processing",
+    "Understand common imaging methods and integrated diagnostics"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Medical Diagnostics",
+      "hours": 8,
+      "topics": "Medical diagnostics importance and relevance, types and choice of diagnostics, patient examination and preparation, Biometric screening, interpretation of diagnostic test, problem of diagnostic error. Clinical laboratory management system: standardization and quality control in diagnostic technologies, Ethical consideration and core principles, Regulatory challenges in diagnostic industry."
+    },
+    {
+      "n": 2,
+      "title": "Diagnosis in Hematology",
+      "hours": 9,
+      "topics": "Specimen collection, Storage, Transport. Smear test, Hemocytometer – cell count. Blood analysis – hemoglobin, hematocrit, ESR, bleeding time, coagulation time, blood indices, autoanalyzer and kits, Blood glucose tests, GTT, glucometer, HbA1c"
+    },
+    {
+      "n": 3,
+      "title": "Diagnostic microbiology",
+      "hours": 9,
+      "topics": "Common infections of blood, gastrointestinal tract, respiratory tract - specimen collection, detect, strain identification and isolate infectious agents, antibiotic susceptibility test. Indirect detection of pathogens. Rapid tests – TORCH, Mycodot. Molecular diagnostics: gene expression profile, RTPCR, RAPD"
+    },
+    {
+      "n": 4,
+      "title": "Histopathology BioSignal data",
+      "hours": 8,
+      "topics": "Specimen collection, Biopsy, FNAC, Fixation; Physical, chemical, freezing and microwave methods; Dyes. -Natural and Synthetic, Histopathology- processes and protocol for basic H&E staining, protocol for basic immunohistochemistry staining. Electric signal acquisition- ECG, Cardiac monitoring – stress test. EEG, EMG."
+    },
+    {
+      "n": 5,
+      "title": "Diagnostic Imaging and integrated diagnostics",
+      "hours": 9,
+      "topics": "Energy sources and tissue properties in medical imaging, Projection X-ray imaging, Fundamentals of Computer tomography and Magnetic resonance Imaging. Ultrasonography – properties of sound, transducers, image formation. Smartphones in medical diagnostics: motion sensors, sound sensors, light sensors. Recent advances in Medical Diagnostics-personalized medicine and precision medicine. Application of ML in medicine such as diagnosis, prognosis, clinical decision. Ethics in ML in medicine. Application of AI for disease diagnosis. Integrated diagnostics approach: Example- cardiovascular diseases, stroke"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Haren Ram Chiary and H. S. Singh, \"A Textbook on Medical Diagnostics\", TechSar Pvt Ltd, 1st Edition, 2020",
+    "Ian D. Penman, Stuart H. Ralston, Mark W. J. Strachan, Richard P. Hobson, \"Davidson’s Principles & Practice of Medicine: A text book for students and doctors\", Elsevier, 24th Edition, 2022"
+  ],
+  "references": [
+    "Richard A. McPherson, Matthew R. Pincus, Henry's , \"Clinical Diagnosis and Management by Laboratory Methods\", Elsevier Health Sciences USA, 23th Edition, 2017",
+    "Frances Talaska Fischbach, Marshall Barnett Dunning (III), \"A Manual of Laboratory and Diagnostic Tests\", Wolters Kluwer Health USA, 10th Edition, 2017",
+    "Ayman El-Baz, Jasjit S. Suri, \"Machine Learning in Medicine\", Chapman Hall CRC Press, 1st Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentaion"
+  ]
+}

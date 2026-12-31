@@ -1,0 +1,74 @@
+{
+  "code": "BABIT312",
+  "title": "Food Process Engineering",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BABIT101 - Biochemistry",
+  "objectives": [
+    "Equip students with fundamental knowledge of food process engineering principles to understand and design efficient food processing system",
+    "Provide knowledge about the conventional processes for food.Develop students' ability to apply preservation and packaging technologies to enhance food quality, safety, and shelf life",
+    "Develop students' ability to apply preservation and packaging technologies to enhance food quality, safety, and shelf life Provide details about the modern food processing techniques. Prepare students to integrate automation and process control techniques to optimize food processing operations"
+  ],
+  "outcomes": [
+    "Understand core principles in food process engineering including unit operations, mass and energy balance, heat and mass transfer",
+    "Analyze and design the efficient food processing system by application of fluid mechanics, separation process, heat, and mass transfer principles",
+    "Evaluate food preservation technologies and packaging systems to preserve food quality and extend shelf life",
+    "Understand automation and control in food processing by implementing sensors, robotics, and artificial intelligence",
+    "Understand food safety standards and quality assurance during food processing, packaging, and distribution"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Food Process Engineering and Principles",
+      "hours": 8,
+      "topics": "Definition and significance of unit operations; Common unit operations in food manufacturing; Basic Principles of Mass and Energy Balances; Physical Properties of Food Materials; Heat and Mass Transfer in Food Systems; Role of Process Engineering in Food Safety and Quality."
+    },
+    {
+      "n": 2,
+      "title": "Heat and Mass Transfer in Food Processing",
+      "hours": 9,
+      "topics": "Thermal properties of food; Steady-state heat transfer in food systems by conduction, Convection, and radiation; transient heat transfer; Estimation of conductivity, and other thermal properties of foods; Molecular diffusion and Fick’s Law; Steady-state diffusion; Diffusion through solids, Liquids; Mass transfer coefficients and Permeability."
+    },
+    {
+      "n": 3,
+      "title": "Conventional Food Preservation Technologies",
+      "hours": 9,
+      "topics": "Thermal, chemical, and biological preservation methods; Blanching, drying; freezing, canning, and membrane processing; Separation of solids from liquids and gas-liquid separations; Traditional and indigenous techniques; Application of separation processes in dairy, juice, and meat processing."
+    },
+    {
+      "n": 4,
+      "title": "Emerging Food Preservation Technologies and Packaging",
+      "hours": 9,
+      "topics": "Emerging non-thermal preservation methods; Role of biotechnology and nanotechnology in food preservation; Active and intelligent packaging: modified atmosphere packaging, vacuum packaging, and edible coatings; Sustainable packaging design with eco-friendly materials for preservation of foods."
+    },
+    {
+      "n": 5,
+      "title": "Food Process Automation, Control, and Quality Assurance",
+      "hours": 8,
+      "topics": "Precision, hygiene and efficiency of sensors, robotics, and artificial intelligence (AI) for process optimization and quality control; Automated systems in sorting, packaging, and quality inspection; Process control methods: PID controllers, model predictive control, and adaptive control HACCP system; Compliance with food safety standards and regulations."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Singh R.P., Heldman D.R., Erdogdu F,, \"Introduction to Food Engineering,\", Academic Press, USA, 6th Edition, 2020"
+  ],
+  "references": [
+    "Romeo T. Toledo, \"Fundamentals of Food Process Engineering\", CBS Publisher & Distributors Pvt. Ltd, India, 4 th Edition, 2020",
+    "Charm SE, \"Fundamentals of Food Engineering\", MedTech, India, 4th Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar"
+  ]
+}

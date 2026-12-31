@@ -1,0 +1,96 @@
+{
+  "code": "BAECE352",
+  "title": "PCB Design for Electronic System",
+  "credits": 2,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lab": 60
+  },
+  "objectives": [
+    "Introduce schematic creation, PCB layout workflows, and Designer navigation.",
+    "Develop practical skills in designing and simulating analog, digital, and mixed-signal circuits.",
+    "Develop industry readiness by bridging design practices with manufacturing documentation."
+  ],
+  "outcomes": [
+    "Apply Designer tools to create validated PCB layouts with defined design rules.",
+    "Design circuits (rectifiers, amplifiers, logic, microcontroller boards) and translate them into manufactural PCBs.",
+    "Generate the PCB fab and assembly files for embedded system integration."
+  ],
+  "experiments": [
+    {
+      "text": "PCBs in context of real-world commercial Product engineering- Introduction to Schematic and PCB Layout Design Workflow.",
+      "hours": 2
+    },
+    {
+      "text": "From Concept to Circuit: Navigating the Electronic Design Journey Hands on session on software exploration.",
+      "hours": 2
+    },
+    {
+      "text": "Designer platform Introduction and Navigation- Environmental Setup and Part placement- Wiring and Annotation. Hands on session on circuit design, wiring and annotation.",
+      "hours": 2
+    },
+    {
+      "text": "Design Rules Creation - Electrical Rules Check - Schematic Project compile and Transfer to PCB Layout Design.",
+      "hours": 2
+    },
+    {
+      "text": "Wiring- Annotation and Design Rules Creation - Electrical Rules Check - Schematic Project compile and Transfer to PCB Layout Design. Design and schematic development of full wave bridge rectifier circuit.",
+      "hours": 4
+    },
+    {
+      "text": "Design and schematic development of BJT based amplifier circuits.",
+      "hours": 4
+    },
+    {
+      "text": "Design and schematic development of MOSFET based amplifier circuits.",
+      "hours": 4
+    },
+    {
+      "text": "Design and schematic development of Operational amplifier based applications.",
+      "hours": 4
+    },
+    {
+      "text": "Component Placement - Routing - Layout Design Validation- Manufacturing Documentation - Fabrication and Assembly Files Creation.",
+      "hours": 4
+    },
+    {
+      "text": "Design, schematic development and PCB layout development of Combinational logic circuits.",
+      "hours": 4
+    },
+    {
+      "text": "Design, schematic development and PCB layout development of Sequential logic circuits.",
+      "hours": 4
+    },
+    {
+      "text": "Board Outline Creation - Stack up Design - Design Rules Definition",
+      "hours": 4
+    },
+    {
+      "text": "Practical PCB Design Analysis and Manufacturing of microcontroller board for embedded applications.",
+      "hours": 4
+    },
+    {
+      "text": "Practical PCB Design Analysis & Manufacturing of low power Bluetooth circuit- PMOD RevC - DA14531",
+      "hours": 4
+    },
+    {
+      "text": "Mini Projects (Indicative):\n(i). Design a multi-layer PCB (minimum 4 layers) for a microcontroller-based embedded system, incorporating proper stack-up, ground planes, and signal integrity considerations. (ii). Implement high-speed routing for a USB 2.0/3.0 interface, ensuring controlled impedance and minimizing crosstalk. (iii). Develop a low-power IoT PCB integrating Bluetooth (e.g., DA14531) with power management circuitry, focusing on battery efficiency and thermal constraints. (iv). Create a PCB layout for a mixed-signal system (analog amplifier + digital logic), ensuring isolation and proper grounding strategies. (v). Generate complete manufacturing documentation (Gerber, drill files, BOM, assembly drawings) and validate the design through a Design for Manufacturability (DFM) check.",
+      "hours": 12
+    }
+  ],
+  "textbooks": [
+    "R. S. Khandpur, \"Printed Circuits Board: Design, Fabrication, Assembly and Testing\", Tata McGraw Hill Education, 1st Edition, 2021",
+    "Coombs, C. F. Jr, \"Printed Circuits Handbook\", Tata McGraw Hill Education, 7th Edition, 2016"
+  ],
+  "references": [
+    "Robertson, C. T., \"PCB Designer’s Reference: Basics\", Prentice Hall PTR, 1st Edition, 2003",
+    "Smith, M. D, \"Practical PCB Design: A Hands-On Guide to Developing Printed Circuit Boards\", No Starch Press USA, 1st Edition, 2024"
+  ],
+  "evaluation": [
+    "Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

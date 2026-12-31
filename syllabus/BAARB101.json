@@ -1,0 +1,88 @@
+{
+  "code": "BAARB101",
+  "title": "Arabic Level I",
+  "credits": 2,
+  "weekly": {
+    "lecture": 1,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 15,
+    "lab": 30
+  },
+  "objectives": [
+    "Demonstrate proficiency in communicating in Arabic language.",
+    "Develop the ability to narrate and describe in past, present, and future time by acquiring Arabic grammar knowledge.",
+    "Develop the knowledge of Arabic literature, culture, and technical terminologies with simple conversation in professional and corporate milieu."
+  ],
+  "outcomes": [
+    "Introduce oneself and set up a basic dialogue in the target language.",
+    "Communicate using basic grammar and vocabulary levels in the target language",
+    "Demonstrate comprehension of the spoken/written language in translating simple sentences."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Arabic Alphabet and the Vowels",
+      "hours": 3,
+      "topics": "An overview of Arabic Language. Arabic alphabet. Pronunciation (Phonetic symbol of Arabic Alphabet). Shapes of Arabic letters. The Vowel. The Vowel Signs. The Sun letters and the Moon letters."
+    },
+    {
+      "n": 2,
+      "title": "Simple Phrases Greetings and welcome",
+      "hours": 3,
+      "topics": "Greetings and festivals Phrases. Days of the Week. Months of the year. Seasons. Colors. Relationships: Members of the Family and Members of Society. Daily usage vocabulary. Socio & Political Terminologies."
+    },
+    {
+      "n": 3,
+      "title": "Parts of Speech and Conjugations",
+      "hours": 3,
+      "topics": "The Noun and its kinds. The Verb (Past. Present. Future. Imperative). The Particle."
+    },
+    {
+      "n": 4,
+      "title": "The Gender The Adjective Subject and the Predicates The Pronouns",
+      "hours": 3,
+      "topics": "The Gender. The Noun qualified and the Adjective. The Subject & the Predicate. Singular, Dual & Plural. The Personal Pronoun. The Demonstrative Pronoun. The Relative Pronoun. The Demonstrative Phrase."
+    },
+    {
+      "n": 5,
+      "title": "Numerals and Technical Terminologies",
+      "hours": 3,
+      "topics": "Cardinal Numerals. Ordinal Numerals. Terminologies: Computer, Electrical, Civil & Mechanical Engineering."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Audio & Video clips for the Arabic alphabet and exercises on the shapes of Arabic letters.",
+      "hours": 2
+    },
+    {
+      "text": "Videos/audios for understanding the Vowel signs and exercises. Exercises on conjugation.",
+      "hours": 4
+    },
+    {
+      "text": "Text reading and translation of subject and predicate, adjectival construction and Demonstrative phrases.",
+      "hours": 4
+    },
+    {
+      "text": "Watching and listening to sentences on the nominal and verbal sentences and learning through images.",
+      "hours": 3
+    },
+    {
+      "text": "Conversation event. Exercises on the Numerals and technical terminologies.",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Dr. V. Abdur Rahim, \"Arabic Course for English Speaking students (Vol- 1, 2 & 3)\", Goodword Books New Delhi, 1st Edition, 2019"
+  ],
+  "references": [
+    "Dr. W. A. Nadwi, \"A Practical Approach to the Arabic Language\", Islamic studies Research Academy New Delhi, 2nd Edition, 2016",
+    "Dr. Aurang Zeb Azmi, \"A New approach to THE ARABIC GRAMMAR\", Al Balagh Publication New Delhi, 1st Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination"
+  ]
+}

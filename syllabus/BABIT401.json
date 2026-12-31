@@ -1,0 +1,119 @@
+{
+  "code": "BABIT401",
+  "title": "Downstream Processing",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BABIT206 - Bioprocess Engineering",
+  "objectives": [
+    "Apply the fundamental concepts of bioseparation engineering",
+    "Design a downstream process for product isolation and purification",
+    "Recognize and troubleshoot problems associated with purification of bio products"
+  ],
+  "outcomes": [
+    "Appraise the fundamentals and understand the different cell lysis techniques",
+    "Examine appropriate unit operations for the separation of insolubles",
+    "Evaluate product concentration processes by precipitation and mass transfer operations",
+    "Investigate advanced separation processes",
+    "Analyze appropriate separation processes to purify and polish biomolecules"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Overview and cell disruption",
+      "hours": 7,
+      "topics": "Overview: Categories of bio products; Different stages and integrated process; Process and product quality; Pathway to market based on demand; Cell disruption: Mechanical and non-mechanical methods; Disruption kinetics."
+    },
+    {
+      "n": 2,
+      "title": "Separation of Insolubles",
+      "hours": 8,
+      "topics": "Characteristics of Fermentation broth; Pretreatment; Filtration types; Filter media; Theory on filtration rates; Industrial filters; Flocculation and sedimentation; Principles and operation of industrial centrifuges; Flow rate and sigma analysis."
+    },
+    {
+      "n": 3,
+      "title": "Extraction and Precipitation",
+      "hours": 9,
+      "topics": "Extraction: Phase separation and partitioning equilibria; Extractors; Operating modes; Stage estimation; Advance methods: Aqueous two-phase; Reverse micellar and supercritical fluid extraction; Precipitation: Colloidal stability of proteins; Cohn’s equation; Different methods and selective precipitation"
+    },
+    {
+      "n": 4,
+      "title": "Membrane Separation and Adsorption",
+      "hours": 9,
+      "topics": "Membrane separation: Principles and membrane properties; Pressure-driven; Concentration driven and electrically-driven processes; Diafiltration; Adsorption: Adsorbents; Isotherms and Adsorption processes."
+    },
+    {
+      "n": 5,
+      "title": "Product purification and Polishing",
+      "hours": 10,
+      "topics": "Chromatographic separation processes; Plate theory; Separation parameters and column efficiency; Van Deemter’s equation; Advanced separations based on affinity interactions; Crystallization; Drying; Lyophilisation and Formulation."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Homogenization and preparation of extracts.",
+      "hours": 3
+    },
+    {
+      "text": "Partial purification of desired protein by precipitation using salt.",
+      "hours": 3
+    },
+    {
+      "text": "Desalting of partially purified desired protein by dialysis.",
+      "hours": 3
+    },
+    {
+      "text": "Partial purification of proteins by precipitation using organic solvent.",
+      "hours": 3
+    },
+    {
+      "text": "Separation of proteins using liquid-liquid extraction – Aqueous two phase.",
+      "hours": 3
+    },
+    {
+      "text": "Separation of proteins using liquid-liquid extraction – Reverse micellar process.",
+      "hours": 3
+    },
+    {
+      "text": "Separation of proteins based on molecular mass - Gel filtration",
+      "hours": 3
+    },
+    {
+      "text": "Separation of proteins based on surface charge density –Ion exchange chromatography.",
+      "hours": 3
+    },
+    {
+      "text": "Separation of proteins by affinity chromatography",
+      "hours": 3
+    },
+    {
+      "text": "Demonstration of ultracentrifugation. ultrafiltration and Lyophilization",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Harrison RG Todd PW Rudge SR and Petrides DI, \"Bioseparation Science and Engineering\", Oxford University Press, NY, USA., 2nd Edition, 2015",
+    "Ghosh R, \"Principles of Bio separation Engineering \", World Scientific Publishing Company Singapore., 2nd Edition, 2006"
+  ],
+  "references": [
+    "Belter PA, Cussler EL, Hu WS, \"Bio Separations: Downstream Processing for Biotechnology\", John Wiley & Sons Inc. New York USA, 1st Edition, 2011",
+    "Ladisch MR, \"Bio Separation Engineering: Principles, Practice, and Economics\", Wiley Inder-science, New York, USA., 1st Edition, 2001",
+    "P. M. Doran , \"Bioprocess Engineering Principles, \", Elsevier Ltd, 2nd Edition, 2013",
+    "Philip LR Bonner, , \"Protein Purification, \", Taylor & Francis, UK., 1st Edition, 2007"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

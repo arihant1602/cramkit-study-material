@@ -1,0 +1,90 @@
+{
+  "code": "BMEE355L",
+  "title": "Cloud Computing using Salesforce",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To learn and collaborate with business teams to design solutions, solve problems using the Salesforce platform, and automate workflows.",
+    "To gain expertise in managing customer data, generating reports, and creating user-friendly experiences within Salesforce.",
+    "To develop the skills to deliver regular reports that provide valuable insights to users and executives for informed decision-making."
+  ],
+  "outcomes": [
+    "Be able to understand how to manage changes to business processes, technology, and people with Salesforce.",
+    "Be able to improve the efficiency of business operations by proactively undertaking regular process analysis and documentation.",
+    "Be able to customize the user experience and manage profiles, permissions, roles, and groups with Salesforce",
+    "Be able to apply the Beginner’s mind and continually stay up to date with new Salesforce technology and inspire others too",
+    "Be able to manage the end-to-end implementation of Salesforce, including the overall strategy and day-to-day activities involved in administering Salesforce."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Salesforce Basics - Set Up, Manage & Securing",
+      "hours": 5,
+      "topics": "Salesforce Platform Basics: Get Started with the Salesforce Platform, Discover Use Cases for the Platform, Understand the Salesforce Architecture, Navigate Setup, Power Up with AppExchange.\nPrepare Your Salesforce Org for Users: Set Up the Exchange Rate, Update the Exchange Rate with ACM, Customize the Home Page, Create a Unique Account List View, Create Chatter Groups.\nUser Management: Add New Users, Control What Your Users Can Access Customize an Org to Support a New Business Unit: Manage User Access, Manage Chatter, Modify Your Data Model, Configure an Email Letterhead and Template, Automate Your Business Process.\nIdentity Basics: Get to Know Salesforce Identity, Get To Know Your Salesforce Identity Users, Learn the Language of Identity"
+    },
+    {
+      "n": 2,
+      "title": "Data Security & User Permissions",
+      "hours": 6,
+      "topics": "Data Security : Overview of Data Security, Control Access to the Org, Control Access to Objects, Control Access to Fields, Control Access to Records, Create a Role Hierarchy, Define Sharing Rules\nPermission Set Groups: Get Started with Permission Set Groups, Create a Permission Set Group, Mute Permissions in Permission Set Groups Protect Your Data in Salesforce: Restrict Login Hours and IP Ranges, Create New Users and Allow a User to Delete Accounts, Set Organization-Wide Defaults and Create a Role Hierarchy, Create Sharing Rules, Set Up Account Teams"
+    },
+    {
+      "n": 3,
+      "title": "Data Modeling & Lightning Customization",
+      "hours": 6,
+      "topics": "Data Modeling: Understand Custom & Standard Objects, Create Object Relationships, Work with Schema Builder\nLightning Experience Customization: Set Up Your Org, Create and Customize Lightning Apps, Create and Customize List Views, Customize Record Highlights with Compact Layouts, Customize Record Details with Page Layouts, Create Custom Buttons and Links, Empower Your Users with Quick Actions Customize a Salesforce Object: Work with Standard and Custom Fields, Create Picklists and Field Dependencies, Create Lookup Filters, Create Formula Fields, Create Record Types, Create Account Page Layouts, Enable Account Field History Tracking, Create Validation Rules"
+    },
+    {
+      "n": 4,
+      "title": "Building & Managing Sales Pipeline with Salesforce Lightning",
+      "hours": 7,
+      "topics": "Lightning App Builder: Get Started with the Lightning App Builder, Build a Custom Home Page for Lightning Experience, Build a Custom Record Page for Lightning Experience and Salesforce Mobile App, Build an App Home Lightning Page, Work with Custom Lightning Components\nFormulas and Validations: Use Formula Fields, Implement Roll-Up Summary Fields, Create Validation Rules.\nAccounts & Contacts for Lightning Experience: Store Information About Your Customers, Understand Account and Contact Relationships\nLeads & Opportunities for Lightning Experience: Create and Convert Leads as Potential Customers, Work Your Opportunities, Sell as a Team and Split the Credit, Visualize Success with Path and Kanban\nProducts, Quotes, & Contracts: Create Price Books to Track Your Products, Configure Quotes for Your Customers and Track Contracts.\nCampaign Basics: Meet Salesforce Campaigns, Organize Campaigns, Determine Who You're Marketing To, Report on Your Campaigns\nCustomize a Sales Path for Your Team: Customize a Sales Path, Customize Opportunity Stages, Work with Opportunities in the Kanban View"
+    },
+    {
+      "n": 5,
+      "title": "Customer Service with Salesforce Service Cloud",
+      "hours": 7,
+      "topics": "Service Cloud for Lightning Experience: Begin Your Customer Service Journey, Administer Service Cloud, Automate Case Management, Create Digital Engagement on Multiple Channels.\nSet Up the Service Console: Set Up the Lightning Service Console, Customize Your Lightning Service Console Pages, Add the Softphone Utility to Your App, Set Up Web Chats for Your Console.\nCreate a Process for Managing Support Cases: Create Support Processes, Create Record Types, Create an Escalation Rule\nSet Up Case Escalation and Entitlements: Create Support Processes, Create Case Queues and Assignment Rules, Create a Case Escalation Rule, Create an Automation with Flow Builder, Enable Entitlements and Set Up Service Contracts, Create an Entitlement Process, Create Service Contracts with Entitlements. Chatter Administration for Lightning Experience: Get Started with Chatter, Work with Chatter Groups, Enable Feed Tracking, Approve Records from a Chatter Feed, Develop a Rollout Strategy\nAppExchange Basics: Get Started with AppExchange, Navigate AppExchange, Explore AppExchange Listings, Install AppExchange Packages, Connect and Contribute to the AppExchange Community"
+    },
+    {
+      "n": 6,
+      "title": "Importing, Exporting & Managing Duplicates",
+      "hours": 6,
+      "topics": "Data Management: Import Data, Export Data\nDuplicate Management: Improve Data Quality in Salesforce, Resolve and Prevent Duplicate Data in Salesforce\nImport and Export with Data Management Tools: Use the Data Import Wizard, Use Dataloader.io to Export Data, Use Dataloader.io to Update Data"
+    },
+    {
+      "n": 7,
+      "title": "Reports, Dashboards, Approvals & Flows",
+      "hours": 6,
+      "topics": "Reports & Dashboards for Lightning Experience: Introduction to Reports and Dashboards in Lightning Experience, Create Reports with the Report Builder, Format Reports, Visualize Your Data with the Lightning Dashboard Builder, Extend Your Reporting Strategy with AppExchange\nCreate Reports and Dashboards for Sales and Marketing Managers: Create Report and Dashboard Folders, Create a Simple Custom Report, Filter Your Reports, Group and Categorize Your Data, Use Summary Formulas in Your Reports, Manage Reported Data, Visualize Your Data\nApprove Records with Approval Processes: Customize How Records Get Approved, Build an Approval Process\nBuild a Discount Approval Process: Prepare Your Org, Create an Approval Process, Create Initial Submission Actions, Specify Final Approval and Rejection Actions Build a Simple Flow: Collect Contact Info from Your User, Check for a Matching Contact in Your Org, Branch the Flow, Create or Update a Contact Flow Builder Basics: Get Started with Automation, Go with the Flow, Meet Flow Builder, Learn About Flow Variables"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Sharif Shaalan and Timothy Royer, “Salesforce for Beginners: A step-by-step guide to optimize sales and marketing and automate business processes with the Salesforce platform”, 2nd Ed, 2022, PACKT Publishers",
+    "Sharif Shaalan, “Salesforce for Beginners: A Step-by-step Guide to Creating, Managing, and Automating Sales and Marketing Processes”, 2020, PACKT Publisher",
+    "Johan Yu, “Salesforce Lightning Reporting and Dashboards: Create, customize, and manage your Salesforce reports and dashboards in depth with Lightning Experience”, 2017, PACKT Publishers"
+  ],
+  "references": [
+    "Paul Goodey, “Salesforce CRM - The Definitive Admin Handbook: Build, configure, and customize Salesforce CRM and mobile solutions”, 5th Ed, 2019, PACKT Publisher",
+    "Rakesh Gupta, “Mastering Salesforce CRM Administration”, 2017, PACKT Publisher",
+    "Guide to the Lightning UI”, 2018, Wiley Apress",
+    "Ahsan Zafar, “Salesforce Data Architecture and Management: A pragmatic guide for aspiring Salesforce architects and developers to manage, govern, and",
+    "Saifullah Saifi and Ashwini Kumar Raj, “Cloud Computing Using Salesforce”, 2021 BPB"
+  ],
+  "evaluation": [
+    "CAT, DA, Quiz, FAT"
+  ]
+}

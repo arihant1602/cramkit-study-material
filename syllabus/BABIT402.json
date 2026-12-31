@@ -1,0 +1,74 @@
+{
+  "code": "BABIT402",
+  "title": "Protein Engineering and Design",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Understand and analyse the different aspects of protein structure",
+    "Appraise the current techniques used in protein expression and analysis",
+    "Design new proteins for current and emerging biotechnological and biomedical applications"
+  ],
+  "outcomes": [
+    "Understand the basics of protein structure",
+    "Analyse protein structure using appropriate analytical techniques",
+    "Formulate strategies to engineer proteins based on knowledge-based and irrational approaches",
+    "Design proteins utilizing de novo approaches",
+    "Identify protein features required for biotechnology, biomedical and biomaterial applications"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Protein Structure and Stability",
+      "hours": 9,
+      "topics": "Overview of protein structure; internal and external forces governing protein structure and stability; Protein denaturation; Analysis of protein conformation by Circular Dichroism and Fluorescence; Structure determination of proteins using NMR, X-ray diffraction and Cryo-electron Microscopy; Role of chaperones and protein misfolding in diseases"
+    },
+    {
+      "n": 2,
+      "title": "Irrational Design of Proteins",
+      "hours": 8,
+      "topics": "Directed evolution: Asexual methods: Random mutagenesis, Focused mutagenesis; Directed evolution: Sexual methods: Homologous recombination and heterologous recombination methods; Utility of gene shuffling methodologies and error prone PCR in creating protein mutants; Screening and selection methods"
+    },
+    {
+      "n": 3,
+      "title": "Rational Design of Proteins",
+      "hours": 8,
+      "topics": "Sequence-based design of proteins: Importance of multiple sequence alignment and approaches therein, hotspot residues, co-evolutionary analysis; Structure-based design of proteins: Knowledge-based and ab initio methods of protein structure prediction, Loop and side-chain modeling; validation of protein structures; Incorporation of non-natural amino acids; Utility of integrated servers for protein structure prediction"
+    },
+    {
+      "n": 4,
+      "title": "De novo Design of Proteins",
+      "hours": 8,
+      "topics": "Building templates based on the backbone conformation; Protein sequence design and optimization; In silico and experimental validation; Positive and negative design methods; Knob-into-holes strategies; Combinatorial approach in protein design; Adaptive machine learning approaches in protein design"
+    },
+    {
+      "n": 5,
+      "title": "Application of Engineered Proteins",
+      "hours": 10,
+      "topics": "Biotechnology applications: Engineering proteins for enhancing protein stability and substrate specificity; bioremediation; Biomedical and nanotechnology: Promoting self-assembly of proteins, biosensors, antibody engineering; Biomaterial applications: elastomeric proteins, engineered proteins as scaffolds for tissue engineering; protein-based hydrogels; Agricultural applications: Nitrogen-fixing proteins; Pest-resistant crops"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Lectures by industry experts"
+    }
+  ],
+  "textbooks": [
+    "Huimin Zhao, \"Protein Engineering – Tools and Applications\", Wiley VCH GmbH, 1st Edition, 2021",
+    "KM Poluri and K Gulati, \"Protein Engineering Techniques – Gateways to Synthetic Protein Universe\", Springer Nature, 1st Edition, 2017"
+  ],
+  "references": [
+    "TS Wong and KL Tee, \"A Practical Guide to Protein Engineering\", Springer Nature, 1st Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

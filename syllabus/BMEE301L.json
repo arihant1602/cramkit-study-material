@@ -1,0 +1,90 @@
+{
+  "code": "BMEE301L",
+  "title": "Design of Machine Elements",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "prerequisite": "BMEE202L, BMEE202P",
+  "objectives": [
+    "To impart the knowledge on materials selection in design",
+    "To familiarize the effects of various types of loading on machine parts.",
+    "To develop the design methodology for mechanical components used in industries.",
+    "To adopt various standards in the design process."
+  ],
+  "outcomes": [
+    "Evaluate the design of machine components using theories of failure.",
+    "Analyse machine components subjected to dynamic loads against fatigue failure.",
+    "Recommend suitable mechanical springs for various applications.",
+    "Design shafts, keys and couplings as per the international standards.",
+    "Investigate the design aspects of temporary and permanent joints.",
+    "Design and develop the engine components."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Design",
+      "hours": 8,
+      "topics": "Design Process – Factors Considered in Design – Selection of Materials – Use of Standards in Design – Direct, Bending and Torsional Stresses in Machine Elements - Factor of Safety – Design Stress – Theories of Failures."
+    },
+    {
+      "n": 2,
+      "title": "Fatigue Strength",
+      "hours": 8,
+      "topics": "Stress Concentration – Theoretical Stress Concentration Factor – Size Factor – Surface Finish Factor – Fatigue Stress Concentration Factor – Notch Sensitivity – Variable and Cyclic Loads – Fatigue Strength – S-N Curve – Gerber, Soderberg and Goodman Equations – Combined Cyclic Stresses – Minor’s rule – Basquin’s equation."
+    },
+    {
+      "n": 3,
+      "title": "Design of Mechanical Springs",
+      "hours": 8,
+      "topics": "Stresses and Deflections of Helical Springs – Extension Springs – Compression Springs – Springs for Fatigue Loading, Energy Storage Capacity – Leaf Springs – Helical Torsion Springs – Flat Spiral Springs."
+    },
+    {
+      "n": 4,
+      "title": "Design of Shafts, Keys and Couplings",
+      "hours": 9,
+      "topics": "Design of Solid and Hollow Shafts for Strength and Rigidity – Design of Shafts for Combined Bending, Torsion and Axial Loads – Design of Keys-Stresses in Keys – Design of Rigid and Flexible couplings."
+    },
+    {
+      "n": 5,
+      "title": "Design of Permanent Joints and Threaded Fasteners",
+      "hours": 9,
+      "topics": "Design of Riveted Joints – Design of Welded Joints – Design of Bolted Assembly – Direct Loading and Eccentric Loading."
+    },
+    {
+      "n": 6,
+      "title": "Design of Cotter and Knuckle Joints",
+      "hours": 8,
+      "topics": "Introduction to Cotter and Knuckle Joints - Design of Cotter Joints – Spigot and Socket, Sleeve and Cotter, Gib and Cotter – Design of Knuckle Joint."
+    },
+    {
+      "n": 7,
+      "title": "Design of Engine Components",
+      "hours": 8,
+      "topics": "Introduction to IC engine components – Classification - Design of Flywheel – Design of Connecting Rod – Design of Crankshaft – Design of Piston."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "V. B. Bhandari, Design of Machine Elements, 2020, 5th Edition, Tata McGraw Hill."
+  ],
+  "references": [
+    "Richard G. Budynas and Keith Nisbett J, Shigley Mechanical Engineering Design, 2020, 11th Edition (in SI Units), McGraw Hill",
+    "Harsha, A. P., Hornberger, L. E., Shoup, T. E., Spotts, M. F., Design of Machine Elements, 2019, Pearson India Education Services Pvt. Limited.",
+    "Robert L. Norton, Machine Design, 2018, 5th Edition, Pearson.",
+    "Juvinal, R.C and Kurt M.Marshek, Machine Component Design, 2016, Wiley.",
+    "PSG Design Data: Data Book of Engineers, 2020, Kalaikathir Achchagam."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "code": "BMEE312L",
+  "title": "Engineering Tribology",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE201L, BMEE204L, BMEE204P",
+  "objectives": [
+    "To introduce tribology as an important design consideration that affects the performance of various machine components in relative motion and in contact.",
+    "To understand the importance of friction and wear while designing components for functional applications.",
+    "To recognize the importance of lubrication in machine components and in the design of various types of bearings.",
+    "To provide exposure latest developments and applications in the field of Tribology."
+  ],
+  "outcomes": [
+    "Apply the principles of tribology in design of machine components.",
+    "Estimate the friction and wear characteristics in interacting surfaces.",
+    "Use the principles of lubrication in designing various types of bearings.",
+    "Analyze the pressure and estimate the load carrying capacity of a journal bearing.",
+    "Examine components and characterize tribological failures.",
+    "Apply the knowledge on surface modification/treatment techniques in designing components for various applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Tribology",
+      "hours": 6,
+      "topics": "Introduction – Tribology in design – Tribology in Industry – Economic aspects – Topography of engineering surfaces – Surface parameters – Geometric – Statistical parameters – Measurements – Surface contact – Types of contact – Hertz’s theory of elastic contact"
+    },
+    {
+      "n": 2,
+      "title": "Friction and Wear",
+      "hours": 6,
+      "topics": "Laws of friction – Stick-slip phenomenon – Friction characteristics of metals and non-metals – Ploughing theory of friction – Measurement of friction. Wear – Wear mechanisms – Interfacial wear and Chemical wear – Wear measurements – Ferrography and oil analysis."
+    },
+    {
+      "n": 3,
+      "title": "Lubrication and Bearings",
+      "hours": 7,
+      "topics": "Lubrication types – Regimes – Basic Modes of Lubrication – Properties of Lubricants – Lubricant Additives – Bearing Terminology – Sliding contact and Rolling contact bearings"
+    },
+    {
+      "n": 4,
+      "title": "Hydrodynamic Lubrication",
+      "hours": 11,
+      "topics": "Mechanism of pressure development – Reynolds equation – Plane slider bearing – Journal bearing – Long bearing and Short Bearing approximations – Load carrying capacity – Friction – Sommerfeld Number – Petroff’s equation – Oil flow and Thermal equilibrium – Squeeze film lubrication"
+    },
+    {
+      "n": 5,
+      "title": "Tribological testing and Instrumentation",
+      "hours": 5,
+      "topics": "Diagnosing Tribological problems – Atomic Force Microscope (AFM) – Challenges of Tribological Testing at Small Scales – Methods and Instrumentation used for Tribological Testing – Influences of Test Parameters"
+    },
+    {
+      "n": 6,
+      "title": "Wear resistant coatings and surface treatments",
+      "hours": 4,
+      "topics": "Coating techniques dependent on vacuum or gas at very low pressure (Physical vapour, Chemical vapour and Physical-chemical vapour deposition techniques) – Coating processes requiring localized sources of intense heat (Surface welding, Thermal spraying and Laser surface hardening/alloying techniques)"
+    },
+    {
+      "n": 7,
+      "title": "Applications and case studies in Tribology",
+      "hours": 4,
+      "topics": "Tribology in Automotive, Aerospace, Marine, Manufacturing, Biomedical and other applications"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Gwidon Stachowiak and Andrew W Batchelor, Engineering Tribology, 2016, Fourth Edition, Butterworth Heinemann, Oxfordshire UK."
+  ],
+  "references": [
+    "Harish Hirani, Fundamentals of Engineering Tribology with Applications, 2016, First Edition, Cambridge University Press, England.",
+    "Bharat Bhusan, Modern Tribology Handbook Volume 1, 2000, First Edition, CRC Press, Florida US.",
+    "Prasanta Sahoo, Engineering Tribology, 2005, Prentice Hall of India, New Delhi, India.",
+    "Majumdar B.C., Introduction to Tribology of Bearings, 2018, Second Edition, S.Chand Publisher, India.",
+    "Ian Hutchings and Philip Shipway, Tribology: Friction and Wear of Engineering Materials, 2017, Second Edition, Butterworth Heinemann, Oxfordshire UK.",
+    "Kenneth C. Ludema and Layo Ajayi, Friction, Wear, Lubrication, A Textbook in Tribology, 2018, Second Edition, CRC Press, Florida US.",
+    "Yukio Hori, 2006, Hydrodynamic Lubrication, Springer Japan.",
+    "N.P. Suh, Tribophysics, 1986, Prentice-Hall, Englewood Cliffs, New Jersey."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "code": "BITE308L",
+  "title": "Artificial Intelligence",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BITE201L, BITE201P",
+  "objectives": [
+    "To develop an understanding of the basic principles, models and algorithms of Artificial Intelligence.",
+    "To facilitate with the techniques for problem solving, knowledge representation and reasoning systems capability",
+    "To explain the characteristics and development steps of intelligent agents."
+  ],
+  "outcomes": [
+    "Elucidate various Artificial Intelligence techniques and their areas of applications",
+    "Solve various real-world problems using Artificial Intelligence techniques",
+    "Apply different knowledge representations and reasoning techniques",
+    "Exercise probabilistic reasoning to solve problems with uncertain knowledge",
+    "Practice various planning and learning methods in solving real-world problems"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Preliminaries",
+      "hours": 5,
+      "topics": "Foundation of AI - History-State of the Art - Applications of AI - Intelligent Agents –Agent and Environment"
+    },
+    {
+      "n": 2,
+      "title": "Solving Problems by Searching",
+      "hours": 9,
+      "topics": "Problem Solving agents- Uninformed search- BFS, DFS, IDS, Uniform cost search - Informed search - Best First search, A* search, Local search - Hill climbing, Adversarial Search – Minimax, Alpha beta pruning"
+    },
+    {
+      "n": 3,
+      "title": "Knowledge Representation",
+      "hours": 5,
+      "topics": "Rule based system - Semantic Net - Reasoning in Semantic Net - Frames and slots - Ontological representation"
+    },
+    {
+      "n": 4,
+      "title": "Reasoning",
+      "hours": 8,
+      "topics": "Propositional Logic - Reasoning Patterns in propositional logic - First order logic - Inferences in First order logic - Forward and backward chaining – Unification – Resolution"
+    },
+    {
+      "n": 5,
+      "title": "Uncertainty-Probabilistic Reasoning",
+      "hours": 6,
+      "topics": "Prior and Posterior Probabilities - Bayes’ Theorem – Bayesian Network - Probabilistic reasoning over time - Inference in temporal model"
+    },
+    {
+      "n": 6,
+      "title": "Planning",
+      "hours": 5,
+      "topics": "Representation for planning- Planning with State Space Search - Partial order Planning – Planning and Acting in the Real World - Conditional Planning – Re-planning Agents, Robotics-Action"
+    },
+    {
+      "n": 7,
+      "title": "Learning",
+      "hours": 5,
+      "topics": "Learning - Forms of learning – Choosing the best hypothesis, Classification and regression"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Stuart J. Russell and Peter Norvig, “Artificial Intelligence: A Modern Approach”, 2020, 4th Edition, Pearson."
+  ],
+  "references": [
+    "Elaine Rich and Kevin Knight, “Artificial Intelligence”, 2018, 2nd Edition, Tata McGraw Hill.",
+    "Patrick Henry Winston, “Artificial Intelligence”, 2011, 3rd Edition, Addison Wesley."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ]
+}

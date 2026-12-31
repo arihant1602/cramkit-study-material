@@ -1,0 +1,86 @@
+{
+  "code": "BMGT104L",
+  "title": "Marketing Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To comprehend the basics of marketing and its related concepts.",
+    "To develop marketing plan for the given situation.",
+    "To carry out market research survey."
+  ],
+  "outcomes": [
+    "Create marketing strategy for the given business scenario.",
+    "Analyze the factors that affect the marketing program of an organization.",
+    "Identify market gaps and develop product ideas with appropriate STP strategies.",
+    "Formulate marketing mix strategies for a given business situation.",
+    "Develop promotional mix for a given business case.",
+    "Ascertain the latest trends in marketing."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Marketing Basics",
+      "hours": 6,
+      "topics": "Understanding marketing, scope of marketing, company orientation towards the marketplace, core concepts of marketing, types of market, marketing mix, value chain, core competencies, marketing strategy, and marketing plan."
+    },
+    {
+      "n": 2,
+      "title": "Environment Scanning and Market Research",
+      "hours": 6,
+      "topics": "SWOT analysis, environment analysis - micro and macro factors, Porter’s five forces framework, marketing research process, and demand measurement."
+    },
+    {
+      "n": 3,
+      "title": "Connecting with Customers and Building Strong Brands",
+      "hours": 9,
+      "topics": "Building customer value, satisfaction, and loyalty, maximizing customer life time value (CLV), consumer buying decision process, segmentation, targeting, and positioning (STP) strategy - levels and bases of segmentation, market targeting, positioning, repositioning, understanding brand equity, building and managing brand equity."
+    },
+    {
+      "n": 4,
+      "title": "Setting Product and Pricing Strategies",
+      "hours": 8,
+      "topics": "Product classifications, product levels, product line and mix, product life cycle (PLC), product-market growth strategies - Ansoff matrix and BCG matrix, new product development (NPD), understanding pricing, pricing strategies and methods, and responding to price change."
+    },
+    {
+      "n": 5,
+      "title": "Channel Management",
+      "hours": 5,
+      "topics": "Channel functions and flows, channel levels, channel design, channel integration and systems, distribution strategies, channel intermediaries - wholesalers and retailers, understanding private labels, and channel conflict and resolution strategies."
+    },
+    {
+      "n": 6,
+      "title": "Integrated Marketing Communications (IMC)",
+      "hours": 6,
+      "topics": "Advertising - ad types, advertising medium, and evaluation of ads, Sales Promotion - salesforce promotion, trade promotion, and consumer promotion, Direct Marketing - kiosk, catalogues, e-mail, SMS, vending machines, and telemarketing, Public Relations - publicity, newsletter, CSR, sponsorships, and advertorials, Digital Advertising - Types of digital media, display ads, search engine ads, social media marketing, and artificial intelligence based marketing techniques, and Personal Selling."
+    },
+    {
+      "n": 7,
+      "title": "Marketing for long-term Success",
+      "hours": 3,
+      "topics": "Holistic marketing organization, socially responsible business models, cause-related marketing, social marketing, marketing implementation and control, and future of marketing."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Philip Kotler and Keller Kevin, Marketing Management, 2021, Global Edition (16th), Pearson Education, UK",
+    "Ramaswamy, V. S., and S. Namakumari, Marketing Management: Indian Context, Global Perspective, 2018, 6th Edition, SAGE Publications India Pvt Limited, India"
+  ],
+  "references": [
+    "Hermawan Kartajaya, Iwan Setiawan and Philip Kotler, Marketing 5.0: Technology for Humanity, 2021, 1st Edition, Wiley, USA",
+    "Lilien, Gary L., Arvind Rangaswamy, and Arnaud De Bruyn, Principles of Marketing Engineering and Analytics, 2017, 3rd Edition, DecisionPro Inc."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz, and FAT"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "code": "BCSE331P",
+  "title": "Exploratory Data Analysis Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "Emphasize the importance of programming in EDA.",
+    "Familiarize the student with R programming for various tasks.",
+    "Explore data structures and file processing facilities in R language."
+  ],
+  "outcomes": [
+    "Engrave simple R programs.",
+    "Debug and execute R programs using R studio.",
+    "Implement several algorithms in R language."
+  ],
+  "experiments": [
+    {
+      "text": "Data transformation and pre-processing. Write R programs to read data from keyboard and transform it to various ranges like [-3,+3], [-1,+1], [0,1] etc.",
+      "hours": 4
+    },
+    {
+      "text": "Write R programs to read data from keyboard or text files and compute summary measures like arithmetic mean, median, mode, variance and standard deviation. Also read a set of X,Y values and find covariance and correlation, use statistical techniques to identify outlier data",
+      "hours": 6
+    },
+    {
+      "text": "Estimation of missing data, global methods, class based methods, multiple imputation methods etc",
+      "hours": 6
+    },
+    {
+      "text": "Exploratory Data Analysis for Structured Data\n4. Write R programs to implement the k-means clustering algorithm by reading the data and user-specified value of k. Display the characteristics of the clusters found by the algorithm.",
+      "hours": 4
+    },
+    {
+      "text": "Write R programs for nearest neighbour algorithms for classification",
+      "hours": 4
+    }
+  ],
+  "evaluation": [
+    "Continuous assessment / FAT / Oral examination and others"
+  ]
+}

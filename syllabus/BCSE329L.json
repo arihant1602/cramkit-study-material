@@ -1,0 +1,85 @@
+{
+  "code": "BCSE329L",
+  "title": "Blockchain and Distributed Ledger Technology",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To understand Blockchain and Distributed Ledger Technologies.",
+    "To learn the development in Blockchain functionalities.",
+    "To identify alternative techniques to proof of work for Blockchain protocols, proof of stake/space."
+  ],
+  "outcomes": [
+    "Comprehend the functionality of blockchain.",
+    "Choose a blockchain implementation based on real time scenario.",
+    "Examine the techniques for anonymity preservation.",
+    "Determine the Blockchain challenges.",
+    "Identify the use cases of distributed ledger technology.",
+    "Evaluate alternative blockchain and their applicability."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Blockchain and Distributed Ledger Fundamentals",
+      "hours": 4,
+      "topics": "Blockchain - Distributed Ledger - Cryptographic basics for cryptocurrency - signature schemes, encryption schemes and elliptic curve cryptography - CAP theorem - Categories of Blockchain: Public blockchain, Private blockchain, Permissioned Ledger, Tokenized blockchain, Tokenless blockchain, and Sidechains."
+    },
+    {
+      "n": 2,
+      "title": "Blockchain Functionality",
+      "hours": 5,
+      "topics": "Distributed identity: Public and private keys, Digital identification and wallets - Decentralized network - Permissioned distributed Ledger - Blockchain data structure - Double spending - Network consensus - Sybil attacks - Block rewards and miners - Forks and consensus chain - Finality in Blockchain Consensus - Limitation of proof-of-work - Alternatives to Proof of Work."
+    },
+    {
+      "n": 3,
+      "title": "Blockchain Implementation",
+      "hours": 4,
+      "topics": "Bitcoin and Merkle Root - Eventual Consistency and Bitcoin - Byzantine Fault Tolerance - Bitcoin and Secure Hashing - Bitcoin block-size - Bitcoin Mining - Blockchain Collaborative Implementations: Hyperledger, Corda - Ethereum’s ERC 20 and token explosion."
+    },
+    {
+      "n": 4,
+      "title": "Decentralization using Blockchain",
+      "hours": 4,
+      "topics": "Blockchain and full ecosystem decentralization: Smart contract, Decentralized autonomous organization (DAO), Decentralized applications - Platforms for decentralization."
+    },
+    {
+      "n": 5,
+      "title": "Zero Knowledge Proofs and Protocols in Blockchain",
+      "hours": 4,
+      "topics": "Pseudo-anonymity vs. anonymity - Succinct non interactive argument for Knowledge (SNARK) - pairing on Elliptic curves – Zcash - Zk-SNARKS for anonymity preservation."
+    },
+    {
+      "n": 6,
+      "title": "Blockchain Challenges",
+      "hours": 3,
+      "topics": "Blockchain Governance Challenges: Bitcoin Blocksize Debate, The Ethereum DAO Fork, Ethereum’s Move to PoS and Scaling Challenges - Blockchain Technical Challenges: Denial-of-Service Attacks, Security in Smart Contracts, Scaling, Sharding."
+    },
+    {
+      "n": 7,
+      "title": "Distributed Ledger Technology in Alternative Blockchain",
+      "hours": 4,
+      "topics": "Kadena, Ripple, Stellar, Rootstock, Drivechain, Quorum – Decentralized Network manager: Tezos, Maidsafe, BigChainDB - Decentralized Cloud Storage: Storj."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Goldfeder, S., Bonneau, J., Miller, A., Felten, E., Narayanan, A. Bitcoin and Cryptocurrency Technologies, 2016, 1st edition, Princeton University Press, New Jersey."
+  ],
+  "references": [
+    "Iyer, Kedar, et al. Blockchain: A Practical Guide to Developing Business, Law, and Technology Solutions., 2018, 1st edition, McGraw-Hill Education, United Kingdom.",
+    "Wattenhofer, R. Distributed Ledger Technology: The Science of the Blockchain, 2017, 1st edition, CreateSpace Independent Publishing Platform, United States."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ]
+}

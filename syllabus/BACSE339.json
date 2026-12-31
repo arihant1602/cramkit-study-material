@@ -1,0 +1,125 @@
+{
+  "code": "BACSE339",
+  "title": "Distributed Ledger Technology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To impart foundational knowledge of distributed ledger technologies, their design and operational principles.",
+    "To develop distributed-ledger frameworks for real-world applications.",
+    "To design distributed ledger-based payment systems by integrating technical, legal and regulatory perspectives."
+  ],
+  "outcomes": [
+    "Understand the principles of distributed ledgers, decentralization, consensus mechanisms and smart contracts.",
+    "Analyze the architecture, design issues and interaction of protocol, network and data layers in Distributed Ledger Technology (DLT) systems.",
+    "Demonstrate the working of permissioned ledger systems and public networks.",
+    "Evaluate the performance, security, governance and regulatory compliance aspects of DLT platforms.",
+    "Implement payment systems using distributed ledger technology, incorporating cross-border, regulatory, and monetary considerations."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Distributer Ledger Technology (DLT)",
+      "hours": 7,
+      "topics": "Basics of Blockchain: Growth of Blockchain - Distributed systems - History of Blockchain - Generic elements of Blockchain - Hashing technology, Decentralization, Distributed Ledgers, Smart Contracts, Consensus mechanism - DLT: Definitions - DLT systems - The Ledger concept - Actors: Developers, Administrator, Gateways and Participants - Types of Distributed Ledgers: Public, Private, Semi-private, Shared, Sidechains, Tokenized/ Token-less."
+    },
+    {
+      "n": 2,
+      "title": "Design Issues in Distributed Ledger System and Smart Contracts",
+      "hours": 9,
+      "topics": "DLT framework: Protocol layer, Network layer and Data layer. System interaction - Designing Layers: Protocol Layer- Genesis Component-Alteration Component- Network Layer -Communications Component - Transaction Processing Component - Validation Component - Data Layer- Operations Component - Journal Component - Smart contracts - Ricardian contracts - Decentralized Autonomous Organization (DAO)."
+    },
+    {
+      "n": 3,
+      "title": "Permissioned network",
+      "hours": 9,
+      "topics": "Hyperledger: Protocol, Architecture - Hyperledger Fabric - Membership services - Chain code - Consensus - Components, ledger and storage services - Applications on Hyperledger."
+    },
+    {
+      "n": 4,
+      "title": "Permissionless network",
+      "hours": 8,
+      "topics": "Hashgraph: Hedera - Performance - Security - Fairness - Governance - Stability - Technical controls - Legal Controls and Transparency - Regulatory Compliance - Architecture."
+    },
+    {
+      "n": 5,
+      "title": "Payment Systems on Distributed Ledgers",
+      "hours": 10,
+      "topics": "Payment Systems on Distributed Ledgers - Practical Applications - Inter-Bank Payments - Project Jasper - Cross-Border Payment Design - Lightnet and Velo - Regulation - Mitigating Bank and Market Runs - Limits of Competition for Contracts - Coordination and Re-Optimized Regulation - Monetary Theory Lessons for Payment Systems - Need for Coordination - Limits of Decentralized Exchange - Information Problems with Private Monies - Private Debt and Multiple Media of Exchange."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Employee Information Management using MetaMask Wallet and Ethereum Transactions",
+      "hours": 2
+    },
+    {
+      "text": "Implementing Clinical Data Management using Ethereum.",
+      "hours": 2
+    },
+    {
+      "text": "Implementing event registration with Smart Contracts using Remix and Solidity",
+      "hours": 2
+    },
+    {
+      "text": "Design a blockchain-based EHR (Electronic Health Record) system using Ethereum smart contracts.",
+      "hours": 2
+    },
+    {
+      "text": "Simulate a double spending attack and demonstrate how it can be prevented using Bitcoin's blockchain and Proof-of-Work consensus mechanism",
+      "hours": 4
+    },
+    {
+      "text": "Raw Materials Supply Chain for Bioscience Lab using Hyperledger Fabric.",
+      "hours": 4
+    },
+    {
+      "text": "Vehicle Manufacturing Tracking using Hyperledger Fabric / Composer.",
+      "hours": 4
+    },
+    {
+      "text": "Implement stock market data management using Blockchain with simulation of PoW and PoS. Visualize hash attempts and compute difficulty levels.",
+      "hours": 2
+    },
+    {
+      "text": "Develop a basic CorDapp that allows two parties to exchange a simple message using a custom state and flow",
+      "hours": 2
+    },
+    {
+      "text": "Create a CorDapp that simulates the issuance and transfer of a fungible token representing a digital asset (e.g., loyalty points or in-game currency).",
+      "hours": 2
+    },
+    {
+      "text": "Design to mimic the public Hedera network by running a local version of its components.",
+      "hours": 2
+    },
+    {
+      "text": "Demonstrate basic interaction with the Hedera Testnet by creating a new user account, transferring some HBAR tokens to it, and verifying the balance",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Robert Morris Townsend, \"Distributed Ledgers: Design and Regulation of Financial Infrastructure and Payment Systems\", The MIT Press, Cambridge, Massachusetts and London, England, 1st Edition, 2020",
+    "Michel Rauchs, Andrew Glidden, Brian Gordon, Gina Pieters, Martino Recanatini, François Rostand, Kathryn Vagneur and Bryan Zhang, \"Distributed Ledger Technology Systems: A Conceptual Framework\", University of Cambridge Centre for Alternative Finance, 1st Edition, 2018"
+  ],
+  "references": [
+    "Imran Bashir, \"Mastering Blockchain: A Deep Dive into Distributed Ledgers, Consensus Protocols, Smart Contracts, DApps, Cryptocurrencies, Ethereum, and More\", Packt Publishing, 3rd Edition, 2020",
+    "Ashwani Kumar, \"Hyperledger Fabric In-Depth: Learn, Build and Deploy Blockchain Applications Using Hyperledger Fabric\", BPB Publications, 1st Edition, 2020",
+    "Leemon Baird, Mance Harmon and Paul Madsen, \"Hedera — A Public Hashgraph Network and Governing Council: A Trust Layer of the Internet\", Hedera, 2nd Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

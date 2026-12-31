@@ -1,0 +1,54 @@
+{
+  "code": "BCSE329P",
+  "title": "Blockchain and Distributed Ledger Technology Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To understand Blockchain and Distributed Ledger Technologies.",
+    "To learn the development in Blockchain functionalities.",
+    "To identify alternative techniques to proof of work for Blockchain protocols, proof of stake/space."
+  ],
+  "outcomes": [
+    "Implement a blockchain for real time scenario.",
+    "Evaluate alternative blockchain and their applicability."
+  ],
+  "experiments": [
+    {
+      "text": "Deploy a local private blockchain over a network with Ethereum or Rust."
+    },
+    {
+      "text": "Implement the mining module of Bitcoin client using Rust. The mining module, or miner, should produce blocks that solve proof-of-work puzzle."
+    },
+    {
+      "text": "Compile and test smart contracts on a testing framework using the Ethereum Virtual Machine (EVM)."
+    },
+    {
+      "text": "Deploy a chaincode using Hyperledger Fabric on a custom network."
+    },
+    {
+      "text": "Create a Hyperledger Fabric Blockchain service on Cloud."
+    },
+    {
+      "text": "Deploying a ERC20 token on the Ethereum Testnet."
+    },
+    {
+      "text": "Launch your own token on alternative blockchain such as BigchainDB"
+    }
+  ],
+  "textbooks": [
+    "Goldfeder, S., Bonneau, J., Miller, A., Felten, E., Narayanan, A. Bitcoin and Cryptocurrency Technologies, 2016, 1st edition, Princeton University Press, New Jersey."
+  ],
+  "references": [
+    "Iyer, Kedar, et al. Blockchain: A Practical Guide to Developing Business, Law, and Technology Solutions., 2018, 1st edition, McGraw-Hill Education, United Kingdom."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ]
+}

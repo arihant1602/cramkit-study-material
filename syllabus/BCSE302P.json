@@ -1,0 +1,54 @@
+{
+  "code": "BCSE302P",
+  "title": "Database Systems Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "Basic ability to understand the concepts of File system and structure of the database; Designing an Entity-Relationship model for a real-life application and Mapping a database schema from the ER model.",
+    "Differentiate various normal forms, evaluate relational schemas for design qualities and optimize a query.",
+    "Explain the working methodologies of transaction management and give a solution during a transaction failure. Understand the basic concepts on concurrency control, recovery, indexing, access methods and fundamental view on unstructured data and its management."
+  ],
+  "outcomes": [
+    "Design the structure and operation of the relational data model.",
+    "Examine the data requirements of the real world and design a database management system."
+  ],
+  "experiments": [
+    {
+      "text": "Data Definition and Data Manipulation Language"
+    },
+    {
+      "text": "Constraints"
+    },
+    {
+      "text": "Single row functions"
+    },
+    {
+      "text": "Operators and group functions"
+    },
+    {
+      "text": "Sub query, views and joins"
+    },
+    {
+      "text": "High Level Language Extensions - Procedures, Functions, Cursors and Triggers"
+    }
+  ],
+  "textbooks": [
+    "R. Elmasri & S. B. Navathe, Fundamentals of Database Systems, Addison Wesley, 7th Edition, 2016"
+  ],
+  "references": [
+    "A. Silberschatz, H. F. Korth & S. Sudarshan, Database System Concepts, McGraw Hill, 7th Edition 2019.",
+    "Raghu Ramakrishnan, Database Management Systems, Mcgraw-Hill, 4th Edition, 2018",
+    "C.J.Date, A.Kannan, S.Swamynathan,” An Introduction to Database Systems”, Pearson, Eighth Edition, 2006.",
+    "Gerardus Blokdyk, NoSQL Databases A Complete Guide, 5STARCooks, 2021"
+  ],
+  "evaluation": [
+    "Continuous assessments, FAT"
+  ]
+}

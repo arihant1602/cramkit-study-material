@@ -1,0 +1,74 @@
+{
+  "code": "BAMGT213",
+  "title": "Content and Brand Storytelling",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Introduce content marketing and brand storytelling as strategic tools in marketing and brand management.",
+    "Explore narrative techniques, formats, and platforms that shape brand identity and consumer engagement.",
+    "Develop creative, ethical, and impactful brand stories that resonate across cultures and media."
+  ],
+  "outcomes": [
+    "Explain the foundations of content marketing and brand storytelling.",
+    "Use story structures, semiotics, and brand archetypes.",
+    "Apply storytelling formats across content platforms.",
+    "Examine storytelling practices across industries.",
+    "Enable students to create ethical and data-driven brand storytelling strategies."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Content and Brand Storytelling",
+      "hours": 7,
+      "topics": "Evolution of brand storytelling: from one-way advertising to participatory narratives - Content marketing landscape: owned, earned, shared, and paid content - Storytelling vs. content creation: distinctions and overlaps - Psychological foundations - Content marketing funnel - Cultural influences on storytelling."
+    },
+    {
+      "n": 2,
+      "title": "Story Structures Semiotics and Archetypes",
+      "hours": 9,
+      "topics": "Narrative frameworks - Brand archetypes: Hero, Explorer, Caregiver, Rebel, Sage, Creator - Semiotics of branding: signifiers, myths, and cultural codes - Visual vs. verbal storytelling: integrating copy, imagery, and symbolism - Origin stories and founder narratives as brand assets."
+    },
+    {
+      "n": 3,
+      "title": "Story Formats and Platforms",
+      "hours": 9,
+      "topics": "Long-form content: blogs, whitepapers, brand books, e-magazines - Short-form storytelling: - Audio storytelling: podcasts, brand voice - Video storytelling: micro-ads, docu-style campaigns, interactive video - Transmedia storytelling: consistent narratives across audio-visual media, digital media & social media."
+    },
+    {
+      "n": 4,
+      "title": "Applied Storytelling Across Industries",
+      "hours": 9,
+      "topics": "FMCG storytelling - Luxury storytelling - Tech storytelling - Cause-driven storytelling - Political and NGO storytelling - B2B storytelling"
+    },
+    {
+      "n": 5,
+      "title": "Content Strategy Metrics and Ethics",
+      "hours": 9,
+      "topics": "Editorial planning, content calendars, and brand tone of voice - Influencer-driven storytelling and UGC campaigns - Data-driven and AI-driven storytelling (personalization, predictive content) - Engagement metrics: reach, shares, resonance, virality, emotional stickiness - Ethical storytelling, Authenticity vs. manipulation - Sustainable and responsible storytelling practices."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Guest Lectures from Industry Experts, Recent Trends"
+    }
+  ],
+  "textbooks": [
+    "Lambert, J., Hessler, H. B. , \"Digital Storytelling: Capturing Lives, Creating Community \", Routledge, 5th Edition, 2018",
+    "Pulizzi, J., \"Content Inc.: How Entrepreneurs Use Content to Build Massive Audiences and Create Radically Successful Businesses\", McGraw Hill, 2nd Edition, 2015"
+  ],
+  "references": [
+    "Brittany, Hennessy, \"Influencer Building Your Personal Brand in the Age of Social Media \", Kensington Publishing Corp, 1st Edition, 2018",
+    "Janice M. Del Negro., \"Storytelling Art and Technique \", Libraries Unlimited Inc, 5th Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Group Discussion, Course Project, Case Study"
+  ]
+}

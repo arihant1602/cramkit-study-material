@@ -1,0 +1,73 @@
+{
+  "code": "BAHUM109",
+  "title": "Principles of Sociology",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Understand the key concepts, nature, and scope of sociology as a discipline.",
+    "Interpret the processes of socialization, culture, and social control in shaping individuals and groups.",
+    "Examine the structure and functions of major social institutions such as family, religion, education, and polity."
+  ],
+  "outcomes": [
+    "Explain the fundamental concepts, nature, and scope of sociology as a scientific study of society.",
+    "Analyze the interconnections of sociological concepts, social processes and the interdisciplinary nature of human behavior.",
+    "Describe the processes of socialization and social control, and social groups in shaping individual and group behavior.",
+    "Examine the structure and functions of major social institutions such as family, marriage, religion, education, economy, and polity.",
+    "Analyse the dynamics of social processes—cooperation, competition, conflict, and the patterns of social change, stratification, modernization and solutions to address societal issues."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Sociology",
+      "hours": 7,
+      "topics": "Definition - Nature -Scope - Field - Importance - Relationship with other Social Sciences"
+    },
+    {
+      "n": 2,
+      "title": "Sociological Concepts",
+      "hours": 8,
+      "topics": "Society, community, association, institution, Social Process, Culture - meaning, characteristics, elements, and importance, Social structure, Status and role"
+    },
+    {
+      "n": 3,
+      "title": "Socialization and Social Groups",
+      "hours": 10,
+      "topics": "Meaning, process, and stages of socialization, Agencies of socialization - family, school, peer group, media, social control - meaning, types (formal and informal), and agencies, social groups - meaning and types (primary, secondary, in-group, out-group, reference group)"
+    },
+    {
+      "n": 4,
+      "title": "Social Institutions",
+      "hours": 9,
+      "topics": "Family - types, functions, and changes, Marriage - forms, functions, and contemporary trends, Religion - sociological perspectives, Education - social role and its impact on social mobility, Economy and polity as social institutions"
+    },
+    {
+      "n": 5,
+      "title": "Social Stratification",
+      "hours": 9,
+      "topics": "Social stratification - meaning, forms (caste, class, race), and mobility, social change - meaning, factors, social disorganization - causes and consequences, Modernization and globalization - sociological implications"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Richard T. Schaefer , \"Sociology – A Brief Introduction\", McGraw Hill, 13th Edition, 2021",
+    "Antony Giddens and Philip W. Sutton , \"Sociology\", Atlantic Publishers and Distributors Pvt Ltd, 8th Edition, 2017"
+  ],
+  "references": [
+    "C.N. Shankar Rao , \"Sociology: Principles of Sociology: With an Introduction to Social Thoughts\", S Chand and Company Ltd, 1st Edition, 2019",
+    "Haralambos M. and Holborn , \"Sociology: Themes and Perspectives\", Collins, 8th Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Presentation"
+  ]
+}

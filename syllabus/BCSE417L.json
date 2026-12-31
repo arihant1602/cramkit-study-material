@@ -1,0 +1,84 @@
+{
+  "code": "BCSE417L",
+  "title": "Machine Vision",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To enhance and restore the images acquired from cameras",
+    "To educate in taking the individual steps that leads to final inspection result based on the acquired image data.",
+    "To analyze the real-world problems and provide solutions to automated visual inspection"
+  ],
+  "outcomes": [
+    "Understand the basics of how an image is processed",
+    "Enhance, Analyze and segment the image using algorithms",
+    "To interpret the image and transform it using the mathematical knowledge",
+    "Extract the features from the image and represent using morphological operations",
+    "Apply the concept in understanding the scene and process the background part of the image"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Basics of Image Processing",
+      "hours": 4,
+      "topics": "Image Formation Physics, Image Digitization Sampling and Quantization, Digital Image Properties, Color Image, Color spaces/ conversions, Cameras"
+    },
+    {
+      "n": 2,
+      "title": "Preprocessing and Image Enhancement",
+      "hours": 8,
+      "topics": "Image enhancement methods: Contrast Adjustment-Histogram Manipulation-Image Smoothening-Image Sharpening; Image Enhancement using Linear Filters Ideal Low Pass Filter - Gaussian Filter Ideal Noise Reduction using non linear filters-Geometric Rectification using Bilinear Interpolation-Suppression of in homogeities using Homomorphic Filtering"
+    },
+    {
+      "n": 3,
+      "title": "Image Analysis and Segmentation",
+      "hours": 8,
+      "topics": "Thresholding - Edge detection- Edge Based Segmentation Region Based Segmentation- Active Contour Models Graph Based segmentation - Image Analysis- invariant feature - Image transforms"
+    },
+    {
+      "n": 4,
+      "title": "Mathematical Morphology and Texture Description Image Invariant feature",
+      "hours": 8,
+      "topics": "Skeletons and object marking Morphological Segmentation Statistical Texture Description Co-occurrence matrices Local Binary Patterns Syntactic Texture Description Methods - Object Measurement - Counting -Visual inspection tasks regarding textures"
+    },
+    {
+      "n": 5,
+      "title": "Wavelet Transform and Multi-resolution Analysis/ image transforms",
+      "hours": 5,
+      "topics": "Image transforms - Frequency domain transformations - Haar Wavelet - Multiresolution analysis - Scale-invariant features"
+    },
+    {
+      "n": 6,
+      "title": "Motion Analysis",
+      "hours": 6,
+      "topics": "Optical Flow Detection and Correspondence of Interest Points - Detection of Motion Patterns Video Tracking Motion Models to aid tracking: Kalman Filters - stereo mapping-image fusion"
+    },
+    {
+      "n": 7,
+      "title": "Scene Analysis",
+      "hours": 4,
+      "topics": "Detection of known objects by linear filters - Detection of unknown objects - The Hough transform for the detection of lines - Corner detection - image tagging"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Edition, Cengage Learning, USA",
+    "Jurgen"
+  ],
+  "references": [
+    "Oge Marques, Practical Image and Video Processing using MATLAB, IEEE Press, Wiley Publications"
+  ],
+  "evaluation": [
+    "CAT / Written Assignment / Quiz / FAT"
+  ]
+}

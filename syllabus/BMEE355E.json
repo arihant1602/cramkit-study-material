@@ -1,0 +1,123 @@
+{
+  "code": "BMEE355E",
+  "title": "Cloud Computing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 1,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lecture": 15,
+    "lab": 60
+  },
+  "objectives": [
+    "Develop a Strong Foundation in Cloud Computing Concepts",
+    "Master Salesforce Administration and Configuration",
+    "Leverage Salesforce for Engineering Applications"
+  ],
+  "outcomes": [
+    "Apply Concept of Cloud Computing and Salesforce",
+    "Navigate the core functionalities of Salesforce CRM",
+    "Utilize essential Salesforce components",
+    "Implement data security and management strategies",
+    "Employ data visualization strategies",
+    "Customize the user experience in App generation using Salesforce Lightning App Builder"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Cloud Computing/ Salesforce",
+      "hours": 2,
+      "topics": "Cloud, Cloud Computing, Types of Clouds, Services of Cloud (IaaS, PaaS, SaaS), Advantages of Cloud, Service Providers, Advantages of Salesforce.com over other Service Providers, Certification (Career Paths & Opportunities), Basic in Salesforce (Architecture)."
+    },
+    {
+      "n": 2,
+      "title": "CRM Overview in Salesforce",
+      "hours": 2,
+      "topics": "Understanding the Sales Process, CRM, Significance of CRM, Evolution of CRM, Objects in CRM (Campaign, Lead, Account, Opportunity etc..), Overview of CRM Functionality, characters in salesforce, Salesforce.com & Force.com, Different Environment, Types of Editions (Enterprise, Professional, unlimited, Group etc)."
+    },
+    {
+      "n": 3,
+      "title": "Components of Salesforce",
+      "hours": 1,
+      "topics": "Starting SFDC Application, Creation of Salesforce Account, PROD vs TEST, Creation of Apps, Object, Field and record, Different Relationships (Lookup, Master-Detail, Roll- Up Summary & Many To Many)."
+    },
+    {
+      "n": 4,
+      "title": "Date Security, Sharing, and Data Migration Tools",
+      "hours": 2,
+      "topics": "Basics of Data Security, Level of Security (Org, Object, Field and Record level), Profile & Role, Profiles and Permission Set, Data Loader (Insert, Update, Upsert, Export, Export All), identity, DataLoader.io, Force.com IDE, Working with Workbench, Working with Import Wizard, Working With Process Builder."
+    },
+    {
+      "n": 5,
+      "title": "Reports and Dashboards",
+      "hours": 2,
+      "topics": "Introducing Reports, Build a Report, Run and Then Read a Report, Share a Report, Report Limits etc, Working with Different Types of Report, Summary Report, Tabular Report, Joined Report and Matrix, Report, Introducing Dashboards Component Types (Chart, Gauge, Metric, Table), Dynamics Dashboards, Introducing Custom Report Types."
+    },
+    {
+      "n": 6,
+      "title": "Validation and Workflow rules",
+      "hours": 2,
+      "topics": "Business Logic Implementation, Rules for Automation, Validation Rule (Run on highest priority for the App), Workflow (Time-Dependent & Time-Independent), Assignment Rule, Auto-Response Rule (Web-to-Lead functionality) Escalation Rule, Introduction and use of Record Type, Introduction and use of Different Page-Layouts using Record- Type."
+    },
+    {
+      "n": 7,
+      "title": "App generation using Salesforce",
+      "hours": 3,
+      "topics": "Get Started with the Lightning App Builder, Build a Custom Home Page for Lightning Experience, Build a Custom Record Page for Lightning, Experience and Salesforce Mobile App, Build an App Home Lightning Page, Work with Custom Lightning Components."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 1,
+      "topics": "Guest lectures from Industry on advance topics related to salesforce."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Exercise on Salesforce Exploration and CRM"
+    },
+    {
+      "text": "Exercise on creation custom Salesforce components"
+    },
+    {
+      "text": "Exercise on data Management & Automation"
+    },
+    {
+      "text": "Exercise on data Security at different levels"
+    },
+    {
+      "text": "Exercise on data Security using Profiles and Permission Sets"
+    },
+    {
+      "text": "Exercise on reporting & analytics using Salesforce Reports"
+    },
+    {
+      "text": "Exercise on data visualizations using Salesforce Dashboard"
+    },
+    {
+      "text": "Exercise on workflow automation"
+    },
+    {
+      "text": "Exercise on validation & workflow Rules"
+    },
+    {
+      "text": "Exercise on Customization with Lightning"
+    }
+  ],
+  "textbooks": [
+    "Saifullah Saifi and Ashwini Kumar Raj, “Cloud Computing Using Salesforce”, 2021 BPB.",
+    "Michael Wicherski, “Beginning Salesforce Developer”, 2018, Wiley Apress Publisher.",
+    "Paul Goodey, “Salesforce CRM - The Definitive Admin Handbook”, 2019, Packt Publishing\nReference Books and E Resources\n1. Paul Goodey, Fabrice Cathala, “Salesforce CRM Admin Cookbook”, 2017, Packt Publishing,",
+    "Use the Trailhead Platform: https://www.salesforce.com/blog/what-is-trailhead/",
+    "The Salesforce Developer Trailmix : https://trailhead.salesforce.com/users/trjha3/trailmixes/salesforce-developer-catalyst-v-3-0"
+  ],
+  "references": [
+    "Brian Cline, “Lightning Web Components (LWC) Development on the Salesforce Platform: A Salesforce developer's guide to building, testing, and deploying Lightning Web Components”, 2023, PACKT Publisher."
+  ],
+  "evaluation": [
+    "No separate evaluation for theory component.",
+    "Continuous assessment and FAT"
+  ]
+}

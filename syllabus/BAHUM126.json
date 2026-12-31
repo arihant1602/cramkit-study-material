@@ -1,0 +1,82 @@
+{
+  "code": "BAHUM126",
+  "title": "Popular Culture and Visual Narratives",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To initiate informed discussions on visual narratives within popular culture",
+    "To study visual media, AI-generated art, and graphic narratives through their production, reception, and meaning-making processes.",
+    "To develop ethical and cognitive awareness of immersive media and AI-generated visuals."
+  ],
+  "outcomes": [
+    "Understand key concepts and terms in visual narratives and popular culture",
+    "Evaluate how screen and graphic narratives engage with public perceptions and stereotypes",
+    "Critically assess advertising and brand communication strategies",
+    "Examine the ethical and cognitive implications of immersive media and AI generated visuals"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations Popular Culture Visual Literacy and Representation",
+      "hours": 7,
+      "topics": "Popular culture, high culture vs low culture, mass culture; Visual media, evolution, rhetoric; Semiotics, sign, symbol, icon; Representation and stereotypes, ideology, othering, iconography, tokenism; Hyperreality, simulation and simulacra"
+    },
+    {
+      "n": 2,
+      "title": "Screen Narratives and Visual Rhetoric",
+      "hours": 10,
+      "topics": "Character archetypes and moral coding; Charisma and persuasion; Platform viewing and bingeing; Stereotype reinforcement and subversion “Nosediveâ€, Episode 1, Series 3, Black Mirror Woman at War (2018), Benedikt Erlingsson “Ahalyaâ€ (2015), Sujoy Ghosh “Chutneyâ€ (2016), Jyoti Kapur Das"
+    },
+    {
+      "n": 3,
+      "title": "Advertising Branding and Visual Manipulation",
+      "hours": 8,
+      "topics": "Brand identity, lifestyle marketing, influencer marketing, greenwashing, woke-washing, counter advertising Ariel, “Share the Loadâ€ Fevicol ads Vodafone ZooZoos Apple “1984â€Dove, “Real Beautyâ€"
+    },
+    {
+      "n": 4,
+      "title": "Graphic Narratives and Modern Myth Making",
+      "hours": 10,
+      "topics": "Comics grammar: panelling, gutter, closure, splash page; Superheroes; Anime; Myth-making in popular culture; Fandom, canon, headcanon Aranyaka: Book of the Forest (2019), Amrita Patil Death Note, Tsugumi Ohba, Takeshi Obata, Chapter 1- 5Character Study: Black Panther, Iron Man, Captain Marvel, Naruto"
+    },
+    {
+      "n": 5,
+      "title": "Interactive Media and AI",
+      "hours": 8,
+      "topics": "Immersion, procedural rhetoric, reward loops; Memes, templates, visual rhetoric; Ethics of AI art, authorship, appropriation, deepfake Case Study of Games: Call of Duty: Modern Warfare (2019), Papers, Please (2013) Case Study: the Ghibli trend, Nano Banana, AI generated reels and ads “AI art: The end of creativity or the start of a new movementâ€, Claudia Baxter"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest Lectures"
+    }
+  ],
+  "textbooks": [
+    "Patil, Amrita. , \"Aranyaka: Book of the Forest.\", Tranquebar, 1st Edition, 2019",
+    "Baxter, Claudia. , \"“AI Art: The End of Creativity or the Start of a New Movement?â€ \", BBC Future BBC, 1st Edition, 2024",
+    "Ohba, Tsugumi, and Takeshi Obata, \"Death Note. Vol. 1\", VIZ Media, 1st Edition, 2005"
+  ],
+  "references": [
+    "Danesi, Marcel, \"Popular Culture: Introductory Perspectives\", Rowman and Littlefield, 4th Edition, 2018",
+    "Fiske, John, \"Reading the Popular\", Routledge, 1st Edition, 1989",
+    "Miller, Toby, editor. , \"The Routledge Companion to Global Popular Culture\", Routledge, 1st Edition, 2017",
+    "Gibson, Mel, \"“Picture Books, Comics and Graphic Novels.â€ The Routledge Companion to Children's Literature\", Routledge, 1st Edition, 2010",
+    "Eisner, Will. , \"Comics and Sequential Art\", Poorhouse Press, 1st Edition, 1985",
+    "McGinn, Colin. , \"The Power of Movies: How Screen and Mind Interact. \", Vintage Books, 1st Edition, 2005",
+    "Jenkins, Henry. , \"Convergence Culture: Where Old and New Media Collide. \", New York University Press, 1st Edition, 2006",
+    "Reynolds, Richard. , \"Super Heroes: A Modern Mythology. \", University Press of Mississippi, 1st Edition, 1992",
+    "Bogost, Ian. , \"Persuasive Games: The Expressive Power of Videogames. \", MIT Press, 1st Edition, 2007",
+    "Shifman, Limor. , \"Memes in Digital Culture. \", MIT Press, 1st Edition, 2014"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Final Assessment Test, Course Project"
+  ]
+}

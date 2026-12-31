@@ -1,0 +1,73 @@
+{
+  "code": "BAHST313",
+  "title": "Virtual Reality and Immersive Technologies in Healthcare",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Build foundational understanding of XR taxonomies, human factors, and Unity basics relevant to healthcare.",
+    "Explain biosignal (EEG, fNIRS) and motion capture principles, and apply them in immersive experiments.Understand and implement locomotion, haptics, and robot-assisted rehabilitation in VR environments.",
+    "Demonstrate principles of medical imaging (DICOM, volume rendering) and apply them in XR visualization. 5. Apply design, evaluation, and clinical translation principles for XR-based healthcare applications."
+  ],
+  "outcomes": [
+    "Explain XR hardware/software pipelines, Unity fundamentals, and safety/ethical aspects in healthcare VR.",
+    "Acquire and analyze EEG/fNIRS/motion data during VR tasks, and interpret physiological responses.",
+    "Implement locomotion, haptics, and robotic rehabilitation tasks in Unity with appropriate evaluation metrics.",
+    "Apply DICOM-based visualization techniques in XR to aid clinical understanding and patient education.",
+    "Design, evaluate, and critique immersive healthcare applications using usability metrics and study designs.",
+    "Propose and prototype an XR mini-project demonstrating translational potential in healthcare."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of XR & Human Factors in Healthcare",
+      "hours": 9,
+      "topics": "XR taxonomy (VR/AR/MR), presence and immersion, simulator fidelity; Displays (HMD, 3D monitor), tracking methods, controllers; Unity fundamentals: scenes, prefabs, physics, UI, build pipeline; Safety, ethics, accessibility, infection control in clinical XR."
+    },
+    {
+      "n": 2,
+      "title": "Biosignals and Sensing for Immersive Health",
+      "hours": 9,
+      "topics": "EEG basics (montages, alpha/beta, artifacts), fNIRS basics (HbO/HbR, optode placement), EMG basics; Motion capture for biomechanics; gait parameters; Unity LSL integration; Data privacy, consent, and governance for biosignals."
+    },
+    {
+      "n": 3,
+      "title": "Interaction, Haptics and Rehab Robotics",
+      "hours": 9,
+      "topics": "Locomotion methods (teleport, continuous, treadmill) and cybersickness mitigation; Haptic feedback and robot-assisted rehab tasks; Fitts’ Law and throughput; Unity-hardware I/O; safety protocols."
+    },
+    {
+      "n": 4,
+      "title": "Medical Imaging and Visualization in XR",
+      "hours": 8,
+      "topics": "Introduction to DICOM, metadata, privacy and ethics; Volume rendering, segmentation, and color mapping; 3D visualization of anatomy and physiology in XR."
+    },
+    {
+      "n": 5,
+      "title": "Design, Evaluation and Clinical Translation",
+      "hours": 8,
+      "topics": "User-centered design for clinical XR applications; Study designs, usability metrics (SUS, UEQ), cybersickness measurement; Regulatory, risk management, cost considerations in XR deployment."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Jerald J. 2015, \"The VR Book: Human-Centered Design for Virtual Reality\", Morgan & Claypool, 1st Edition, 2015",
+    "Joe Hocking, \"Unity in Action\", Manning, 2nd Edition, 2018"
+  ],
+  "references": [
+    "Rangayyan R. , \"Biomedical Signal Analysis (selected chapters).\", Wiley, 3rd Edition, 2024"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Final Assessment Test, Course Based Design Project, Case Study"
+  ]
+}

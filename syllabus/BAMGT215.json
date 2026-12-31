@@ -1,0 +1,75 @@
+{
+  "code": "BAMGT215",
+  "title": "Emotional Intelligence",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Develop a comprehensive understanding of the core concepts, models, and assessment frameworks related to emotions, emotional intelligence, and emotional competencies.",
+    "Cultivate self-awareness, self-regulation, and self-management abilities to effectively recognize and manage emotions such as anxiety, fear, and anger in personal and professional contexts.",
+    "Enhance interpersonal effectiveness by fostering empathy, compassion, communication, and conflict management skills essential for teamwork, leadership, and organizational learning."
+  ],
+  "outcomes": [
+    "Explain the fundamentals and models of emotional intelligence.",
+    "Examine emotional intelligence measurement and development strategies.",
+    "Demonstrate self-awareness and self-regulation skills to effectively manage personal emotions and behaviors.",
+    "Analyze social competence for teamwork and change adaptation.",
+    "Evaluate different strategies for measuring and developing emotional intelligence at workplace."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Emotional Intelligence",
+      "hours": 8,
+      "topics": "Meaning and importance of Emotional Intelligence in professional success - Historical Development of Emotional Intelligence - Application of Intelligence and EI."
+    },
+    {
+      "n": 2,
+      "title": "Emotional Intelligence Measurement and Development",
+      "hours": 8,
+      "topics": "Models of emotional intelligence: Ability, Trait and Mixed - Measures of emotional intelligence - Strategies to enhance EI - Managing aggression and depression."
+    },
+    {
+      "n": 3,
+      "title": "Personal Competence",
+      "hours": 9,
+      "topics": "Self-awareness - Self-regulation - Motivation - Self-management: Managing emotions, anxiety, fear, and anger."
+    },
+    {
+      "n": 4,
+      "title": "Social Competence",
+      "hours": 9,
+      "topics": "Social Skills - Empathy - EI and Social Intelligence - Adapting to Change."
+    },
+    {
+      "n": 5,
+      "title": "Emotional Intelligence at workplace",
+      "hours": 9,
+      "topics": "EI to enhance Communication - EI and Leadership - Applying EI best practices to specific workplace scenarios."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "AI and EI - Measuring EI with Modern Tools: apps, psychometrics and workplace analytics."
+    }
+  ],
+  "textbooks": [
+    "Goleman, D. , \"Emotional Intelligence: Why It Can Matter More Than IQ\", Bloomsbury Publishing, 24th Edition, 2020",
+    "Bradberry, T., & Greaves, J. , \"Emotional Intelligence 2.0\", TalentSmart, 1st Edition, 2009"
+  ],
+  "references": [
+    "Goleman, D., Boyatzis, R., & McKee, A. , \"Primal Leadership: Unleashing the Power of Emotional Intelligence\", Harvard Business Review Press, 1st Edition, 2013",
+    "David, S. , \"Emotional Agility: Get Unstuck, Embrace Change, and Thrive in Work and Life \", Avery, 1st Edition, 2016",
+    "Brackett, M. A. , \"Permission to Feel: Unlocking the Power of Emotions to Help Our Kids, Ourselves, and Our Society Thrive\", Celadon Books, 1st Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Group Discussion, Case Study"
+  ]
+}

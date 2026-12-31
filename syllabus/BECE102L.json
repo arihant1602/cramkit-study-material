@@ -1,0 +1,88 @@
+{
+  "code": "BECE102L",
+  "title": "Digital Systems Design",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Provide an understanding of Boolean algebra and logic functions.",
+    "Develop the knowledge of combinational and sequential logic circuit design.",
+    "Design and model the data path circuits for digital systems.",
+    "Establish a strong understanding of programmable logic.",
+    "Enable the student to design and model the logic circuits using Verilog HDL."
+  ],
+  "outcomes": [
+    "Optimize the logic functions using and Boolean principles and K-map.",
+    "Model the Combinational and Sequential logic circuits using Verilog HDL.",
+    "Design the various combinational logic circuits and data path circuits.",
+    "Analyze and apply the design aspects of sequential logic circuits.",
+    "Analyze and apply the design aspects of Finite state machines.",
+    "Examine the basic architectures of programmable logic devices."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Digital Logic",
+      "hours": 8,
+      "topics": "Boolean Algebra: Basic definitions, Axiomatic definition of Boolean Algebra, Basic Theorems and Properties of Boolean Algebra, Boolean Functions, Canonical and Standard Forms, Simplification of Boolean functions. Gate-Level Minimization: The Map Method (K-map up to 4 variable), Product of Sums and Sum of Products Simplification, NAND and NOR Implementation. Logic Families: Digital Logic Gates, TTL and CMOS logic families."
+    },
+    {
+      "n": 2,
+      "title": "Verilog HDL",
+      "hours": 5,
+      "topics": "Lexical Conventions, Ports and Modules, Operators, Dataflow Modelling, Gate Level Modelling, Behavioural Modeling, Test Bench."
+    },
+    {
+      "n": 3,
+      "title": "Design of Combinational Logic Circuits",
+      "hours": 8,
+      "topics": "Design Procedure, Half Adder, Full Adder, Half Subtractor, Full Subtractor, Decoders, Encoders, Multiplexers, De-multiplexers, Parity generator and checker, Applications of Decoder, Multiplexer and De-multiplexer. Modeling of Combinational logic circuits using Verilog HDL."
+    },
+    {
+      "n": 4,
+      "title": "Design of data path circuits",
+      "hours": 6,
+      "topics": "N-bit Parallel Adder/Subtractor, Carry Look Ahead Adder, Unsigned Array Multiplier, Booth Multiplier, 4-Bit Magnitude comparator. Modeling of data path circuits using Verilog HDL."
+    },
+    {
+      "n": 5,
+      "title": "Design of Sequential Logic Circuits",
+      "hours": 8,
+      "topics": "Latches, Flip-Flops - SR, D, JK & T, Buffer Registers, Shift Registers - SISO, SIPO, PISO, PIPO, Design of synchronous sequential circuits: state table and state diagrams, Design of counters: Modulo-n, Johnson, Ring, Up/Down, Asynchronous counter. Modeling of sequential logic circuits using Verilog HDL."
+    },
+    {
+      "n": 6,
+      "title": "Design of FSM",
+      "hours": 4,
+      "topics": "Finite state Machine(FSM):Mealy FSM and Moore FSM , Design Example : Sequence detection, Modeling of FSM using Verilog HDL."
+    },
+    {
+      "n": 7,
+      "title": "Programmable Logic Devices",
+      "hours": 4,
+      "topics": "Types of Programmable Logic Devices: PLA, PAL, CPLD, FPGA Generic Architecture."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "M. Morris Mano and Michael D. Ciletti, Digital Design: With an Introduction to the Verilog HDL and System Verilog, 2018, 6th Edition, Pearson Pvt. Ltd."
+  ],
+  "references": [
+    "Ming-Bo Lin, Digital Systems Design and Practice: Using Verilog HDL and FPGAs, 2015, 2nd Edition, Create Space Independent Publishing Platform.",
+    "Samir Palnitkar, Verilog HDL: A Guide to Digital Design and Synthesis, 2009, 2nd edition, Prentice Hall of India Pvt. Ltd.",
+    "Stephen Brown and ZvonkoVranesic, Fundamentals of Digital Logic with Verilog Design, 2013, 3rd Edition, McGraw-Hill Higher Education."
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz and Final Assessment Test"
+  ]
+}

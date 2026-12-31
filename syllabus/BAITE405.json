@@ -1,0 +1,75 @@
+{
+  "code": "BAITE405",
+  "title": "Artificial Intelligence Ethics and Governance",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To gain a comprehensive understanding of ethical principles, frameworks, regulations, and governance in AI",
+    "To examine the ethical challenges of AI in various domains",
+    "To evaluate the societal implications of AI technologies by emphasizing key issues"
+  ],
+  "outcomes": [
+    "Understanding of key ethical frameworks, regulations, and policies related to AI ethics and governance",
+    "Assess the role of technology in shaping human values, behaviors, and societal norms",
+    "Understand the normative ethical theories and apply them to evaluate the ethical implications of AI systems",
+    "Examine the potential risks of super-intelligent AI, existential threats, and challenges in controlling advanced AI systems",
+    "Evaluate the emerging trends, challenges, and regulatory developments in AI governance"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to AI Ethics",
+      "hours": 8,
+      "topics": "History of AI Ethics - Bottom Up and Top - Down Approaches to AI Ethics – Frequent Criticism of Ethics -The Boundaries and Limits of Ethics – Developing Ethical Autonomy - The Rise of AI Ethics – Ethical Questions in AI Currently Receiving Attention – AI Ethics, Law, Policy, Regulation, and Ethics Guidance – Case Study - An Indigenous AI Report."
+    },
+    {
+      "n": 2,
+      "title": "Applied Ethics",
+      "hours": 9,
+      "topics": "AI as a Technology – Comparing AI to Humans – Introduction to Philosophy of Technology – The Implicit Values of Technology – Communication Through New Technologies - Methods in Applied Ethics – Challenges from AI for Methodology in Applied Ethics – Applied ethics in Self-Driving Cars."
+    },
+    {
+      "n": 3,
+      "title": "Humans and Machines",
+      "hours": 9,
+      "topics": "Human and Intelligent Machines - Underlying Values – The Nature and the Value of Intelligence -Values Underlying the Use of Data – Human Nature - Boundaries and Limits - Normative Ethical Theories - Deontological - Utilitarianism - Virtue Ethics - Consequentialism - Application of ethical theories to AI systems - Healthcare, and Robotics"
+    },
+    {
+      "n": 4,
+      "title": "AI for Social Good",
+      "hours": 8,
+      "topics": "AI in the Workplace – AI, Employment and Unemployment and Future Visions – Super-intelligence, Existential Risk , and the Control Problem – Long-termism in AI; The Moral Status of AI and Robot Rights - Machines as Moral Agents - Design of Ethical AI systems in Finance, and Manufacturing Ethical implications of AI-powered decision-making."
+    },
+    {
+      "n": 5,
+      "title": "AI Governance",
+      "hours": 9,
+      "topics": "The Current State of AI Governance and Model Risk Management – Aligning AI Strategy and Governance – Designing a Well – Governed AI Lifecycle Model – Establish AI Governance, Data Governance - Data privacy laws (GDPR, CCPA, AI Act) and their impact on AI, IT and Cyber security Governance – AI Model Risk Management – Designing AI Governance Framework"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Paula Boddington, \"AI Ethics: A Textbook\", Springer Nature Singapore, 1st Edition, 2023",
+    "James Sayles, \"Principles of AI Governance and Model Risk Management\", Apress Berkeley, 1st Edition, 2024"
+  ],
+  "references": [
+    "Luciano Floridi, \"Ethics, Governance, and Policies in Artificial Intelligence\", Springer International Publishing, 1st Edition, 2021",
+    "Wallach W., & Allen C., \"Moral machines: Teaching robots right from wrong\", Oxford University Press, 1st Edition, 2009",
+    "Mitchell M. , \"Artificial intelligence: A guide for thinking humans\", Farrar, Straus, and Giroux, 1st Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar"
+  ]
+}

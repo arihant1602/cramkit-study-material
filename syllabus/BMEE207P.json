@@ -1,0 +1,74 @@
+{
+  "code": "BMEE207P",
+  "title": "Kinematics & Dynamics of Machines Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BMEE201L",
+  "objectives": [
+    "To impart practical skills in analyzing different mechanism.",
+    "To familiarize the use of cams and gears.",
+    "To demonstrate the importance of governors and gyroscopes."
+  ],
+  "outcomes": [
+    "Determine the kinematic behaviour of various planar mechanisms.",
+    "Analyse the free, forced, and damped vibration of different systems.",
+    "Investigate the performance of various governors and the gyroscope."
+  ],
+  "experiments": [
+    {
+      "text": "Study of different planar mechanisms"
+    },
+    {
+      "text": "Determination of the Coriolis component of acceleration"
+    },
+    {
+      "text": "Kinematic analysis of gear and gear train"
+    },
+    {
+      "text": "Cam synthesis and jump phenomenon"
+    },
+    {
+      "text": "Determination of the natural vibration of the spring mass system"
+    },
+    {
+      "text": "Determination of the free torsional vibration of two rotor system"
+    },
+    {
+      "text": "Determination of the radius of gyration of bifilar & trifilar system"
+    },
+    {
+      "text": "Determination of the critical speed of the whirling shafts with different fixings"
+    },
+    {
+      "text": "Determination of equilibrium speeds of Watt governor"
+    },
+    {
+      "text": "Determination of equilibrium speeds of Porter governor"
+    },
+    {
+      "text": "Determination of equilibrium speeds of Hartnell governor"
+    },
+    {
+      "text": "Determination of gyroscopic couple acting on a rotating disc"
+    }
+  ],
+  "textbooks": [
+    "Rattan S. S, Theory of Machines, Tata McGraw Hill, 2019.",
+    "Lab Manual prepared by course faculty members."
+  ],
+  "references": [
+    "Joseph Edward Shigley and John Joseph Uicker Jr., Theory of Machines and Mechanisms SI Edition, 2014, Oxford University Press",
+    "Norton R. L, Kinematics and Dynamics of Machinery, 2017, McGraw-Hill Education",
+    "Norton R. L, Design of Machinery, An Introduction to the Synthesis and Analysis of Mechanisms and Machines, 2019, McGraw-Hill Higher Education"
+  ],
+  "evaluation": [
+    "Viva-voce examination, Lab performance & FAT"
+  ]
+}

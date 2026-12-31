@@ -1,0 +1,86 @@
+{
+  "code": "BCLE214L",
+  "title": "Global Warming",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Learn atmospheric dynamics and transport of heat.",
+    "Evaluate climate changes using models and predict global warming.",
+    "Acquire the concept of mitigation measures for global warming."
+  ],
+  "outcomes": [
+    "Understand the principles of atmospheric dynamics and demonstrate the intimidations of global warming at global and regional level.",
+    "Understand the need for mitigation and vulnerability assessment of regional and global warming.",
+    "Critically evaluate the scientific insights of the IPCC, global policies on global warming and mitigation.",
+    "Develop climatic models to predict global warming.",
+    "Relate knowledge of science and engineering for mitigation of global warming."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 5,
+      "topics": "Introduction to global warming–Significance of ozone in environment–Depletion of ozone layer-Greenhouse gases-Vienna convention and Montreal protocol-Role of hydrological cycle with greenhouse gases-Carbon cycle."
+    },
+    {
+      "n": 2,
+      "title": "Characteristics of atmosphere and its effects",
+      "hours": 8,
+      "topics": "Physical and chemical characteristics of atmosphere-Biogeochemistry-Atmospheric stability- Temperature profile of the atmosphere–Temperature inversion effects–Isobaric heating and cooling–Adiabatic lapse rates-Radiation, convection and advections-Sun & solar radiation– Energy balance–Terrestrial radiation and the atmosphere."
+    },
+    {
+      "n": 3,
+      "title": "Elements of global warming",
+      "hours": 7,
+      "topics": "Total carbon dioxide emissions by energy sector–industrial, commercial, transportation, residential–Impacts–air quality, hydrology, green space–Causes of global and regional climate change–Changes in patterns of temperature, precipitation and sea level rise– Greenhouse effect."
+    },
+    {
+      "n": 4,
+      "title": "Impacts of global warming",
+      "hours": 7,
+      "topics": "Roots of global warming-Temperature alteration in the atmosphere-Melting of ice Pole-sea level rise-Impacts on Ecosystem–Water Resources-Methods and Scenarios–Uncertainties in the impacts of global warming–Risk of irreversible changes –Vulnerability assessment."
+    },
+    {
+      "n": 5,
+      "title": "Forecasting global warming with climate change models",
+      "hours": 6,
+      "topics": "Developing climate models–Climate system model–Climate simulation and drift–Evaluation of climate model simulation–Regional (RCM)–Global (GCM)–Global average response to warming–Climate change observed to date."
+    },
+    {
+      "n": 6,
+      "title": "Global Policies and regulations towards global warming",
+      "hours": 5,
+      "topics": "National and national legislative frameworks–UNFCCC–IPCC–Kyoto protocol–Kyoto mechanisms, clean development mechanisms, IPCC details and actions–Carbon credits- International and Regional cooperation."
+    },
+    {
+      "n": 7,
+      "title": "Mitigation measures of global warming",
+      "hours": 5,
+      "topics": "Carbon sequestration and Carbon capture and storage (CCS)-Clean development mechanism (CDM)–Carbon trading-Future clean technology–Renewable and alternative energy, Green building, eco-friendly plastic."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Robin Moilveen, Fundamentals of weather and climate, 2010, Second Edition, Oxford University Press, UK.",
+    "Neelin David J, Climate Change and Climate Modelling, 2011, First Edition, Cambridge University Press, UK."
+  ],
+  "references": [
+    "Thomas Stocker, Introduction to Climate Modelling, Advances in Geophysical and Environmental Mechanics and Mathematics. 2011, Springer, UK.",
+    "Robert T. Watson, Marufu C. Zinyowera, Impacts, Richard H. Moss, Adaptation and mitigation of climate change-Scientific Technical Analyses, 1996, Cambridge University Press, Cambridge, USA.",
+    "J.M. Wallace, P.V. Hobbs, Atmospheric Science, 2006, Second Edition, Elsevier / Academic Press, USA."
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz, FAT."
+  ]
+}

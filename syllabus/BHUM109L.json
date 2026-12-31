@@ -1,0 +1,88 @@
+{
+  "code": "BHUM109L",
+  "title": "Social Work and Sustainability",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the working concept of sustainability at the micro, mezzo, and macro levels of Social Work practice.",
+    "To study the relationships among the concepts of environmental, economic, use of technology, and social sustainability.",
+    "To study the interconnectedness of sustainability with social work methods, values, and ethics."
+  ],
+  "outcomes": [
+    "Describe various concepts of Social Work, sustainability and SDGs.",
+    "Attain a sense of responsibility in addressing sustainable goals in developing a better society.",
+    "Discuss the policies and programs from global perspectives.",
+    "Develop skills to work in the community with people of diversity.",
+    "Evaluate policies of social development and human welfare services.",
+    "Design, develop and implement programs and policies for the better world."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Social Work Education and Practice",
+      "hours": 5,
+      "topics": "Sustainability in the Social Work profession - Principles – Methods - Ethics – Values – Strategies for sustainable community development – Social theory –Social-Ecological practice Model."
+    },
+    {
+      "n": 2,
+      "title": "Social Work, Ecology, and Social Justice",
+      "hours": 5,
+      "topics": "Social Work and Ecological Approaches - Human rights Violations – Rights-based approach - Restorative Approaches in Social Work - Case Studies - Role of the Social Worker in achieving sustainability."
+    },
+    {
+      "n": 3,
+      "title": "Sustainability and Vulnerability",
+      "hours": 6,
+      "topics": "Introduction -Principles - Limitations - Challenges - Transdisciplinary approach to sustainability and vulnerability –Interlink of Sustainability and vulnerability."
+    },
+    {
+      "n": 4,
+      "title": "Theories in Sustainability",
+      "hours": 8,
+      "topics": "Theories: Social Capital theory and Mobilization - Bottom of the pyramid approach - Humanistic sustainability theory – Social Economy theory."
+    },
+    {
+      "n": 5,
+      "title": "Pillars of Sustainability",
+      "hours": 8,
+      "topics": "Pillars: Social – Economic – Environmental – Cultural - Political - Security aspects."
+    },
+    {
+      "n": 6,
+      "title": "Sustainable Developmental Goals – I",
+      "hours": 6,
+      "topics": "Goal 1: No Poverty - Goal 2: Zero Hunger - Goal 3: Good Health and Well-Being - Goal 4: Quality Education - Goal 5: Gender Equality - Goal 6: Clean Water And Sanitation - Goal 7: Affordable And Clean Energy - Goal 8: Decent Work and Economic Growth."
+    },
+    {
+      "n": 7,
+      "title": "Sustainable Developmental Goals – II",
+      "hours": 5,
+      "topics": "Goal 9: Industry, Innovation, And Infrastructure - Goal 10: Reduced Inequality - Goal 11: Sustainable Cities And Communities - Goal 12: Responsible Consumption And Production - Goal 13: Climate Action - Goal 14: Life Below Water - Goal 15: Life on Land - Goal 16: Peace and Justice Strong Institutions - Goal 17: Partnerships to achieve the goa.l"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Dominelli, Lena, 2018, Green Social Work: From Environmental Crises to Environmental Justice: Rawat Publications, India",
+    "Walter Leal Filho, UbiratãTortato, Fernanda Frankenberger (2021), Integrating Social Responsibility and Sustainable Development - Addressing Challenges and Creating Opportunities, springer publication."
+  ],
+  "references": [
+    "Parker, Jonathan (2021), Social Work Practice Assessment, Planning, Intervention and Review, 6th Edition, Sage Publication.",
+    "Heslop, Philip &Meredith, Cathryn (2020), Social Work Theory in Practice, SAGE Publications Ltd.",
+    "Rao, Bhaskara N (2019), Sustainable Good Governance, Development and Democracy, Sage Publication.",
+    "IFSW (2018), Social Work Statement of ethical principles. International Federation of Social Workers, Rheinfelden, Switzerland."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Quizzes, Assignment, Final Assessment Test"
+  ]
+}

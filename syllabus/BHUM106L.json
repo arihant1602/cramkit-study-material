@@ -1,0 +1,86 @@
+{
+  "code": "BHUM106L",
+  "title": "Principles of Sociology",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To develop awareness on sociological perspectives and sociological concepts.",
+    "To introduce students to the basic social processes of society, social institutions and patterns of social behavior.",
+    "To explore and understand sociology not merely as a social science discipline but as a distinctive branch of knowledge."
+  ],
+  "outcomes": [
+    "Define sociology as a discipline and differentiate from other disciplines.",
+    "Discuss the field of sociology, major concepts and vocabulary.",
+    "Explain the relevance of socialization, groups, and institution’s influence and constrain on individual agency.",
+    "Interpret the structural distinctions of caste and class within social dynamics.",
+    "Analyze various social phenomena through the lens of sociological perspectives.",
+    "Develop and prescribe models and solutions to address societal issues."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Sociology",
+      "hours": 6,
+      "topics": "Definition – Nature -Scope - Field - Importance - Relationship with other Social Sciences."
+    },
+    {
+      "n": 2,
+      "title": "Sociological Concepts",
+      "hours": 7,
+      "topics": "Society - Community-Association -Institution - Social Process - Social Structure- Role and Status."
+    },
+    {
+      "n": 3,
+      "title": "Culture",
+      "hours": 5,
+      "topics": "Meaning– Characteristics – Functions - Elements - Cultural Lag - Culture and Civilization."
+    },
+    {
+      "n": 4,
+      "title": "Socialization",
+      "hours": 6,
+      "topics": "Meaning - Socialization as a Process - Factors - Importance – Agents – Types –Adult Socialization."
+    },
+    {
+      "n": 5,
+      "title": "Social Groups",
+      "hours": 6,
+      "topics": "Meaning – Characteristics - Importance- Types: Primary group and Secondary group-In-group and Out-group-Reference group."
+    },
+    {
+      "n": 6,
+      "title": "Social Institutions",
+      "hours": 6,
+      "topics": "Marriage – Family – Education – Economics – Polity and Religion."
+    },
+    {
+      "n": 7,
+      "title": "Social Stratification",
+      "hours": 7,
+      "topics": "Meaning – Characteristics – Functions – Types. Caste system: Meaning – Factors - Characteristics – Origin – Functions and Changes. Social Class: Meaning – Nature – Differences between Caste and Class."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Richard T. Schaefer (2021), Sociology – A Brief Introduction, McGraw Hill; 13th Edition.",
+    "Antony Giddens and Philip W. Sutton (2017), Sociology, Atlantic Publishers & Distributors Pvt. Ltd; 8th Edition."
+  ],
+  "references": [
+    "C.N. Shankar Rao (2019), Sociology: Principles of Sociology: With an Introduction to Social Thoughts, S Chand & Company Ltd.",
+    "Haralmbos, M. & Holborn (2022), Sociology: Themes and Perspectives, Collins Publishers, 8th Edition."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Quizzes, Assignment, Final Assessment Test"
+  ]
+}

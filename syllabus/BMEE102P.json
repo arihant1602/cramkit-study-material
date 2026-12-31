@@ -1,0 +1,112 @@
+{
+  "code": "BMEE102P",
+  "title": "Engineering Design Visualisation Lab",
+  "credits": 2,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lecture": 60,
+    "lab": 60
+  },
+  "objectives": [
+    "Understand the importance of basic concepts and principles of engineering drawing for representing engineering components, sections, views by graphical representation using CAD.",
+    "Enable the students with various concepts like dimensioning, conventions and standards related to working drawings in order to become professionally efficient.",
+    "Develop the ability to communicate with others through the language of technical drawing and sketching.",
+    "Apply the standards for the use of international and traditional units for technical drawing."
+  ],
+  "outcomes": [
+    "Apply BIS and ISO standards in engineering drawing.",
+    "Graphically construct two dimensional drawing for engineering applications.",
+    "Draw projections of point, lines, solids, sections of solids for regular polyhedrons and solids of revolutions using computer aided drawing.",
+    "Visualize geometrical solids in 3D space through orthographic and isometric projections."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Engineering Drawing",
+      "hours": 8,
+      "topics": "Introduction to Engineering Drawing, Drawing instruments, Drawing standards (BIS), Lettering in engineering, Sheet layout, elements of dimensioning - systems of dimensioning."
+    },
+    {
+      "n": 2,
+      "title": "Free Hand Sketching",
+      "hours": 8,
+      "topics": "Free hand sketching- Pictorial representation of engineering objects – representation of three dimensional objects in two dimensional media – need for multiple views – developing visualization skills through free hand sketching of three dimensional objects."
+    },
+    {
+      "n": 3,
+      "title": "Orthographic Projection",
+      "hours": 8,
+      "topics": "Introduction to projections: General principles of orthographic projection – first angle projection – layout of views - Projection of Points, Projection of lines. 2D drawing using CAD."
+    },
+    {
+      "n": 4,
+      "title": "3D modelling and Projections",
+      "hours": 12,
+      "topics": "Projection of Solids: Classification of solids, Projection of solids in simple position-Solid Modelling.\nSections of Solids: Right regular solids and auxiliary views for the true shape of the sections.\nDevelopment of Surfaces, Intersection of Solids: Intersection of two solids."
+    },
+    {
+      "n": 5,
+      "title": "Isometric Projection and Perspective Projection",
+      "hours": 8,
+      "topics": "Isometric View/Projection: Isometric scales, Isometric projections of simple and combination of solids. Conversion of pictorial view into orthographic Projection- 2D drawing from 3D drawing – Missing views.\nPerspective Projection: Orthographic representation of a perspective views."
+    },
+    {
+      "n": 6,
+      "title": "Orthographic Projection into Isometric view",
+      "hours": 8,
+      "topics": "Conversion of Orthographic projection into isometric view- 3D modelling from 2D drawing."
+    },
+    {
+      "n": 7,
+      "title": "Project on Product Development",
+      "hours": 8,
+      "topics": "Project on a product development related to any engineering application."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Free Hand Sketching"
+    },
+    {
+      "text": "2D drafting using CAD software"
+    },
+    {
+      "text": "Dimensioning of 2D figures"
+    },
+    {
+      "text": "Projection of points and lines -2D drafting"
+    },
+    {
+      "text": "Projection of solids in simple position- 3D modelling"
+    },
+    {
+      "text": "Section of solids- 3D modelling"
+    },
+    {
+      "text": "Conversion of pictorial drawing into orthographic projection-CAD"
+    },
+    {
+      "text": "Conversion of orthographic projection into isometric view-CAD"
+    },
+    {
+      "text": "Engineering design and visualization of an engineering product -|"
+    },
+    {
+      "text": "Engineering design and visualization of an engineering product -l"
+    }
+  ],
+  "textbooks": [
+    "Venugopal K and Prabhu Raja V, Engineering Graphics, New AGE International Publishers, 2018."
+  ],
+  "references": [
+    "Bhatt N. D., Engineering Drawing, Charotar Publishing House Pvt. Ltd, 2019. Randy H. Shih, SOLIDWORKS 2021 and Engineering Graphics - An Integrated 5\nApproach, SDC Publications, 2021.\nDennis K. Lieu, Sheryl A. Sorby, Visualization, Modeling, and Graphics for 3 \"\nEngineering Design, Delmar, Cengage Learning, 2009.\nNatarajan.K.V,A Textbook of Engineering Graphics, Dhanalakshmi Publishers, 4\nChennai, 2015."
+  ],
+  "evaluation": [
+    "Examination and evaluation is done for CAD exercises. Continuous assessments in terms of CAD exercises, models / products designed and created; FAT & Oral examination"
+  ],
+  "scanned": true
+}

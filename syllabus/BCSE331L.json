@@ -1,0 +1,86 @@
+{
+  "code": "BCSE331L",
+  "title": "Exploratory Data Analysis",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "The course introduces the methods for data preparation and data understanding.",
+    "It covers essential exploratory techniques for understanding multivariate data by summarizing it through statistical and graphical methods.",
+    "Supports to summarize use of predictive analytics, data science and data visualization."
+  ],
+  "outcomes": [
+    "Handle missing data in the real world data sets by choosing appropriate methods.",
+    "Summarize the data using basic statistics. Visualize the data using basic graphs and plots.",
+    "Identify the outliers if any in the data set.",
+    "Choose appropriate feature selection and dimensionality reduction.",
+    "Apply Techniques for handling multi-dimensional data."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Exploratory Data Analysis",
+      "hours": 4,
+      "topics": "Introduction to Exploratory Data Analysis (EDA) –Steps in EDA, Data Types: Numerical Data – Discrete data, continuous data – Categorical data – Measurement Scales: Nominal, Ordinal, Interval, Ratio – Comparing EDA with classical and Bayesian Analysis – Software tools for EDA."
+    },
+    {
+      "n": 2,
+      "title": "Data Transformation",
+      "hours": 4,
+      "topics": "Transformation Techniques: Performing data deduplication - replacing values – Discretization and binning. Introduction to Missing data, handling missing data: Traditional methods - Maximum Likelihood Estimation."
+    },
+    {
+      "n": 3,
+      "title": "Correlation Analysis and Time Series Analysis",
+      "hours": 4,
+      "topics": "Types of analysis: Univariate analysis - bivariate analysis - multivariate analysis. Time Series Analysis (TSA): Fundamentals of TSA - characteristics of TSA – Time based indexing - visualizing time series – grouping time series data - resampling time series data."
+    },
+    {
+      "n": 4,
+      "title": "Data Summarization and Visualization",
+      "hours": 4,
+      "topics": "Statistical summary measures, data elaboration, 1-D Statistical data analysis, 2-D Statistical data Analysis, contingency tables, n-D Statistical data analysis. Visualization: Scatter plots – Dot charts - Bar plots."
+    },
+    {
+      "n": 5,
+      "title": "Clustering Algorithms",
+      "hours": 4,
+      "topics": "Introduction to Spectral clustering – Document clustering – Minimum Spanning Tree clustering. Overview of Model-based clustering – Expectation-Maximization algorithm – Hierarchical Agglomerative model-based clustering. Outlier detection using Clustering."
+    },
+    {
+      "n": 6,
+      "title": "Dimensionality Reduction",
+      "hours": 4,
+      "topics": "Linear Methods: Principal Component Analysis (PCA) – Singular Value Decomposition – Factor Analysis -Intrinsic Dimensionality. Non Linear methods: Multidimensional Scaling – Manifold Learning – Self-Organizing Maps."
+    },
+    {
+      "n": 7,
+      "title": "Model Development and Evaluation",
+      "hours": 4,
+      "topics": "Constructing linear regression model – evaluation – computing accuracy – understanding accuracy. Understanding reinforcement learning: Difference between supervised and reinforcement learning – Applications of reinforcement learning."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Suresh Kumar Mukhiya, Usman Ahmed, “Hands-On Exploratory Data Analysis with Python” 1st Edition, 2020, Packt Publishing.",
+    "Martinez, W , Martinez A & J.L. Solka : Exploratory Data Analysis with MATLAB, CRC Press, A Chapman & Hall Book, 3rd Edition, 2017"
+  ],
+  "references": [
+    "Michael Jambu, “Exploratory and multivariate data analysis”, 1991, 1st Edition, Academic Press Inc.",
+    "Charu C. Aggarwal, “Data Mining The Text book”, 2015, Springer.",
+    "Craig K. Enders, “Applied Missing Data Analysis”, 2010, 1st Edition, The Guilford Press."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT / Project"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "code": "BAITE308",
+  "title": "Explainable Artificial Intelligence and Trustworthy ML",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To learn the concepts of explainability, interpretability, and transparency in AI and ML",
+    "To design AI systems towards clear insights in decision-making process",
+    "To build and assess the trustworthy machine learning models with focus on privacy, fairness, interpretability, and robustness"
+  ],
+  "outcomes": [
+    "Gain the theoretical foundations of explainability in AI",
+    "Design explainable machine learning models using both global and local interpretability methods",
+    "Apply XAI techniques on complex ML and deep learning models",
+    "Analyze the privacy vulnerabilities in machine learning models",
+    "Evaluate model robustness against the challenges"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Landscape of Explainable AI",
+      "hours": 8
+    },
+    {
+      "n": 2,
+      "title": "Model Agnostic Methods for XAI",
+      "hours": 8
+    },
+    {
+      "n": 3,
+      "title": "Explainable Deep Learning Models",
+      "hours": 9
+    },
+    {
+      "n": 4,
+      "title": "Trustworthy Machine Learning",
+      "hours": 9
+    },
+    {
+      "n": 5,
+      "title": "Robustness of Trustworthy ML",
+      "hours": 9
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "sections": [
+    {
+      "title": "Topics (VIT printed these out of order)",
+      "text": "Global Explanations - Permutation Importance and Partial Dependence Plot - Local Explanations - XAI with Shapley Additive explanations - The Road to KernelSHAP - Shapley Formula and Shapley Values - Local Linear Surrogate Models (LIME) - KernelSHAP and Interactions - A Faster SHAP for Boosted Trees - TreeShap - A Naïve Criticism to SHAP\n\nExplainable AI - Examples - Machine Learning and XAI - Explainabilityand Interpretability - Machine Learning Systems Explainable - Needs, Opportunities, and Challenges - Intrinsic and Post Hoc Explanations - Properties of Explanations - Intrinsic Explainable Models Agnostic Approach – Augmentations - Occlusions as an Agnostic XAI Method - Neural Networks - Saliency Maps - Opening Deep Networks - Different Layer Explanations - CAM (Class Activation Maps) and Grad-CAM - DeepShap/DeepLift - Critic of Saliency Methods - Explainability Batch Normalizing Layer by Layer- Unsupervised Methods - Making Science with Machine Learning and XAI-Auto encoders - Adversarial Machine Learning and Explainability - Proposal for a Sustainable Model of Explainable AI\nPrivacy Vectors for Machine Learning - Case studies - Types of Privacy – Methods for preserving Privacy - Fairness and Bias – Fairness and Harm Mitigation – Fairness Tool Kits - Model Explainability and Interpretability - Methods for Explaining Models and Interpreting the outputs\nEvaluating Robustness- Non-Adversarial Robustness - Adversarial Robustness- Issues in Procuring Real World Data – From Theory to Practice- Casual Machine Learning- Sparsity and Model Compression - Uncertainty Quantification - Implementation Challenges-Important Aspects of Trusts"
+    }
+  ],
+  "textbooks": [
+    "Leonida Gianfagna, Antonio Di Cecco, \"Explainable AI with Python\", Springer Nature , 1st\nEdition, 2021",
+    "Yada Pruksachatkun, Matthew McAteer, Subho Majumdar, \"Practicing Trustworthy Machine Learning\", O Reilly Media, 1st\nEdition, 2023"
+  ],
+  "references": [
+    "Christoph Molnar, \"Interpretable Machine Learning: AGuide for Making Black Box Models Explainable\", lean publishers, 3rd\nEdition, 2025"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "code": "BAITE403",
+  "title": "Cyber Threat Intelligence",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Gain expertise in Cyber Threat Intelligence (CTI) and Threat Modeling with industry frameworks to analyze and mitigate cyber threats",
+    "Acquire skills in collecting, generating, and sharing actionable threat intelligence",
+    "Understand and apply ethical practices in handling cybersecurity threats"
+  ],
+  "outcomes": [
+    "Apply CTI fundamentals, threat modeling methodologies to identify cyber threats",
+    "Acquire knowledge about the threat context and develop responses using analytical frameworks",
+    "Explore various threat intelligence sources and methods to generate.",
+    "Emphasizes the importance of ethical principles and professional standards in practical cybersecurity",
+    "Explore emerging cyber threats using case studies and attack strategies"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Threat Intelligence and Modelling",
+      "hours": 9,
+      "topics": "Cyber Threat - Cyber Threat Intelligence - Definition and Objectives of Threat Intelligence - Threat Intelligence Lifecycle - Types of Threat Intelligence- Threat Modeling methodologies including- STRIDE- DREAD- P.A.S.T.A- Trike- VAST- Attack Tree-Common - CVSS-T-MAP-OCTAVE- LINDUNN- Persona Non-Grata - HTMM and Security cards."
+    },
+    {
+      "n": 2,
+      "title": "Threat Environment and defense methods",
+      "hours": 9,
+      "topics": "Threat Classification- Risk and Vulnerability - Threat actors - Attack-Vectors, Vulnerabilities and Exploits - Indicators of Compromise (IOCs), Challenges of IOC- TTPs – Tactics - Techniques - Procedures- Cyber threat framework architecture and operating Model- Lockheed Martin's Cyber Kill Chain framework- MITRE's ATTA&CK knowledge-based framework- Diamond model of intrusion analysis framework."
+    },
+    {
+      "n": 3,
+      "title": "Threat Intelligence collection and generation",
+      "hours": 8,
+      "topics": "Hierarchy of Evidence - Understanding Intelligence - Third Party Intelligence Reports - Internal Incident Reports - Root Cause Analysis - Active Intelligence Gathering - F3EAD Cycle- D3A Process - Threat Hunting - Transforming Data into Intelligence - Sharing Intelligence - Machine Readable Intelligence - Structured Threat Information eXpression(STIX) - Trusted Automated eXchange of Indicator Information (TAXII) - MISP Standards - Incident Object Description Exchange Format (IODEF) - Measuring the Effectiveness of Generated Intelligence"
+    },
+    {
+      "n": 4,
+      "title": "Ethical and Accountability in Professional Practices",
+      "hours": 8,
+      "topics": "Holding Perpetrators to Account - Mechanisms of Attribution- Anti-Attribution Techniques - Professionalism - Notions of Professionalism - Professional Ethics - Developing a New Profession- Behaving Ethically- Legal and Ethical Environment- Managing the Unexpected."
+    },
+    {
+      "n": 5,
+      "title": "Emerging Threats and Incidents of Cyber attacks",
+      "hours": 9,
+      "topics": "Emerging Technologies - Emerging threats- Defining APTS - Tools and methods used in APT attacks - Research about APT groups and attacks -Tools and methods used by APT’s-Zero-day vulnerabilities-Defining zero-day threats-Planning against APT attacks - Case Studies - Various cyber-attack incidents"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Martin Lee , \"Cyber threat intelligence\", John Wiley and Sons, 1st Edition, 2023",
+    "Erdal Ozkaya, \"Practical Cyber Threat Intelligence: Gather, Process, and Analyze Threat Actor Motives, Targets, and Attacks with Cyber Intelligence Practices\", BPB Publications, 1st Edition, 2022"
+  ],
+  "references": [
+    "Jean Nestor M. Dahj, \"Mastering Cyber Intelligence: Gain comprehensive knowledge and skills to conduct threat intelligence for effective system defense\", Packt Publishing, 1st Edition, 2022",
+    "Lucas Clauser , Christopher Ahlberg , \"The Intelligence Handbook:A Roadmap for Building an Intelligence-Led Security Program\", CyberEdge Press, 4th Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

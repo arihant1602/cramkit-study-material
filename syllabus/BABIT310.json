@@ -1,0 +1,75 @@
+{
+  "code": "BABIT310",
+  "title": "Plant Biotechnology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BABIT103 - Cell and Molecular Biology",
+  "objectives": [
+    "Understand gene expression, regulation, protein targeting, and genome organization.",
+    "Explore various plant tissue culture techniques.",
+    "To apply biotechnological strategies for crop improvement and biopharmaceutical production through genetic enhancement of plant traits."
+  ],
+  "outcomes": [
+    "Gain a comprehensive understanding of genome organization in plants.",
+    "Explore and apply the various uses of plant tissue culture techniques.",
+    "Examine the key components and processes involved in the development of transgenic plants.",
+    "Design and develop transgenic plants with improved traits.",
+    "Utilize transgenic technology for the production of novel biomolecules in plants."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Plant Genome",
+      "hours": 6,
+      "topics": "Gene structure and gene expression; Regulation of gene expression; Locating genes: ORF Scanning; Protein targeting; Genome size and organization; Chloroplast and mitochondrial genome."
+    },
+    {
+      "n": 2,
+      "title": "Plant Tissue Culture",
+      "hours": 6,
+      "topics": "Plasticity and totipotency; Culture environment, culture media, Plant growth regulators and its applications; Culture types; Regeneration (somatic embryogenesis and organogenesis) and hardening; Applications of plant tissue culture."
+    },
+    {
+      "n": 3,
+      "title": "Plant Transformation and Vectors",
+      "hours": 12,
+      "topics": "Direct (particle bombardment; PEG mediated transformation; Electroporation; Silicon carbide fibre) and indirect gene transformation (Agrobacterium, hairy root and in planta transformation); Binary vectors; Gateway cloning a n d RNAi vectors; Promoters; Terminators; Selectable markers; Reporter genes; Gene silencing; Clean gene technology; Plastid transformation."
+    },
+    {
+      "n": 4,
+      "title": "Transgenic Plants",
+      "hours": 10,
+      "topics": "Herbicide tolerance (Glyphosate, Phosphinothricin, Imidazolinone); Pest resistance (Cry gene, copy nature strategy); Disease resistance (BASF potato); Stress tolerance (Biotic and abiotic stress); Crop yield and quality (flavr savr tomato, golden rice); Fertility restoration and transgenic plants as bioreactors."
+    },
+    {
+      "n": 5,
+      "title": "Molecular Farming",
+      "hours": 9,
+      "topics": "Carbohydrates and lipids (starch, polyfructans, bioplastics); Proteins (hirudin and insulin); Custom made antibodies; Edible vaccines; Production secondary metabolites."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Contemporary Topics"
+    }
+  ],
+  "textbooks": [
+    "Adrian Slater, N W Scott, M Fowler, 2nd edition, 2015, , \"Plant Biotechnology: The Genetic Manipulation of Plants\", Oxford University Press New Delhi India, 2nd Edition, 2015"
+  ],
+  "references": [
+    "Malik Zainul Abdin, Usha Kiran, M. Kamaluddin, Athar Ali, , \"Plant Biotechnology: Principles and Applications \", Springer Nature Singapore, 1st Edition, 2017",
+    "Suresh Kumar Gahlawat, Raj Kumar Salar, Priyanka Siwach, Joginder Singh Duhan, Suresh Kumar and Pawan Kaur, \"Plant Biotechnology: Recent Advancements and Developments \", Springer Nature Singapore, 1st Edition, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentaion"
+  ]
+}

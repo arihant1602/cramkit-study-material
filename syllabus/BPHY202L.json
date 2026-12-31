@@ -1,0 +1,98 @@
+{
+  "code": "BPHY202L",
+  "title": "Classical Mechanics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Students should understand the utility of Newtonian approach to solve advanced problems involving the dynamic motion of classical mechanical systems.",
+    "Students will be introduced about the forces, angular momentum and knowledge about the constraint.",
+    "How to use differential equations and other advanced mathematics in the solution of the problems considered in item 1.",
+    "To understand different formalisms in classical mechanics."
+  ],
+  "outcomes": [
+    "Understand basic mechanical concepts related to advanced problems involving the dynamic motion of classical mechanical systems.",
+    "Apply the notion of force along with work energy theorem and collision.",
+    "Explain Lagrangian formalism.",
+    "Understand the importance of Hamiltonian formalism.",
+    "Describe and understand the motion of planets through laws of Gravitation."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Dynamics",
+      "hours": 6,
+      "topics": "Reference frames - Inertial frames - Galilean transformations - Galilean invariance - Review of Newton's Laws of Motion - Dynamics of a system of particles - Centre of Mass - Principle of conservation of momentum - Impulse"
+    },
+    {
+      "n": 2,
+      "title": "Forces",
+      "hours": 4,
+      "topics": "Fundamental forces - Gravity - Principle of equivalence - Electrostatic force - Phenomenological forces - Contact forces, tension, normal force and friction"
+    },
+    {
+      "n": 3,
+      "title": "Work - Energy",
+      "hours": 7,
+      "topics": "Work and Kinetic Energy Theorem - Conservative and nonconservative forces - Potential Energy - Energy diagram - Stable and unstable equilibrium - Elastic potential energy - Force as gradient of potential energy - Work and Potential energy - Work done by non-conservative forces - Law of conservation of Energy"
+    },
+    {
+      "n": 4,
+      "title": "Collision",
+      "hours": 6,
+      "topics": "Momentum in collisions - KE in collision - Elastic and inelastic collisions between particles -Equal and different mass – 2D collision - Centre of Mass and Laboratory frames"
+    },
+    {
+      "n": 5,
+      "title": "Lagrangian Formalism",
+      "hours": 7,
+      "topics": "Generalized coordinates - Principle of virtual work – D' Alembert's principle - Lagrangian formulation and simple applications"
+    },
+    {
+      "n": 6,
+      "title": "Hamiltonian Formalism",
+      "hours": 7,
+      "topics": "Hamiltonian equations of motion - Cyclic coordinates - Phase space and Liouville's theorem - Comparison with Lagrangian approach"
+    },
+    {
+      "n": 7,
+      "title": "Gravitation",
+      "hours": 6,
+      "topics": "Laws of gravitation - Kepler's laws - Gravitational potential energy - Inertial and gravitational mass - Potential and field due to spherical shell and solid sphere - Geosynchronous orbits - Weightlessness - Basic idea of global positioning system (GPS) - Physiological effects on astronauts"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lecture from industry and R & D organisations"
+    }
+  ],
+  "textbooks": [
+    "Kleppner, R.J. Kolenkow, An introduction to Mechanics, 2017, 15t Edition, McGraw Hill Education, India.",
+    "H. Goldstein, Classical Mechanics, 2011, 3 Edition, Pearson Education."
+  ],
+  "references": [
+    "A. P. French, Newtonian Mechanics (MIT Introductory Physics Series), 2017, Viva Norton Student Edition, India.",
+    "C. Kittel, W. Knight, M.A. Ruderman, C. A. Helmhotz, B.J. Moyer, Mechanics: Berkeley Physics, Vol.1, 2017, 2nd Edition, McGraw Hill, India.",
+    "Resnick, Halliday and Walker, Principles of Physics, 2015, 10t Edition, Wiley, India.",
+    "D.S. Mathur and P.S. Hemne, Mechanics, 2021, S.Chand Publishing, India.",
+    "Rana and Joag, Classical Mechanics, 2017, McGraw Hill Education, India.",
+    "G.R. Fowles and G.L. Cassiday, Analytical Mechanics 2005, Cengage Learning.",
+    "R.P. Feynman, R.B. Leighton, M. Sands, Feynman Lectures, Vol. |, 2012, Pearson Education.",
+    "R. Resnick, Introduction to Special Relativity, 2007, 1 Edition, Wiley, India.",
+    "F.W. Sears, M\\W. Zemansky, H.D Young, University Physics. 2015, Student Edition, Addison Wesley.",
+    "Ronald Lane Reese, University Physics, 2003, Thomson Brooks/Cole.",
+    "J.W. Jewett, R.A. Serway, Physics for scientists and Engineers with Modern Phys., 2018, 10th Edition, Brooks/Cole.",
+    "M.R. Spiegel, Theory and Problems of Theoretical Mechanics, 2017, Tata McGraw Hill."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz and FAT"
+  ],
+  "scanned": true
+}

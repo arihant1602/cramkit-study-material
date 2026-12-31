@@ -1,0 +1,74 @@
+{
+  "code": "BAITE404",
+  "title": "Legal and Ethical Issues in Information Technology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To identify and analyze the privacy and data protection",
+    "To learn legal aspects of freedom of speech and intellectual property in cyber space",
+    "To develop critical thinking skills for ethical decision making in IT"
+  ],
+  "outcomes": [
+    "Analyse computing and information systems give rise to the ethical values",
+    "Recommend the importance of some social, legal and economic issues related to computers and the historical background of these issues",
+    "An ability to discuss the benefits offered by computing technology in freedom of speech and censorship in cyberspace areas",
+    "Understand and interpret a professional code of ethics relevant to the computing profession",
+    "Understand the need for continuing professional development in securing the digital infrastructure"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "The Internet and Ethical Values and Privacy",
+      "hours": 8,
+      "topics": "Cyber ethics and Code - Iron cage or Gateway to Utopia - Ethical Values and the Digital frontier - Postscript on Moral Theory - Floridi's Macro ethics - Normative Principles, Privacy Risks and Principles - New Technology - New Risks - Government Systems - Terminology and Principles for Managing Personal Data - Policies for Protecting Personal Data - Protecting Privacy - Technology, Markets - Rights and Laws"
+    },
+    {
+      "n": 2,
+      "title": "Information and Power Regulating and Governing Networked Technologies",
+      "hours": 8,
+      "topics": "Regulating and Governing Networked Technologies - The Internet's Architecture- Net Neutrality - The WWW - Gatekeepers and Search Engines - Social Networking- Internet Governance- Contested Sovereignty in Cyberspace - Internet Monopolies - Case studies - Professional Ethics for Computer Professionals - Protecting Personal Data - Publishing Security Vulnerabilities - Artificial Intelligence and Sentencing Criminals"
+    },
+    {
+      "n": 3,
+      "title": "Free Speech and Censorship in Cyberspace",
+      "hours": 9,
+      "topics": "Free Speech and Censorship in Cyberspace - Speech and Internet Architecture - Pornography in Cyberspace - Hate Speech - Online threats- Anonymous Speech - Government Censorship and the Fate of Political Speech - Postscript - Freedom of Speech - Communication Paradigms - Free Speech Principles - Controlling Speech in Cyberspace- Posting - Selling and leaking sensitive material - Anonymity"
+    },
+    {
+      "n": 4,
+      "title": "Intellectual Property in Cyberspace",
+      "hours": 9,
+      "topics": "Intellectual Property - Challenges in Internet and Networking Technologies- Digital Books and E-Books - Principles and Laws - Challenges in modern Technologies- the Fair Use Doctrine - Ethical Arguments about Copying - Significant Fair use Cases and Precedents - Responses to Copyright Infringement - Search Engines and Online Libraries - Free Software - Patents for Software Inventions"
+    },
+    {
+      "n": 5,
+      "title": "Securing the Digital Infrastructure",
+      "hours": 9,
+      "topics": "Securing the Digital Infrastructure - Vulnerabilities of Networked Technologies - Cybercrime - Antipiracy Architectures - Trespass - Hackers and Hacktivism - Security Measures in Cyberspace - Security measures in Cyberspace- The Encryption Challenges - A Public Policy Perspective, Encryption Disputes and Challenges - Errors - Failures and Risks- Case Study"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Spinello. R , \"Cyber Ethics: Morality and Law in Cyberspace \", Jones and Bartlett, 7th Edition, 2021",
+    "Baase. S, \"A Gift of Fire: Social, Legal, and Ethical Issues for Computing and the Internat\", Pearson, 5th Edition, 2018"
+  ],
+  "references": [
+    "Gerard O’Regan, \"Ethical and Legal Aspects of Computing: A Professional Perspective from Software Engineering\", Springer, 1st Edition, 2024",
+    "Lucian Floridi, \"The Cambridge Handbook of Information and Computer Ethics\", Cambridge University Press, 1st Edition, 2010"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

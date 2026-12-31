@@ -1,0 +1,78 @@
+{
+  "code": "BMGT109L",
+  "title": "Introduction to Intellectual Property",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Understand the concept of intellectual property (IP)",
+    "Appreciate the nature, scope, and different types of IPs, their different utilities and approaches followed to get various benefits",
+    "Understand the rationale and importance of IP in the knowledge economy",
+    "Be introduced to practical aspects of intellectual property."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to IP",
+      "hours": 5,
+      "topics": "Introduction, Concept of property, Intellectual Property (IP) and Intellectual Property Rights (IPR), Importance of IP and Competitive Advantage, Case Study I, Case Study II"
+    },
+    {
+      "n": 2,
+      "title": "Evolution of IP system",
+      "hours": 7,
+      "topics": "Legal basis and rationale behind development of IP system, Historical view of IP system in India, IP system in USA, Europe & other countries, Case study III, Case study IV"
+    },
+    {
+      "n": 3,
+      "title": "Types of IP, copyright and Trademarks",
+      "hours": 8,
+      "topics": "Major forms of IP in India and globally & Various Acts; Copyrights and related rights; Copyright registration, infringement & S. 52 of Indian Copyright Act; Case study V ; Types of trademark; Trademark registration & infringement; Case study VI"
+    },
+    {
+      "n": 4,
+      "title": "Patent and Industrial Design",
+      "hours": 5,
+      "topics": "Patent: Introduction, inventions not patentable; Patent filing in India; Conventional patent filing & PCT; patent Infringement and Enforcement"
+    },
+    {
+      "n": 5,
+      "title": "Industrial Design",
+      "hours": 5,
+      "topics": "Industrial Designs: Definition of a design; Concept of Novelty and Originality; designs not patentable; - Functional Designs; Trade secrets- conditions of protection; Geographical Indications- substantive conditions for registration; Plant Variety Protection – conditions of registration; Other Kinds of Intellectual Property; Economic and Moral Rights of Authors; Copyright in the Digital Context; IP Assignment and Licensing; Patent Rights- limited exceptions; Copyright- fair dealing"
+    },
+    {
+      "n": 6,
+      "title": "Other forms of IP",
+      "hours": 7,
+      "topics": "Semiconductor Integrated Circuits Layout Design; Geographical Indications; Protection of Plant Varieties & Farmers’ right; Trade Secrets, Traditional Knowledge; Mini project II & Tutorials"
+    },
+    {
+      "n": 7,
+      "title": "IP applications & global best practices",
+      "hours": 6,
+      "topics": "Start-ups and IP; Emerging areas in IP; Open Innovation, open-source software"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issue",
+      "hours": 2
+    }
+  ],
+  "references": [
+    "The Economic Structure of Intellectual Property Law, William M. Landes, Richard A. Posner, Harvard University Press, 2003.",
+    "Intellectual Property and Development: Theory and Practice, Rami M. Olwan, Springer",
+    "Narayanan, P (2006) Intellectual Property Law. 3rdedition. Eastern Law House",
+    "Colston, C., Middleton, K. 2004 Modern Intellectual Property Law. 2nd Edition. Cavendish Publishing Ltd",
+    "Cornish W, Llewelyn,D (2003) Intellectual Property: Patents, Copyrights, Trademarks and Allied rights. Fifth edition. Sweet and Maxwell",
+    "William M. Landes & Richard A. Posner, Indefinitely Renewable Copyright, 70 U. CHI. L. REV. Goldstein, Kitch and Perlman, 2006, Selected Statutes and International Agreements on Unfair Competition, Trademark, Copyright, and Patent",
+    "Paul Goldstein, 2002, Copyright, Patent, Trademark and Related State Doctrines: Cases and Materials on Intellectual Property Law, Revised 5th edition, New York, NY: Foundation Press, 1025 pages",
+    "T.K.Bandyopadhyay and Saurabh Bindal, “Introduction to Intellectual Property” 1st edition Eastern Book Company, 2015 Additional Reading\nWIPO - http://www.wipo.int/patents/en/"
+  ]
+}

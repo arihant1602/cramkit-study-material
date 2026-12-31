@@ -1,0 +1,76 @@
+{
+  "code": "BEEE102L",
+  "title": "Basic Electrical and Electronics Engineering",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Familiarize with various laws and theorems to solve electric and electronic circuits",
+    "Provide an overview on working principle of machines",
+    "Excel the concepts of semiconductor devices, op-amps and digital circuits"
+  ],
+  "outcomes": [
+    "Evaluate DC and AC circuit parameters using various laws and theorems",
+    "Comprehend the parameters of magnetic circuits",
+    "Classify and compare various types of electrical machines and its applications",
+    "Design basic combinational circuits in digital system",
+    "Analyze the characteristics and applications of semiconductor devices"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "DC Circuits",
+      "hours": 7,
+      "topics": "Basic circuit elements and sources; Ohms law; Kirchhoff’s laws; Series and Parallel connection of circuit elements; Star-delta transformation; Mesh current analysis; Node voltage analysis; Theorems: Thevenin's, Maximum power transfer and Superposition theorem."
+    },
+    {
+      "n": 2,
+      "title": "AC Circuits",
+      "hours": 8,
+      "topics": "Alternating voltages and currents, RMS, average, maximum values, Single Phase RL, RC, RLC series circuits, Power in AC circuits, Power Factor, Three phase balanced systems, Star and delta Connections, Electrical Safety, Fuses and Earthing."
+    },
+    {
+      "n": 3,
+      "title": "Magnetic Circuits",
+      "hours": 7,
+      "topics": "Magnetic field; Toroidal core: Flux density, Flux linkage; Magnetic circuit with airgap; Reluctance in series and parallel circuits; Self and mutual inductance; Transformer: turn ratio determination."
+    },
+    {
+      "n": 4,
+      "title": "Electrical Machines",
+      "hours": 7,
+      "topics": "Construction, working principle and applications of DC Machines, Transformers, Three phase Induction motors, synchronous generators, single phase induction motors, special machines stepper motor, universal motor and BLDC motor."
+    },
+    {
+      "n": 5,
+      "title": "Digital Systems",
+      "hours": 7,
+      "topics": "Binary arithmetic; Number base conversion; Boolean algebra: simplification of Boolean functions using K-maps; Logic gates; Design of basic combinational circuits: adders, multiplexers, de-multiplexers."
+    },
+    {
+      "n": 6,
+      "title": "Semiconductor Devices and Applications",
+      "hours": 7,
+      "topics": "Characteristics: PN junction diode, Zener diode, BJT, MOSFET; Applications: Rectifier, Voltage regulator, Operational amplifier."
+    },
+    {
+      "n": 7,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Allan R. Hambley, “Electrical Engineering -Principles & Applications”, 2019, 6th Edition, Pearson Education",
+    "V. D. Toro, Electrical Engineering Fundamentals, 2nd edition. PHI, 2014"
+  ],
+  "references": [
+    "R. L. Boylestad and L. Nashelsky, Electronic Devices and Circuit Theory, 11th edition. Item 67/4.1 - Annexure - 3 Pearson, 2012",
+    "DP Kothari & Nagrath, “Basic Electric Engineering”, 2019, Tata McGraw Hill"
+  ]
+}

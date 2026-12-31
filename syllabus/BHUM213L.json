@@ -1,0 +1,89 @@
+{
+  "code": "BHUM213L",
+  "title": "Corporate Social Responsibility",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the need and importance of Corporate Social Responsibility and Ethics",
+    "To familiarise with CSR Legislations and Responsibilities",
+    "To identify the role of NGOs in CSR"
+  ],
+  "outcomes": [
+    "Describe the concepts of Corporate Social Responsibility.",
+    "Explain and Clarify the Legal provisions of Corporate Social Responsibility.",
+    "Identify the role of different stakeholders of CSR and effective implementation.",
+    "Analyse CSR Strategy and its implementation.",
+    "Carry out CSR need and impact study.",
+    "Design, develop and implement CSR strategy and policies."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Corporate Social Responsibility",
+      "hours": 6,
+      "topics": "Definition, evolution, essentials of CSR, and arguments for CSR. The driving forces of CSR: inequality within countries and inequality among countries, sustainability, globalization, and communication- mobile and social media. Brands with attitude."
+    },
+    {
+      "n": 2,
+      "title": "Stakeholder Theory",
+      "hours": 5,
+      "topics": "Definition. Stakeholder categorization: organizational and economic and societal stakeholders. Evolving issues. Model of stakeholder management, stakeholder engagement. Case Study – Capitalism; The rise of Socialism."
+    },
+    {
+      "n": 3,
+      "title": "CSR Behavioural Perspective",
+      "hours": 5,
+      "topics": "Markets: Shareholders as market makers. Profit: economic value and social value. Profit optimization, production value and consumption value, social progress, the next billion, case study – Unilever."
+    },
+    {
+      "n": 4,
+      "title": "CSR Strategy & Implementation",
+      "hours": 7,
+      "topics": "Vision, mission, strategy and tactics. Strategic analysis - Resource perspective and industry perspective. Integrating CSR, strategy formulation and CSR implementation. Strategic CSR is not an option – Not philanthropy, not caring capitalism and not sharing value. Strategic CSR is business. Case study - Starbucks."
+    },
+    {
+      "n": 5,
+      "title": "CSR Legal Provisions",
+      "hours": 6,
+      "topics": "Clause 135 of Companies Act 2013. Schedule VII in Section 135 of Companies Act (2013), Companies (Corporate Social Responsibility) Rules 2014. CSR Policy Amendment Rules 2021 and 2022. CSR Committee, CSR Policy, Roles and Responsibilities of Board of Directors."
+    },
+    {
+      "n": 6,
+      "title": "Compliance and Accountability",
+      "hours": 7,
+      "topics": "Voluntary Vs mandatory, Self-interest; behavioural economics; nudges. Accountability – defining CSR- measuring CSR. CSR reporting - standardizing CSR, certifying CSR and labelling CSR. Pricing CSR, Life cycle pricing. Case study – Socially responsible investing. Impact investing."
+    },
+    {
+      "n": 7,
+      "title": "Sustainable Development and Business",
+      "hours": 7,
+      "topics": "UN Sustainable Development Goals, Sustainability in practice – climate change, resilience and natural capital. Waste: E-waste and plastic. Beyond sustainability. Sustainable value creation – values, morals and business ethics. Conscious capitalism and Value based business."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Chandler. D. (2022), Strategic Corporate Responsibility: Sustainable Value Creation, 6th Edition, North America: Sage Publication Inc.",
+    "Kadakia, R.S. (2022), Corporate Social Responsibility: Law and Practice. Delhi: Taxman."
+  ],
+  "references": [
+    "Mitra. N. and Schmidpeter, R. (2017), Corporate Social Responsibility in",
+    "India: Cases and Development After the Legal Mandate. Springer Link. Confederation of Indian Industry (2013), Handbook on Corporate Social",
+    "Responsibility in India. Delhi: PricewaterhouseCoopers Private Limited (PwCPL).\nKotler.P. & Lee, N. R. (2005), Corporate Social Responsibility: Doing the Most",
+    "Good for Your Company and Cause. New Jersey: John Wiley & Sons. Hohnen. P (2007), Corporate Social Responsibility: An implementation guide for business, Potts. J (Ed). Winnipeg, Manitoba, Canada: International",
+    "Institute for Sustainable Development (IISD’s)."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT."
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "code": "BMEE415L",
+  "title": "Electrical Machines, Drives and Power Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BEEE101L, BEEE101P",
+  "objectives": [
+    "To understand the fundamental concepts of electric drives",
+    "To provide knowledge of power converters and inverters",
+    "To analyze the mathematical modeling, drives of SRM and induction motors",
+    "To introduce permanent magnet motor characteristics, drives",
+    "To provide knowledge of various charging technologies"
+  ],
+  "outcomes": [
+    "Explain the fundamental concept of electric drives",
+    "Discuss operation of DC-DC and various types of inverters design and applications",
+    "Analyze mathematical model and drives of induction, SRM motors",
+    "Enumerate the characteristics and permanent magnet motor drives",
+    "Explain various ways of electrical energy generation, transmission, and smart grid concept",
+    "Analyze the various charging types, standards and wireless charging technology"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Electric Drives",
+      "hours": 7,
+      "topics": "Concept of electric drives - Classifications - Types of loads - Four-quadrant drive - Dependence of load torque on various factors - Dynamics of motor-load combination - Steady state stability of an electric drive system - Load Equalization - Control and Analysis of DC drives fed through single-phase and three-phase semi-converter - full-converter - phase-controlled configuration - Vector control - Energy efficient drives - losses in electrical drive system - Energy conservation in electric drives"
+    },
+    {
+      "n": 2,
+      "title": "Power Converters for EV",
+      "hours": 6,
+      "topics": "Introduction – Performance parameters of DC-DC conversion – Step-up and step-down converters with RL load – Switching mode regulators – Buck converter – Boost converter – Buck-Boost converter – Cuk converter – Limitations of single stage conversion – Comparison of converters – Inverter’s introduction – Performance parameters – Principle of operation – Three phase inverters – Voltage control of three phase inverter – Current source inverter"
+    },
+    {
+      "n": 3,
+      "title": "Induction Motor Drives",
+      "hours": 6,
+      "topics": "Poly-phase Induction Motor- Characteristics, equivalent circuit, phasor diagram, dq-modelling; Scalar control-based induction motor drive; Vector control-based induction motor drive"
+    },
+    {
+      "n": 4,
+      "title": "SRM Motor Drives",
+      "hours": 6,
+      "topics": "Characteristics - Power converters - Control methods - Rotor position sensing - Closed loop control - Sensor-less operation"
+    },
+    {
+      "n": 5,
+      "title": "Permanent Magnet Motor Drives",
+      "hours": 7,
+      "topics": "PMBLDC introduction - Working principle - Magnetic circuit analysis - Torque and emf equations - Power converter - Closed loop control – PMSM introduction – Working principle - Torque equation - Phasor diagram – dq modelling - Vector control based PMSM drive"
+    },
+    {
+      "n": 6,
+      "title": "Generation and Transmission of Electrical Energy",
+      "hours": 5,
+      "topics": "Introduction – Types of generating stations - Controlling the power balance between generator and load – Hydropower generation stations – Thermal generating stations - Components of power distribution system – Tower grounding – Equivalent circuit of a line - Evolution of Electric Grid - Smart Grid Concept - Difference between conventional and Smart Grid - Phasor Measurement Unit"
+    },
+    {
+      "n": 7,
+      "title": "EV Charging Technology",
+      "hours": 6,
+      "topics": "EV charging technology - Types of charging systems - Schematic comparison between AC Charger and DC Fast charger - Charging standards - Fundamental principle of wireless charging - Wireless charging technologies - Comparison between Conductive and Inductive charging schemes of EV - Wireless charging methods for EVs."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Theodore Wildi, Electrical Machines, Drives and Power Systems 6th Edition, Pearson India 2014."
+  ],
+  "references": [
+    "Ned Mohan , Power electronics A first course , John Wiley & Sons Inc 2011 Krishnan, Ramu. Permanent magnet synchronous and brushless DC motor drives.",
+    "CRC press, 2017.",
+    "Muhammad, R. H., K. Narendra, and R. K. Ashish. \"Power Electronics Devices, Circuits",
+    "Ottorino Veneri. “Technologies and Applications for Smart Charging of Electric and Plug-in Hybrid Vehicles”, Springer, 2017"
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

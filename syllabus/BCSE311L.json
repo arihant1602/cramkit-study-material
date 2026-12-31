@@ -1,0 +1,83 @@
+{
+  "code": "BCSE311L",
+  "title": "Sensors and Actuator Devices",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To create a conceptual understanding of the basic principles of sensors, actuators, and their operations",
+    "To analyze the real-world problems and provide solutions using sensors and actuators",
+    "To promote awareness regarding recent developments in the fields of sensors and actuators"
+  ],
+  "outcomes": [
+    "Classify different Sensors & Actuators based on various physical phenomena and differentiate their performance characteristics",
+    "Analyze the working principles of thermal, optical & electric sensors and actuators to interpret their mathematical model",
+    "Interpret the functional principles of magnetic, thermal & Chemical sensors and actuators to interpret their mathematical model",
+    "Select the relevant sensors and actuators to design real-time data acquisition from ambience via case studies"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Overview of Sensors and Actuators",
+      "hours": 4,
+      "topics": "The five senses: vision, hearing, smell, taste, and touch – Definitions: Sensors & Actuators – Overview of Sensor and Actuator classifications – Performance characteristics of Sensors & Actuators: Transfer Function, Range, Span, Input and Output Full Scale, Resolution, and Dynamic Range - Calibration & Reliability"
+    },
+    {
+      "n": 2,
+      "title": "Temperature Sensors and Thermal Actuators",
+      "hours": 3,
+      "topics": "Thermoresistive sensors: Thermistors, Resistance temperature, and silicon resistive sensors – Thermoelectric sensors – Other Temperature sensors: Optical and Acoustical – Thermomechanical Sensors and Actuators – Case study: Breath analyzer using temperature"
+    },
+    {
+      "n": 3,
+      "title": "Optical Sensors and Actuators",
+      "hours": 4,
+      "topics": "Principles of Optics: Optical units – Quantum effects – Quantum-based Optical sensors – Photoelectric sensors – Charge coupled device (CCD) based – Thermal-based Optical sensors – Active infrared (AFIR) sensors – Optical Actuators – Case study: Liquid Level Indicator using Optical Sensors"
+    },
+    {
+      "n": 4,
+      "title": "Electric and Magnetic Sensors and Actuators",
+      "hours": 4,
+      "topics": "Principles of Electric and Magnetic fields: Basic units – The Electric field: Capacitive Sensors & Actuators – Magnetic sensors and actuators – Magnetoresistance – Magnetostrictive Sensors and Actuators – Magnetometers – Magnetic actuators: Voice Coil Actuators, Motors as Actuators & Magnetic Solenoid Actuators and Magnetic Valves – Case Study: Speed sensing and odometer in a car using smart sensors"
+    },
+    {
+      "n": 5,
+      "title": "Mechanical Sensors and Actuators",
+      "hours": 5,
+      "topics": "Definitions and units – Force Sensors: Strain Gauges, Semiconductor Strain Gauges & Tactile Sensors – Accelerometers: Capacitive Accelerometers, Strain Gauge Accelerometers & Magnetic Accelerometers – Pressure Sensors: Mechanical, Piezoresistive, Capacitive & Magnetic – Velocity sensing – Inertial sensors and actuators: Mechanical or Rotor & Optical Gyroscopes – Case study: Tire-pressure monitoring system using smart sensors"
+    },
+    {
+      "n": 6,
+      "title": "Acoustic Sensors and Actuators",
+      "hours": 3,
+      "topics": "Definitions and units – Elastic waves and their properties – Microphones: Carbon, Magnetic, Ribbon and Capacitive Microphones – Piezoelectric effect – Piezoelectric Sensors – Acoustic Actuators: Loudspeakers, Headphones and Buzzers - Magnetic and Piezoelectric – Ultrasonic sensors and actuators – Case Study: Ultrasonic parking system"
+    },
+    {
+      "n": 7,
+      "title": "Chemical Sensors and Actuators",
+      "hours": 5,
+      "topics": "Chemical units and Definitions – Electrochemical sensors: Metal Oxide Sensors and Solid Electrolyte Sensors – Potentiometric smart sensors: Glass Membranes, Soluble Inorganic Salt Membrane and Polymer - Immobilized Ionophore Membranes sensors – Thermochemical, Optical, Mass humidity gas sensors – Chemical Actuators: The Catalytic Converter - The Airbag System using smart sensors – Case study: Water quality monitoring system"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Nathan Ida, “Sensors, Actuators and their Interfaces - A Multidisciplinary Introduction”, 2020, 2nd Edition, IET, United Kingdom."
+  ],
+  "references": [
+    "Jacob Fraden, “Handbook of Modern Sensors Physics, Designs, and Applications”, 2016, 5th Edition, Springer, Switzerland.",
+    "Subhas Chandra Mukhopadhyay, Octavian Adrian Postolache, Krishanthi P. Jayasundera, Akshya K. Swain, “Sensors for Everyday Life Environmental and Food Engineering”, 2017, Volume 23, Springer, Switzerland."
+  ],
+  "evaluation": [
+    "CAT / Written Assignment / Quiz / FAT"
+  ]
+}

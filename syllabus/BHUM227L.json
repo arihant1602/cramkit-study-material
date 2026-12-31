@@ -1,0 +1,88 @@
+{
+  "code": "BHUM227L",
+  "title": "Financial Statement Analysis",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To Provide framework for Financial Statement Analysis",
+    "To develop a thorough understanding of tools and techniques of Financial Statements",
+    "To understand the application of tools and techniques in the Financial Statement Analysis."
+  ],
+  "outcomes": [
+    "Understand role and purpose of Financial Statement Analysis",
+    "Apply various tool and techniques to analyze Financial statements",
+    "Carry out effective Cash Flow Analysis",
+    "Estimation of Enterprise value",
+    "Forecast Company’s Financial Statements",
+    "Evaluate Company’s Performance using Credit Analysis"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Framework for Financial Statement",
+      "hours": 5,
+      "topics": "Nature and Objectives of Financial Statements - Uses and Limitations of Financial Statements -Types of Financial Statements - Balance Sheet, Income Statement, Cash Flow Statement - Stakeholders of Financial Statements - Financial Reporting - Role of Auditor"
+    },
+    {
+      "n": 2,
+      "title": "Tools and Techniques of Financial Statement Analysis",
+      "hours": 5,
+      "topics": "Ratio Analysis - Profitability ratio, Liquidity ratio, Short - Term and Long - Term Solvency Ratios - Operating and Financial Leverages- EPS and other Ratios used in Valuation – P/E and PB ratio- Dividend Payout Ratio- Application of Ratios to Prepare the Balance Sheet"
+    },
+    {
+      "n": 3,
+      "title": "Cash Flow Analysis and Estimation",
+      "hours": 6,
+      "topics": "Cash Flow Statement - Financing, Investing, and Operating Activities As per AS 3 - Preparation of the Cash Flow Statement - Earnings before Interest and Taxes (EBIT), - EBITDA and Total Enterprise Value"
+    },
+    {
+      "n": 4,
+      "title": "Inter Corporate Transactions",
+      "hours": 6,
+      "topics": "Corporate Investment Category- Minority Passive and Minority Active Investments. Joint Ventures – Controlling Interest Investments – Pooling of Interest – Impact of Pooling – Consolidated Financial Statements – Goodwill- Goodwill Impairment- Specil Purpose of Entity -Securitization of Assets."
+    },
+    {
+      "n": 5,
+      "title": "Forecasting Financial Statements",
+      "hours": 7,
+      "topics": "A Typical One -Year Projection - Sensitivity Analysis with Projected Financial Statements - Projecting Financial Flexibility - Pro Forma Financial Statements - Multiyear Projections"
+    },
+    {
+      "n": 6,
+      "title": "Credit Analysis",
+      "hours": 7,
+      "topics": "Meaning of Credit Risk – Importance and Limitations-7 C’ of Credit Worthiness Analysis- Credit Rating Process - Combination Ratios - Ratios Relating to Credit Risk"
+    },
+    {
+      "n": 7,
+      "title": "Equity Analysis",
+      "hours": 7,
+      "topics": "The Dividend Discount Model - The Price-Earnings Ratio - The Du Pont Formula - Valuation Through Restructuring Potential"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Martin S. Fridson (Author), Fernando Alvarez (2022), Financial Statement Analysis: A Practitioner's Guide, Wiley Finance",
+    "Gerald I. White, Ashwinpaul C. Sondhi, and Haim D. Fried.3e The Analysis and Use of Financial Statements, Wiley Publication",
+    "P. C. Tulsian, CA Bharat Tulsian, Tushar Tulsian (2022), Analysis of Financial Statements, Tcom Prints"
+  ],
+  "references": [
+    "K. R. Subramanyam, (2020), Financial statement anaylsis, Published by McGraw-Hill Education, New York.",
+    "Sandeep Goel (2014), Financial statement anaylsis, Publisher: Routledge Taylor & Francis Group.",
+    "Robinson, Greuning, Henry, and Broihahn (2009) International Financial Statement Analysis. Published by John Wiley & Sons, Inc., Hoboken, New Jersey."
+  ],
+  "evaluation": [
+    "CAT / Assignment / Quiz / Seminar / FAT"
+  ]
+}

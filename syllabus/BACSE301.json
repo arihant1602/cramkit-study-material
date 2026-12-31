@@ -1,0 +1,107 @@
+{
+  "code": "BACSE301",
+  "title": "Exploratory Data Analysis",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To explain the methods for data preparation and data understanding to build solid foundation for data analysis.",
+    "To apply essential techniques for analyzing multivariate data by summarizing through statistical and graphical methods.",
+    "To summarize the role of predictive analytics, data science and data visualization in extracting insights from the data."
+  ],
+  "outcomes": [
+    "Analyze real world data sets by selecting and applying appropriate data analysis methods.",
+    "Apply data preprocessing techniques and detect outliers to prepare data for analysis.",
+    "Develop comprehensive statistical summaries and visual dashboards to communicate data insights.",
+    "Implement dimensionality reduction techniques and perform time series analysis techniques.",
+    "Create advanced visualizations and Develop Comprehensive Exploratory Data Analysis report for the real-world problems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Exploratory Data Analysis",
+      "hours": 6,
+      "topics": "Importance of EDA in Data Science- Overview of the EDA process- Data Collection: Sources (Databases - CSV- APIs - web scraping) - Understanding dataset structure- Metadata and feature selection. Data collection and handling - Biased datasets."
+    },
+    {
+      "n": 2,
+      "title": "Data Preprocessing",
+      "hours": 11,
+      "topics": "Data Cleaning: Removing duplicates - Correcting inconsistencies. Handling Missing Values: Missing Completely at Random (MCAR) - Missing at Random (MAR) - Missing Not at Random (MNAR) - Imputation techniques - mean- median- mode- MICE. Data Type Conversion: Handling categorical and date time variables.Feature Engineering: Creating new features - binning - encoding categorical variables. Feature scaling - Min-Max-Standardization. Normalization techniques: Log-square root-power transformations. Handling imbalanced datasets—dealing with skewed distributions. Outlier Detection: Z-score- IQR method - Isolation Forest."
+    },
+    {
+      "n": 3,
+      "title": "Descriptive Statistics and Visualization",
+      "hours": 9,
+      "topics": "Descriptive Statistics: Measures of central tendency and dispersion (mean- median- mode- variance- IQR - skewness- kurtosis).\nVisualization Techniques: Univariate: Histograms- Boxplots - Bar charts. Bivariate: Scatter plots- Correlation Heatmap. Multivariate: Pair plots - Parallel Coordinate Plots - Andrews Curves - Heatmap. Effective data storytelling using visualizations."
+    },
+    {
+      "n": 4,
+      "title": "Dimensionality Reduction and Time Series Analysis",
+      "hours": 9,
+      "topics": "Dimensionality Reduction: Filter - Wrapper - Embedded and Hybrid methods - PCA - SVD- t-SNE- Local Linear Embedding. Time Series Analysis: Time based indexing- Linear regression - Identifying trends - Seasonality and cyclic patterns. Case studies in Finance- Healthcare and Retail industries."
+    },
+    {
+      "n": 5,
+      "title": "Advance Visualization Techniques",
+      "hours": 8,
+      "topics": "Automated EDA Tools: Introduction to tools like Pandas Profiling- Sweetviz and D-Tale. Generating automated reports and quick insights. Advanced Visualization Techniques: Sankey diagrams - Violin plots - Radial plots. Network graphs for data relationships. EDA for Unstructured Data: Text Data - Image Data."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "The Titanic dataset contains passenger demographics and voyage information; performs data cleaning and handle missing values to produce a cleaned dataset suitable for a survival prediction model. Dataset can be referred from Kaggle/UCI like public repositories.",
+      "hours": 4
+    },
+    {
+      "text": "A retail sales dataset contains historical transactions and product attributes; apply data transformation and feature-engineering techniques to prepare the data for a sales prediction model. Dataset can be referred from Kaggle/UCI like public repositories.",
+      "hours": 4
+    },
+    {
+      "text": "The Wine Quality dataset contains physicochemical measurements and quality scores; perform multivariate analysis to explore relationships among features and quality. Dataset can be referred from Kaggle/UCI like public repositories.",
+      "hours": 4
+    },
+    {
+      "text": "A credit card transactions dataset contains labeled fraud and legitimate transactions; develop a suitable model to detect outliers for identifying fraudulent transactions. Dataset can be referred from Kaggle/UCI like public repositories.",
+      "hours": 4
+    },
+    {
+      "text": "Modified National Institute of Standards and Technology (MNIST) is handwritten digit data represented as images; reduce the dimensionality of the images using PCA and t-SNE methods for digit recognition. Dataset can be referred from Kaggle/UCI like public repositories.",
+      "hours": 4
+    },
+    {
+      "text": "The Iris dataset contains measurements for different iris species; perform exploratory data analysis and present the results using visualizations. Dataset can be referred from Kaggle/UCI like public repositories.",
+      "hours": 4
+    },
+    {
+      "text": "An airline passenger dataset records monthly passenger counts; apply time series analysis to capture shifts and patterns in the data. Dataset can be referred from Kaggle/UCI like public repositories.",
+      "hours": 4
+    },
+    {
+      "text": "A product review dataset contains customer reviews and metadata; perform exploratory data analysis on the review text to prepare for sentiment prediction. Dataset can be referred from Kaggle/Hugging Face/UCI like public repositories.",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Suresh Kumar Mukhiya and Usman Ahmed, \"Hands-On Exploratory Data Analysis with Python\", Packt Publishing, 1st Edition, 2020"
+  ],
+  "references": [
+    "Michael Jambu, \"Exploratory and Multivariate Data Analysis\", Academic Press Inc, 1st Edition, 1991",
+    "Craig K. Enders, \"Applied Missing Data Analysis \", The Guilford Press, 1st Edition, 2010"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

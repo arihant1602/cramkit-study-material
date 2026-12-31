@@ -1,0 +1,89 @@
+{
+  "code": "BMEE208L",
+  "title": "Industrial Engineering",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To analyse different planning activities needed during the operations stage of a manufacturing or a service industry.",
+    "To apply productivity techniques for achieving continuous improvement.",
+    "To analyse the various project alternatives based on time and cost."
+  ],
+  "outcomes": [
+    "Define productivity and reasons for poor productivity and ways of improving it.",
+    "Analyse the demand for a product and predict demand using suitable forecasting techniques.",
+    "Identify the various elements of cost in production and estimate the unit cost.",
+    "Apply the knowledge of work study and ergonomics for work standardization.",
+    "Identify key factors influencing facility location and layout decision.",
+    "Apply the project management techniques for evaluation and scheduling.",
+    "Analyse and evaluate engineering projects alternatives."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Competitiveness and Strategy",
+      "hours": 5,
+      "topics": "Competitiveness – Operations Strategy - Productivity – Factors affecting Productivity - Increasing productivity of resources - Kinds of productivity measures - Case study."
+    },
+    {
+      "n": 2,
+      "title": "Demand Analysis",
+      "hours": 6,
+      "topics": "Demand and Supply – Elasticity of Demand – Demand Forecasting – Forecasting Techniques – Time Series Models – Causal Regression – Forecast Error."
+    },
+    {
+      "n": 3,
+      "title": "Cost of Production",
+      "hours": 6,
+      "topics": "Cost concepts – Classification of costs - Materials – Labour – Overheads – Prime cost – Unit selling price; Production cost- Fixed and variable cost- Break-even analysis – Margin of safety – Angle of incidence – CVP analysis - Applications."
+    },
+    {
+      "n": 4,
+      "title": "Work Design and Measurement",
+      "hours": 7,
+      "topics": "Work Study – Method study – Recording techniques – Methods analysis – Motion study – Work measurement – Introduction to Ergonomics and its industrial applications."
+    },
+    {
+      "n": 5,
+      "title": "Facilities Design",
+      "hours": 7,
+      "topics": "Plant Location – Factors influencing location decision – Evaluating location alternatives – Facilities Layout – Types – Computer aided layout design techniques – CRAFT-ALDEP – CORELAP."
+    },
+    {
+      "n": 6,
+      "title": "Project Scheduling",
+      "hours": 6,
+      "topics": "Project Life Cycle – Work Breakdown structure – Planning and Scheduling with Gantt Charts – PERT and CPM – Time- Cost Trade off – Comparison of PERT and CPM."
+    },
+    {
+      "n": 7,
+      "title": "Investment Analysis",
+      "hours": 6,
+      "topics": "Time value of money, present and future worth, Cash flow analysis - Economic evaluation of alternatives – Capital budgeting – methods - Pay-back period – Net present value – Rate of return – .profitability index."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "William J Stevenson, “Operations Management”, 2020, 14th Edition, McGraw-Hill Education, New Delhi.",
+    "Martand T Telsang, “Industrial Engineering and Production Management”, 2018, 3rd Revised Edition, S Chand and Company Ltd., New Delhi.",
+    "Yates J K, “Engineering Economics’, 2017, CRC Press, Taylor & Francis Group."
+  ],
+  "references": [
+    "Dan Reid R and Nada R. Sanders, “Operations Management”, 2012, 5th Edition, John Wiley and Sons.",
+    "Panneerselvam R, “Production and Operations Management”, 2012, 3rd Edition, Prentice Hall of India Publications.",
+    "Zahid A.Khan, et al., “Principles of Engineering Economics with Applications”, 2018, 2nd Edition, Cambridge University Press, India."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

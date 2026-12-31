@@ -1,0 +1,86 @@
+{
+  "code": "BHUM209L",
+  "title": "Game Theory",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide game theory fundamentals so as to apply the same in their professional life",
+    "To make the students understand the strategic interactions between players using game theory",
+    "To provide tools of game theory to apply in different decision making situations"
+  ],
+  "outcomes": [
+    "Describe and apply knowledge of strategic games with perfect information.",
+    "Identify Nash equilibrium in games.",
+    "Describe mixed strategy games.",
+    "Analyze extensive games with perfect information.",
+    "Describe extensive games with imperfect information.",
+    "Apply bargaining in Game theory setting."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Games with Perfect Information",
+      "hours": 5,
+      "topics": "Strategic Games and Examples. Nash Equilibrium, Strict and Nonstrict Nash Equilibria, Best Response Functions, Dominated Actions - Strict and Weak Domination, Symmetric Games."
+    },
+    {
+      "n": 2,
+      "title": "Nash Equilibrium",
+      "hours": 6,
+      "topics": "Cournot’s Model of Oligopoly - Bertrand’s Model of Oligopoly, Electoral Competition, Median Voter Theorem and Auctions."
+    },
+    {
+      "n": 3,
+      "title": "Mixed Strategy Equilibrium",
+      "hours": 5,
+      "topics": "Randomization and Expected Payoffs, Mixed Strategy Nash Equilibrium and Properties, Dominated Actions – Strict and Weak Domination."
+    },
+    {
+      "n": 4,
+      "title": "Extensive Games with Perfect Information",
+      "hours": 7,
+      "topics": "Strategies and Outcomes, Nash Equilibrium, Subgame Perfect Equilibrium, Backward Induction, The Ultimatum game, The Holdup game and Stackelberg’s Model of duopoly, Properties of Subgame perfect equilibrium."
+    },
+    {
+      "n": 5,
+      "title": "Extensive Games with Imperfect Information",
+      "hours": 6,
+      "topics": "Strategies and Nash Equilibrium, Beliefs and Sequential equilibrium, Sequential Rationality, Signaling Games, Separating and Pooling Equilibrium."
+    },
+    {
+      "n": 6,
+      "title": "Repeated Games",
+      "hours": 7,
+      "topics": "Finitely and Infinitely Repeated Prisoner’s dilemma, Grim Trigger and Tit-for-tat Strategies, Nash Equilibria of General Infinitely Repeated Games, Finitely Repeated Games."
+    },
+    {
+      "n": 7,
+      "title": "Bargaining",
+      "hours": 7,
+      "topics": "Bargaining as an Extensive Game, Nash’s axiomatic Model, Bargaining Solution, Pareto Efficiency and Symmetry, Nash Bargaining Solution."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Avinash Dixit, Susan Skeath and David McAdams (2020), Games of Strategy. W.W.Norton and Co, Fifth Edition.",
+    "Bernhard Von Stengel (2021), Game Theory Basics. Cambridge University Press, 1st Edition."
+  ],
+  "references": [
+    "Drew Fudenberg and Jean Tirole (1991), Game Theory. MIT Press, 1st Edition.",
+    "Osborne, Martin J (2012), An Introduction to Game Theory. Oxford University Press, 1st Edition."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT"
+  ]
+}

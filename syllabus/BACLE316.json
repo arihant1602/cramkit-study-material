@@ -1,0 +1,75 @@
+{
+  "code": "BACLE316",
+  "title": "Solid Waste Management",
+  "credits": 4,
+  "weekly": {
+    "lecture": 4,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "objectives": [
+    "To provide a deep understanding of the generation, characterization, collection, and transportation logistics of solid, hazardous, and biomedical wastes.",
+    "To equip students with the technical skills to design and manage engineered systems for waste minimization, material recovery, thermal conversion, and sanitary landfilling.",
+    "To integrate circular economy principles, Life Cycle Assessment (LCA), and Sustainable Development Goals (SDGs) into the management of specialized and industrial waste streams."
+  ],
+  "outcomes": [
+    "Examine the physical, chemical, and biological characteristics of waste to optimize collection routing and transfer station efficiency.",
+    "Apply mechanical, biological, and thermal processing techniques, including composting and Waste-to-Energy systems, for effective resource recovery.",
+    "Classify hazardous and biomedical waste streams to determine appropriate disposal strategies and ensure regulatory compliance with national safety rules.",
+    "Identify specialized waste streams, including C&D, E-waste, and Plastics, to develop recycling and redistribution programs based on lifecycle impacts.",
+    "Implement circular economy principles, LCA and ESG frameworks to transition from linear production models to sustainable waste systems aligned with SDGs."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Solid Waste Management Generation Collection and Transportation",
+      "hours": 12,
+      "topics": "Introduction, Sources and generation of solid waste; composition and characteristics: Physical, Chemical and Biological characteristics; factors affecting waste generation; on-site handling, segregation and storage; collection systems and equipment; routing and transfer stations; transportation logistics and efficiency improvement"
+    },
+    {
+      "n": 2,
+      "title": "Processing and Disposal of Solid Waste",
+      "hours": 12,
+      "topics": "Engineered systems for waste minimization and material recovery; Reuse, recycling, and mechanical processing techniques - hand sorting, screening, magnetic and air separation, shredding, pulping, and crushing. Composting: principles, methods, and influencing factors; biogas recovery; Incineration - process, products, and heat recovery; Energy production from waste (Waste-to-Energy systems); Landfilling: introduction, Policy and regulatory framework: overview of Solid Waste Management Rules. Site selection, design and operational methods, leachate and gas management, and post-closure care; Landfill gas recovery and utilization."
+    },
+    {
+      "n": 3,
+      "title": "Hazardous and Biomedical waste Management",
+      "hours": 12,
+      "topics": "Classification and characteristics of hazardous wastes; Sources and generation, storage, handling, and transportation protocols; Treatment and disposal technologies: Secure landfill for hazardous waste; Regulatory framework under Hazardous and Other Wastes (Management and Transboundary Movement) Rules.. Biomedical waste: definition, categories, and sources; Segregation, colour coding, and labelling; Collection, storage, and transportation procedures; Treatment and disposal methods; Regulatory framework under Biomedical Waste Management Rules; Case studies on safe management practices"
+    },
+    {
+      "n": 4,
+      "title": "Specialized Waste Streams",
+      "hours": 12,
+      "topics": "Construction and Demolition (C&D): Generation rates, methods of recycling, and managing as per C&D Waste Management Rules; E-Waste: Definition, characterization, health hazards, and recycling/disposal as per E-Waste (Management) Rules; Plastic Waste-Types; generation trends Characterization and environmental impacts; Recycling Technologies. Household Hazardous Waste: - definition, classification, and disposal precautions. Recovery Programs: Reuse and redistribution programs case studies - Soles 4 Souls."
+    },
+    {
+      "n": 5,
+      "title": "Circular Economy and Sustainable Waste Systems",
+      "hours": 10,
+      "topics": "Introduction to the circular economy; transition from linear to circular production-consumption models; closed-loop supply chains and integrated waste management; resource efficiency for reuse and recycling; linkages with Sustainable Development Goals (SDGs); global and national circular-economy policies and best practices. Life Cycle Assessment (LCA) basics; Environmental, Social, and Governance (ESG) in waste systems"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Rajeev Pratap Singh, Ibha Suhani, Norli Ismail, Vaibhav Srivastava, \"Solid Waste Management: Challenges and Recent Solutions\", Taylor Francis, 1st Edition, 2024",
+    "John Pichtel , \"Waste Management Practices: Municipal, Hazardous, and Industrial\", Taylor and Francis Books India Pvt Ltd, 2nd Edition, 2024",
+    "Sadhan Kumar Ghosh,, \"Circular Economy: Global Perspectives, Practices and Challenges\", Springer Publication, 1st Edition, 2020"
+  ],
+  "references": [
+    "Arora P. & Singh H.,, \"Biomedical Waste Management and Handling\", CBS Publishers, 1st Edition, 2021",
+    "F. Pacheco-Torgal, Francesco Colangelo, Rabin Tuladhar, Yining Ding, \"Advances in Construction and Demolition Waste Recycling: Management, Processing and Environmental Assessment\", Woodhead Publishing Elsevier, 1st Edition, 2021",
+    "Michael Z. Hauschild, Ralph K. Rosenbaum, and Stig I. Olsen, \"“Life Cycle Assessment: Theory and Practice\", Springer Publication, 1st Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Course Project, Case Study"
+  ]
+}

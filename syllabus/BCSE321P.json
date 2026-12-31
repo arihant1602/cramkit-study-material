@@ -1,0 +1,66 @@
+{
+  "code": "BCSE321P",
+  "title": "Malware Analysis Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce the malware taxonomy and malware analysis tools.",
+    "To identify and analyze malware samples using static, dynamic analysis, and reverse engineering techniques.",
+    "To detect and analyze malicious documents and mobile malware."
+  ],
+  "outcomes": [
+    "Apply techniques and concepts to unpack, extract, and decrypt malware.",
+    "Achieve proficiency with industry-standard malware analysis tools."
+  ],
+  "experiments": [
+    {
+      "text": "Examining PE Files using PEview, PE explorer and Resource Hacker Disassembling Portable Executable (PE32) imports, exports, functions, main address, malicious string locations"
+    },
+    {
+      "text": "Sandboxing malware using SANDBOX tool, Virus Total Analysis, Anyrun Analysis"
+    },
+    {
+      "text": "Basic malware analysis: file compilation date imports/ exports, suspicious strings run-time effect procmon filter hist -based signatures revealing files registry keys, processes, services network-based signatures"
+    },
+    {
+      "text": "Advanced static malware analysis find address of main, code constructs, suspicious strings, imported functions, their tasks, intention of the malware impact of the malware via hex code"
+    },
+    {
+      "text": "Analyze the malware using IDA Pro for reverse-engineering the malware: strings analysis, local variables, graph mode to cross-references, Analyzing Functions"
+    },
+    {
+      "text": "Analyze the malware using OllyDbg: Debug the malware, Viewing Threads and Stacks, OllyDbg Code-Execution Options, Breakpoints, Loading DLLs, Exception Handling"
+    },
+    {
+      "text": "Advanced analysis of Windows programs for processes, interactive remote shell, uploaded file, address of the subroutine, return value, Windows APIs"
+    },
+    {
+      "text": "Malware behavior analysis finding the source of malware persistence mechanism, multiple instances replication mechanisms, hiding strategies\nAPI calls for keylogging, constants involved post-infection actions of the malware, mutex, SendMessage API structure"
+    },
+    {
+      "text": "Malware self-defense, packing and unpacking, obfuscation and de-obfuscation using Packers and obfuscation tools"
+    },
+    {
+      "text": "Anti-disassembly and anti-debugging techniques used in the binary by patching the PE, set a breakpoint in the malicious subroutine"
+    },
+    {
+      "text": "Analyzing malicious Microsoft Office and Adobe PDF documents to locate malicious embedded code such as shellcode, VBA macros or JavaScript, disassemble and/ or debug, shellcode analysis"
+    }
+  ],
+  "textbooks": [
+    "M. Sikorski and A. Honig, Practical Malware Analysis: The Hands-on Guide to Dissecting Malicious Software. 2012, 1st edition, No Starch Press San Francisco, CA. (ISBN No.: 9781593272906), United States."
+  ],
+  "references": [
+    "B. Dang, A. Gazet, E. Bachaalany, and S. Josse, Practical Reverse Engineering: X86, X64, arm, Windows Kernel, Reversing Tools, and Obfuscation. , 2014, Wiley, United States. (ISBN No. : 978-1-118-78731-1 )"
+  ],
+  "evaluation": [
+    "Continuous assessment / FAT"
+  ]
+}

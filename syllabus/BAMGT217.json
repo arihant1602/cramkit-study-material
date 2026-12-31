@@ -1,0 +1,76 @@
+{
+  "code": "BAMGT217",
+  "title": "FinTech",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Provide students with a comprehensive understanding of the evolution, ecosystem, and technologies driving FinTech.",
+    "Develop analytical and problem-solving skills using data-driven approaches, algorithms, and AI/ML applications in financial services.",
+    "Enhance awareness of regulatory, ethical, and risk management challenges in FinTech while exploring innovative business models and career opportunities."
+  ],
+  "outcomes": [
+    "Explain the evolution, scope, and significance of FinTech, highlighting the global and Indian digital finance landscape.",
+    "Demonstrate key developments in digital banking, payment systems, and regulatory frameworks, emphasizing associated",
+    "Examine risks, compliance, and ethical considerations",
+    "Apply data analytics techniques—including supervised, unsupervised, and predictive modelling—for financial applications such as credit scoring, fraud detection, and robo-advisory solutions.",
+    "Assess emerging trends in FinTech, including algorithmic trading, ESG integration, and evolving career pathways in digital finance."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to FinTech Ecosystem and Key Technologies",
+      "hours": 7,
+      "topics": "FinTech - Importance, Evolution, Traditional Finance vs FinTech, Key players, Role of FinTech in financial inclusion and economic development, FinTech ecosystem; Core Technologies: APIs, Cloud Computing, AI/ML, Blockchain, Cryptocurrencies, Smart Contracts and Decentralized Applications (dApps), Central Bank Digital Currencies (CBDCs), FinTech startups in India and their growth trajectory, FinTech Unicorns and their Business Models; Use cases."
+    },
+    {
+      "n": 2,
+      "title": "FinTech Models and Segments",
+      "hours": 8,
+      "topics": "Evolution of Digital Payment Systems and real-time infrastructure, Payment Gateways, Mobile Wallets, contactless payments, Instant payment systems and recent innovations, Embedded finance in payments, Retail Banking Innovations, Open banking and Account Aggregator framework, InsurTech, WealthTech, RegTech."
+    },
+    {
+      "n": 3,
+      "title": "Risk and Regulations in FinTech",
+      "hours": 8,
+      "topics": "Types of risks in FinTech, Data privacy and protection frameworks (e.g., India's DPDP Act 2023), Regulatory compliance: KYC, AML, and fraud prevention, Institutional oversight: Role of RBI, SEBI, IRDAI, Regulatory Sandboxes and Innovation Hubs, Regulatory developments: FATF guidelines, crypto taxation, compliance landscape, Ethics in FinTech: fairness, transparency, responsible innovation. Selected Harvard case studies."
+    },
+    {
+      "n": 4,
+      "title": "FinTech Analytics and Data Applications",
+      "hours": 10,
+      "topics": "Overview of data analytics, data types in finance; structured, unstructured, challenges of data quality, descriptive and predictive techniques in FinTech; Overview of supervised learning (classification, regression) and unsupervised learning (clustering, dimensionality reduction) in FinTech applications, Credit scoring and alternative data models; customer profiling and personalization; fraud detection using anomaly detection; model interpretability."
+    },
+    {
+      "n": 5,
+      "title": "Algorithmic and High Frequency Trading",
+      "hours": 10,
+      "topics": "Market micro-structure; Algorithmic Trading, Order Types and Order Book Dynamics; price-time priority; spoofing and market manipulation concerns, Execution Strategies for Large Volume Trades; VWAP, TWAP, guerrilla algorithms, iceberg orders, High- Frequency Trading (HFT); concepts, strategies, risks and regulatory perspectives, System Architecture and Infrastructure, components of an automated trading system, infrastructure requirements for an algorithmic trading desk."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Guest lectures by industry experts; emerging themes such as ESG in FinTech; responsible innovation and sustainability in digital finance; robo-advisory and AI-driven investment decisions; career opportunities and skillsets required in the evolving FinTech landscape."
+    }
+  ],
+  "textbooks": [
+    "Chishti, Susanne & Barberis, Janos, \"The FINTECH Book: The Financial Technology Handbook for Investors, Entrepreneurs and Visionaries\", Wiley, 1st Edition, 2016",
+    "Gupta, Pranay & Tham, T. Mandy , \"FinTech: The New DNA of Financial Services\", World Scientific Publishing, 1st Edition, 2018",
+    "Hijfte, Stijn Van , \"An Introduction to FinTech: The Revolution of Financial Services\", O Reilly Media, 1st Edition, 2023"
+  ],
+  "references": [
+    "Buckley, Ross P., Arner, Douglas W., & Zetzsche, Dirk A. , \"FinTech: Finance, Technology and Regulation\", Cambridge University Press, 1st Edition, 2023",
+    "Mehta, Neel, Agashe, Aditya, & Detroja, Parth , \"Blockchain Bubble or Revolution: The Future of Bitcoin, Blockchains, and Cryptocurrencies\", Harper Business, 1st Edition, 2019",
+    "López de Prado, Marcos , \"Advances in Financial Machine Learning\", Wiley, 1st Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Course Project, Case Study"
+  ]
+}

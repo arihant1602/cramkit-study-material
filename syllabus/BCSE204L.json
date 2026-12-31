@@ -1,0 +1,85 @@
+{
+  "code": "BCSE204L",
+  "title": "Design and Analysis of Algorithms",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide mathematical foundations for analyzing the complexity of the algorithms",
+    "To impart the knowledge on various design strategies that can help in solving the real world problems effectively",
+    "To synthesize efficient algorithms in various engineering design situations"
+  ],
+  "outcomes": [
+    "Apply the mathematical tools to analyze and derive the running time of the algorithms",
+    "Demonstrate the major algorithm design paradigms.",
+    "Explain major graph algorithms, string matching and geometric algorithms along with their analysis.",
+    "Articulating Randomized Algorithms.",
+    "Explain the hardness of real-world problems with respect to algorithmic efficiency and learning to cope with it."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Design Paradigms: Greedy, Divide and Conquer Techniques",
+      "hours": 6,
+      "topics": "Overview and Importance of Algorithms - Stages of algorithm development: Describing the problem, Identifying a suitable technique, Design of an algorithm, Derive Time Complexity, Proof of Correctness of the algorithm, Illustration of Design Stages - Greedy techniques: Fractional Knapsack Problem, and Huffman coding - Divide and Conquer: Maximum Subarray, Karatsuba faster integer multiplication algorithm."
+    },
+    {
+      "n": 2,
+      "title": "Design Paradigms: Dynamic Programming, Backtracking and Branch & Bound Techniques",
+      "hours": 10,
+      "topics": "Dynamic programming: Assembly Line Scheduling, Matrix Chain Multiplication, Longest Common Subsequence, 0-1 Knapsack, TSP- Backtracking: N-Queens problem, Subset Sum, Graph Coloring- Branch & Bound: LIFO-BB and FIFO BB methods: Job Selection problem, 0-1 Knapsack Problem"
+    },
+    {
+      "n": 3,
+      "title": "String Matching Algorithms",
+      "hours": 5,
+      "topics": "Naïve String-matching Algorithms, KMP algorithm, Rabin-Karp Algorithm, Suffix Trees."
+    },
+    {
+      "n": 4,
+      "title": "Graph Algorithms",
+      "hours": 6,
+      "topics": "All pair shortest path: Bellman Ford Algorithm, Floyd-Warshall Algorithm - Network Flows: Flow Networks, Maximum Flows: Ford-Fulkerson, Edmond-Karp, Push Re-label Algorithm – Application of Max Flow to maximum matching problem"
+    },
+    {
+      "n": 5,
+      "title": "Geometric Algorithms",
+      "hours": 4,
+      "topics": "Line Segments: Properties, Intersection, sweeping lines - Convex Hull finding algorithms: Graham’s Scan, Jarvis’ March Algorithm."
+    },
+    {
+      "n": 6,
+      "title": "Randomized algorithms",
+      "hours": 5,
+      "topics": "Randomized quick sort - The hiring problem - Finding the global Minimum Cut."
+    },
+    {
+      "n": 7,
+      "title": "Classes of Complexity and Approximation Algorithms",
+      "hours": 7,
+      "topics": "The Class P - The Class NP - Reducibility and NP-completeness – SAT (Problem Definition and statement), 3SAT, Independent Set, Clique, Approximation Algorithm – Vertex Cover, Set Cover and Travelling salesman"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Thomas H. Cormen, C.E. Leiserson, R L.Rivest and C. Stein, Introduction to Algorithms, Third edition, MIT Press, 2009."
+  ],
+  "references": [
+    "Jon Kleinberg and ÉvaTardos, Algorithm Design, Pearson Education, 1 Edition, 2014.",
+    "Rajeev Motwani, Prabhakar Raghavan; Randomized Algorithms, Cambridge University Press, 1995 (Online Print – 2013)",
+    "Ravindra K. Ahuja, Thomas L. Magnanti, and James B. Orlin, Network Flows: Theory, st\nAlgorithms, and Applications, 1 Edition, Pearson Education, 2014."
+  ],
+  "evaluation": [
+    "CAT, Written assignments, Quiz, FAT."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "code": "BARB101L",
+  "title": "Arabic",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "Demonstrate proficiency in communicating in Arabic language.",
+    "Develop the ability to narrate and describe in past, present, and future time by acquiring Arabic grammar knowledge.",
+    "Develop the knowledge of Arabic literature, culture, and Arabic technical terminologies."
+  ],
+  "outcomes": [
+    "Remember Arabic Alphabets and Vowel signs.",
+    "Remember simple phrases like days, months, colors with simple conversation in professional and corporate mellow.",
+    "Understand the parts of speech and conjugations (Past, Present, Futures & Imperative).",
+    "Remember the Cardinal and Ordinal numbers and different types of members of the family as well as society."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "حروف الهجاء",
+      "hours": 2,
+      "topics": "Arabic alphabet. The Pronunciation (Phonetic symbol of Arabic Alphabet). Shapes of Arabic letters."
+    },
+    {
+      "n": 2,
+      "title": "حروف العلة",
+      "hours": 3,
+      "topics": "The Vowel. The Vowel Signs & the Cases. The Sun letters & Moon letters."
+    },
+    {
+      "n": 3,
+      "title": "أقسام الكلمة",
+      "hours": 4,
+      "topics": "The Noun. The Verb. The Particle. The Definite & the Indefinite."
+    },
+    {
+      "n": 4,
+      "title": "الجنس، الموصوف والصفة",
+      "hours": 5,
+      "topics": "The Gender. Singular, Dual & Plural. Adjective and Noun qualified."
+    },
+    {
+      "n": 5,
+      "title": "الضمائر",
+      "hours": 5,
+      "topics": "The Personal Pronoun. The Demonstrative Pronoun. The Relative Pronoun. The Subject & the Predicate. The Demonstrative Phrase."
+    },
+    {
+      "n": 6,
+      "title": "تصريف الأفعال (الماضي والمضارع والأمر)",
+      "hours": 5,
+      "topics": "Conjugations. Daily usage vocabularies."
+    },
+    {
+      "n": 7,
+      "title": "الأعداد والمصطلحات التقنية",
+      "hours": 4,
+      "topics": "Numerals. Days of the week. Months of the year. Seasons. Colors. Relationship. Technical terminologies (Computer, Civil & Mechanical Engineering)"
+    },
+    {
+      "n": 8,
+      "title": "محاضرات",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Dr. V. Abdur Rahim, Arabic Course for English Speaking students (Vol-1, 2 & 3), 2019, First Edition, Goodword Books, New Delhi. ISBN: 978-0-9879146-2-0."
+  ],
+  "references": [
+    "Dr. W. A. Nadwi, A Practical Approach to the Arabic Language, Islamic studies Research.",
+    "Academy, New Delhi. Revised edition-2016. ISBN: 9798189202148 Dr. Aurang zeb Azmi, A New approach to the Arabic Grammar, Al-balagh Publication- New Delhi. 2018. ISBN: 978-93-83313-57-0."
+  ],
+  "evaluation": [
+    "CAT, Digital assignment, Quiz, FAT"
+  ],
+  "scanned": true
+}

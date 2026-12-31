@@ -1,0 +1,74 @@
+{
+  "code": "BECE102P",
+  "title": "Digital Systems Design Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To apply theoretical knowledge gained in the theory course and get hands-on experience of the topics."
+  ],
+  "outcomes": [
+    "Design, simulate and synthesize combinational logic circuits, data path circuits and sequential logic circuits using Verilog HDL.",
+    "Design and implement FSM on FPGA.",
+    "Design and implement small digital systems on FPGA."
+  ],
+  "experiments": [
+    {
+      "text": "Characteristics of Digital ICs, Realization of Boolean expressions",
+      "hours": 2
+    },
+    {
+      "text": "Design and Verilog modeling of Combinational Logic circuits",
+      "hours": 4
+    },
+    {
+      "text": "Design and Verilog modeling of various data path elements - Adders",
+      "hours": 2
+    },
+    {
+      "text": "Design and Verilog modeling of various data path elements - Multipliers",
+      "hours": 2
+    },
+    {
+      "text": "Implementation of combinational circuits – (FPGA / Trainer Kit)",
+      "hours": 2
+    },
+    {
+      "text": "Implementation of data path circuit - (FPGA / Trainer Kit)",
+      "hours": 2
+    },
+    {
+      "text": "Design and Verilog modeling of simple sequential circuits like Counters and Shift registers",
+      "hours": 2
+    },
+    {
+      "text": "Design and Verilog modeling of complex sequential circuits",
+      "hours": 2
+    },
+    {
+      "text": "Implementation of Sequential circuits - (FPGA / Trainer Kit)",
+      "hours": 2
+    },
+    {
+      "text": "Design and Verilog modeling of FSM based design – Serial Adder",
+      "hours": 2
+    },
+    {
+      "text": "Design and Verilog modeling of FSM based design – Traffic Light Controller / Vending Machine",
+      "hours": 4
+    },
+    {
+      "text": "Design of ALU",
+      "hours": 4
+    }
+  ],
+  "evaluation": [
+    "Continuous Assessment and Final Assessment Test"
+  ]
+}

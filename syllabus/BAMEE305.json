@@ -1,0 +1,125 @@
+{
+  "code": "BAMEE305",
+  "title": "Precision Engineering and Metrology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAMEE101",
+  "objectives": [
+    "To introduce students to the fundamentals of precision engineering, machining, and metrology.",
+    "To develop skills in dimensional measurement, surface evaluation, and error analysis in precision components.",
+    "To enable the use of advanced metrology systems and techniques for accurate inspection of components and processes."
+  ],
+  "outcomes": [
+    "Understand principles of precision engineering, measurement errors, and traceability.",
+    "Perform accurate dimensional measurements using micrometers, calipers, height gauges, and mechanical comparators.",
+    "Evaluate surface roughness, form, and flatness of components using contact and non-contact measurement methods.",
+    "Analyze the effect of machining parameters and thermal variations on dimensional accuracy and surface quality.",
+    "Apply advanced metrology systems, including CMM, laser, and automated inspection, for complex component evaluation."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Precision Engineering",
+      "hours": 8,
+      "topics": "Definition, Scope, and Applications-in-Advanced Manufacturing; Accuracy, Precision, Repeatability, and Reproducibility - Distinction-and-Importance; Standards, Calibration, and Traceability - International-and-National Practices; Measurement-Errors - Systematic, Random, and Gross Errors, and Error-Propagation."
+    },
+    {
+      "n": 2,
+      "title": "Precision Machining Principles and Techniques",
+      "hours": 10,
+      "topics": "Ultra-Precision-and-High-Precision Machining Processes; Tool-Dynamics, Machine-Tool Accuracy, and Stiffness Considerations; Micro-and-Nano-Machining Principles; Error-Sources-in-Machining - Thermal, Geometric, and Dynamic Errors."
+    },
+    {
+      "n": 3,
+      "title": "Surface and Form Precision Techniques",
+      "hours": 9,
+      "topics": "Superfinishing, Lapping, Polishing, and Honing Processes; Surface-Integrity-and-Functional Significance-of-Surface Features; Error-Control-in-Form, Straightness, Flatness, and Roundness; Measurement-and-Assessment-of-Surface Features - Contact-and-Non-Contact Methods."
+    },
+    {
+      "n": 4,
+      "title": "Precision Measurement and Instrumentation",
+      "hours": 8,
+      "topics": "Linear-and-Angular Measurements - Micrometers, Calipers, and Height-Gauges; Mechanical- Comparators-and-Precision-Gauges; Limitations-and-Error-Sources-in-Measurement Instruments; Application-of-Instruments-in-High-Precision Engineering."
+    },
+    {
+      "n": 5,
+      "title": "Advanced Metrology Systems and Applications",
+      "hours": 8,
+      "topics": "Coordinate-Measuring Machines (CMMs), Optical-and-Laser-Based Metrology; Machine-Vision, In- Process Measurement, and Automated-Inspection Systems; Precision-Measurement-in-Micro- Manufacturing-and-Ultra-Precision Machining; Surface-and-Dimensional Evaluation, Calibration, and Quality-Control."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Calibrate micrometers, calipers, and height gauges and analyze measurement errors for traceability",
+      "hours": 2
+    },
+    {
+      "text": "Perform repeated measurements on standard components to evaluate systematic, random, and gross errors",
+      "hours": 2
+    },
+    {
+      "text": "Conduct micro turning or milling and measure dimensional accuracy of the workpiece.",
+      "hours": 2
+    },
+    {
+      "text": "Study the effect of spindle speed, feed, and tool vibration on surface quality in micro-machining.",
+      "hours": 2
+    },
+    {
+      "text": "Measure dimensional changes in a component due to thermal variations and analyze thermal errors.",
+      "hours": 2
+    },
+    {
+      "text": "Measure surface roughness of a component using a stylus profilometer",
+      "hours": 2
+    },
+    {
+      "text": "Perform honing or lapping to improve surface finish and compare pre- and post-process results",
+      "hours": 3
+    },
+    {
+      "text": "Evaluate flatness, straightness, or roundness of a component using precision instruments",
+      "hours": 3
+    },
+    {
+      "text": "Measure linear and angular dimensions of components using micrometers, calipers, and angle gauges.",
+      "hours": 3
+    },
+    {
+      "text": "Use mechanical comparators to measure components and evaluate accuracy and repeatability.",
+      "hours": 3
+    },
+    {
+      "text": "Perform coordinate measurements of a component using a CMM or laser-based system.",
+      "hours": 3
+    },
+    {
+      "text": "Study automated inspection or machine vision systems to measure dimensional and surface features accurately.",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Richard Leach & Stuart T. Smith , \"Basics of Precision Engineering\", CRC Press, 1st Edition, 2018",
+    "Anand K. Bewoor & Vinay A. Kulkarni , \"Metrology & Measurement\", McGraw Hill, 1st Edition, 2025"
+  ],
+  "references": [
+    "S. Kalpakjian & S. R. Schmid , \"Manufacturing Engineering and Technology\", Pearson, 9th Edition, 2025",
+    "Dinesh K. Aswal, Sanjay Yadav, Toshiyuki Takatsuji, Prem Rachakonda & Harish Kumar , \"Handbook of Metrology and Applications\", Springer, 1st Edition, 2023"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Course Project, Case Study"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "code": "BMEE402L",
+  "title": "Heat and Mass Transfer",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE203L",
+  "objectives": [
+    "To impart a comprehensive knowledge of various modes of heat and mass transfer.",
+    "To empower the students for solving heat transfer problems in the industry.",
+    "To equip the student in the design of heat exchangers."
+  ],
+  "outcomes": [
+    "Solve the steady and unsteady heat conduction problems for simple geometries",
+    "Analyse the natural and forced convective heat transfer processes",
+    "Design the heat exchangers using the LMTD and effectiveness-NTU methods",
+    "Solve the radiation heat transfer problems",
+    "Analyse the various mass transfer processes"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Conduction",
+      "hours": 8,
+      "topics": "Fundamental laws; Identification of significant modes of heat transfer in practical applications. General equation of heat conduction in cartesian, cylindrical and spherical coordinates; One Dimensional steady state conduction in simple geometries - plane wall, cylindrical and spherical shells; Electrical analogy; Conduction in composite walls and shells; Critical thickness of insulation; Thermal contact resistance; Overall heat transfer coefficient; One dimensional steady conduction heat transfer with internal heat generation in plane walls, cylinders and spheres."
+    },
+    {
+      "n": 2,
+      "title": "Conduction - II",
+      "hours": 7,
+      "topics": "Extended surfaces (Fins). Conduction shape factor; Unsteady state heat transfer - Systems with negligible internal resistance - Lumped heat capacity analysis; Infinite bodies - flat plate, cylinder and sphere; Semi-Infinite bodies - Chart solutions."
+    },
+    {
+      "n": 3,
+      "title": "Forced Convection",
+      "hours": 7,
+      "topics": "Equations of conservation of mass, momentum and energy. Boundary layers for flow over a flat plate, curved objects and flow through circular pipes. External flow over flat plate, cylinder, sphere and bank of tubes; Internal flow through circular and non - circular pipes."
+    },
+    {
+      "n": 4,
+      "title": "Natural Convection",
+      "hours": 5,
+      "topics": "Flow over vertical, horizontal and inclined plates; Flow over cylinders and spheres; Combined free and forced Convection; Introductory concepts of boiling and condensation."
+    },
+    {
+      "n": 5,
+      "title": "Heat Exchangers",
+      "hours": 6,
+      "topics": "Classification of heat exchanger, LMTD, AMTD, Design of heat exchanger; Concentric pipe heat exchanger, shell and tube heat exchanger, cross - flow heat exchanger; Analysis epsilon - NTU method; Introduction to compact heat exchanger."
+    },
+    {
+      "n": 6,
+      "title": "Radiation",
+      "hours": 6,
+      "topics": "Terminology and laws; black body, gray body; Radiation from real surfaces; Effect of orientation - view factor; Equivalent emissivity method, electrical analogy - surface and space resistances. Radiation shields."
+    },
+    {
+      "n": 7,
+      "title": "Mass Transfer",
+      "hours": 4,
+      "topics": "Basic concepts - diffusion mass transfer - Fick's law of diffusion - steady state molecular diffusion - convective mass transfer - momentum, heat and mass transfer analogy - convective mass transfer correlations."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Yunus A Cengel and Afshin J Ghajar, Heat and Mass Transfer: Fundamentals and Applications, 2015, 5th edition, McGraw-Hill.",
+    "Sachdeva R C, Fundamentals of Engineering Heat and Mass Transfer, 2017, 5t edition, New Age International.",
+    "Necati Ozisik M, Heat Transfer —A Basic Approach, 2016, McGraw Hill, New York."
+  ],
+  "references": [
+    "Theodore L. Bergman, Adrienne S. Lavine, Frank P. Incropera, David P. DeWitt, Fundamentals of Heat and Mass Transfer, 2018, 8th edition, Wiley.",
+    "J P Holman and Souvik Bhattacharyya, Heat Transfer, 2016, 10th edition, McGraw-Hill.",
+    "Kothandaraman, C.P, \"Fundamentals of Heat and Mass Transfer”, 2015, New Age International, New Delhi."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ],
+  "scanned": true
+}

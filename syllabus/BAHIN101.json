@@ -1,0 +1,84 @@
+{
+  "code": "BAHIN101",
+  "title": "Prathamik Hindi",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To Communicate in Hindi in their day to day life.",
+    "To become Industry ready",
+    "Build a foundation for continued language learning."
+  ],
+  "outcomes": [
+    "Developing communicative skills.",
+    "Learn how to use right tense for right situations.",
+    "Understand the basic principles of grammar.",
+    "Designed to make the student comfortable in real life situations where Hindi becomes a necessity."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Hindi Bhasha aur Varnamala",
+      "hours": 9,
+      "topics": "Hindi aur Devnagari parichay - Swar - Swar ke bhed - Vyanjan - Vyanjan ke bhed - Maatra- samyukt akshar - Halant - Anuswaar aur uske niyam - Ra ke vibhinn bhed"
+    },
+    {
+      "n": 2,
+      "title": "Vyavahaarik Shabdawali Evam Sankhya",
+      "hours": 5,
+      "topics": "Abhivaandan - vaar - Mahine - Samay - Disha - Khadya aur Pey padharth - phal - sabzi - phul - Pakshi aur jaanwar - Kapde - Sharir ke ang -Vyavasay - gruhasthi ke saaman - Rang- mausam - Rishtom ke naam\nGanana sankhya shabd- kramsuchak sankhya"
+    },
+    {
+      "n": 3,
+      "title": "Vyakaran",
+      "hours": 6,
+      "topics": "Sarvanaam - sambandh vachak shabd - Ling ke niyam (Puling / Streeling) - ling parivartan ke niyam - vachan parivartan ke niyam"
+    },
+    {
+      "n": 4,
+      "title": "Hindi Vakya Kram Kriya evam Kaal",
+      "hours": 6,
+      "topics": "Vakya Rachana - Kriya - Hona Kriya ka prayog - Vartaman - Bhut - Bhavishya"
+    },
+    {
+      "n": 5,
+      "title": "Shabd Bhed",
+      "hours": 9,
+      "topics": "Vibhakti Chinn - ne, Ka/Kee/Ke, se, mein, Par, Ko ka prayog, samyukt Vibhakti Chinn, Sambandh bodhak avyay, Prashnavachak Shabd"
+    },
+    {
+      "n": 6,
+      "title": "Samvaad Lekhan",
+      "hours": 4,
+      "topics": "Saamanya Vakya : Abhivaadan - Dosthom ke Beech - Hostel mein - Hotel mein - Parivaar ke saath"
+    },
+    {
+      "n": 7,
+      "title": "Anuvaad",
+      "hours": 4,
+      "topics": "Anuvaad ( Hindi se Angrezi) - Angrezi se Hindi"
+    },
+    {
+      "n": 8,
+      "title": "Guest Lecture",
+      "hours": 2,
+      "topics": "Guest Lecture"
+    }
+  ],
+  "textbooks": [
+    "Sawan, \"Teach yourself Hindi \", Manoj Publications , 1st Edition, 2020"
+  ],
+  "references": [
+    "Rajiv Ranjan, \"Basic Hindi I \", Libre Texts, 1st Edition, 2021",
+    "Getway Guides, \"Hindi for Beginners: The Handbook for learning to speak Hindi \", Create Space , 2nd Edition, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

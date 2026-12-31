@@ -1,0 +1,83 @@
+{
+  "code": "BCSE324L",
+  "title": "Foundations of Blockchain Technology",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand building blocks of Blockchain.",
+    "To significance of Distributed Ledger Technology and Smart Contract.",
+    "To exploit applications of Blockchain in real world scenarios and their impacts."
+  ],
+  "outcomes": [
+    "Understand Blockchain ecosystem and its services in real world sceneries",
+    "Apply and Analyze the requirement of Distributed Ledger Technology and Smart Contract",
+    "Design and Demonstrate end-to-end decentralized applications",
+    "Acquaint the protocol and assess their computational requirements"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Blockchain",
+      "hours": 7,
+      "topics": "Blockchain Architecture – Challenges – Applications – Blockchain Design Principles -The Blockchain Ecosystem - The consensus problem - Asynchronous Byzantine Agreement - AAP protocol and its analysis - peer-to-peer network – Abstract Models - GARAY model - RLA Model - Proof of Work (PoW) - Proof of Stake (PoS) based Chains - Hybrid models."
+    },
+    {
+      "n": 2,
+      "title": "Distributed Ledger Technology",
+      "hours": 6,
+      "topics": "Origin of Ledgers – Types and Features of Distributed Ledger Technology (DLT) - Role of Consensus Mechanism - DLT Ecosystem - Distributed Ledger Implementations – Blockchain - Ethereum - Public and Private Ledgers – Registries – Ledgers - Practitioner Perspective: Keyless Technologies, Transparency as a Strategic Risk, Transparency as a Strategic Asset, Usage of Multiple IDs - Zero Knowledge Proofs - Implementation of Public and Private Blockchain"
+    },
+    {
+      "n": 3,
+      "title": "Smart Contracts",
+      "hours": 5,
+      "topics": "Anatomy of a Smart Contracts - Life Cycle - Usage Patterns - DLT-based smart contracts - Use Cases: Healthcare Industry and Property Transfer."
+    },
+    {
+      "n": 4,
+      "title": "Decentralized Organization",
+      "hours": 5,
+      "topics": "Decentralization versus Distribution - Centralized-distributed (Ce-Di) organizations - Decentralized-distributed (De-Di) organizations - Decentralized Autonomous Organizations: Aragon, DAOstack, DAOhaus and Colony."
+    },
+    {
+      "n": 5,
+      "title": "Types of Blockchain Ecosystem",
+      "hours": 7,
+      "topics": "One-Leader Ecosystem - Joint Venture or Consortia Ecosystems - Regulatory Blockchain Ecosystems - Components in Blockchain Ecosystem: Leaders, Core Group, Active Participants, Users, Third-Party Service Providers - Governance for Blockchain Ecosystems."
+    },
+    {
+      "n": 6,
+      "title": "Blockchain Protocols",
+      "hours": 6,
+      "topics": "Ethereum tokens – Augur - Golem - Understanding Ethereum tokens - App Coins and Protocol Tokens - Blockchain Token Securities Law Framework - Token Economy - Token sale structure - Ethereum Subreddit."
+    },
+    {
+      "n": 7,
+      "title": "High Performance Computing",
+      "hours": 7,
+      "topics": "Integrity of High Performance Systems - Data Provenance - Cluster Construction and Deployment - Mock Workload - Blockchain Software Evaluation - Blockchain storage of Integrity Data."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Dhillon, V., Metcalf, D., and Hooper, M, Blockchain enabled applications, 2017, 1st Edition, CA: Apress, Berkeley."
+  ],
+  "references": [
+    "Diedrich, H., Ethereum: Blockchains, digital assets, smart contracts, decentralized autonomous organizations, 2016, 1st Edition, Wildfire publishing, Sydney.",
+    "Wattenhofer, R. P, Distributed Ledger Technology: The Science of the Blockchain (Inverted Forest Publishing), 2017, 2nd Edition, Createspace Independent Pub, Scotts Valley, California, US."
+  ],
+  "evaluation": [
+    "CAT, written assignment, Quiz, FAT"
+  ]
+}

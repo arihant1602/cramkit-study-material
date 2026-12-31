@@ -1,0 +1,125 @@
+{
+  "code": "BPHY301E",
+  "title": "Computational Physics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce Numerical methods necessary for computational physics.",
+    "Apply the techniques learned to Classical problems.",
+    "Apply the techniques learned to Quantum problems."
+  ],
+  "outcomes": [
+    "Explain basics of the numerical methods and techniques.",
+    "Explain basics of differential equations and their applications.",
+    "Explain basics of Neural networks and their applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Numerical Methods - 1",
+      "hours": 4,
+      "topics": "Numerical methods - Lagrange's interpolation method - Forward difference and central difference methods - Numerov's algorithm"
+    },
+    {
+      "n": 2,
+      "title": "Introduction to Numerical Methods - 2",
+      "hours": 4,
+      "topics": "Newton - Cotes expression for integral - Trapezoidal rule - Simpson’s rule - Gauss quadrature method"
+    },
+    {
+      "n": 3,
+      "title": "Differential Equations - 1",
+      "hours": 4,
+      "topics": "Taylor series method - Euler method - Runge Kutta method - Polynomial equations - Graphical methods - Bisectional method"
+    },
+    {
+      "n": 4,
+      "title": "Differential Equations - 2",
+      "hours": 4,
+      "topics": "Newton-Raphson method - False position method - Linear and non-linear curve fitting"
+    },
+    {
+      "n": 5,
+      "title": "Fourier Transform",
+      "hours": 4,
+      "topics": "Properties. Convolution and Correlation - Discrete Sampled Data: Sampling Theorem - Discrete Fourier Transform - Fast Fourier Transform (FFT) - Oscillators - Realistic Pendula - Fourier analysis of oscillations"
+    },
+    {
+      "n": 6,
+      "title": "Application to Quantum Mechanics",
+      "hours": 4,
+      "topics": "Solving differential equations - Schrodinger equation in Quantum Mechanics with Numerov's algorithm - Determinant of a matrix - Characteristic equation of a matrix - Eigen values and eigen vectors of a matrix - Power method"
+    },
+    {
+      "n": 7,
+      "title": "Physics Informed Neural Networks (PINNSs)",
+      "hours": 4,
+      "topics": "Introduction to Neural Networks - Data-driven Solutions of Nonlinear Partial Differential Equations - Continuous Time Models (Schrodinger's Equation)"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lecture from industry and R & D organisations"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Finding solutions of first order differential equations using the Runge-Kutta (RK-1) method"
+    },
+    {
+      "text": "Finding solutions of first order differential equations using the Runge-Kutta (RK-4) method"
+    },
+    {
+      "text": "Solving Integration by Trapezoidal and Simpson’s rule"
+    },
+    {
+      "text": "Solving the roots of equations by Bisection Method"
+    },
+    {
+      "text": "Solving the roots of equations by False position Method"
+    },
+    {
+      "text": "Solving the roots of equations Newton Raphson method"
+    },
+    {
+      "text": "Solving the Linear Interpolation, Lagrange and Newton Interpolation; Linear curve fitting"
+    },
+    {
+      "text": "Solving the Linear Interpolation, Lagrange and Newton Interpolation; Non-linear curve fitting"
+    },
+    {
+      "text": "Solving Schrodinger differential equation in Quantum Mechanics with Numerov's algorithm"
+    },
+    {
+      "text": "Solutions of Nonlinear Partial Differential Equations using Neural Networks"
+    }
+  ],
+  "textbooks": [
+    "Tao Pang, An Introduction to Computational Physics, 2006, Cambridge University Press.",
+    "Darren Walker, Computational Physics, 2015, 1st Edition, Medtec, New",
+    "Delhi, India.\nE. Balaguruswamy, Numerical Methods, 2017, 1st Edition, McGraw Hill Education, New Delhi, India."
+  ],
+  "references": [
+    "A. Gezerlis, Numerical methods in physics with Python, 2020, Cambridge University Press.",
+    "0. J. Philipp, Computational Physics Simulation of Classical and Quantum Systems. 2013, Springer.",
+    "J.lzaac and J. Wang, Computational Quantum Mechanics, 2018, Berlin: Springer.",
+    "A.B. Stickler and E. Schachinger, Basic concepts in Computational Physics, 2016, Springer International Publishing Switzerland.",
+    "Rubin H Landau and Manuel Jose Paez Mejia, Computational Physics, John Wiley & Sons.",
+    "S.A. Teukolsky, W. T. Vetterling, B. P. Flannery, Numerical Recipes: The Art of Scientific Computing W. H. Press.",
+    "https://aithub.com/maziarraissi/PINNs"
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz and FAT",
+    "Continuous assessment / FAT / Oral examination and others"
+  ],
+  "scanned": true
+}

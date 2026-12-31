@@ -1,0 +1,29 @@
+{
+  "code": "BITE391J",
+  "title": "Technical Answers to Real Problems Project",
+  "credits": 3,
+  "objectives": [
+    "To gain an understanding of real-life issues faced by society.",
+    "To study appropriate technologies in order to find a solution to real life issues.",
+    "Students will design system components intended to solve a real-life issue."
+  ],
+  "outcomes": [
+    "Identify real life issue(s) faced by society.",
+    "Apply appropriate technologies to suggest a solution to the identified issue(s).",
+    "Design the related system components/processes intended to provide a solution to the identified issue(s)."
+  ],
+  "sections": [
+    {
+      "title": "Course content",
+      "text": "1. Students are expected to perform a survey and interact with society to find out the real life issues.\n2. Logical steps with the application of appropriate technologies should be suggested to solve the identified issues.\n3. Subsequently the student should design the related system components or processes which is intended to provide the solution to the identified real-life issues."
+    },
+    {
+      "title": "General guidelines",
+      "text": "1. ldentification of real-life problems\n2. Field visits can be arranged by the faculty concerned\n3. Maximum of 3 students can form a team (within the same/different discipline)\n4. Minimum of eight hours on self-managed team activity\n5. Appropriate scientific methodologies to be utilized to solve the identified issue\n6. Solution should be in the form of fabrication/coding/modelling/product design/process design/relevant scientific methodology(ies)\n7. Consolidated report to be submitted for assessment\n8. Participation, involvement and contribution in group discussions during the contact hours will be used as the modalities for the continuous assessment of the theory component\n9. Project outcome to be evaluated in terms of technical, economical, social, environmental, political and demographic feasibility\n10. Contribution of each group member to be assessed"
+    }
+  ],
+  "evaluation": [
+    "Evaluation involves periodic reviews by the faculty with whom the student has registered. Assessment on the project – Mark weightage of 20:30:50 - Report to be submitted, presentation and project reviews"
+  ],
+  "scanned": true
+}

@@ -1,0 +1,145 @@
+{
+  "code": "BACSE104",
+  "title": "Structured and Object-Oriented Programming",
+  "credits": 4,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 60
+  },
+  "objectives": [
+    "To foster a strong foundation in structured programming using C and object-oriented programming using C++, with a focus on memory management, pointers, and dynamic memory allocation for real-world applications",
+    "To facilitate modular, reusable, and efficient software development through functions, user-defined data types, and object-oriented design principles, emphasizing best programming practices.",
+    "To build hands-on programming skills and structure problem-solving abilities by designing and implementing applications addressing real-world scenarios."
+  ],
+  "outcomes": [
+    "To analyze and implement basic programming constructs, decision-making statements, and loops in C/C++",
+    "To apply modular programming techniques by utilizing functions, structures, and files for efficient problem-solving in real-world applications.",
+    "To apply pointers and dynamic memory allocation techniques to manage data efficiently in C/C++ programs.",
+    "To demonstrate object-oriented principles (encapsulation, inheritance, and polymorphism) to design structured and scalable applications.",
+    "To develop efficient and scalable solutions and to apply advanced programming paradigms, including exception handling and the Standard Template Library (STL) with set, list, and map."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of C Programming",
+      "hours": 6,
+      "topics": "Structure of C Program, Compiler Vs Interpreter, Variables, Reserved words, Data types, Operators - precedence and associativity, Type conversions, I/O statements, control structures - conditional and looping statements, 1-D and 2-D Arrays, String operations, Functions – user defined functions - call by value and call by reference - recursion, storage classes - scope- visibility - lifetime of variables."
+    },
+    {
+      "n": 2,
+      "title": "Pointers Structures and File Handling in C",
+      "hours": 7,
+      "topics": "Pointers - pointer arithmetic, Pointers with Arrays and functions, function pointers, Dynamic Memory Allocation, Structures- array of structures - nested structures - structures with functions - self-referential structures - bit fields - pointers to structures, Unions- comparison with structures, File operations- handling text and binary files – read - write - seek, command-line arguments."
+    },
+    {
+      "n": 3,
+      "title": "Introduction to Object Oriented Programming",
+      "hours": 5,
+      "topics": "Features of object-oriented programming, classes and objects, access specifiers, constructors and destructors, this pointer, Static: data members - member functions -objects, constant member functions, inline member functions, friend functions and friend classes, scope resolution operator, lambda expression"
+    },
+    {
+      "n": 4,
+      "title": "Inheritance and Polymorphism in CPP",
+      "hours": 6,
+      "topics": "Types of inheritance - single, multiple, multilevel, hierarchical, multipath inheritance, ambiguity in multipath inheritance, Constructors under inheritance, Function overloading, Operator overloading, Function overriding in Dynamic Polymorphism, Virtual functions, Virtual destructors, Pure virtual functions - Abstract classes."
+    },
+    {
+      "n": 5,
+      "title": "Exceptions Templates and STL in CPP",
+      "hours": 4,
+      "topics": "Exception handling - try, catch, throw constructs, handling runtime errors, custom exception, re-throwing exceptions for hierarchical error management, Function templates and Class templates, Introduction to type parameters and basic template specialization, Standard Template Library (STL) containers - vector, list, set, and map. Iterators for traversing containers - application of standard STL algorithms"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Domestic Electricity Bill Computation\nIn urban households, electricity consumption is monitored monthly. To promote energy conservation and fair usage, electricity boards apply slab-wise billing based on units consumed. You are tasked to write a C program that helps households to compute their monthly electricity bill based on actual domestic usage. The bill is calculated based on the number of units consumed using a slab system as follows:\n• 0–100 units: Rs. 1.50 per unit\n• 101–300 units: Rs. 2.00 per unit\n• Above 300 units: Rs. 3.00 per unit\nThe code should:\n• Prompt the user to enter the number of units consumed\n• Calculate the bill based on slabs\n• Display the units consumed and the total bill amount\n• Ask the user if they wish to compute another bill\n• Exit gracefully with a thank-you message",
+      "hours": 4
+    },
+    {
+      "text": "Fuel Cost Estimator for Road Trips\nPlanning a road trip requires estimating travel expenses, especially fuel costs. With fluctuating fuel prices and varying mileage across vehicles, travelers often struggle to predict their trip cost accurately. To aid this, design a program to estimate fuel cost based on distance, mileage, and fuel price. Write a C program to help a user estimate the total fuel expense for a road trip. The user needs to enter the total distance of the trip (in kilometers), the vehicle’s mileage (in km/l), and the current fuel price (in Rs. per litre). The program should:\n• accept trip distance, mileage, and fuel cost as inputs\nCalculate:\n• Litres Needed = Distance / Mileage\n• Fuel Cost = Litres Needed × Fuel Price\n• Display the calculated values\n• Allow repeated estimation based on user input (Yes/No)\n• Exit gracefully with a thank-you message",
+      "hours": 4
+    },
+    {
+      "text": "Student Marks Analyzer for Internal Assessment\nA college faculty member wants to automate the process of analyzing internal marks of students for a subject. Instead of manually reviewing each score, a program is needed to accept marks for multiple students, calculate the class average, and identify the highest and lowest scorers. Write a C program that helps an instructor analyze internal marks of students in a subject. The program should:\n• Ask the user to enter the number of students in the class.\n• Accept individual marks (out of 100) for all students\nCalculate and display:\n• Average marks of the class\n• Highest and lowest marks scored\n• Allow the user to repeat the process for a different class\n• Exit gracefully with a thank-you message",
+      "hours": 4
+    },
+    {
+      "text": "Smart Grocery Billing System with Limited-Time Offers\nA local grocery store is offering limited-time discounts on selected items for a day. The store manager wants a billing assistant that can:\n• Take product names, prices, and quantities for a customer's purchase.\n• Calculate total price and display an item-wise summary\n• Apply a one-time discount only for the first bill generated in a day.\n• Provide a running total for customers.\nDevelop using C program for a smart grocery billing system that performs the following:\n• For each product, input:\n• Product name\n• Quantity\n• Unit price\n• Calculate:\n• Total price for each item\n• Grand total\n• If it’s the first customer of the day, apply a 10% discount on the bill.\n• Store and display the summary in a structured format.\n• Repeat the process for the next customer based on user choice\n• Exit with thanks note.",
+      "hours": 4
+    },
+    {
+      "text": "Health Tracker: BMI Analyzer with Memory-Saving Feature\nA digital health startup is developing a lightweight health tracking tool to help users calculate and monitor their Body Mass Index (BMI). In order to reduce memory usage and allow efficient access, the system is required to operate with minimal variables and use references wherever it is necessary. You’ve been asked to simulate the logic of this core functionality. Develop a C program that computes the Body Mass Index (BMI) for multiple individuals and classifies them based on health categories. The program should:\n• Accept the number of users to track\n• For each user:\n• Input name\n• Weight in kilograms\n• Height in meters\n• Compute BMI using the formula:\nBMI = weight / (height * height)\n• Classify as:\n• BMI < 18.5: Underweight\n• 18.5 ≤ BMI < 25: Normal\n• 25 ≤ BMI < 30: Overweight\n• BMI ≥ 30: Obese",
+      "hours": 4
+    },
+    {
+      "text": "Conference Registration System with Dynamic Allocation\nAn academic institute is organizing a national-level technical conference. Participants from various colleges register online, but the number of registrants isn’t fixed in advance. To efficiently manage memory, the system needs to allocate space dynamically based on the actual number of registrations. Write a C program to develop a conference registration system where:\n• The user inputs the number of participants registering for the event.\n• For each participant, input:\n• Full Name\n• Institution Name\n• Email ID\n• Dynamically allocate memory to store participant details using malloc() or calloc().\n• After all entries:\n• Display the registered list in a tabular format.\n• Free the dynamically allocated memory after use.\n• Ask whether the user wants to proceed to register a new batch.\n• Exit with a thank-you message.",
+      "hours": 4
+    },
+    {
+      "text": "Digital Payment Ledger System\nA local cooperative society is planning to digitize the ledger for tracking payments made by its members. The system should support entering new transactions, storing them in files, retrieving records, and displaying summaries. Since the number of transactions varies, memory and data handling must be dynamic. Develop a C program that simulates a digital payment ledger system with the following features:\n• Accept the number of transactions for the day and dynamically allocate memory.\n• For each transaction, input:\n• Member Name\n• Transaction ID\n• Payment Amount\n• Payment Method (UPI/Cash/Card)\n• Store these entries in a structure using dynamic memory allocation.\n• Display the transactions in a summary table.\n• Write all transactions to a file named ledger.txt.\n• Allow the user to read and display the full ledger history from the file.\n• Ask the user whether to continue or exit.",
+      "hours": 4
+    },
+    {
+      "text": "Hospital Patient Record Tracker\nA small clinic wants to keep track of patients’ visit information. For different types of patients (in-patient and out-patient), certain information is handled differently. Use structures and unions to design a memory-efficient system. Write a C program to:\n• Use a structure named Patient with common fields:\n• Name\n• Age\n• Gender\n• Patient Type (I for in-patient, O for out-patient)\n• Include a union inside the structure to hold:\n• For in-patients: number of days admitted and room number.\n• For out-patients: consultation fee and doctor's name.\n• Accept n patients' details from the user.\n• Store their information in an array of structures.\n• Display a summary for all patients, handling the union properly.",
+      "hours": 4
+    },
+    {
+      "text": "Faculty Feedback Archiver System\nYour college wants to digitize the storage of semester-wise faculty feedback. Each feedback entry consists of the following information:\n• Faculty Name\n• Course Code\n• Student Registration Number\n• Feedback Score (out of 10)\n• Feedback Comments\nEach feedback should be written to a text file named feedback.txt. Later, the system should allow retrieval of all feedback for a specific faculty. Write a C program to:\n• Accept the number of feedback entries from the user.\n• Dynamically collect data for each feedback entry using a structure.\n• Write each entry to feedback.txt in append mode.\n• After data entry, ask for a faculty name and return the entire feedback given to that faculty.",
+      "hours": 4
+    },
+    {
+      "text": "Library Book Management System\nA college library wants to maintain its book inventory digitally. The system should allow librarians to add new books, store them in a file, retrieve the complete catalog, and manage dynamic memory allocation as the number of books may vary. The system should also leverage C++ features like classes, constructors, and file streams. Develop a C++ program to simulate a Library Book Management System with the following features:\nSpecifications:\n• Create a class Book with the following attributes:\n• title (string)\n• author (string)\n• ISBN (string)\n• price (float)\n• Dynamically allocate memory for storing multiple books (preferably using vector)\n• Allow the user to:\n• Add new books to the catalog.\n• Display the current book list in tabular format.\n• Choose to continue or exit.",
+      "hours": 4
+    },
+    {
+      "text": "Student Admission Record System\nAn engineering college is developing a software module to automate its student admission process. The system should handle new student entries, display current records, count the number of students admitted so far, and store all details persistently. The system must manage memory dynamically, ensure data encapsulation, and clean up resources properly once the program ends. Develop a C++ program for the Student Admission Record System with the following features:\nSpecifications:\n• Each student record should include:\n• Student Name\n• Admission Number (auto-generated or input)\n• Department\n• Fees Paid\n• Track the total number of students admitted using friend function (across program runs in a session).\n• Dynamically store and display student records in a table.\n• Ensure resource cleanup when records are no longer needed .",
+      "hours": 4
+    },
+    {
+      "text": "Library Book Cataloging and Serial Number Generator\nA school library is digitizing its book catalog. Every time a new book is added, it should automatically be assigned a unique serial number. The librarian will enter book details, and the system should display all books with their assigned serials. The serial numbers must be generated internally and incremented automatically starting from 1001.\nEach book has:\n• Title\n• Author\n• Publisher\n• Year of Publication\nThe system must:\n• Use a class to represent a book\n• Assign and manage serial numbers automatically using a static data member\n• Use dynamic memory allocation inside the constructors to initialize book entries\n• Display details of each book added\n• On exit, confirm that memory is released (implicitly show destructor effect)\nWrite a C++ program that:\n• Accepts the number of books to enter.\n• For each book, accepts title, author, publisher, and year.\n• Assigns a unique serial number internally starting from 1001.\n• Displays the full catalog.\n• Demonstrates the constructor and destructor calls\nExpected Features to Implement:\n• Static data member for serial number generation\n• Parameterized constructor to initialize book details\n• Destructor to display a message when book objects are destroyed Optionally overload a function to display different formats",
+      "hours": 4
+    },
+    {
+      "text": "Fitness Tracker - Personal Health Metrics System\nA fitness center wants to offer its members personal health metrics tracking software. Each member should be able to record their health data like height, weight, and activity level. The system should calculate and display health indicators like BMI (Body Mass Index) or calorie burn. Members may record partial or complete information depending on availability. Develop a C++ program for the Personal Health Metrics System with the following features:\n• For each member, collect:\n• Member Name\n• Height (in meters)\n• Weight (in kg)\n• Activity Level (optional) — Low / Moderate / High\n• The system should:\n• Calculate and display BMI.\n• Optionally calculate the daily calorie burn estimate, if activity level is provided\n• Handle different types of calculations using multiple versions of functions.\n• Allow repeated entry for multiple members.",
+      "hours": 4
+    },
+    {
+      "text": "Event Registration and Access System\nA college is organizing a multi-track tech fest. Participants can register as attendees, presenters, or organizers. Each category has different access rights and information to record. The system should manage participant entries, display details based on roles, and provide a report showing individual access rights in the event. Develop a C++ program to simulate an event registration and access system with the following features:\nSpecifications:\n• Create a base class Participant with:\n• Name, Registration ID, and a virtual function showAccess()\n• Derive three classes from it:\n• Attendee: Can attend sessions\n• Presenter: Can present papers\n• Organizer: Can access all areas\n• For each entry, the system should:\n• Accept type of participant\n• Create objects dynamically and store them (polymorphic array/pointer list)\n• Display a report with role-specific access info using runtime polymorphism",
+      "hours": 4
+    },
+    {
+      "text": "Digital Certificate Verification System\nA university is issuing digital certificates for different types of achievements — like academic excellence, sports achievements, and community service. The system should manage certificates, verify their authenticity, and prioritize verification based on issuance year or recipient name.\nSince the certificates vary in type, you’ll use class templates to generalize the design, function templates for comparing and searching, and STL containers to store them dynamically.\nWrite a C++ program to design a system with the following requirements: Class Template: Certificate\n• Template parameter T refers to the type of achievement (e.g., string for sports, academic discipline, or service type)\n• Data Members: o recipientName (string) o certificateID (string) o categoryInfo (T) → type-specific detail like \"CSE\", \"Basketball\", \"Blood Donation\" o issuedYear (int)\n• Member Functions: o display() – show certificate details o verifyYear(int) – return true if issuedYear matches given year Function Template: compareCertificates()\n• Accepts two Certificate objects\n• Returns the one issued earlier, or based on name lexicographically STL Usage\n• Use std::vector to store certificate entries dynamically\n• Use iterators to: o Display all certificates o Search by issued year o Filter by recipient name",
+      "hours": 2
+    },
+    {
+      "text": "Bank Loan Eligibility Checker\nA cooperative bank is developing a loan eligibility checker. The system collects basic customer details and validates them against a set of criteria. If any of the eligibility rules are violated, the system must throw an appropriate error and display a meaningful message without crashing the program. Develop a C++ program that:\n• Collects:\n• Customer Name\n• Age\n• Monthly Income\n• Requested Loan Amount\n• Validates:\n• Age must be between 21 and 60\n• Monthly income must be >= ₹15,000\n• Loan amount must be <= 10 times the monthly income\n• If any rule is violated, throw a specific exception\n• Catch and handle all exceptions gracefully\n• Display success message only for eligible customers\n• Allow processing of multiple customers (say, 3)\nFeatures to Implement:\n• Use custom exception classes (e.g., InvalidAgeException, LowIncomeException, LoanLimitExceeded)\n• Use try-catch blocks\n• Input validation inside constructors or dedicated functions\n• Clean and readable class design",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Paul Deitel and Harvey Deitel , \" C How to Program\", Pearson Education, 9th Edition, 2023",
+    "Herbert Schildt, \" C++: The Complete Reference\", McGraw Hill Education, 4th Edition, 2017"
+  ],
+  "references": [
+    "Yashavant Kanetkar, \"Let Us C\", BPB Publications, 20th Edition, 2024",
+    "Herbert Schildt, \"The Complete Reference C\", McGrawHill Education, 4th Edition, 2017",
+    "Reema Thareja , \"Programming in C\", Oxford University Press, 2nd Edition, 2016",
+    "Paul Deitel and Harvey Deitel, \" C++ How to Program\", Pearson Education, 10th Edition, 2023",
+    "Stanley Lippman and Josee Lajoie, \"C++ Primer\", Addison Wesley publishers, 5th Edition, 2012",
+    "John Horton, \" Learn C++ by Example, \", Manning Publications, 1st Edition, 2023",
+    "Ken Youens-Clark, \"Tiny C Projects\", Manning Publications, 1st Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar"
+  ]
+}

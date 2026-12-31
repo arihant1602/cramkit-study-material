@@ -1,0 +1,68 @@
+{
+  "code": "BACHY101",
+  "title": "Environmental Sciences",
+  "credits": 2,
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To equip themselves with foundational knowledge of environmental systems, sustainability principles, and pollution control methods, to support applications in real-world engineering scenarios.",
+    "To develop requisite skills related to sustainable practices, environmental protection, and policy frameworks.",
+    "To make students understand and appreciate the unity of life in all its forms, the implications of life style on the environment."
+  ],
+  "outcomes": [
+    "Explain key environmental concepts like ecosystems and biodiversity. (CO 1)",
+    "Interpret the impact of energy usage, pollution, and waste on environmental quality. (CO 2)",
+    "Apply knowledge of environmental laws and sustainable development goals to achieve practical solutions for environmental protection. (CO 3), 4. Evaluate the human impact on climate change and the role of IT and AI in mitigating environmental issues. (CO 4)"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Environment and Ecosystems",
+      "hours": 6,
+      "topics": "Definition and scope of environmental science, Earth as a life-support system, Ecosystem definition, Components of the environment (biotic & abiotic), Structure and function of ecosystems, Energy flow in an ecosystem, and ecological succession."
+    },
+    {
+      "n": 2,
+      "title": "Biodiversity and Environmental Quality",
+      "hours": 6,
+      "topics": "Biodiversity definition, levels, significance, and threats. Species interaction, types-extinct, endemic, endangered, and rare species. Conservation strategies and genetically modified crops. Environmental hazards: definition, types, causes, and solutions: Biological (Malaria, COVID-19), chemical (BPA, heavy metals), and disaster management."
+    },
+    {
+      "n": 3,
+      "title": "Pollution and Its Management Techniques",
+      "hours": 6,
+      "topics": "Types of pollution: air, water, soil, noise, thermal- causes, effects, and control methods, water management, its conservation, circular economy and solid waste management techniques."
+    },
+    {
+      "n": 4,
+      "title": "Environmental Laws and Sustainable development goals",
+      "hours": 6,
+      "topics": "Environmental impact assessment (EIA), Key national and international environmental laws- Environmental protection act (EPA) – Air, Water, forest conservation and wildlife protection acts, Kyoto and Paris Agreement. Introduction to Sustainable development goals (SDGss)."
+    },
+    {
+      "n": 5,
+      "title": "Climate Change and Emerging Environmental Issues",
+      "hours": 4,
+      "topics": "Climate change science and global warming, carbon footprint and mitigation strategies, role of AI/IoT in environmental monitoring."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary topics",
+      "hours": 2,
+      "topics": "Lecture on green energy technologies"
+    }
+  ],
+  "textbooks": [
+    "G. Tyler Miller and Scott E. Spoolman, \"Environmental Science, \", Cengage learning, 15th Edition, 2020",
+    "Erach Bharucha, \"Textbook of Environmental Studies for Undergraduate students, \", Orient Blackswan Pvt Ltd, 4th Edition, 2023"
+  ],
+  "references": [
+    "Richard T. Wright & Dorothy F. Boorse , \"Environmental Science: Toward a Sustainable Future\", Pearson Education, 13th Edition, 2020",
+    "Anubha Kaushik & C.P Kaushik , \"Perspectives in Environmental Studies,\", New Age International Publishers, 7th Edition, 2021",
+    "Benny Joseph, \"Environmental Studies\", McGraw Hill Education, 3rd Edition, 2021"
+  ],
+  "evaluation": [
+    "Quiz"
+  ]
+}

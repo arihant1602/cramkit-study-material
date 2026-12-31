@@ -1,0 +1,74 @@
+{
+  "code": "BACSE201",
+  "title": "Models of Computation",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To introduce the fundamental concepts of formal languages, grammars, and automata theory to provide a foundation for the theoretical understanding of computation",
+    "To explore the design and analysis of finite automata, regular expressions, context-free grammar, pushdown automata, and Turing machines, emphasizing their role in language recognition and parsing",
+    "To analyze problems related to decidability, reducibility, and undecidability, and to understand the limitations of algorithmic computation"
+  ],
+  "outcomes": [
+    "Apply various proof techniques such as induction, contradiction, and contraposition in the context of formal languages and automata",
+    "Design and analyze finite automata and regular expressions to solve lexical analysis problems and recognize regular languages",
+    "Construct and simplify context-free grammar and apply parsing algorithms to determine syntactic structure in languages",
+    "Develop pushdown automata and understand parsing strategies such as LL(1) and LR for context-free languages",
+    "Understand and evaluate the computational power and limitations of Turing machines, and distinguish between decidable, semi-decidable, and undecidable problems"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Formal Languages and Proof Techniques",
+      "hours": 5,
+      "topics": "Proof techniques: Induction, Contradiction, Contrapositive, Introduction to formal languages and operations - Types of grammars - Chomsky hierarchy- Overview of models of automata"
+    },
+    {
+      "n": 2,
+      "title": "Finite Automata and Regular Languages",
+      "hours": 9,
+      "topics": "Deterministic and Non-Deterministic Finite Automata (DFA & NFA) - ε-moves in NFA - NFA to DFA conversion - Minimization of DFA - Regular expressions - Lexical Analysis using FA and Regular Expression, Program Constructs using Regular Expression, Equivalence of finite automata and regular expressions - Regular languages - Pumping Lemma"
+    },
+    {
+      "n": 3,
+      "title": "Context Free Grammars and Languages",
+      "hours": 9,
+      "topics": "Context-Free Grammars (CFG) - Context-Free Languages - Derivations – Ambiguous and Unambiguous grammars - First and Follow - Left Recursion and Left Factoring – Simplification of CFG: Chomsky Normal Form – Greibach Normal Form - CYK Algorithm"
+    },
+    {
+      "n": 4,
+      "title": "Parsing and Pushdown Automata",
+      "hours": 11,
+      "topics": "Introduction to parsing: Top-down and Bottom-up - LL (1) Parsing - SLR Parsing - Pushdown Automata (PDA) - Deterministic and Non-deterministic PDA - Interpretation of syntactic statements using PDA."
+    },
+    {
+      "n": 5,
+      "title": "Turing Machines and Undecidability",
+      "hours": 9,
+      "topics": "Turing Machines (acceptors and transducers) - Universal Turing machine and encoding - Church Turing Thesis - Recursive Enumerable Languages -Recursively Enumerable Languages -Non Recursive Languages -Reducibility - Undecidability: Halting Problem - Post Correspondence Problem – Tools: JFLAP, REGEX, LEX, YACC"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "John E. Hopcroft, Rajeev Motwani, Jeffrey D. Ullman, \"Introduction to Automata Theory, Languages, and Computation\", Pearson Education, 3rd Edition, 2020"
+  ],
+  "references": [
+    "Peter Linz, Susan H. Rodger, Jones, \"An Introduction to Formal Languages and Automata\", Bartlett Publishers, 7th Edition, 2022",
+    "Dan A. Simovici, \"Introduction to the Theory of Formal Languages\", World Scientific, 2024",
+    "Alfred V. Aho, Monica S. Lam, Ravi Sethi, Jeffrey D. Ullman, Sorav Bansal, \"Compilers: Principles, Techniques, and Tools, Updated\", Pearson India, 2nd Edition, 2006"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "code": "BCSE326L",
+  "title": "Blockchain Architecture Design",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide the knowledge on Blockchain architecture.",
+    "To understand the design of Blockchain transaction and security issues.",
+    "To study about various use Cases in Blockchain."
+  ],
+  "outcomes": [
+    "Understand the requirements of the fundamentals of Blockchain.",
+    "Identify and apply the concept of Bitcoin.",
+    "Recognize the underlying technology of transactions, blocks and proof-of-work.",
+    "Gain a deep insight into Bitcoin network, Bitcoin miners and Bitcoin transactions.",
+    "Design and explore the applications of Blockchain."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Blockchain",
+      "hours": 6,
+      "topics": "Blockchain: Importance and features – Layers of Blockchain: application layer, execution layer, semantic layer, propagation layer, consensus layer – Types of Blockchain – Blockchain in practical use today – Blockchain governance challenges – Blockchain technical challenges."
+    },
+    {
+      "n": 2,
+      "title": "Blockchain for Enterprise",
+      "hours": 6,
+      "topics": "Blockchain Components and Concepts - Block Header and Identifiers - Linking Blocks in the Blockchain - Mining and Consensus: Aggregating transactions into Blocks - Mining the Block - Validating and Assembling of Blocks, Selecting Chains of Blocks."
+    },
+    {
+      "n": 3,
+      "title": "Transactions and Bitcoin Network",
+      "hours": 6,
+      "topics": "Transactions: Lifecycle, Structure, Inputs and Outputs, Standard Transactions - Bitcoin Network: Network discovery for a new node, Block propagation."
+    },
+    {
+      "n": 4,
+      "title": "Bitcoin Client",
+      "hours": 8,
+      "topics": "Consensus in Bitcoin: Proof of Work (PoW), Mining the Block, Changing the Consensus Rules - Bitcoin Core: Bitcoin core application programming interface, running a bitcoin core node, Alternative clients, libraries and toolkits - Bitcoin Addresses: Implementing Keys and Addresses in Python – Wallets."
+    },
+    {
+      "n": 5,
+      "title": "Security and privacy practices",
+      "hours": 6,
+      "topics": "Security Architecture principles - Technical and inherent risks of the blockchain technology - Attacks on Privacy: Blockchain and non-blockchain based Attacks - Risks and Limitations of Blockchain – User security best practices: physical bitcoin storage, hardware wallets, balancing risk, diversifying risk, multi signature and governance."
+    },
+    {
+      "n": 6,
+      "title": "Blockchain Architecture and Applications",
+      "hours": 6,
+      "topics": "Design methodology for blockchain applications: blockchain application templates, blockchain application development – Ethereum – Solidity - Deploying a sample application: Blockchain and betting – Colored coins – Counterparty."
+    },
+    {
+      "n": 7,
+      "title": "Blockchain Use Cases",
+      "hours": 5,
+      "topics": "Blockchain in Financial Software and Systems - Supply chain and logistics monitoring - Music royalties tracking - Advertising insights - Blockchain implementation for Land Records - Digital content publishing and selling - Digital Supply chain - Medical Record Management System"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Bikramaditya Singhal, Gautam Dhameja, Priyansu Sekhar Panda, Beginning Blockchain, A Beginner’s Guide to Building Blockchain Solutions, 2018, 1st edition, Apress, New York.",
+    "Joseph J. Bambara, Paul R. Allen, Blockchain: a practical guide to developing business, law and technology solutions, 2018, 1st edition, McGraw-Hill publication, New York."
+  ],
+  "references": [
+    "Swan Melanie, Blockchain: Blueprint for a new economy, 2015, 1st edition, O'Reilly Media, United States."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ]
+}

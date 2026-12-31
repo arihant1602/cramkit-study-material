@@ -1,0 +1,117 @@
+{
+  "code": "BAMEE402",
+  "title": "AI Driven Engineering Design",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To develop the ability to comprehend system modelling techniques and apply mathematical or software-based models to analyse engineering systems.",
+    "To gain proficiency in various simulation techniques used for engineering systems.",
+    "To apply software tools to simulate engineering system models for evaluating performance and achieving optimal control."
+  ],
+  "outcomes": [
+    "Identify and describe various types of engineering systems and analyze their performance with respect to sustainability",
+    "Apply dimensional analysis and modelling techniques to represent and study physical systems related to renewable energy and green technologies.",
+    "Develop and analyse mathematical models based on conservation laws to understand system behaviour.",
+    "Use optimization and intelligent modelling techniques, such as Genetic Algorithms and Neural Networks, to design and enhance sustainable systems",
+    "Evaluate the environmental impacts and dynamic performance of energy systems using life cycle assessment methods and simulation tools."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to System Modelling and Applications",
+      "hours": 9,
+      "topics": "Introduction to systems, subsystems, environment, and boundaries within the context of green technologies. Definitions of input and output variables, state variables, and system classifications -static and dynamic, linear and nonlinear. Understanding sustainable systems like solar PV, thermal storage, and electric drive systems through modelling tools and strategies."
+    },
+    {
+      "n": 2,
+      "title": "Physical Modelling and Similarity in Green Systems",
+      "hours": 9,
+      "topics": "Principles of dimensional analysis applied to renewable and sustainable systems. Use of Buckingham π-theorem to derive dimensionless parameters relevant to renewable systems. Application of similarity criteria in developing physical and scaled models of green technologies."
+    },
+    {
+      "n": 3,
+      "title": "Modelling of Energy Systems",
+      "hours": 9,
+      "topics": "Review of conservation laws and their application to green technologies like battery cooling systems, solar water heating, and wind energy harvesting. Development of deterministic models: Distributed parameter models –thermal behaviour of PV panels or extended surfaces in heat recovery systems, Lumped parameter models - battery thermal models, electric motor dynamics."
+    },
+    {
+      "n": 4,
+      "title": "Intelligent Optimization and Data Driven Modelling",
+      "hours": 9,
+      "topics": "Introduction to optimization and neural network-based modelling for sustainable energy systems. Techniques aim to improve system performance, forecasting, and design efficiency using smart computational approaches. Genetic Algorithms for optimization of renewable energy systems – solar- wind and hydro. Neural Network Modelling: introduction to multilayer feedforward networks and backpropagation learning; application in solar radiation prediction, battery SOC estimation, and wind energy forecasting."
+    },
+    {
+      "n": 5,
+      "title": "Simulation and Life Cycle Assessment of Sustainable Energy Systems",
+      "hours": 7,
+      "topics": "Simulation techniques for renewable and green energy systems - Monte Carlo simulation for uncertainty analysis in solar and wind energy output - Simulation of continuous processes -solar collector thermal profiles, battery charging dynamics - Simulation of discrete processes, -heat transfer in HVAC systems and thermal energy management - Life Cycle Analysis of sustainable systems: solar photovoltaic panels, hydrogen vs. conventional fuels - Cradle-to-grave assessment of HVAC systems and green building energy performance."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Develop and simulate a lumped-parameter thermal model of a solar water heater",
+      "hours": 3
+    },
+    {
+      "text": "Create a mass-spring-damper model of a wind turbine blade and analyze its dynamic response",
+      "hours": 3
+    },
+    {
+      "text": "Simulate an RC charging/discharging circuit representing a lithium-ion battery",
+      "hours": 3
+    },
+    {
+      "text": "Model a simple hybrid PV-battery system and analyse power flow dynamics",
+      "hours": 3
+    },
+    {
+      "text": "Derive and simulate the state-space model of an electric vehicle motor drive system",
+      "hours": 3
+    },
+    {
+      "text": "Apply GA to optimize sizing of a solar-wind-battery system for rural electrification",
+      "hours": 3
+    },
+    {
+      "text": "Train a neural network to forecast solar radiation based on historical weather data",
+      "hours": 3
+    },
+    {
+      "text": "Collect and preprocess data (solar irradiance, battery SOC), train a neural network for prediction, and validate performance",
+      "hours": 3
+    },
+    {
+      "text": "Simulate a solar powered building thermal system",
+      "hours": 3
+    },
+    {
+      "text": "Use Monte Carlo methods to simulate uncertainty in daily energy consumption patterns",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Azar, Ahmad Taher, and Nashwa Ahmad Kamal, \"Renewable Energy Systems: Modelling, Optimization and Control\", Academic Press, 1st Edition, 2021",
+    "Sivasubramanian, V, \"Environmental sustainability using green technologies\", CRC Press , 1st Edition, 2016"
+  ],
+  "references": [
+    "Vyas, Ajay Kumar, \"Artificial Intelligence for Renewable Energy Systems.\", John Wiley and sons, 1st Edition, 2022",
+    "Viktor M, \"Advanced Simulation of Alternative Energy: Simulation with Simulink® and SimPowerSystems™. Perelmuter\", CRC Press , 1st Edition, 2020",
+    "Curran, Mary Ann, \"Life cycle assessment handbook: a guide for environmentally sustainable products\", John Wiley and sons, 1st Edition, 2012"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentation, Course Project, Case Study"
+  ]
+}

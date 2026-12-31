@@ -1,0 +1,91 @@
+{
+  "code": "BAESP101",
+  "title": "Spanish Level I",
+  "credits": 2,
+  "weekly": {
+    "lecture": 1,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 15,
+    "lab": 30
+  },
+  "objectives": [
+    "To demonstrate reading, writing, and communicating proficiently.",
+    "To learn vocabulary related to profession, day-to-day activities, food, hobbies, family setup, time, and date.",
+    "To demonstrate the ability to describe and give details of people, places, and things in simple forms."
+  ],
+  "outcomes": [
+    "The students will be able to introduce oneself and set up a basic dialogue in the target language.",
+    "The students will be able to communicate using the basic grammar and vocabulary levels in the target language.",
+    "The students will be able to demonstrate comprehension of the spoken/written language in translating simple sentences.",
+    "The students will be able to comprehend the culture and society of the country of the target language through simple texts, songs, films, and photos."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Abecedario; Saludos y Despedidas; Datos personales; recursos para preguntar sobre las palabras",
+      "hours": 3,
+      "topics": "El Abecedario, Saludos y Datos personales: Origen, Nacionalidad, Números Cardinales (1- 100 000), Profesión, Los días de la semana.\nRecursos Gramaticales: Vocales y Consonantes, Sílabas. Artículos definidos e indefinidos\n(Número y Género). Pronombres personales. Adjetivos. El verbo SER Recursos Comunicativos: Como saludar y despedirse: Aprender a Presentarnos, a preguntar cosas en clase. Hablar sobre mismo/a y los compañeros de la clase con adjetivos."
+    },
+    {
+      "n": 2,
+      "title": "Recursos para preguntar sobre las palabras; Describir lugares; Expresar existencia y ubicación",
+      "hours": 3,
+      "topics": "Mi familia. Edad y posesión. Vocabulario de Mi habitación, Países y Ciudades. Colores.\nDescripción de lugares y cosas. Direcciones.\nRecursos Gramaticales: Los verbos ESTAR y TENER. Diferencia entre SER y ESTAR.\nLos verbos regulares (-AR, -ER, -IR) en el presente. Frases preposicionales. Recursos Comunicativos: Describir Mi habitación, Describir los miembros de mi familia."
+    },
+    {
+      "n": 3,
+      "title": "Expresar la hora; Las fechas; El clima",
+      "hours": 3,
+      "topics": "Expresar la hora. Los meses del año. Expresar fechas, El tiempo. Expresar y preguntar sobre gustos e intereses.\nRecursos Gramaticales: Adjetivos posesivos. Uso del HAY. La diferencia entre MUY y\nMUCHO. El verbo HACER\nRecursos Comunicativos: Dar opiniones sobre tiempo. Como expresar la hora y fecha"
+    },
+    {
+      "n": 4,
+      "title": "Describir el diario; Las actividades cotidianas; Habilidades y aptitudes",
+      "hours": 3,
+      "topics": "Describir el diario; Las actividades cotidianas\nRecursos Gramaticales: Los Verbos y pronombres reflexivos Recursos Comunicativos: Como describir El horario. Mi Ciudad y Mi universidad. Describir mi mejor amigo/a."
+    },
+    {
+      "n": 5,
+      "title": "La Gastronomía: Ir al Restaurante",
+      "hours": 3,
+      "topics": "La Gastronomía: ¡A Comer! Dar opiniones sobre alimentos y bebidas. Describir mi ciudad y\nUbicar los sitios en la ciudad.\nRecursos Gramaticales: Los verbos IR, PODER y QUERER.\nRecursos Comunicativos: En la cafetería, Conversación en un restaurante."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Reading Comprehension.",
+      "hours": 3
+    },
+    {
+      "text": "Listening Comprehension",
+      "hours": 3
+    },
+    {
+      "text": "Roleplay/ Speaking Practice",
+      "hours": 4
+    },
+    {
+      "text": "Picture description",
+      "hours": 3
+    },
+    {
+      "text": "Guest Lecture",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Jaime Corpas, Eva Garcia, Agustin Garmendia, \"AULA INTERNACIONAL 1, Curso de Español\", Goyal Publishers and Distributors Pvt. Ltd, New Delhi, India, 3rd Edition, 2016"
+  ],
+  "references": [
+    "Shalu Chopra, \"VIVA LATINO 1\", Goyal Publishers and Distributors Pvt. Ltd, New Delhi, India, 1st Edition, 2019",
+    "Ramón Díez Galán, \"Nuevo DELE A1: Versión 2020 Preparación para el examen. Modelos de examen\", DELE , 1st Edition, 2020",
+    "DELE A1 (Spanish Edition), \"DELE A1 (Spanish Edition)\", Independently Published, 1st Edition, 2020",
+    "Charo Cuadrad, Pilar Melero, Enrique Sacristan,, \"PROTAGONISTAS A1. LIBRO DEL ALUMNO,1\", Goyal Publishers and Distributors Pvt. Ltd, New Delhi, India, 1st Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

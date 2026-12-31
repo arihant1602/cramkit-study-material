@@ -1,0 +1,27 @@
+{
+  "code": "ACXC130N",
+  "title": "Skill Development and Practices in Electronics",
+  "credits": 2,
+  "club": true,
+  "objectives": [
+    "To create a platform for improving student's talent, upgradation of knowledge in respective fields",
+    "To conduct various events/symposium/workshops/conferences thereby improving their leadership, management and coordinating skills",
+    "To learn how teamwork, cooperation and collaboration can bring changes to society"
+  ],
+  "outcomes": [
+    "To apply science, engineering, management and technology to understand real world problem",
+    "To gain practical knowledge about best practices in chosen domain",
+    "To master team building and leadership skills"
+  ],
+  "sections": [
+    {
+      "title": "General guidelines",
+      "text": "1. Regular activities: Participation in events like orientation session, training, guest lecture, workshop & internal competitions, organized by associated technical club/ chapter/ teams\n2. Gaining of practical knowledge through participation in activities, field visits and relevant events\n3. Participating / Organizing / Volunteering for events during GraViTas [TechnoVIT/ organized by associated technical club/ chapter/ teams thereby enhancing and exhibiting the team building and leadership skills\n4. Representing the institute as a part of technical Club/ Chapter/ team in events or competitions conducted by other institutes\n5. Report – report on all the activities for a duration of 90 hours needs to be submitted",
+      "hours": 90
+    }
+  ],
+  "evaluation": [
+    "(No FAT) Participation in activities for 90 hours and report"
+  ],
+  "scanned": true
+}

@@ -1,0 +1,109 @@
+{
+  "code": "BAMAT101",
+  "title": "Multivariable Calculus and Differential Equations",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To provide essential foundational knowledge in engineering mathematics, supporting engineers and scientists in mastering advanced mathematical concepts relevant to their field",
+    "To enhance problem-solving skills for engineers and scientists by mastering vector calculus principles, including gradient, divergence, curl, and fundamental theorems, for real-world engineering applications.",
+    "To develop expertise in solving differential equations through various techniques, enabling engineers and scientists to address complex challenges in system modeling and simulations."
+  ],
+  "outcomes": [
+    "evaluate partial derivatives and solve optimization problems involving several variables with or without constraints.",
+    "solve multiple integrals in cartesian, polar, cylindrical and spherical coordinates.",
+    "understand gradient, directional derivatives, divergence, curl, Green’s, Stokes and Gauss Divergence theorems.",
+    "utilize different solution methods to obtain the solution for second-order ordinary differential equations.",
+    "demonstrate proficiency in solving linear and nonlinear first-order partial differential equations."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Functions of Several Variables",
+      "hours": 8,
+      "topics": "Functions of two variables- Partial derivatives –total differential -Jacobian and its properties , Taylor’s expansion for two variables–maxima and minima–constrained maxima and minima Lagrange’s multiplier method.\nApplications: Jacobian matrix for feature sensitivity analysis. Constrained optimization in Cloud computing."
+    },
+    {
+      "n": 2,
+      "title": "Multiple Integrals",
+      "hours": 9,
+      "topics": "Evaluation of double integrals–change of order of integration–change of variables between Cartesian and polar co-ordinates, - Evaluation of triple integrals - change of variables between Cartesian and cylindrical and spherical co-ordinates, Applications: Change of variables for object recognition. Multiple integrals in Image analysis for density and moments."
+    },
+    {
+      "n": 3,
+      "title": "Vector Differentiation and Integration",
+      "hours": 10,
+      "topics": "Scalar and vector valued functions – gradient, directional derivative, divergence, and curl – scalar and vector potentials. Line, surface and volume integrals - Statement of Green’s, Stoke’s and Gauss divergence theorems - Verification and evaluation of vector integrals using them, Applications: Vector derivatives for Electromagnetic simulation in Computer Aided Design. Vector integrals in Antenna design."
+    },
+    {
+      "n": 4,
+      "title": "Ordinary Differential Equations",
+      "hours": 8,
+      "topics": "Linear second-order ordinary differential equations with constant coefficients – Solutions of ODE by Method of undetermined coefficients – Method of variation of parameters – Solutions of Cauchy-Euler and Cauchy-Legendre differential equations – Applications of linear second-order differential equations.\nApplications: Steady-state response of input signal in Digital Signal Processing, Differential equations for LCR Circuit Simulation."
+    },
+    {
+      "n": 5,
+      "title": "Partial Differential Equations",
+      "hours": 8,
+      "topics": "Formation of PDE- solution of first order partial differential equation of the forms: F(p,q)=0, F(z,p,q)=0, F(x,p)=G(y,q) and Clairaut’s form - Lagrange’s equation: Pp+Qq = R, Solution of a linear first order partial differential equation by separation of variables, Applications: Lagranges equation for flow modelling, Separation of variables for Analyzing CPU temperature."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Introduction to Calculus through MATLAB – Symbolic Computations"
+    },
+    {
+      "text": "Plotting and visualizing curves and surfaces"
+    },
+    {
+      "text": "Evaluating maxima and minima of functions of several variables"
+    },
+    {
+      "text": "Applying Lagrange multiplier optimization method"
+    },
+    {
+      "text": "Evaluation of volume under a surface by double Integral"
+    },
+    {
+      "text": "Evaluating triple integrals"
+    },
+    {
+      "text": "Demonstration of gradient, divergence and curl"
+    },
+    {
+      "text": "Evaluating line integrals in vectors"
+    },
+    {
+      "text": "Solution of Linear differential equations"
+    },
+    {
+      "text": "Solution of Partial differential equations"
+    }
+  ],
+  "textbooks": [
+    "Erwin Kreyszig, Advanced Engineering Mathematics, 10th Edition, Wiley India, 2015.",
+    "B.S. Grewal, Higher Engineering Mathematics, 44th Edition, Khanna Publishers, 2020",
+    "Ronald L. Lipsman , Jonathan M. Rosenberg, Multivariable Calculus with MATLAB with applications to Geometry and Physics, Springe, 2017."
+  ],
+  "references": [
+    "George B. Thomas, D. Weir and J. Hass, Thomas’ Calculus, 15th edition, Pearson, 2023.",
+    "Dennis G. Zill, Advanced Engineering Mathematics, 6th Edition, Jones & Bartlett Publishers, 2018.",
+    "Dean G. Duffy, Advanced Engineering Mathematics with MATLAB, CRC Press, 2022."
+  ],
+  "evaluation": [
+    "Quizzes, Assignments, CATs and FAT",
+    "Assignments and FAT"
+  ]
+}

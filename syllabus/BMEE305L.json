@@ -1,0 +1,84 @@
+{
+  "code": "BMEE305L",
+  "title": "Manufacturing Planning and Control",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To impart knowledge on operations strategy, product planning and forecasting.",
+    "To develop skills to estimate and use appropriate process planning, layouts location and facility location.",
+    "To understand the importance of capacity planning, management, production scheduling and controlling systems."
+  ],
+  "outcomes": [
+    "Take the decisions in conversion process, manufacturing strategy, product planning and forecasting product demand",
+    "Take the decisions in process planning and design, performance measures, capacity planning",
+    "Take the decisions in selection of facilities location and design the facilities layout",
+    "Generate the aggregate plans, master schedules, short-term schedules",
+    "Generate material requirements planning and strategies for manufacturing excellence."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Operations Strategy",
+      "hours": 5,
+      "topics": "Operations and Productivity: Operations / manufacturing, Operations for goods and services, Operations for Goods and Services, The Productivity Challenge, Decision making in an organization / conversion process.\nOperations Strategy: A global view of operations, Developing missions and strategies, Competitive priorities, Issues in operations strategy, Strategy development and implementation, Strategic planning, Core competencies and outsourcing, Global operations strategy options."
+    },
+    {
+      "n": 2,
+      "title": "Product planning and Forecasting",
+      "hours": 7,
+      "topics": "Design of Goods and Services: Goods and services selection, Generating new products, Product development, Issues for product design, Product development continuum, Defining a product, Documents for production - product life-cycle, Service design, Transition to production.\nForecasting: Types, Strategic importance, Steps, Approaches, Time-Series, Forecasting methods, Monitoring and controlling forecasts."
+    },
+    {
+      "n": 3,
+      "title": "Process planning",
+      "hours": 5,
+      "topics": "Process Strategy: Process Strategies, Selection of equipment, Process analysis and design, Special considerations for service process design, Production technology, Technology in services, Process redesign."
+    },
+    {
+      "n": 4,
+      "title": "Facilities location",
+      "hours": 6,
+      "topics": "Location Strategies: The Strategic importance of location - supply chain considerations, Factors affecting location decisions, Methods of evaluating location alternatives - costing alternative locations - scoring models - geometric models, Locating multiple facilities, Service location strategy, Location of facilities on networks, Geographic information systems."
+    },
+    {
+      "n": 5,
+      "title": "Layout of facilities",
+      "hours": 7,
+      "topics": "Layout Strategies: Strategic importance of layout decisions - Types of layout – product layouts, process layouts, fixed-position layouts, hybrid/combination layouts, cellular Layouts, service layouts, Designing product layouts and line-balancing, Designing process layouts – measure of effectiveness."
+    },
+    {
+      "n": 6,
+      "title": "Capacity planning and Constraint management",
+      "hours": 6,
+      "topics": "Capacity planning and Constraint Management: Defining and measuring capacity, Determinants of effective capacity, Design of effective capacity, Bottleneck analysis and the theory of constraints, Break-even analysis, Reducing risk with incremental changes, Applying expected monetary value, Applying investment analysis to strategy-driven investments, Forecasting capacity requirements, Developing capacity strategies, Evaluating Alternatives."
+    },
+    {
+      "n": 7,
+      "title": "Production planning, Scheduling, MRP and Inventory",
+      "hours": 7,
+      "topics": "Control\nHierarchy of planning decision, Planning process, Approaches for aggregate planning, Master schedule, Short-term schedules, Control of schedules.\nMRP process and extensions to MRP.\nInventory control, JIT systems, Lean operations, Toyota Production System"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Jay Heizer, Barry Render, Munson Chuck, and Sachan Amit, Operations Management, 2017, 12th Edition, Pearson."
+  ],
+  "references": [
+    "Stevenson William J,Operations Management, 2018, 13th Edition, McGraw-Hill.",
+    "Mahadevan B, Operations Management: Theory and Practice, 2010, 2nd Edition, Pearson India."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

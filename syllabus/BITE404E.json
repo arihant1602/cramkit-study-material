@@ -1,0 +1,143 @@
+{
+  "code": "BITE404E",
+  "title": "Object Oriented Analysis and Design",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "prerequisite": "BCSE102L, BCSE102P",
+  "objectives": [
+    "To learn the basic principles of object orientation and notation.",
+    "To familiarize Unified Modeling Language.",
+    "To understand the Analysis and Design workflow."
+  ],
+  "outcomes": [
+    "Analyze the fundamentals of Object oriented design elements.",
+    "Comprehend the limitations of object oriented analysis and design.",
+    "Implement different techniques available for object modelling techniques based on the limits and features",
+    "Analyze the objects and elements required for efficient design.",
+    "Design unified modelling diagrams for various case studies"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 4,
+      "topics": "The Structure of Complex Systems, The Inherent Complexity of Software-Five attributes of complex system-Organized and Disorganized Complexity-The Role of Decomposition-On designing Complex systems"
+    },
+    {
+      "n": 2,
+      "title": "Object Oriented Paradigm",
+      "hours": 4,
+      "topics": "The Evolution of the Object Model-Foundations of the Object Model-Elements of the Object model-Applying the Object Model-Classes and objects-The Nature of an Object-Relationships among objects-The Nature of a Class-Relationships among classes-The interplay of classes and objects-Building Quality classes and objects."
+    },
+    {
+      "n": 3,
+      "title": "Analysis and Design Process",
+      "hours": 4,
+      "topics": "Design Principles-The Macro Process: The Software Development Life cycle-The Micro Process: The Analysis and Design Process, Benefits and Risks of Object Oriented Development."
+    },
+    {
+      "n": 4,
+      "title": "Object Oriented Design using UML Diagram - Phase",
+      "hours": 5,
+      "topics": "The Unified Modelling Language-Package Diagrams-Component Diagrams- Deployment diagrams-Use case Diagrams-Activity Diagrams-Class Diagrams."
+    },
+    {
+      "n": 5,
+      "title": "Design using UML Diagrams – Phase Il",
+      "hours": 4,
+      "topics": "Sequence Diagrams-Interaction Overview Diagram-Composite Structure Diagram- State Transition Diagram-Timing Diagram-Object diagram-Communication Diagrams."
+    },
+    {
+      "n": 6,
+      "title": "Object Oriented Design Process",
+      "hours": 3,
+      "topics": "Classification-The importance of proper classification-ldentifying Classes and objects-Key Abstraction and Mechanisms."
+    },
+    {
+      "n": 7,
+      "title": "Object Oriented Methodologies",
+      "hours": 4,
+      "topics": "Rumbaugh et al’s object modeling technique-The Booch Methodology-The Jacobson et al. Methodologies, Discussion on few Examples of OOAD."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Introduction to Object Oriented Analysis and Object-Oriented Design",
+      "hours": 4
+    },
+    {
+      "text": "ldentify any software system and document the IEEE Software Requirements Specification (SRS) for it.",
+      "hours": 4
+    },
+    {
+      "text": "Draw a Use Case diagram for capturing and representing requirements of the system.",
+      "hours": 2
+    },
+    {
+      "text": "Design the overall use case diagram and a detailed use case diagram for any one key use case (other than user authentication) of the system by highlighting all possible relationships like Extends, Uses, generalization and extension points for : a. E-book management b. On-line exam registration c. Conference management system d. Student information system",
+      "hours": 2
+    },
+    {
+      "text": "Draw the basic class diagrams to identify and describe key concepts like classes, types in the chosen system and their relationships",
+      "hours": 2
+    },
+    {
+      "text": "Design an activity diagram for the object with swim lane and show parallel processing",
+      "hours": 2
+    },
+    {
+      "text": "Draw the activity diagram to show the business flows based on SRS",
+      "hours": 2
+    },
+    {
+      "text": "Design sequence diagram representing your system with objects and the messages using advanced notation",
+      "hours": 2
+    },
+    {
+      "text": "Design component diagram for the system you're building with reuse of existing and new components",
+      "hours": 2
+    },
+    {
+      "text": "Draw deployment diagram to model the runtime architecture of the chosen system",
+      "hours": 2
+    },
+    {
+      "text": "Identify the User Interface, Domain objects and technical services. Draw the partial layered, logical architecture diagram with UML package diagram notation",
+      "hours": 2
+    },
+    {
+      "text": "Improve the reusability and maintainability of the software system by applying appropriate design patterns",
+      "hours": 2
+    },
+    {
+      "text": "Construct Timing diagram",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Grady Booch, Robert A. Maksimchuk, Michael W. Engle, Bobbi J. Young, Jim Conallen, Kelli A. Houston, Object Oriented Analysis and Design with Application, 3rd edition, Addison Wesley, 2018."
+  ],
+  "references": [
+    "Ali Bahrami, Object Oriented System Development, Tata McGraw-Hill, 2018.",
+    "Grady Booch, lvar Jacobson, James Rumbaugh, The Unified Modelling Language User Guide, Second Edition, Pearson, 2017.",
+    "Stephen R Schach, Object Oriented and Classical Software Engineering, Tata McGraw -Hill, 2017."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test",
+    "Continuous Assessments / FAT / Oral examination"
+  ],
+  "scanned": true
+}

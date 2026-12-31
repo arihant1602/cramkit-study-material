@@ -1,0 +1,88 @@
+{
+  "code": "BEEE303L",
+  "title": "Control Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BEEE101L, BEEE101P, BMAT102L",
+  "objectives": [
+    "Introduce the fundamentals of physical systems modelling and control of linear time invariant systems.",
+    "Teach the practical control system design with realistic system specifications.",
+    "Impart knowledge of state variable models and state feedback design."
+  ],
+  "outcomes": [
+    "Formulate mathematical models of the physical systems.",
+    "Analyze the system performance in time and frequency domains.",
+    "Determine the stability of linear time invariant system in time and frequency domains.",
+    "Design compensators and controllers to meet the performance specifications.",
+    "Perform state space analysis and design state feedback control."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Systems and their Representations",
+      "hours": 6,
+      "topics": "Basic elements in control systems: open loop and closed loop, transfer functions of mechanical, electrical and electro-mechanical systems, electrical analogous systems; Block diagram reduction, signal flow graphs."
+    },
+    {
+      "n": 2,
+      "title": "Time Response Analysis",
+      "hours": 6,
+      "topics": "Standard test signals, time response of first and second order systems, time domain specifications; Steady state error, static error constants and system type."
+    },
+    {
+      "n": 3,
+      "title": "Stability Analysis and Root Locus",
+      "hours": 6,
+      "topics": "Stability: concept and definition, characteristic equation, location of poles, Routh Hurwitz criterion; Root locus technique: construction, properties and applications."
+    },
+    {
+      "n": 4,
+      "title": "Frequency Response Analysis",
+      "hours": 6,
+      "topics": "Frequency domain specifications; Bode plot, Polar plot; Correlation between frequency domain and time domain specifications."
+    },
+    {
+      "n": 5,
+      "title": "Stability in Frequency Domain",
+      "hours": 5,
+      "topics": "Relative stability: gain margin, phase margin; stability analysis using frequency response methods; Nyquist stability criterion."
+    },
+    {
+      "n": 6,
+      "title": "Compensators and Controllers",
+      "hours": 7,
+      "topics": "Realization of basic compensators, cascade compensation in time domain and frequency domain, feedback compensation, design of lag, lead, lag-lead series compensators using Bode plot; P, PI and PID controllers in frequency domain."
+    },
+    {
+      "n": 7,
+      "title": "State Space Analysis",
+      "hours": 7,
+      "topics": "Concepts of state variable and state model, solution of state equation, state space to transfer function conversion, state space decomposition methods, controllability, observability, pole placement control, observer design."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Norman S. Nise, Control System Engineering, 2019, 8th Edition, John Wiley & Sons",
+    "Farid Galnaraghi, Benjamin C. Kuo, Automatic Control System, 2017, 9th Edition, McGraw-Hill Education"
+  ],
+  "references": [
+    "K. Ogata, Modern Control Engineering, 2016, 5th Edition, Pearson",
+    "R.C. Dorf & R.H. Bishop, Modern Control Systems, 2017, 13th Edition, Pearson Education",
+    "M. Gopal, Control Systems- Principles and Design, 2016, 4th Edition, Tata McGraw Hill",
+    "J. Nagrath and M. Gopal, Control System Engineering, 2018, 6th Edition, New Age International Publishers"
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz, FAT"
+  ]
+}

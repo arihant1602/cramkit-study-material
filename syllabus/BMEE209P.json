@@ -1,0 +1,74 @@
+{
+  "code": "BMEE209P",
+  "title": "Materials Science and Engineering Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BPHY101L, BPHY101P, BCHY101L, BCHY101P",
+  "objectives": [
+    "To impart practical exposure on optical microscopy, furnace, and mechanical testing equipment.",
+    "To provide hands-on experience on image analysis software."
+  ],
+  "outcomes": [
+    "Investigate the phases in the microstructure of samples.",
+    "Assess the mechanical properties as per the ASTM standards.",
+    "Develop and propose the industrial heat treatments."
+  ],
+  "experiments": [
+    {
+      "text": "Thermal analysis of Pb-Sn alloy (To produce cooling curve and report the eutectic temperature."
+    },
+    {
+      "text": "Metallographic sample preparation."
+    },
+    {
+      "text": "To study the microstructure of Ferrous Materials a) Steel b) Stainless Steel c) Cast Iron."
+    },
+    {
+      "text": "To study the microstructure of Non- Ferrous Materials."
+    },
+    {
+      "text": "Cold work and annealed microstructure of alloys (Ferrous/Non-ferrous)."
+    },
+    {
+      "text": "Heat Treatment of Steel (Annealing, Normalising, Quenching and Tempering)."
+    },
+    {
+      "text": "Age hardening studies of Aluminium alloys."
+    },
+    {
+      "text": "Study of surface hardened Steel – Case Depth, hardness and microstructure."
+    },
+    {
+      "text": "Hardness measurement of ferrous and non-ferrous alloys."
+    },
+    {
+      "text": "Hardenability of Steels by Jominy end quench test according to ASTM standards."
+    },
+    {
+      "text": "Tensile property evaluation of ductile and brittle materials according to ASTM standards."
+    },
+    {
+      "text": "Quantitative metallography and image analysis"
+    }
+  ],
+  "textbooks": [
+    "William D. Callister Jr., David G. Rethwisch, Callister's Materials Science and Engineering, 2018, 10th edition, John Wiley & Sons, Inc., United states",
+    "William F Smith, Javad Hasemi and Ravi Prakash, Materials science and Engineering, 2017, McGraw Hill Publications, 5th edition.",
+    "Lab Manual prepared by course faculty member"
+  ],
+  "references": [
+    "Michael F. Ashby, Materials Selection in Mechanical Design, Elsevier Butterworth- Heinemann, 2016, 5th edition.",
+    "Donald R. Askeland, Science and Engineering of Materials, SI Edition, 2015, 7th edition, Springer, Boston, MA",
+    "V. Raghavan, Materials Science and Engineering, 2015, 6th edition, Prentice Hall India Learning Private Limited, United Kingdom"
+  ],
+  "evaluation": [
+    "Continuous assessment / FAT / Oral examination"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "code": "BCSE332L",
+  "title": "Deep Learning",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Introduce major deep neural network frameworks and issues in basic neural networks.",
+    "To solve real world applications using Deep learning."
+  ],
+  "outcomes": [
+    "Understand the methods and terminologies involved in deep neural network, differentiate the learning methods used in Deep-nets.",
+    "Identify and apply suitable deep learning approaches for given application.",
+    "Design and develop custom Deep-nets for human intuitive applications.",
+    "Design of test procedures to assess the efficiency of the developed model.",
+    "To understand the need for Reinforcement learning in real – time problems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to neural networks and deep neural networks",
+      "hours": 7,
+      "topics": "Neural Networks Basics - Functions in Neural networks – Activation function, Loss function - Function approximation - Classification and Clustering problems - Deep networks basics - Shallow neural networks – Activation Functions – Gradient Descent – Back Propagation – Deep Neural Networks – Forward and Back Propagation – Parameters – Hyperparameters."
+    },
+    {
+      "n": 2,
+      "title": "Improving deep neural networks",
+      "hours": 8,
+      "topics": "Mini-batch Gradient Descent – Exponential Weighted Averages – Gradient Descent with Momentum – RMSProp and Adam Optimization – Hyperparameter tuning – Batch Normalization – Softmax Regression – Softmax classifier – Deep Learning Frameworks – Data Augmentation - Under-fitting Vs Over-fitting."
+    },
+    {
+      "n": 3,
+      "title": "Convolution neural networks",
+      "hours": 6,
+      "topics": "Foundations of Convolutional Neural Networks – CNN operations – Architecture – Simple Convolution Network – Deep Convolutional Models – ResNet, AlexNet, InceptionNet and others."
+    },
+    {
+      "n": 4,
+      "title": "Recurrent networks",
+      "hours": 6,
+      "topics": "Recurrent Neural Networks - Bidirectional RNNs, Encoder, Decoder, Sequence-to-Sequence Architectures, Deep Recurrent Networks, Auto encoders - Bidirectional Encoder Representations from Transformers (BERT)."
+    },
+    {
+      "n": 5,
+      "title": "Recursive neural networks",
+      "hours": 6,
+      "topics": "Long-Term Dependencies - Echo State Networks - Long Short-Term Memory and Other Gated RNNs - Optimization for Long-Term Dependencies - Explicit Memory."
+    },
+    {
+      "n": 6,
+      "title": "Advanced Neural networks",
+      "hours": 6,
+      "topics": "Transfer Learning – Transfer Learning Models – Generative Adversarial Network and their variants – Region based CNN – Fast RCNN - You Only Look Once – Single shot detector."
+    },
+    {
+      "n": 7,
+      "title": "Deep reinforcement learning",
+      "hours": 5,
+      "topics": "Deep Reinforcement Learning – Q-Learning – Deep Q-Learning – Policy Gradients - Advantage Actor Critic (A2C) and Asynchronous Advantage Actor Critic (A3C) – Model based Reinforcement Learning – Challenges."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 1
+    }
+  ],
+  "textbooks": [
+    "Ian Goodfellow Yoshua Bengio Aaron Courville, Deep Learning, MIT Press, 2017.",
+    "Michael Nielsen, Neural Networks and Deep Learning, Determination Press, first Edition, 2013."
+  ],
+  "references": [
+    "N D Lewis, Deep Learning Step by Step with Python, 2016.",
+    "Josh Patterson, Adam Gibson, Deep Learning: A Practitioner's Approach, O'Reilly Media, 2017.",
+    "Umberto Michelucci, Applied Deep Learning. A Case-based Approach to Understanding Deep Neural Networks, Apress, 2018.",
+    "Giancarlo Zaccone, Md. RezaulKarim, Ahmed Menshawy, Deep Learning with TensorFlow: Explore neural networks with Python, Packt Publisher, 2017."
+  ],
+  "evaluation": [
+    "CAT / Written Assignment / Quiz / FAT"
+  ]
+}

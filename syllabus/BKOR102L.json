@@ -1,0 +1,83 @@
+{
+  "code": "BKOR102L",
+  "title": "Basic Korean – Level 2",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To read and write the bulletin board writings, invitations, menu card, simple memo note and sign boards.",
+    "To speak an make a note basic requirements and ordering at shop or restaurant",
+    "To learn the basic grammar",
+    "To talk about weather and Time",
+    "To enable to make an appointment and suggestion."
+  ],
+  "outcomes": [
+    "Shopping and ordering with numbers what they want.",
+    "Talk about weather, date, and time in various situations.",
+    "Describe their plan and explain what they did in last weekend and past",
+    "Make an appointment with friends and suggest what they want to"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Shopping and Restaurant",
+      "hours": 4,
+      "topics": "In this module, students will learn how to order food and make requests at a restaurant in Korean. After completing the lesson, students will be able to inquire about restaurant menus, order a specific portion of food at a restaurant, and order a drink at a café. Students will learn how to make purchases at various types of stores in Korean. After completing the lesson, you will be able to express prices per item, purchase a product from a store, and make a specific request while shopping."
+    },
+    {
+      "n": 2,
+      "title": "Time & Date and Daily Activities",
+      "hours": 4,
+      "topics": "In this module, students will learn various Korean vocabulary regarding your daily lives. After completing the lessons, students will be able to utilize informal sentence endings, ask and answer about their everyday life. Students will learn about time and date in Korean."
+    },
+    {
+      "n": 3,
+      "title": "Number and Time",
+      "hours": 2,
+      "topics": "In this module, students will learn Two ways of counting numbers and saying time in Korean numbers and Sino numbers. Always use two different names of numbers are commonly used in daily life. Students can count in mathematics and pay Korean currency, Kwon as well."
+    },
+    {
+      "n": 4,
+      "title": "Introduction to Tenses – I",
+      "hours": 6,
+      "topics": "In this module, Students will learn how to explain what they did yesterday or last weekend. After completing the lessons, students will be able to speak about their school time story and what happened to them yesterday and last year."
+    },
+    {
+      "n": 5,
+      "title": "Introduction to Tenses – II and Past Tense",
+      "hours": 4,
+      "topics": "In this module, Students will learn how to explain what they did yesterday or last weekend. After completing the lessons, students will be able to speak about their school time story and what happened to them yesterday and last year."
+    },
+    {
+      "n": 6,
+      "title": "Making appointment and Suggestions – I",
+      "hours": 4,
+      "topics": "Talking about location, expressing movement, place marker and directions. Students will learn many vocabularies related with various places."
+    },
+    {
+      "n": 7,
+      "title": "Making appointment and Suggestions – II",
+      "hours": 4,
+      "topics": "Talking about location, expressing movement, place marker & writing about travelling from one place to another. In this module which is an extension of Module 6, students will learn how to explain where a thing is, where I am and where I go to. Students will learn many vocabularies related with various places."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "references": [
+    "Introduction to Sejong Korean E-Books",
+    "https://nuri.iksi.or.kr/e-book/ecatalog5.jsp?Dir=303&catimage=&callmode=admin",
+    "https://nuri.iksi.or.kr/e-book/ecatalog5.jsp?Dir=611&catimage=&callmode=admin"
+  ],
+  "evaluation": [
+    "CAT / Assignment / Quiz / Seminar/ FAT"
+  ]
+}

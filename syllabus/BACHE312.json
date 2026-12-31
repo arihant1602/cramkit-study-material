@@ -1,0 +1,76 @@
+{
+  "code": "BACHE312",
+  "title": "Polymer Technology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 4,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "objectives": [
+    "Understand the fundamental concepts of polymer chemistry, including polymerization mechanisms, classifications, and structure–property relationships.",
+    "Analyze and apply various polymer processing and characterization techniques to evaluate the performance and properties of polymeric materials.",
+    "Explore and assess modern applications and emerging trends in polymer science, emphasizing sustainable and smart polymer systems."
+  ],
+  "outcomes": [
+    "Explain the types of polymers and polymerization techniques with clarity on molecular structure and its effect on properties.",
+    "Apply suitable processing methods to fabricate polymeric products based on their thermal and rheological behavior.",
+    "Select and interpret data from thermal, mechanical, and spectroscopic analyses to characterize polymer materials.",
+    "Correlate polymer microstructure with its macroscopic properties and performance in real-world applications.",
+    "Identify and critically assess the use of polymers in advanced applications including sustainability and smart materials."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Polymer Science",
+      "hours": 12,
+      "topics": "Introduction to polymers: Definitions, classification (thermoplastics, thermosets, elastomers, fibers), Types of polymerization: Addition and condensation, Polymerization mechanisms: Free radical, cationic, anionic, coordination, Molecular weight of polymers: Number average, weight average, polydispersity index, Chain configuration and conformation, Crystallinity and glass transition temperature (Tg)"
+    },
+    {
+      "n": 2,
+      "title": "Polymer Processing Techniques",
+      "hours": 12,
+      "topics": "Overview of processing methods, Molding techniques: Injection molding, compression molding, transfer molding, Extrusion and blow molding, Calendering, thermoforming, and rotational molding, Fiber spinning techniques: Melt, dry, and wet spinning, Processing of thermosets and composites"
+    },
+    {
+      "n": 3,
+      "title": "Polymer Characterization and Testing",
+      "hours": 12,
+      "topics": "Mechanical testing: Tensile, impact, hardness, creep, fatigue, Thermal analysis: DSC, TGA, DMA, Spectroscopic techniques: FTIR, NMR, UV-Vis, Morphological analysis: SEM, TEM, AFM, Rheological behavior and viscoelasticity, Molecular weight determination: GPC, viscometry, osmometry"
+    },
+    {
+      "n": 4,
+      "title": "Structure Property Relationships",
+      "hours": 12,
+      "topics": "Influence of molecular weight, branching, and crosslinking on properties, Thermoplastic vs. thermoset behavior, Barrier properties, optical properties, and electrical properties, Degradation and stability of polymers (thermal, oxidative, photo, hydrolytic), Polymer blends and alloys, Biodegradable and bio-based polymers"
+    },
+    {
+      "n": 5,
+      "title": "Applications and Emerging Trends",
+      "hours": 10,
+      "topics": "Polymers in packaging, automotive, aerospace, biomedical, and electronics, Smart polymers and stimuli-responsive materials, Conductive polymers and polymer nanocomposites, Polymers in energy storage and conversion (fuel cells, solar cells), 3D printing with polymers Sustainable polymers and recycling technologies"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Industry expert lecture"
+    }
+  ],
+  "textbooks": [
+    "Gowariker V.R., Viswanathan N.V., and Sreedhar J, \"Polymer Science\", New Age International, 1st Edition, 1986",
+    "Billmeyer, F, \"Textbook of Polymer Science\", Independently Published, 2nd Edition, 1995",
+    "Michael Niaounakis, \"Biopolymers: Applications and Trends\", William Andrew Publishing, 1st Edition, 2015"
+  ],
+  "references": [
+    "McCrum, N.G., Buckley, C.P., and Bucknall, C.B. , \"Principles of Polymer Engineering\", Oxford University Press New York, 1st Edition, 1988",
+    "Athalye, A.S, \"Handbook of Plastic Technology\", Multi Tech Publishing India, 3rd Edition, 1995",
+    "Stuart, B.H., \"Polymer Analysis\", John Wiley and Sons USA, 1st Edition, 2002"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

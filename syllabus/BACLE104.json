@@ -1,0 +1,75 @@
+{
+  "code": "BACLE104",
+  "title": "Waste Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To make the students understand waste management",
+    "To enable the students to analyse the socio-economic and environmental factors for waste management towards sustainable development",
+    "To enable the students to manage emerging types of waste."
+  ],
+  "outcomes": [
+    "Understand the sources, impacts and challenges involved in waste management",
+    "Identify sources and execute suitable methods of collection, transportation and disposal of Solid Waste",
+    "Apply suitable management strategies for hazardous and radioactive waste",
+    "Implement various processes and technologies for wastewater treatment",
+    "Discuss the impacts and management of emerging waste"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Waste Management",
+      "hours": 7,
+      "topics": "Waste generation: Sources, impacts, characteristics, segregation and disposal of waste; Linear economy, Circular economy: Urbanization and challenges in waste management; Relevant regulations; Sustainable Development Goals (SDGs); Responsible consumption and production."
+    },
+    {
+      "n": 2,
+      "title": "Municipal Solid Waste Management",
+      "hours": 8,
+      "topics": "Sources, Composition, Generation; Collection of waste: Segregation, Transfer and transport of waste; Treatment and disposal options: Landfill, Bio-mining, Incineration"
+    },
+    {
+      "n": 3,
+      "title": "Hazardous and Radioactive Waste Management",
+      "hours": 12,
+      "topics": "Hazardous waste sources, Characterization and impacts; Storage, Transport, Fate and transport of chemicals; Treatment techniques, Disposal; Biomedical waste: Source, Generation and classification, Waste management; Nuclear waste management: Generation, Characteristics, Impacts and legal requirements; Low level and high-level waste management"
+    },
+    {
+      "n": 4,
+      "title": "Wastewater Management",
+      "hours": 7,
+      "topics": "Sources and characteristics of wastewater; Primary wastewater treatment; Secondary wastewater treatment; Sludge treatment alternatives; Industrial wastewater treatment; Zero Liquid Discharge; Reuse, Recycle of wastewater"
+    },
+    {
+      "n": 5,
+      "title": "Emerging Waste",
+      "hours": 9,
+      "topics": "Sources and characteristics: Plastic waste, Microplastic waste, E-waste, Agriculture waste, Glass waste, Metal waste, Waste from oil and gas exploration and production, Construction and demolition waste, Tyre waste, End of life textiles; Waste to wealth"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Howard S. Peavy, Donald R. Rowe, George Tchobanoglous, \"Environmental Engineering\", Mc Graw Hill, 4th Edition, 2017",
+    "John Pichtel , \"Waste Management Practices: Municipal, Hazardous, and Industrial\", Taylor and Francis Books India Pvt. Ltd., 2nd Edition, 2024",
+    "Metcalf & Eddy, \"Wastewater Engineering: Treatment and Reuse\", Mc Graw Hill, 4th Edition, 2017"
+  ],
+  "references": [
+    "Letcher, T. M., Vallero, D.A. , \"Waste- A Handbook for Management\", Elsevier Academic Press USA, 2nd Edition, 2019",
+    "Stefanakis, A., Nikolaou, I. , \"Circular Economy and Sustainability Volume 2: Environmental Engineering\", Elsevier Academic Press, USA, 1st Edition, 2021",
+    "Taherzadeh, M., Bolton, K., Wong J. Pandey, A, \"Sustainable Resource Recovery and Zero Waste Approaches\", Elsevier Academic Press, USA, 1st Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentaion"
+  ]
+}

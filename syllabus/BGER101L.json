@@ -1,0 +1,86 @@
+{
+  "code": "BGER101L",
+  "title": "German I",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "Demonstrate proficiency in reading, writing, and speaking in basic German.",
+    "Communicate in German in everyday situations.",
+    "Understand German culture and adapt in German speaking countries or to work with German speaking people."
+  ],
+  "outcomes": [
+    "Understand basic expressions, words, signs and simple conversations.",
+    "Understand and translate short texts, simple descriptions, directions and illustrated narratives about daily activities.",
+    "Write grammatically correct sentences, short paragraphs, informal letters/e-mails, post cards etc... on matters of personal relevance and describe places and people in a simple language.",
+    "Use German in easy day-to-day conversations and demonstrate understanding of German culture."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Die ersteBegegnung",
+      "hours": 4,
+      "topics": "Grüßen und Verabschieden; sich und andere vorstellen; Namen, Telefonnummer und E- Mail-Adresse buchstabieren; Zahlen bis 100 und mehr nennen; über Länder, Sprachen und Nationalitäten sprechen.\nWortschatz: Begrüßungen, verabschieden, das Deutsche Alphabet, Zahlen, Länder und Sprachen\nGrammatik: ,„W” Fragen, Aussagesätze, Personalpronomen im Singular und Verbkonjugation (sein/kommen/wohnen/lernen/studieren/sprechen/buchstabieren), Bestimmter Artikel\nSchreiben: sich und andere vorstellen"
+    },
+    {
+      "n": 2,
+      "title": "Hobbys und Berufe",
+      "hours": 4,
+      "topics": "Uber Hobbys und Freizeitaktivitäten sprechen; Wochentage und Monate nennen; die Uhrzeit nennen; über Arbeit, Berufe und Arbeitszeiten sprechen; Wortschatz: Hobbys und Berufe, Uhrzeiten\nGrammatik: Regel-und-Unregelmäßigen verbkonjugationen, haben konjugatio, Bestimmter und Unbestimmter Artikeln, Ja/Nein Fragen, die entsprechende Präpositionen (um/am/im/von...bis), Negation (nicht vs kein), Verbpositionen und Wortfolge Schreiben: Was machst du in deiner Freizeit?"
+    },
+    {
+      "n": 3,
+      "title": "Familie",
+      "hours": 4,
+      "topics": "über Familie sprechen;\nWortschatz: Familie\nGrammatik: Possessivpronomen, Nominativ und Akkusativ (Artikel und Personalpronomen) Schreiben: ‚Meine Familie“"
+    },
+    {
+      "n": 4,
+      "title": "Essen und Trinken",
+      "hours": 4,
+      "topics": "Uber Essen sprechen; Gespräche beim Essen führen; Gespräche beim Einkauf führen; über Vorlieben beim Essen sprechen;\nWortschatz: Lebensmittel, Getränke, Mahlzeiten\nGrammatik: Verben - möchten/mögen, Akkusativ, Verben mit Akkusativ, Präpositionenmit dem Akkusativ (für/ohne)"
+    },
+    {
+      "n": 5,
+      "title": "ZusammenmitFreunden",
+      "hours": 4,
+      "topics": "Etwas gemeinsam planen; eine Speisekarte verstehen; im Restaurant bestellen und bezahlen; sich im Kaufhaus orientieren\nWortschatz: Glückwünsche, Redemittel, Stockwerke und Waren im Kaufhaus Grammatik: Imperativ mit du und ihr, Artikel im Dativ, Personalpronomen im Dativ, Dativpräpositionen (mit, nach, ab, von), Modalverben (können, sollen, wollen) Schreiben: Inoffizielle Emails schreiben"
+    },
+    {
+      "n": 6,
+      "title": "MeineWohnung",
+      "hours": 4,
+      "topics": "Wohnungsanzeigen verstehen, Wohnsituationen beschreiben; ein Zimmer beschreiben; Positionen beschreiben, Gefallen und Missfallen ausdrücken; Wortschatz: Wohnung, Zimmer und Räume, Möbel und Geräte, Farben Grammatik: Adjektiv mit sein, zu/sehr+Adj, Wechselpräpositionen Schreiben: „Wohnung“"
+    },
+    {
+      "n": 7,
+      "title": "Eine Stadtrundfahrt",
+      "hours": 4,
+      "topics": "Nach dem Weg fragen; Verkehrsmittel und Verkehrsschilder benennen; Wortschatz: Plätze und Gebäude, Verkehrsmittel, Richtungen, Sehenswürdigkeiten Grammatik: Imperativ mit Sie, Modalverben (müssen/dürfen), Zeitadverbien: zuerst, dann, später..., Schreiben: ‚Meine Stadt“"
+    },
+    {
+      "n": 8,
+      "title": "Training vom Sprechen",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Stefanie Dengler, Paul Rusch, Helen Schmitz, Tanja Sieber, Ernst Klett Sprachen GmbH, Netzwerk A1, 2017, Stuttgart."
+  ],
+  "references": [
+    "Stefanie Dengler, Paul Rusch, Helen Schmitz, Tanja Sieber, Ernst Klett Sprachen GmbH, Netzwerk A1 Deutsch als Fremdsprache Intensivtrainer, 2019, Stuttgart",
+    "Hartmut Aufderstrasse,JuttaMiller, Thomas Storz, Lagune, 2012.",
+    "Dallapiazza, Rosa-Maria; Jan, Eduard von; Schönherr, Til, Hueber Verlag, 2008: Tangram aktuell.",
+    "Hermann Funk, Christina Kuhn, Corneslen Verlag, Studio d A1,2010, Berlin."
+  ],
+  "evaluation": [
+    "CAT, Digital assignment, Quiz, FAT"
+  ],
+  "scanned": true
+}

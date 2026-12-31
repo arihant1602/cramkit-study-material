@@ -1,0 +1,87 @@
+{
+  "code": "BCSE333L",
+  "title": "Statistical Inference",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To study statistical methods for hypotheses testing and solving inference problems.",
+    "To interpret the results in a way that draws evidence-based and well-informed decisions from data.",
+    "To derive conclusions from data and analyze its implications."
+  ],
+  "outcomes": [
+    "Understand the notion of a parametric model, point estimation of the parameters and properties of a good estimator.",
+    "Learn the concept of interval estimation and confidence intervals.",
+    "Understand and perform large-sample tests of hypotheses.",
+    "Discuss nonparametric tests of hypotheses.",
+    "Translate and correlate the statistical analysis into Statistical inference"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Estimator",
+      "hours": 4,
+      "topics": "Population, sample, parameter and statistic- Estimator, Estimate-characteristics of a good estimator – Unbiasedness- Consistency-Invariance property of Consistent estimator- Sufficient condition for consistency- Sufficiency- Factorization Theorem- Minimal sufficiency- Efficiency- Applications of Lehmann-Scheffe’s theorem, Rao - Blackwell Theorem and applications. Bayesian Estimation."
+    },
+    {
+      "n": 2,
+      "title": "Point Estimation",
+      "hours": 5,
+      "topics": "Methods of point estimation- Maximum likelihood method (the asymptotic properties of ML estimators are not included), Large sample properties of ML estimator (without proof)- applications of MLE, Method of Minimum variance, method of moments, method of least squares, method of minimum chi-square."
+    },
+    {
+      "n": 3,
+      "title": "Interval Estimation",
+      "hours": 3,
+      "topics": "Confidence limits and confidence coefficient; Duality between acceptance region of a test and a confidence interval; Construction of confidence intervals for population proportion (small and large samples) and between two population proportions(large samples); Confidence intervals for mean and variance of a normal population; Difference between the mean and ratio of two normal populations."
+    },
+    {
+      "n": 4,
+      "title": "Testing of hypotheses",
+      "hours": 4,
+      "topics": "Types of errors, power of a test, most powerful tests; Neyman-Pearson Fundamental Lemmaand its applications; Notion of Uniformly most powerful tests; Likelihood Ratio tests: Description and property of LR tests - Application to standard distributions."
+    },
+    {
+      "n": 5,
+      "title": "Large sample tests",
+      "hours": 4,
+      "topics": "Large sample properties; Tests of significance (under normality assumption)- Test for a single population mean, proportion; Test for equality of two means, proportions; Test for variance, Test for correlation and Test for Regression."
+    },
+    {
+      "n": 6,
+      "title": "Small sample tests",
+      "hours": 4,
+      "topics": "Student’s t-test, test for a population mean, equality of two population means, paired t-test, F-test for equality of two population variances; Chi-square test for goodness of fit, independence of attributes."
+    },
+    {
+      "n": 7,
+      "title": "Non-parametric tests",
+      "hours": 4,
+      "topics": "Sign test, Wilcoxon Signed rank test, Median test, Wilcoxon-Mann-Whitney test, Run test and One sample Kolmogorov Smirnov test, Kruskal Wallis-H-test: Description, properties and applications."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Robert V Hogg, Elliot A Tannis and Dale L.Zimmerman, Probability and Statistical Inference, 9th Edition, Pearson publishers, 2015.",
+    "Manoj Kumar Srivastava and Namita Srivastava, Statistical Inference Testing of Hypotheses, Prentice Hall of India, Kindle Edition, 2014."
+  ],
+  "references": [
+    "Marc S. Paolella, Fundamental statistical inference: A computational approach, Wiley, 2018.",
+    "B. K. Kale and K. Muralidharan, Parametric Inference, Narosa Publishing House, 2016.",
+    "Miller, I and Miller, M, John E. Freund's Mathematical statistics with Applications, Pearson Education, 2002.",
+    "George Casella and Roger L.Berger, Statistical Inference, 2nd edition, Casebound Engelska, 2002."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT / Project / Seminar"
+  ]
+}

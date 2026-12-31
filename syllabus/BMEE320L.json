@@ -1,0 +1,88 @@
+{
+  "code": "BMEE320L",
+  "title": "Refrigeration and Air-Conditioning",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE303L, BMEE303P",
+  "objectives": [
+    "To teach the principles of air and vapour refrigeration systems.",
+    "To make the students understand the thermodynamics of various refrigeration systems.",
+    "To enable the students to design summer and winter air conditioning systems.",
+    "To design various components and controls of refrigeration systems."
+  ],
+  "outcomes": [
+    "Analyse the performance of air cycle refrigeration systems.",
+    "Analyse the performance of vapour compression refrigeration system for various applications.",
+    "Demonstrate system components and controls of refrigeration and air-conditioning systems.",
+    "Compare refrigerants and system applications.",
+    "Analyse the performance of different air-conditioning systems.",
+    "Apply the knowledge of psychrometry for calculating cooling and heating loads."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 8,
+      "topics": "Review of fundamentals of fluid mechanics and heat transfer. Basic refrigeration systems – vapour compression refrigeration system (VCRS), vapour absorption refrigeration system (VARS), air cycle refrigeration system, steam jet refrigeration system, thermoelectric system and vortex tube system. Joule thompson coefficient and inversion temperature. Reversed carnot cycle and its limitations, Bell-Coleman, joule or reversed brayton cycle. Aircraft refrigeration cycles."
+    },
+    {
+      "n": 2,
+      "title": "Vapour compression refrigeration systems",
+      "hours": 6,
+      "topics": "Standard vapour compression refrigeration cycle, actual VCRS, superheat horn and throttling losses, superheating and subcooling in VCRS. Multi-stage VCRS – multi-pressure systems, multi-evaporator systems, cascade systems. LiBr – H2O based VARS and NH3 – H2O based VARS."
+    },
+    {
+      "n": 3,
+      "title": "Refrigeration system components",
+      "hours": 6,
+      "topics": "Classifications of compressors, performance characteristics of reciprocating compressors. Classifications of evaporators & condensers and their characteristics. Expansion devices – capillary tube and thermostatic expansion valves."
+    },
+    {
+      "n": 4,
+      "title": "Refrigerants",
+      "hours": 5,
+      "topics": "Classification of refrigerants, refrigerant properties, water and lubricating oil compatibility, environmental impact, montreal / kyoto protocols, eco-friendly refrigerants. Refrigeration tools – evacuation and charging unit, recovery and recycling unit, vacuum pumps."
+    },
+    {
+      "n": 5,
+      "title": "Psychrometry and air-conditioning systems",
+      "hours": 6,
+      "topics": "Composition of moist air, psychrometry – properties, processes and chart. Relation between psychrometric properties, combined heat and mass transfer processes, adiabatic mixing, evaporative cooling, desiccants.\nSummer air-conditioning systems (hot –wet weather and hot-dry weather), winter air-conditioning systems, all year air-conditioning systems."
+    },
+    {
+      "n": 6,
+      "title": "Cooling-heating load estimations and control systems",
+      "hours": 7,
+      "topics": "Thermal comfort, infiltration and ventilation, winter heating load estimations, summer cooling load estimations, RSHF, bypass factor. Applications with specified ventilation air quantity, use of ERSHF and GRSHF, application with low latent heat loads and high latent heat loads. Control Systems – selection, types and devices. control based on space temperature, outside temperature, cooling-heating medium."
+    },
+    {
+      "n": 7,
+      "title": "Applications of refrigeration and air- conditioning",
+      "hours": 5,
+      "topics": "Food processing and preservation, freezing and drying, cold storage, refrigerated containers and trucks. Case studies."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Arora C.P, Refrigeration and Air-Conditioning, 2020, Edition:4, McGraw Hill.",
+    "Eugene Silberstein, Refrigeration and Air Conditioning Technology, 2016, Edition:9, Delmar publications."
+  ],
+  "references": [
+    "Frank Kreith, Shan K Wang and Paul Norton, Air Conditioning and Refrigeration Engineering, 2019, Edition:1, CRC Press.",
+    "Andrew D. Althouse, Carl H. Turnquist, A.F. Bracciano, D.C. Bracciano, G.M. Bracciano, Modern Refrigeration and Air Conditioning, 2017, Edition:20, Goodheart-Willcox Publications."
+  ],
+  "evaluation": [
+    "CAT, Digital Assignment, Quiz, FAT"
+  ]
+}

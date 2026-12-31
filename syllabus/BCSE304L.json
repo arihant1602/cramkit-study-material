@@ -1,0 +1,83 @@
+{
+  "code": "BCSE304L",
+  "title": "Theory of Computation",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Types of grammars and models of automata.",
+    "Limitation of computation: What can be and what cannot be computed.",
+    "Establishing connections among grammars, automata and formal languages."
+  ],
+  "outcomes": [
+    "Compare and analyse different computational models",
+    "Apply rigorously formal mathematical methods to prove properties of languages, grammars and automata.",
+    "Identify limitations of some computational models and possible methods of proving them.",
+    "Represent the abstract concepts mathematically with notations."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Languages and Grammars",
+      "hours": 4,
+      "topics": "Recall on Proof techniques in Mathematics - Overview of a Computational Models - Languages and Grammars - Alphabets - Strings - Operations on Languages, Overview on Automata"
+    },
+    {
+      "n": 2,
+      "title": "Finite State Automata",
+      "hours": 8,
+      "topics": "Finite Automata (FA) - Deterministic Finite Automata (DFA) - Non-deterministic Finite Automata (NFA) - NFA with epsilon transitions – NFA without epsilon transition, conversion of NFA to DFA, Equivalence of NFA and DFA – minimization of DFA"
+    },
+    {
+      "n": 3,
+      "title": "Regular Expressions and Languages",
+      "hours": 7,
+      "topics": "Regular Expression - FA and Regular Expressions: FA to regular expression and regular expression to FA - Pattern matching and regular expressions - Regular grammar and FA - Pumping lemma for regular languages - Closure properties of regular languages"
+    },
+    {
+      "n": 4,
+      "title": "Context Free Grammars",
+      "hours": 7,
+      "topics": "Context-Free Grammar (CFG) – Derivations - Parse Trees - Ambiguity in CFG - CYK algorithm – Simplification of CFG – Elimination of Useless symbols, Unit productions, Null productions - Normal forms for CFG: CNF and GNF - Pumping Lemma for CFL - Closure Properties of CFL"
+    },
+    {
+      "n": 5,
+      "title": "Pushdown Automata",
+      "hours": 5,
+      "topics": "Definition of the Pushdown automata - Languages of a Pushdown automata – Power of Non-Deterministic Pushdown Automata and Deterministic pushdown automata"
+    },
+    {
+      "n": 6,
+      "title": "Turing Machine",
+      "hours": 6,
+      "topics": "Turing Machines as acceptor and transducer - Multi head and Multi tape Turing Machines – Universal Turing Machine - The Halting problem - Turing-Church thesis"
+    },
+    {
+      "n": 7,
+      "title": "Recursive and Recursively Enumerable Languages",
+      "hours": 6,
+      "topics": "Recursive and Recursively Enumerable Languages, Language that is not Recursively Enumerable (RE) – computable functions – Chomsky Hierarchy – Undecidable problems - Post’s Correspondence Problem"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "J.E. Hopcroft, R. Motwani and J.D. Ullman, “Introduction to Automata Theory, Languages and Computation”, Third Edition, Pearson Education, India 2008. ISBN: 978-8131720479"
+  ],
+  "references": [
+    "Peter Linz, “An Introduction to Formal Languages and Automata”, Sixth Edition, Jones & Bartlett, 2016. ISBN: 978-9384323219",
+    "K. Krithivasan and R. Rama, “Introduction to Formal Languages, Automata and Computation”, Pearson Education, 2009. ISBN: 978-8131723562"
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz, FAT."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "code": "BMEE303P",
+  "title": "Thermal Engineering Systems Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BMEE203L",
+  "objectives": [
+    "To apply theoretical knowledge gained in theory and get hands-on experience of the topic.",
+    "To train students practically with the procedures for testing of engines, air compressor, refrigeration and air conditioning.",
+    "To equip the students to analyse the experimental data of IC engines, air compressor, refrigeration and air conditioning."
+  ],
+  "outcomes": [
+    "Conduct the experiments on IC engines to assess their performance.",
+    "Perform experiments on refrigeration and air conditioning systems to predict their COP.",
+    "Conduct the experiments on air compressor and air blower to assess their performance."
+  ],
+  "experiments": [
+    {
+      "text": "Draw the valve timing and port timing diagram for the given engines and compare with the theoretical value and give your comments."
+    },
+    {
+      "text": "Compare the properties of different fuels by performing flash point, fire point, viscosity and calorific value tests and find out which is suitable for the better performance of the given engine."
+    },
+    {
+      "text": "Compare the performance of a single-cylinder CI engine connected with different dynamometers and suggest a suitable dynamometer for better accuracy of the results."
+    },
+    {
+      "text": "Compare the energy distribution of a single-cylinder CI engine connected with different dynamometers and suggest a suitable dynamometer for better accuracy of the results."
+    },
+    {
+      "text": "Do the performance test on a single-cylinder SI engine and compare your results with the engine specifications. Suggest a suitable method to improve the accuracy of your results."
+    },
+    {
+      "text": "Determine the friction power of a given four-cylinder petrol engine by performing Morse test and compare the results with Willan’s line method."
+    },
+    {
+      "text": "Determine the friction power of a given single-cylinder diesel engine by performing retardation test and compare the results with Willan’s line method."
+    },
+    {
+      "text": "Determine the actual index of compression and compare with the isentropic compression for a given reciprocating air compressor."
+    },
+    {
+      "text": "Compare the performance of air blower with different vane profiles."
+    },
+    {
+      "text": "Calculate the COP of the given vapor compression refrigeration system and air-conditioning system and compare with the theoretical calculation."
+    },
+    {
+      "text": "Compare the power output for the steam turbine at different load conditions."
+    },
+    {
+      "text": "Compare the boiler efficiency for different load levels for the given boiler."
+    }
+  ],
+  "textbooks": [
+    "Lab manual prepared by the faculty."
+  ],
+  "evaluation": [
+    "Continuous assessment, FAT, Oral examination"
+  ]
+}

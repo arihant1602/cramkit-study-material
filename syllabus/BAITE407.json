@@ -1,0 +1,74 @@
+{
+  "code": "BAITE407",
+  "title": "Financial Engineering and Risk Management",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To develop a strong foundation in financial decision-making",
+    "To enhance the strategic financial planning and regulatory compliance skills",
+    "To apply quantitative techniques for effective risk assessment and management"
+  ],
+  "outcomes": [
+    "Analyze the structure of derivative markets and apply basic interest rate and cash flow engineering strategies",
+    "Apply option pricing tools and dynamic replication techniques for financial instrument design",
+    "Analyze derivatives and credit risk instruments including CDS and volatility products",
+    "Examine the key financial risks across various financial institutions",
+    "Apply risk management methods and strategies"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Financial Engineering Instruments and Markets",
+      "hours": 8,
+      "topics": "Institutional Aspects of Derivative Markets – Markets – Players – Positions – Cash Flow Engineering - Interest Rate Forwards and Futures – Introduction to Interest - Rate Swap Engineering - Repo Market Strategies in Financial Engineering - Repo Details – Types - Synthetics."
+    },
+    {
+      "n": 2,
+      "title": "Tools and Techniques in Financial Engineering",
+      "hours": 8,
+      "topics": "Mechanics of Options - Definition and Notation - Volatility Instruments – Tools for Options - The Greeks and Their Uses - Pricing Tools in Financial Engineering - The Framework - an application - Implications of the Fundamental Theorem - Arbitrage - Free Dynamics – Applications of the Fundamental theorem - The Monte Carlo Approach – Calibration – Quantos – Fixed Income Engineering - A Framework for Swaps - Term Structure Modeling – Dynamics - Measure Change Technology."
+    },
+    {
+      "n": 3,
+      "title": "Derivative Instruments and Credit Risk Engineering",
+      "hours": 9,
+      "topics": "Credit Default Swaps (CDS) Engineering - Default Swaps – Analytics - Comparison of CDS to Total return swap (TRS) and Equity default swaps (EDS) - Engineering of Equity Instruments and Structural Models of Default - Discounted Value of Future Cash Flows - An Option on the Assets of the Firm - Engineering Equity Products - Default Correlation Pricing and Trading - Standard Tranche Valuation Model - Delta Hedging - Principal Protection Techniques - Classical Case - The CPPI Modeling and its Dynamics - Equity Tranches - Differences Between CPDO and CPPI."
+    },
+    {
+      "n": 4,
+      "title": "Measuring Risk",
+      "hours": 9,
+      "topics": "Liquidity Risk – Causes - Liquidity Risk at Depository Institutions and Other Types of Financial Institutions - Market Risk - Market Risk Exposure - The Risk Metrics Model - Back Simulation Approach - Bank for International Settlements (BIS) Standardized Framework – The BIS Regulations and Large -Bank Internal Models - Off-Balance- Sheet (OBS) Risk - Activities and FI Solvency - Returns and Risks - Technology and Other Operational Risks – Technological Innovation and Profitability - The Impact of Technology on Wholesale and Retail - The Effect of Technology on Revenues and Costs - Technology and the Evolution of the Payments System."
+    },
+    {
+      "n": 5,
+      "title": "Risk Management",
+      "hours": 9,
+      "topics": "Liability and Liquidity Management - Liquid Asset Management - The Composition of the Liquid Asset Portfolio - Return Risk Trade-Off - Liability Management and its Structure - Capital Adequacy - Capital and Insolvency Risk - Capital Adequacy in the Commercial Banking and Thrift Industry - Capital Requirements for Other Financial Institutions - Futures and Forwards - Contracts - Hedging Interest Rate Risk - Hedging Foreign Exchange Risk - Hedging Credit Risk - Regulation of Derivative Securities."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Robert L. Kosowski & Salih N. Neftci, \"Principles of Financial Engineering\", Elsevier Academic Press, 3rd Edition, 2014",
+    "Anthony Saunders and Marcia Millon Cornett, \"Financial Institutions Management A Risk Management Approach\", McGraw Hill Education, 9th Edition, 2017"
+  ],
+  "references": [
+    "John C. Hull, \" Risk Management and Financial Institutions\", Wiley, 6th Edition, 2021",
+    "John C. Hull, \"Options, Futures, and Other Derivatives\", Pearson, 10th Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

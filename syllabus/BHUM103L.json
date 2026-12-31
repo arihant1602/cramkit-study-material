@@ -1,0 +1,86 @@
+{
+  "code": "BHUM103L",
+  "title": "Micro Economics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To enable students to understand economic concepts f r o m a managerial perspective.",
+    "To integrate theoretical knowledge with quantitative and qualitative evidence for effective decision making.",
+    "To evaluate the consequences of market structure, pricing and competition at the domestic and global levels."
+  ],
+  "outcomes": [
+    "Describe traditional and modern definitions of economics.",
+    "Analyse supply and demand forces that determine equilibrium in a market economy.",
+    "Evaluate the factors affecting firm behaviour, such as production and costs.",
+    "Develop the skills to apply theories, models, and graphs to analyze the national and internationalcases.",
+    "Discuss the behaviour of market, industry and the performance of firms under different market structures.",
+    "Examine the market failures and the role of government in dealing with those failures."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Microeconomic Principles",
+      "hours": 5,
+      "topics": "Introduction to Economics – Definition (Wealth, Welfare, Scarcity and Growth); Economics as Arts versus Science; Positive versus Normative Approaches."
+    },
+    {
+      "n": 2,
+      "title": "Consumer Behavior Theories",
+      "hours": 8,
+      "topics": "Ordinal versus Cardinal approach- Law of Diminishing Marginal Utility - Indifference curveanalysis - Consumer equilibrium - Demand Analysis – movement and shift in Demand; exception to law of demand; Demand forecasting; Law of supply – Market equilibrium – Resource Allocation."
+    },
+    {
+      "n": 3,
+      "title": "Elasticity of Demand and Supply",
+      "hours": 5,
+      "topics": "Elasticity of Demand: Price, Income and Cross – Price elasticity’s; measurement of elasticity –Elasticity of supply."
+    },
+    {
+      "n": 4,
+      "title": "Production Function",
+      "hours": 5,
+      "topics": "Production Function; Features of Production - The Production Function with One Variable Input and The Production Function with Two Variable Inputs – Law of Returns to Scale – Iso - quant and Iso - cost line - Producer Equilibrium."
+    },
+    {
+      "n": 5,
+      "title": "Cost and Revenue Functions",
+      "hours": 5,
+      "topics": "Cost Functions – Nature of cost – Short Run cost function and Long Run cost curves - Revenue Functions – Types. Break-even analysis."
+    },
+    {
+      "n": 6,
+      "title": "Market Structure – Partial Equilibrium",
+      "hours": 8,
+      "topics": "Products Markets – Perfect and Imperfect Competition- Monopoly, Monopolistic competition, Duopoly and Oligopoly, Efficiency and Regulation Factor market – Factor pricing."
+    },
+    {
+      "n": 7,
+      "title": "General Equilibrium and Economic Welfare",
+      "hours": 7,
+      "topics": "General Equilibrium of Production and Exchange; Externalities - Asymmetric information, Adverse selection - Moral hazard; Pareto Optimality; Social Welfare Function."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "N. Gregory Mankiw (2015), “Principles of Microeconomics”, South-western Cengage Learning, USA, 7th Edition."
+  ],
+  "references": [
+    "Jeffrey M Perloff (2019), “Microeconomics”, Pearson Education, 17th Edition. Dominick Salvatore ((2020), “Managerial Economics Principles and",
+    "World Wide Applications”, Oxford University Press, 9th Edition. Varian H.R. (2015), “Intermediate Microeconomics: A Modern Approach”, East",
+    "West Press Pvt., Ltd, New Delhi, 9th Edition."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Quizzes, Assignment, Final Assessment Test"
+  ]
+}

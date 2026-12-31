@@ -1,0 +1,71 @@
+{
+  "code": "BABIT302",
+  "title": "Industrial Enzymology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 43,
+    "tutorial": 15
+  },
+  "prerequisite": "BABIT101 - Biochemistry",
+  "objectives": [
+    "Understand enzyme nomenclature, catalytic and kinetic behavior",
+    "Demonstrate extraction, purification and formulation of enzymes",
+    "Explore the application of enzymes in various industries"
+  ],
+  "outcomes": [
+    "Understand the chemical and biological features of enzyme reaction",
+    "Solve the kinetics and mechanism of enzyme action",
+    "Construct strategies in enzyme isolation and purification",
+    "Explain how enzymes are used in industrial processes",
+    "Design enzymes to suit specific industrial process"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Enzyme Kinetics and Mechanisms",
+      "hours": 10,
+      "topics": "Introduction: Enzyme nature and its properties; Classification; Enzyme Kinetics Michaelis Menton and LB plot; Enzyme inhibitors and its types; Catalytic mechanisms: Proximity effect; Rate enhancement through transition state; Stabilization; Metal-ion catalysis; Covalent catalysis; Acid base catalysis with respective examples of enzymes for each mechanism"
+    },
+    {
+      "n": 2,
+      "title": "Extraction and Purification of Enzymes",
+      "hours": 6,
+      "topics": "Intracellular and extracellular enzymes; Isolation of enzymes from natural sources: Microbial, Plant and Animal origin; Strategies in enzyme isolation and purification; Assessment of purity of isolated enzymes; Enzyme assays using natural and synthetic substrates; Specific activity assessment."
+    },
+    {
+      "n": 3,
+      "title": "Enzymes in Food Industry",
+      "hours": 7,
+      "topics": "Introduction to process involved in beer and wine production; Process involved in cheese manufacture; Enzymes in cheese manufacture; Enzyme modified cheese (EMC); Processing of whey, Process involved in fruit juice production; Enzymes in meat processing industry; Immobilized enzymes and their applications in food industry"
+    },
+    {
+      "n": 4,
+      "title": "Enzymes in Leather, Detergent paper and textile Industry",
+      "hours": 10,
+      "topics": "Introduction to leather processing steps and enzyme application in Curing, Soaking, Dehairing, Dewooling, Bating, Tanning and effluent treatment; Enzymes in detergent industry; Process and production of pulp for paper, Applications of enzymes for paper and pulp; Textile processing (cellulose, silk and wool): Use of enzymes in desizing, Scouring, Bleaching and polishing; Applications of cellulases, Pectinases, Hemicellulases, Lipases and catalases; Enzymatic treatment of textile effluents"
+    },
+    {
+      "n": 5,
+      "title": "Therapeutic and Diagnostic Applications of Enzymes & Enzyme Formulations and Regulations",
+      "hours": 10,
+      "topics": "Enzyme as analytical, diagnostic and therapeutic agents; Use of enzyme coupled assays in the determination of metabolites like Glucose, Urea, Cholesterol; Isoenzymes in diagnosis - LDH, CK, ALP, ACP, ALT, AST, GGT; Therapeutic effect of enzymes: Asparaginase, Urokinase, Hyaluronidase, Streptokinase, Adenosine deaminase, Lactamase, Trypsin; Enzymes in sensors; Need for enzyme formulations; Basis of enzyme formulations; Modification of industrial enzyme function and stability by enzyme engineering approaches (directed evolution to semi-rational or rational design) - Case studies; Safety and regulatory aspects; Ethics in the use of enzymes in food products, Medical and dietary considerations; Evaluation of enzyme safety and toxicity."
+    }
+  ],
+  "textbooks": [
+    "Jo Phillips, \"Fundamentals of Enzymology\", ED TECH Press,UK, 1st Edition, 2020",
+    "Pankaj Bhatt, \"Industrial Applications of Microbial Enzymes\", Boca Raton,CRC Press, 1st Edition, 2022"
+  ],
+  "references": [
+    "Selim Kermasha and Michael N A Eskin, \"Enzymes: Novel Biotechnological Approaches for the Food Industry\", Academic Press, United States., 1st Edition, 2020",
+    "Andreas Vogel and Oliver May, \"Industrial enzyme application\", Wiley-VCH Verlag GmbH & Co. Germany., 1st Edition, 2019",
+    "Hrudayanath Thatoi,Pradeep K Das Mohapatra, Sonali Mohapatra, Keshab C Mondal,, \"Microbial Fermentation and Enzyme Technology \", CRC Press. Boca Raton, 1st Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentaion"
+  ]
+}

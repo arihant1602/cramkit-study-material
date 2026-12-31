@@ -1,0 +1,75 @@
+{
+  "code": "BAHUM118",
+  "title": "Indian Heritage and Culture",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the Indian heritage and culture and its influence on human life.",
+    "To explain the historical, linguistic, religious, and philosophical dimensions that have shaped India’s rich cultural heritage.",
+    "To apply knowledge of India’s cultural and historical development to appreciate and preserve its diversity in the contemporary context."
+  ],
+  "outcomes": [
+    "Define key concepts of culture, civilization, and heritage, and identify their relevance in human life.",
+    "Explain the characteristics of Indian culture with reference to geography and social structure.",
+    "Trace the evolution of Indian society over centuries.",
+    "Identify the development of India’s heritage and its features.",
+    "Explain the significance, conditions and development of ancient Indian science and technology."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Indian Culture and Heritage",
+      "hours": 6,
+      "topics": "Concept and meaning of Culture - Culture and Civilization - Culture and Heritage - Importance of Culture in Human life - Indian Culture - Characteristics of Indian Culture - Unity and Diversity - Aspects of Indian Culture - Cultural Identities - Significance of Geography on Indian Culture."
+    },
+    {
+      "n": 2,
+      "title": "History Society and Culture through the Ages",
+      "hours": 10,
+      "topics": "Indus Valley Civilisation - Invasions and its impact on Indian culture- Legacy of Mauryan - Socio cultural development of Deccan and South India - Classical age of Gupta - Life of people under Delhi sultanate - Cultural development during Mughals - India in the 18th Century - Origin and Evolution of Nationalist Movement."
+    },
+    {
+      "n": 3,
+      "title": "Indian Languages and Literature",
+      "hours": 9,
+      "topics": "Evolution of script and languages in India: Harappan Script and Brahmi Script - Role of Sanskrit: Vedas, Upanishads, Epics and Puranas - Buddhist and Jain literature in Pali and Prakrit - Evolution of regional Languages and literature: Sangam literature, Urdu and Hindi - Role of Christian missionaries in the Indian languages and literature."
+    },
+    {
+      "n": 4,
+      "title": "Religion Philosophy and Education",
+      "hours": 9,
+      "topics": "Vedic religion - Hinduism and branches - Jainism - Buddhism - Islam and Sufism - Sikhism - Bhakti movement - religious and social reform movements. Evolution of Education in India - Recent development in Education - New Education Policy."
+    },
+    {
+      "n": 5,
+      "title": "Science and Technology Arts and Architecture",
+      "hours": 9,
+      "topics": "Development of Science in ancient India - Science and Technological developments in Medieval India - Science and Technology in Modern India - Scientists of Ancient India - Origin and Evolution of Paintings in India - Concept of Performing Arts - Indian Classical Music - Folk Music - Dances of India - Indian Sculpture - Architecture."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Expert talk / Guest lecture"
+    }
+  ],
+  "textbooks": [
+    "S.B. Singh , \"Culture and Heritage in India\", Sivani Book, 1st Edition, 2019",
+    "Nitin Singhania, \" Indian Art and Culture\", McGraw Hill, 4th Edition, 2021",
+    "Poonam Dalal Dahiya , \"Ancient and Medieval India\", McGraw Hill Education, 1st Edition, 2017"
+  ],
+  "references": [
+    "Dr. S. Srikanta Sastri, Translated by S. Naganath, \"Indian Culture\", Notion Press, 1st Edition, 2021",
+    "Binod Bihari Satpathy , \" Indian culture and heritage\", Catholic University of Santa Maria, 1st Edition, 2018",
+    "Romila Thapar , \"Cultural Pasts: Essays in Early Indian History\", Oxford University Press, 1st Edition, 2019",
+    "Indra Deva and Shrirama , \"Society and Culture in India: Their Dynamics through the Ages\", Rawat Publications, 1st Edition, 2018",
+    "Devdutt Pattanaik , \"Indian Culture, Art and Heritage\", Pearson India, 1st Edition, 2021"
+  ]
+}

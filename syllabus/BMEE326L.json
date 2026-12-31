@@ -1,0 +1,85 @@
+{
+  "code": "BMEE326L",
+  "title": "Power Plant Engineering",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE203L",
+  "objectives": [
+    "To equip students about the working of various power generation units and steam cycles.",
+    "To educate the students about the steam generators, combustion and firing methods in order to make the fullest use of thermal power potentialities.",
+    "Enable the students to understand in detail about nuclear, gas turbine, diesel and renewable power plants, which play an important role in power generation."
+  ],
+  "outcomes": [
+    "Demonstrate the various components and layouts of steam power plant.",
+    "Analyze the different types of steam generators and their subsystems.",
+    "Analyze the gas turbine, nuclear and diesel power plants.",
+    "Assess the selection and layout of different renewable power plants.",
+    "Evaluate the economic aspects of power plant installation and operation."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Power Plants",
+      "hours": 4,
+      "topics": "Classification power plants - Current scenario of national and global power generation, per capita energy consumption - Energy trilemma index - Climate change - Carbon capture and storage."
+    },
+    {
+      "n": 2,
+      "title": "Steam Power Plant",
+      "hours": 7,
+      "topics": "Site selection, Components and Layouts - Coal handling and preparation - Combustion equipment and firing methods - Mechanical stokers - Pulverized coal firing systems - Cyclone furnace - Ash handling systems- Dust collection - Electrostatic precipitator- Fabric filter and Bag house - Chimney draught systems."
+    },
+    {
+      "n": 3,
+      "title": "Steam Generators and heat exchangers",
+      "hours": 6,
+      "topics": "Vapor power cycles - Steam Generators - Classification of Boilers: Fire tube and Water tube boilers, High pressure and Supercritical boilers - Positive circulation boilers - Fluidized bed boiler - Waste heat recovery boiler.\nHeat Exchangers: Feed water heaters - Super heaters - Reheater - Economizer - Condenser - Cooling tower."
+    },
+    {
+      "n": 4,
+      "title": "Nuclear Power Plants",
+      "hours": 7,
+      "topics": "Site selection, Principles of nuclear energy - Energy from nuclear reactions - Indian nuclear programme. Components and Layout, Thermal reactors: Boiling water reactor - Pressurized water reactor- Pressurized Heavy Water Reactor - Gas cooled reactor - High temperature gas cooled reactor - Fast breeder reactor -reactor materials - Radiation shielding- Nuclear waste disposal."
+    },
+    {
+      "n": 5,
+      "title": "Gas Turbine and Diesel Power Plants",
+      "hours": 8,
+      "topics": "Gas Turbine plant: Site selection, Components and Layout, Open and closed cycles - Intercooling - Reheating and Regenerating - Combined cycle power plant, Cogeneration plants.\nDiesel power plant: Site selection, Components and Layout, Subsystems: starting and stopping, air intake and exhaust systems - Lubricating and Cooling systems - Constraints in operating range."
+    },
+    {
+      "n": 6,
+      "title": "Renewable power plants",
+      "hours": 6,
+      "topics": "Hydroelectric power plant: Site selection, Components and Layout, Estimation of power potential, Classification of Hydro - electric power plants- Selection of turbines- Governing of turbines. Introduction to solar, wind, tidal and geo-thermal power plants."
+    },
+    {
+      "n": 7,
+      "title": "Economics of Power Plants",
+      "hours": 5,
+      "topics": "Terminologies in power plant economics - Load curves - Cost of electric energy generation -Energy rates - Types of tariffs – Payback period- Affordable and clean energy."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "El-Wakil M.M, Power Plant Technology, 2017, 1st Edition, Tata McGraw-Hill Publishing Company Ltd., New Delhi.",
+    "Nag P.K, Power Plant Engineering: Steam and Nuclear, 2017, 4th Edition, Tata McGraw-Hill Publishing Company Ltd., New Delhi, 2017."
+  ],
+  "references": [
+    "Hegde R.K, Power Plant Engineering, 2015, 1st edition, Pearson India Education services (P) Ltd., Noida, India."
+  ],
+  "evaluation": [
+    "CAT, written assignment, Quiz, FAT."
+  ]
+}

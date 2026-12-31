@@ -1,0 +1,63 @@
+{
+  "code": "BPHY302P",
+  "title": "Physics Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To provide an opportunity to the students to do hands-on experiments in different field of Physics."
+  ],
+  "outcomes": [
+    "Understand the concept of optics.",
+    "Measure the electrical properties of semiconductors.",
+    "Analyse the properties of materials."
+  ],
+  "experiments": [
+    {
+      "text": "Wavelength of sodium light using Newton's Rings"
+    },
+    {
+      "text": "Refractive index of a liquid-hollow prism-spectrometer"
+    },
+    {
+      "text": "Determination of polarization in sugar solution using polarimeter"
+    },
+    {
+      "text": "Measurement of Hall voltage using Hall effect setup"
+    },
+    {
+      "text": "Four probe method – Bandgap determination of semiconductor"
+    },
+    {
+      "text": "ESR Spectrometer – Lande g factor"
+    },
+    {
+      "text": "Crystallite size determination using XRD"
+    },
+    {
+      "text": "Torsional pendulum – Rigidity modulus determination"
+    },
+    {
+      "text": "Black Body Radiation – Verification of Wien's law"
+    },
+    {
+      "text": ". Verification of Wiedemann Franz law"
+    }
+  ],
+  "textbooks": [
+    "G.L. Squires, Practical Physics, 2015, 4th Edition, Cambridge University Press."
+  ],
+  "references": [
+    "Michael Nelson and Jon M. Ogborn, Advanced level Physics Practicals, 4th Edition, reprinted 1985, Heinemann Educational Publishers."
+  ],
+  "evaluation": [
+    "Continuous assessment, Oral examination, FAT"
+  ],
+  "scanned": true
+}

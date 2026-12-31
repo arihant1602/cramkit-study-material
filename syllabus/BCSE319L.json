@@ -1,0 +1,85 @@
+{
+  "code": "BCSE319L",
+  "title": "Penetration Testing and Vulnerability Analysis",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To understand the system security-related incidents and insight on potential defenses, countermeasures against common vulnerabilities.",
+    "To provide the knowledge of installation, configuration, and troubleshooting of information security devices.",
+    "To make students familiarize themselves with the tools and common processes in information security audits and analysis of compromised systems."
+  ],
+  "outcomes": [
+    "Familiarized with the basic principles for Information Gathering and Detecting Vulnerabilities in the system.",
+    "Gain knowledge about the various attacks caused in an application.",
+    "Acquire knowledge about the tools used for penetration testing.",
+    "Learn the knowledge into practice for testing the vulnerabilities and identifying threats.",
+    "Determine the security threats and vulnerabilities in computer networks using penetration testing techniques."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Pentesting Fundamentals",
+      "hours": 5,
+      "topics": "Vulnerability Assessment (VA)- Pentesting Analysis (PTA) -Types of Vulnerability Assessments-Modern Vulnerability Management Program-Ethical Hacking terminology- Five stages of hacking- Vulnerability Research - Impact of hacking - Legal implication of hacking - Compare Vulnerability Assessment (VA) and Penetration Testing (PT) Tools."
+    },
+    {
+      "n": 2,
+      "title": "Information Gathering Methodologies",
+      "hours": 5,
+      "topics": "Competitive Intelligence- DNS Enumerations- Social Engineering attacks - Scanning and Enumeration. Port Scanning: Network Scanning, Vulnerability Scanning, scanning tools- OS and Fingerprinting Enumeration - System Hacking Password."
+    },
+    {
+      "n": 3,
+      "title": "System Hacking",
+      "hours": 3,
+      "topics": "Password cracking techniques- Key loggers- Escalating privileges- Hiding Files, Active and Passive sniffing - ARP Poisoning - IP Poisoning and MAC Flooding."
+    },
+    {
+      "n": 4,
+      "title": "Wireless Pentesting",
+      "hours": 4,
+      "topics": "Wi-Fi Authentication Modes - Bypassing WLAN Authentication - Types of Wireless Encryption - WLAN Encryption Flaws – Access Point Attacks - Attacks on the WLAN Infrastructure - Buffer Overloading."
+    },
+    {
+      "n": 5,
+      "title": "The Metasploit Framework",
+      "hours": 3,
+      "topics": "Metasploit User Interfaces and Setup - Getting Familiar with MSF Syntax - Database Access - Auxiliary Modules- Payloads - Staged vs Non-Staged Payloads - Meterpreter Payloads - Experimenting with Meterpreter."
+    },
+    {
+      "n": 6,
+      "title": "Web Application Attacks",
+      "hours": 4,
+      "topics": "Web Application Assessment Methodology – Enumeration - Inspecting URLs - Inspecting Page Content - Viewing Response Headers - Inspecting Sitemaps - Locating Administration Consoles."
+    },
+    {
+      "n": 7,
+      "title": "Exploiting Web-Based Vulnerabilities",
+      "hours": 4,
+      "topics": "Exploiting Admin Consoles - Cross-Site Scripting (XSS) - SQL Injection."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Najera-Gutierrez G, Ansari JA. Web Penetration Testing with Kali Linux: Explore the methods and tools of ethical hacking with Kali Linux., 2018, 3rd Edition, Packt Publishing Ltd, United Kingdom.",
+    "Hadnagy C. Social engineering: The science of human hacking, 2018, 2nd Edition, John Wiley & Sons, United States."
+  ],
+  "references": [
+    "Weidman G. Penetration testing: a hands-on introduction to hacking,2014, 1st Edition, No Starch Press, United States",
+    "Engebretson P. The basics of hacking and penetration testing: ethical hacking and penetration testing made easy, 2013, 2nd Edition, Elsevier."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "code": "BAHST302",
+  "title": "Engineering Design of Medical Devices and Systems",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce concepts of medical device design and various stages of product development",
+    "To impart the knowledge of biomedical device testing, regulations and ethics in medicine.",
+    "To impart skills and knowledge to enable medical device design and development."
+  ],
+  "outcomes": [
+    "Evaluate, understand and define clearly the need for medical technology.",
+    "Use various processes and techniques to generate solutions for a given medical problem.",
+    "Perform engineering design of the medical device visualize the product and its components.",
+    "Generate using software, 3D visualizations of biological parts and their components.",
+    "Develop an understanding of validation and testing processes for medical devices and be knowledgeable about the ethics, standards and other regulations in medical device design."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Defining the Medical and Engineering Problems",
+      "hours": 8,
+      "topics": "Introduction: The Healthcare Ecosystem, Engineering Design, Medical Device Design, Design Teams, Peer and Self-Evaluations, Overcoming Common Problems on Design Teams, Project Management, Team Leadership, Effective External Communication, Design History File and Documentation. Defining the Medical Problem: Project Statement, Understanding the Medical Need, Literature for Learning the Medicine, Interactions with Medical Personnel and Clinical Environments, Observations and Ethnographic Methods, Direct Interactions with People, Current Solutions and Technical Barriers, Value to the Healthcare Ecosystem and Measurable Goals, Drafting and Refining Your Project Statement, Design Reviews.\nDefining the Engineering Problem: Specifications and Requirements, Converting Needs and Constraints to Specifications, Creating Value for the Customer and Other Stakeholders, Tradeoffs Between Metrics, Documentation of Specifications."
+    },
+    {
+      "n": 2,
+      "title": "Generating and Selecting Solution Concepts",
+      "hours": 5,
+      "topics": "The Transition from Problem to Possible Design Solutions, Divergence and Generating Solution Concepts, Brainstorming, Post-Processing and Confluence of Ideas, Concept Iteration, Generating Design Solutions, Prior Art, Benchmarking\nDissection and Reverse Engineering, Documenting Concepts and Designs, Initial Screening and Evaluation, More Detailed Qualitative Screening, Quantitative Concept Screening, Prototyping, Communicating Solutions and Soliciting Feedback, Design History File."
+    },
+    {
+      "n": 3,
+      "title": "Prototyping and Detailed Design",
+      "hours": 4,
+      "topics": "Prototyping: Crafting, Materials, Attachments, and Parts, Three-Dimensional\nDrawings and Files, Rapid Prototyping, Machining, Molding and Casting, Microfluidics, Electronics and Electrical Prototyping, Programming, Connectivity, and Simulations, Soliciting, Feedback and Testing, Prototype Review and Documentation Detailed Design: Design for Usability, Material Selection, Design for Manufacturability, Design for Sterilization, Design for Maintenance and Service, Design for the Environment, Package Design, Design Risk Management, Documentation and Design Reviews."
+    },
+    {
+      "n": 4,
+      "title": "Validation and Testing in Living Systems",
+      "hours": 4,
+      "topics": "Testing for Design Verification and Validation: Reasons for Testing, Stages and Forms of Testing, Testing in Industry and Academic Design Projects, Design Verification, Design Validation, Analysis and Interpretation of Test Data, Engineering Competency and Test Design, Testing and Risk Management, Documenting and Communicating Test Results.\nTesting in Living Systems: The Purposes and Types of Testing in Living Systems, In Vitro Testing, Animal Testing, Human Testing, Validating Your Device, Documenting Living Systems Testing and Results."
+    },
+    {
+      "n": 5,
+      "title": "Standards Regulations Ethics and Commercialization",
+      "hours": 7,
+      "topics": "Medical Device Standards and Design Controls: Need for and Types of Standards, Standards Organizations and Standards Generation, Design Controls and ISO, Example in Applying Standards.\nRegulatory Requirements: Regulatory Considerations in Academic and Industry Design Projects, History of FDA Legislation and Regulation, Product Classifications: Device, Drug, Biologic, or Combination Product, Device Classifications and Controls, Regulatory Requirements of Other Countries, Quality Requirements, Pathways to Market in the United States, Post Market Surveillance and Medical Device Recalls, Medical Device Labeling. Ethics in Medical Device Design: Applied Ethics, Engineering Ethics, Medical Ethics, Research Ethics, Organizational Policies and Corporate Ethics, Scenarios\nBeyond Design: The Engineer’s Role in Design Transfer, Commercialization, and Post Market Surveillance: Regulatory Support, Design Transfer, Commercialization, Post Market Surveillance.\nCollaborating on Multifunctional Teams to Commercialize Medical Products: Engineering Economics and Finance, Protecting Intellectual Property, Marketing and Sales, Business Acumen, Supply and Distribution Chains, Health Insurance and Reimbursement, Operations Management, Documentation of the Stage-Gate Process."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Clinical/Industrial expert talk."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Tutorials on free hand sketching, projections of points, lines, curves and solids",
+      "hours": 5
+    },
+    {
+      "text": "Tutorials on orthographic projections of lines, solids, real-life objects, bones and joints.",
+      "hours": 5
+    },
+    {
+      "text": "Tutorials on CAD modelling of individual components of implants, prostheses and / or medical devices using SolidWorks / Fusion 360.",
+      "hours": 5
+    },
+    {
+      "text": "Tutorials on CAD modelling and generating drawings of assembly of implants, prostheses and / or medical devices using SolidWorks / Fusion 360.",
+      "hours": 5
+    },
+    {
+      "text": "Medical image analysis, segmentation of DICOM images and g-code generation using 3D slicer.",
+      "hours": 5
+    },
+    {
+      "text": "3D Visualization of biological parts obtained from DICOM images using 3D slicer and SolidWorks / Fusion 360.",
+      "hours": 5
+    }
+  ],
+  "textbooks": [
+    "Joseph Tranquillo, Jay Goldberg and Robert Allen. , \"Biomedical Engineering Design\", Academic Press, 1st Edition, 2022",
+    "Randy H. Shih, \"SOILDWORKS 2021 nd Engineering Graphics – An Integrated Approach\", SDC Publications, 1st Edition, 2021"
+  ],
+  "references": [
+    "P. Yock, S. Zenios, J. Makower, T. Brinton, U. Kumar, J, Watkins, L. Denend, T. Krummel, and C. Kurihara., \"BioDesign: The Process of Innovating Medical Technologies\", Cambridge University Press, 2nd Edition, 2015",
+    "Myer Kutz. , \"Standard Handbook of Biomedical Engineering and Design. \", McGraw Hill Publications, 1st Edition, 2002",
+    "Bhatt N.D, \"Engineering Drawing\", Charotar Publishing House , 1st Edition, 2019",
+    "Kitware Inc, \"The VTK User’s Guide\", Kitware Inc, 11th Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentaion"
+  ]
+}

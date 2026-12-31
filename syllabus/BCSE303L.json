@@ -1,0 +1,84 @@
+{
+  "code": "BCSE303L",
+  "title": "Operating Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce the operating system concepts, designs and provide skills required to implement the services.",
+    "To describe the trade-offs between conflicting objectives in large scale system design.",
+    "To develop the knowledge for application of the various design issues and services."
+  ],
+  "outcomes": [
+    "Interpret the evolution of OS functionality, structures, layers and apply various types of system calls of various process states.",
+    "Design scheduling algorithms to compute and compare various scheduling criteria.",
+    "Apply and analyze communication between inter process and synchronization techniques.",
+    "Implement page replacement algorithms, memory management problems and segmentation.",
+    "Differentiate the file systems for applying different allocation, access technique, representing virtualization and providing protection and security to OS."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 3,
+      "topics": "Introduction to OS: Functionality of OS - OS design issues - Structuring methods (monolithic, layered, modular, micro-kernel models) - Abstractions, processes, resources - Influence of security, networking, and multimedia."
+    },
+    {
+      "n": 2,
+      "title": "OS Principles",
+      "hours": 4,
+      "topics": "System calls, System/Application Call Interface – Protection: User/Kernel modes - Interrupts -Processes - Structures (Process Control Block, Ready List etc.), Process creation, management in Unix – Threads: User level, kernel level threads and thread models."
+    },
+    {
+      "n": 3,
+      "title": "Scheduling",
+      "hours": 9,
+      "topics": "Processes Scheduling - CPU Scheduling: Pre-emptive, non-pre-emptive - Multiprocessor scheduling – Deadlocks - Resource allocation and management - Deadlock handling mechanisms: prevention, avoidance, detection, recovery."
+    },
+    {
+      "n": 4,
+      "title": "Concurrency",
+      "hours": 8,
+      "topics": "Inter-process communication, Synchronization - Implementing synchronization primitives (Peterson’s solution, Bakery algorithm, synchronization hardware) - Semaphores – Classical synchronization problems, Monitors: Solution to Dining Philosophers problem – IPC in Unix, Multiprocessors and Locking - Scalable Locks - Lock-free coordination."
+    },
+    {
+      "n": 5,
+      "title": "Memory Management",
+      "hours": 7,
+      "topics": "Main memory management, Memory allocation strategies, Virtual memory: Hardware support for virtual memory (caching, TLB) – Paging - Segmentation - Demand Paging - Page Faults - Page Replacement -Thrashing - Working Set."
+    },
+    {
+      "n": 6,
+      "title": "Virtualization and File System Management",
+      "hours": 6,
+      "topics": "Virtual Machines - Virtualization (Hardware/Software, Server, Service, Network - Hypervisors - Container virtualization - Cost of virtualization - File system interface (access methods, directory structures) - File system implementation (directory implementation, file allocation methods) - File system recovery - Journaling - Soft updates - Log-structured file system - Distributed file system."
+    },
+    {
+      "n": 7,
+      "title": "Storage Management, Protection and Security",
+      "hours": 6,
+      "topics": "Disk structure and attachment – Disk scheduling algorithms (seek time, rotational latency based)- System threats and security – Policy vs mechanism - Access vs authentication - System protection: Access matrix – Capability based systems - OS: performance, scaling, future directions in mobile OS."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Abraham Silberschatz, Peter B. Galvin, Greg Gagne, “Operating System Concepts”, 2018, 10th Edition, Wiley, United States."
+  ],
+  "references": [
+    "Andrew S. Tanenbaum, “Modern Operating Systems”, 2016, 4th Edition, Pearson, United Kingdom.",
+    "William Stallings, “Operating Systems: Internals and Design Principles”, 2018, 9th Edition, Pearson, United Kingdom."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz, FAT"
+  ]
+}

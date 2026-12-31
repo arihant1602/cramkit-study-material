@@ -1,0 +1,119 @@
+{
+  "code": "BACHE305",
+  "title": "Mechanical Operations",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "Introduce the fundamental principles of particle technology, including characterization, size reduction, and separation techniques.",
+    "Understand and analyze various mechanical operations such as settling, sedimentation, centrifugation, filtration, agitation, and mixing.",
+    "Apply theoretical concepts to practical problems in the design and operation of mechanical processing equipment."
+  ],
+  "outcomes": [
+    "Characterize particulate solids based on properties such as particle shape, size, and mixture types, and understand the principles of various screening and conveying methods.",
+    "Explain and apply the principles of size reduction for different materials, including the operation and selection of various comminution equipment.",
+    "Analyze and differentiate between various solid-liquid separation techniques such as settling, sedimentation, and centrifugation, and select appropriate methods for specific applications.",
+    "Understand the theory and practical applications of different filtration methods, including the design and operation of various filter types.",
+    "Describe the principles of agitation and mixing, and explain the design considerations and performance characteristics of agitators and mixers in various industrial processes."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to particulate solids",
+      "hours": 8,
+      "topics": "Characterization of solid particles: Particle shape, size, mixed particle sizes and size analysis, average particle size, screen analysis, and standard screens; Types of industrial screens: Stationary screens, grizzlies, gyrating screens, vibrating screens, and centrifugal sifter; Comparison of ideal and actual screens, material balances over screen, screen effectiveness and capacity."
+    },
+    {
+      "n": 2,
+      "title": "Size reduction of solids",
+      "hours": 8,
+      "topics": "Principles of comminution, criteria for comminution, energy and power requirements in comminution, crushing efficiency; Laws of crushing; Size-reduction equipment: Crushers, grinders, ultrafine grinders, and cutting machines; Operation of size-reduction equipment: open-circuit and closed-circuit operation, feed control, mill discharge, energy consumption, and removal of heat."
+    },
+    {
+      "n": 3,
+      "title": "Settling, Sedimentation, and Centrifugation",
+      "hours": 8,
+      "topics": "Theory of particle movement through a fluid, hindered settling, differential settling and separation of solids in classification, sedimentation and thickening, equipment for settling and sedimentation. Centrifugal separation processes: Forces developed in centrifugal separation, equations for rates of settling in centrifuges, centrifuge equipment for sedimentation, centrifugal filtration, and gas-solid cyclone separators."
+    },
+    {
+      "n": 4,
+      "title": "Filtration",
+      "hours": 9,
+      "topics": "Principles of cake filtration, pressure drop through filter cake, compressible and incompressible filter cakes, filter-medium resistance, cake resistance, constant-pressure filtration, constant-rate filtration, and continuous filtration; Filtration equipment - plate and frame filter press, leaf filter, and rotary drum filter; Filter media, filter aids, and washing filter cakes."
+    },
+    {
+      "n": 5,
+      "title": "Agitation and Mixing",
+      "hours": 10,
+      "topics": "Purposes of agitation, agitation equipment, impellers, flow patterns in agitated vessels, power consumption, power correlation, and scale-up of agitator design; Blending of miscible liquids, blending in process vessels, jet mixers, and motionless mixers."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Expert lecture from industry and R & D organizations"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Determination of screen effectiveness",
+      "hours": 3
+    },
+    {
+      "text": "Size reduction studies in jaw crusher",
+      "hours": 3
+    },
+    {
+      "text": "Determination of the critical speed of ball mill",
+      "hours": 3
+    },
+    {
+      "text": "Size reduction studies in roll crusher",
+      "hours": 3
+    },
+    {
+      "text": "Determination of terminal settling velocity of a sphere",
+      "hours": 3
+    },
+    {
+      "text": "Filtration studies in plate and frame filter press",
+      "hours": 3
+    },
+    {
+      "text": "Filtration studies in leaf filter",
+      "hours": 3
+    },
+    {
+      "text": "Determination of area of thickener",
+      "hours": 3
+    },
+    {
+      "text": "Solids separation using cyclone separator",
+      "hours": 3
+    },
+    {
+      "text": "Effectiveness of mixing",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "McCabe, W.L., Smith, J.C., and Harriott, P, \"Unit Operations of Chemical Engineering\", McGraw Hill Education, 7th Edition, 2017",
+    "Geankoplis, C.J., Hersel, A.A., and Lepek, D.H, \"Transport Processes and Separation Process Principles\", Pearson Education, Inc., 5th Edition, 2018"
+  ],
+  "references": [
+    "Swain, A.K., Patra, H. and Roy, G.K. , \"Mechanical Operations\", Tata McGraw Hill Education Private Limited, 1st Edition, 2011",
+    "Coulson and Richardson, \"Coulson and Richardson’s Chemical Engineering, Volume 2A: Particulate Systems and Particle Technology\", Butterworth-Heinemann, 6th Edition, 2019",
+    "Rhodes, M., \"Introduction to Particle Technology\", John Wiley & Sons Limited, 2nd Edition, 2008",
+    "Seville, J. and Wu, C.-Y. , \"Particle Technology and Engineering - An Engineer’s Guide to Particles and Powders: Fundamentals and Computational Approaches\", Butterworth- Heinemann, 1st Edition, 2016"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Final Assessment"
+  ]
+}

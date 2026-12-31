@@ -1,0 +1,146 @@
+{
+  "code": "ENG1000",
+  "title": "Foundation English - I",
+  "credits": 2,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lab": 60
+  },
+  "objectives": [
+    "To equip learners with English grammar and its application.",
+    "To enable learners to comprehend simple text and train them to speak and write flawlessly.",
+    "To familiarize learners with MTI and ways to overcome them."
+  ],
+  "outcomes": [
+    "Develop the skills to communicate clearly through effective grammar, pronunciation and writing.",
+    "Understand everyday conversations in English",
+    "Communicate and respond to simple questions about oneself.",
+    "Improve vocabulary and expressions.",
+    "Prevent MTI (Mother Tongue Influence) during usual conversation. Student Learning Outcomes (SLO): 3,16, 18"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Essentials of grammar",
+      "hours": 3,
+      "topics": "Understand basic grammar-Parts of Speech Activity: Grammar worksheets on parts of speech"
+    },
+    {
+      "n": 2,
+      "title": "Vocabulary Building",
+      "hours": 3,
+      "topics": "Vocabulary development; One word substitution Activity: Elementary vocabulary exercises"
+    },
+    {
+      "n": 3,
+      "title": "Applied grammar and usage",
+      "hours": 4,
+      "topics": "Types of sentences; Tenses\nActivity: Grammar worksheets on types of sentences; tenses"
+    },
+    {
+      "n": 4,
+      "title": "Rectifying common errors in everyday conversation",
+      "hours": 4,
+      "topics": "Detect and rectify common mistakes in everyday conversation\nActivity: Common errors in prepositions, tenses, punctuation, spelling and other parts of speech; Colloquialism"
+    },
+    {
+      "n": 5,
+      "title": "Jumbled sentences",
+      "hours": 2,
+      "topics": "Sentence structure; Jumbled words to form sentences; Jumbled sentences to form paragraph/ short story\nActivity: Unscramble a paragraph / short story"
+    },
+    {
+      "n": 6,
+      "title": "Text-based Analysis",
+      "hours": 4,
+      "topics": "Wings of Fire -Autobiography of APJ Abdul Kalam (Excerpts) Activity: Enrich vocabulary by reading and analyzing the text"
+    },
+    {
+      "n": 7,
+      "title": "Correspondence",
+      "hours": 3,
+      "topics": "Letter, Email, Application Writing\nActivity: Compose letters; Emails, Leave applications"
+    },
+    {
+      "n": 8,
+      "title": "Listening for Understanding",
+      "hours": 4,
+      "topics": "Listening to simple conversations & gap fill exercises\nActivity: Simple conversations in Received Pronunciation using audio-visual materials."
+    },
+    {
+      "n": 9,
+      "title": "Speaking to Convey",
+      "hours": 6,
+      "topics": "Self-introduction; role-plays; Everyday conversations\nActivity: Identify and communicate characteristic attitudes, values, and talents; Working and interacting within groups"
+    },
+    {
+      "n": 10,
+      "title": "Reading for developing pronunciation",
+      "hours": 6,
+      "topics": "Loud reading with focus on pronunciation by watching relevant video materials Activity: Practice pronunciation by reading aloud simple texts; Detecting syllables; Visually connecting to the words shown in relevant videos"
+    },
+    {
+      "n": 11,
+      "title": "Reading to Contemplate",
+      "hours": 4,
+      "topics": "Reading short stories and passages"
+    },
+    {
+      "n": 12,
+      "title": "Writing to Communicate",
+      "hours": 6,
+      "topics": "Paragraph Writing; Essay Writing; Short Story Writing Activity: Writing paragraphs, essays and short- stories"
+    },
+    {
+      "n": 13,
+      "title": "Interpreting Graphical Data",
+      "hours": 6,
+      "topics": "Describing graphical illustrations; interpreting basic charts, tables, and formats Activity: Interpreting and presenting simple graphical representations/charts in the form of PPTs"
+    },
+    {
+      "n": 14,
+      "title": "Overcoming Mother Tongue Influence (MTI) in",
+      "hours": 5,
+      "topics": "Pronunciation\nPracticing common variants in pronunciation\nActivity: Identifying and overcoming mother tongue influence."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Rearranging scrambled sentences"
+    },
+    {
+      "text": "Identifying errors in oral and written communication"
+    },
+    {
+      "text": "Critically analyzing the text"
+    },
+    {
+      "text": "Developing passages from hint words"
+    },
+    {
+      "text": "Role-plays"
+    },
+    {
+      "text": "Listening to a short story and analyzing it"
+    }
+  ],
+  "textbooks": [
+    "Wren, P.C., & Martin, H. (2018).High School English Grammar & Composition N.D.V. PrasadaRao (Ed.). NewDelhi: S. Chand & Company Ltd.\nEnglish Vocabulary in Use(Upper- Intermediate). Cambridge",
+    "University Press"
+  ],
+  "references": [
+    "Tiwari, A.,&Kalam, A. (2015).Wings of Fire - An Autobiography of Abdul Kalam. Universities Press (India) Private Limited.\nWatkins, P.(2018).Teaching and Developing Reading Skills: Cambridge Handbooks for Language",
+    "teachers. Cambridge University Press.",
+    "Berry, T.E. (2015).The Most Common Mistakes in English Usage. McGraw-Hill. Mishra, S., &Muralikrishna, C. (2014).Communication Skills for Engineers.",
+    "New Delhi: Pearson Education.",
+    "Lewis, N. (2016).Word Power Made Easy. Goyal Publisher",
+    "https:/americanliterature.com/short-short-stories"
+  ],
+  "evaluation": [
+    "Quizzes, Presentation, Discussion, Role Play, Assignments"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "code": "BEEE203L",
+  "title": "Circuit Theory",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "prerequisite": "BEEE101L, BEEE101P",
+  "objectives": [
+    "Familiarize the network topology, theorems and the analysis of three-phase unbalanced systems.",
+    "Understand the time domain system behaviour using pole zero plot, resonant circuits and to implement different types of passive filters.",
+    "Evaluate the transient and steady state response of electrical circuits and two port network parameters."
+  ],
+  "outcomes": [
+    "Understand the network topology and to apply the network theorems to estimate the steady state response for a given excitation.",
+    "Analyse three-phase unbalanced systems in star and delta configurations.",
+    "Infer and evaluate transient response, steady state response of RL, RC and RLC circuits and network functions.",
+    "Acquire knowledge about the application of Laplace transform, Fourier series and Fourier transform in the electrical network.",
+    "Evaluate two port network parameters to simplify the network computations."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Network Topology",
+      "hours": 6,
+      "topics": "Concept of tree, branch, tree link, incidence matrix, tie-set matrix and loop currents, cut-set matrix and node pair potentials; Duality"
+    },
+    {
+      "n": 2,
+      "title": "Network Theorems",
+      "hours": 10,
+      "topics": "Network theorems for AC circuits: Superposition, reciprocity, thevenin’s, norton’s, maximum power transfer and millman’s theorem"
+    },
+    {
+      "n": 3,
+      "title": "Three-phase Systems",
+      "hours": 8,
+      "topics": "Review of balanced system; Unbalanced systems: Delta-connected, three-wire star connected, four-wire star-connected loads; Analysis of unbalanced 3-wire star load: Kirchhoffs law, loop current method, star/delta conversion method using millman’s theorem"
+    },
+    {
+      "n": 4,
+      "title": "Analysis of Transient Response of Circuits",
+      "hours": 10,
+      "topics": "Review of Laplace transformation; Laplace transform of network and time domain solution for RL, RC and RLC networks for AC and DC excitations; Transient behaviour of circuit elements under switching conditions and their representations, evaluation of initial and final conditions in RL, RC and RLC circuits with AC and DC excitations"
+    },
+    {
+      "n": 5,
+      "title": "Network Function and Frequency Response",
+      "hours": 10,
+      "topics": "Transfer Function; Poles and zeros diagram, time-domain response from pole-zero plot, poles and zeros of network functions and their significance; Stability; Series and parallel resonance: Q factor and bandwidth\nFilters: Definitions, classification and characteristics of different filters; Design of passive filters: Low pass filter, high pass filter, band pass filter and band stop filter"
+    },
+    {
+      "n": 6,
+      "title": "Fourier Analysis and Its Applications",
+      "hours": 7,
+      "topics": "Trigonometric fourier series for non-sinusoidal functions: Circuit analysis; Average power and RMS values using fourier coefficients; Exponential fourier series; Fourier transform for commonly used periodic and aperiodic functions; Circuit analysis in frequency domain"
+    },
+    {
+      "n": 7,
+      "title": "Two Port Networks",
+      "hours": 7,
+      "topics": "Open circuit impedance parameters, Short circuit admittance parameters, transmission parameters, hybrid parameters; Relationship between parameter sets; Interconnections of two port networks"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Charles K Alexander, Matthew Sadiku, Fundamentals of Electric Circuits, 2021, 7th edition, Mc Graw Hill Education",
+    "Ravish. R. Singh, Network Analysis &Synthesis, 2019, 2nd Edition, Mc-Graw Education"
+  ],
+  "references": [
+    "William Hayt, Jack Hemmerly, Jaime Phillips, Steven Durbin, Engineering Circuit Analysis,",
+    "\"\n2019, 9thedition, Mc Graw Hill Education",
+    "M.E Van Valkenberg, Network Analysis, 2019, Revised 3rdEdition, Pearson Publishers Abhijit Chakrabarthi, Circuit Theory (Analysis and Synthesis), 2018, 7\"Revised Edition,",
+    "Dhanpat Rai &Co.\n4, V. K. Mehta, Rohit Mehta, Basic Electrical Engineering, 2017, S Chand Publishers",
+    "Mahmood Nahvi, Joseph Edminister, Electric Circuits, 2018, 7thEdition, McGraw Hill Education"
+  ],
+  "evaluation": [
+    "CAT, Digital Assignments, Quiz and FAT"
+  ],
+  "scanned": true
+}

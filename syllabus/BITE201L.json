@@ -1,0 +1,85 @@
+{
+  "code": "BITE201L",
+  "title": "Data Structures and Algorithms",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To impart the basic concepts of data structures and algorithms",
+    "To derive the time and space complexity of algorithms.",
+    "To develop understanding about writing algorithms and step by step approach in solving problems with the help of fundamental data structures."
+  ],
+  "outcomes": [
+    "Identify user defined data types, linear data structures for solving real world problems.",
+    "Analyse and derive time and space complexity for algorithms designed.",
+    "Illustrate various techniques for searching, sorting and hashing",
+    "Write modular programs on nonlinear data structures and algorithms for solving engineering problems efficiently.",
+    "Design new algorithms or modify existing algorithms for new applications and reason about the efficiency of the result."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Linear Data Structures",
+      "hours": 7,
+      "topics": "Operations on Stack - Array implementation of Stack - Applications of Stack -Role of Stack in Recursion - Towers of Hanoi problem - Operations on Queue - Array implementation of Queue - Applications of Queue - Types of Queues"
+    },
+    {
+      "n": 2,
+      "title": "Linked List",
+      "hours": 7,
+      "topics": "Singly Linked List - Doubly Linked List - Circular Singly Linked List - Linked representation of Stack and Queue - Applications of Linked List"
+    },
+    {
+      "n": 3,
+      "title": "Algorithm Analysis",
+      "hours": 6,
+      "topics": "The Problem-Solving Aspect - Analysis Framework - Asymptotic Notations - Growth rate of Functions - Complexity Analysis - Mathematical Analysis of Recursive and Non-Recursive Algorithms"
+    },
+    {
+      "n": 4,
+      "title": "Sorting and Searching",
+      "hours": 6,
+      "topics": "Sorting - Bubble Sort, Insertion Sort, Selection Sort, Radix Sort, Merge Sort, Heap Sort, Shell Sort, Searching - Linear Search, Binary Search - Time Complexity Analysis of Sorting and Searching Algorithms - Hash Table Methods"
+    },
+    {
+      "n": 5,
+      "title": "Non-Linear Data Structures",
+      "hours": 7,
+      "topics": "Basic Terminology of General Trees and Binary Trees - Expression Trees - Tree Traversing – In-order, Pre-order and Post-order Traversals - Construction of Binary Search Tree - Operations on Binary Search Tree - Height Balanced Trees (AVL) - B-Trees"
+    },
+    {
+      "n": 6,
+      "title": "Graphs",
+      "hours": 7,
+      "topics": "Basic Definitions - Representations of Directed and Undirected Graphs - Traversals and Applications of Directed and Undirected Graphs - Single Source Shortest Path Algorithm – Dijkstra’s Algorithm - Minimum Spanning Trees – Prim’s and Kruskal’s Algorithm."
+    },
+    {
+      "n": 7,
+      "title": "Strategies for Algorithm Design",
+      "hours": 3,
+      "topics": "Dynamic Programming - Travelling Salesman Problem, Divide and Conquer - Quick Sort, Greedy Algorithms - Huffman Coding"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Mark Allen Weiss, “Data Structures and Algorithm Analysis in C++”, 2019, 4th Edition, Pearson Education, Delhi.",
+    "J.P. Tremblay and P.G. Sorenson, “An Introduction to Data Structures with Applications”, 2017, 2nd Edition, Tata McGraw Hill, New Delhi."
+  ],
+  "references": [
+    "Cormen, T.H., Leiserson, C.D., Rivest, R.L. & Stein, C. \"Introduction to Algorithms\" 2009, 3rd Edition. MIT Press, USA.",
+    "Seymour Lipschutz “Data Structures with C (Schaum's Outline series)” 2017, 1st Edition, McGraw Hill Education, India."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ]
+}

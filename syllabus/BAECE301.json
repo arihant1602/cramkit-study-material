@@ -1,0 +1,127 @@
+{
+  "code": "BAECE301",
+  "title": "Antenna and Microwave Engineering",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAECE202",
+  "objectives": [
+    "Introduce and discuss the mechanism for antenna parameters, radiating principles, fundamental characteristics and design concepts of HF, Microwave antennas and arrays.",
+    "Build foundation of various passive and active microwave circuits.",
+    "Familiarize the operational principles of microwave sources and to characterize microwave networks."
+  ],
+  "outcomes": [
+    "Illustrate wave propagation mechanism in different layers of atmosphere.",
+    "Interpret the radiation mechanism of electromagnetic fields and antenna parameters",
+    "Apply the design criteria to Linear, HF, UHF, microwave antenna and arrays.",
+    "Illustrate the performance characteristics of various microwave sources and ferrite devices.",
+    "Analyze the characteristics of antenna and microwave components using simulation and hardware platform."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to wave Propagation",
+      "hours": 4,
+      "topics": "Wave Propagation Mechanism – Reflection, Refraction and transmission, Modes of propagation – Ground wave, sky wave and space wave propagation. Microwave frequency bands, IEEE, & FCC standards. Microwave Applications."
+    },
+    {
+      "n": 2,
+      "title": "Antenna Fundamentals",
+      "hours": 11,
+      "topics": "Radiation mechanism - single wire, two wire, Current distribution – Hertzian dipole, Halfwave dipole and Monopole antenna, Antenna parameters: - Radiation pattern, Radiation intensity, Directivity, Gain, Radiation Resistance and efficiency, Beam width, Bandwidth, polarization, antenna effective length and area, antenna temperature. Friss Transmission equation and Radar range equation, Antenna Measurements: input impedance, Gain, Radiation pattern. Antenna Arrays: Linear array- Uniform Array- Broadside and Endfire Array, Non uniform Excitation – Binomial and Chebyshev Array, Planar Array and Phased Arrays (Qualitative)."
+    },
+    {
+      "n": 3,
+      "title": "Antenna Design and Applications",
+      "hours": 12,
+      "topics": "Wire Antennas – Dipole, monopole, loop antenna, Rhombic antenna, helical antenna, Yagi-Uda antenna, Frequency independent antennas -spiral antenna and log periodic antenna, Aperture antennas – Horn antenna, Parabolic reflector antenna, Microstrip antenna, Smart Antennas – Beamforming, Antenna design and optimization using Machine Learning, Design aspects of antenna - RFID, IoT, Biomedical, 5G, Satellite (Qualitative)."
+    },
+    {
+      "n": 4,
+      "title": "Microwave Devices",
+      "hours": 6,
+      "topics": "Microwave network - Scattering parameters, Waveguide Devices: Isolator, circulator, Tee junction, directional coupler, Klystron, TWT. Semiconductor devices: Gunn diode, PIN diode, Tunnel diode, IMPATT, TRAPPAT, BARITT diode."
+    },
+    {
+      "n": 5,
+      "title": "Microwave Circuit Design",
+      "hours": 10,
+      "topics": "Passive circuits: Filter-LPF, Power Divider-T junction and Wilkinson power Divider, Coupler- 90o and 180o coupler, Active Circuits: Stability Circles, Amplifier, Oscillator (Qualitative)."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary issues",
+      "hours": 2,
+      "topics": "Industry Expert Guest Lectures"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Characterizing WG Components – Tee/Circulator",
+      "hours": 2
+    },
+    {
+      "text": "Characterizing WG Components – Directional Coupler",
+      "hours": 2
+    },
+    {
+      "text": "Characterizing MIC – Power dividers/Filter/couplers",
+      "hours": 4
+    },
+    {
+      "text": "Measurement of Antenna Radiation Pattern",
+      "hours": 2
+    },
+    {
+      "text": "Measurement of Antenna Impedance",
+      "hours": 2
+    },
+    {
+      "text": "Fabrication and testing of any one Microstrip Antenna/Circuit",
+      "hours": 4
+    },
+    {
+      "text": "Radiation pattern of dipole antenna",
+      "hours": 2
+    },
+    {
+      "text": "Radiation pattern of N element Arrays",
+      "hours": 2
+    },
+    {
+      "text": "Design and analysis of Impedance matching circuits",
+      "hours": 2
+    },
+    {
+      "text": "Design and analysis of Low pass Filters",
+      "hours": 4
+    },
+    {
+      "text": "Design and analysis of power dividers",
+      "hours": 2
+    },
+    {
+      "text": "Design and analysis of Couplers",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "C. A. Balanis, , \"Antenna Theory - Analysis and Design\", Wiley& Sons, 4th Edition, 2016",
+    "D. M. Pozar, \"Microwave engineering\", Wiley & Sons, 5th Edition, 2024"
+  ],
+  "references": [
+    "R Ludwig, Gene Bogdanov, \"RF Circuit design: Theory and applications\", Pearson, 2nd Edition, 2013",
+    "John D Krauss, \"Antennas and Wave Propagation\", Tata McGraw Hill, 5th Edition, 2018",
+    "S.R. Saunders, \"Antennas and Propagation for wireless Communication Systems\", Wiley& Sons, 3rd Edition, 2024"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

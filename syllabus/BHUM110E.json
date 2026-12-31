@@ -1,0 +1,133 @@
+{
+  "code": "BHUM110E",
+  "title": "Cognitive Psychology",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "objectives": [
+    "To understand the higher order process in cognition.",
+    "To enable the students to identify and apply the different aspects of cognitive process.",
+    "To enable the students to administer various assessments for mental process."
+  ],
+  "outcomes": [
+    "Explain how information processing works.",
+    "Comprehend the various cognitive processes such as attention, perception, memory, imagery and meta cognition.",
+    "Adopt various strategies to enhance problem solving process.",
+    "Describe cognitive development and disorders.",
+    "Apply tools and techniques to understand the cognitive processes through psychometric assessment.",
+    "Conduct practical experiments to assess the cognitive skills."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Cognitive Psychology",
+      "hours": 5,
+      "topics": "Contemporary Cognitive Psychology, Approaches- Experimental Cognitive Psychology - Computational Cognitive Science- Cognitive Neuropsychology- Cognitive Neuroscience, Application of Cognitive Psychology."
+    },
+    {
+      "n": 2,
+      "title": "Perception and Attention",
+      "hours": 4,
+      "topics": "Understanding perception, Visual and auditory- Gestalt laws of organization, Perceptual constancy - depth perception, size perception, perception of movement; Various sensory modalities; Extrasensory perception.\nThe nature and roles of attention- types of Attention: selective attention models of selective attention divided attention and multitasking, Endogenous and Exogenous Effects in Space."
+    },
+    {
+      "n": 3,
+      "title": "Thinking and Reasoning",
+      "hours": 4,
+      "topics": "Meaning and Definition- Nature- Types: Perceptual or concrete- Conceptual or abstract- Creative – Logical or reasoning - Convergent and Divergent Thinking. Thinking and intelligence: Alterations. Reasoning: Meaning- Inductive reasoning- Deductive reasoning- Abdicative reasoning."
+    },
+    {
+      "n": 4,
+      "title": "Creativity",
+      "hours": 3,
+      "topics": "Meaning and Aspects of Creativity - Stages of Creativity- Creativity and Intelligence- Measurement of Creativity."
+    },
+    {
+      "n": 5,
+      "title": "Memory",
+      "hours": 4,
+      "topics": "Introduction- Types- Sensory memory- Short-term memory- Working memory- Long-term memory- forgetting and false memory- Everyday memory: Autobiographical- Eyewitness testimony. Memory distortions: Reconstructive Retrieval- Encoding Distortions - Source Monitoring - Eyewitness Testimony. Meta cognition. Memory Enhancement Techniques."
+    },
+    {
+      "n": 6,
+      "title": "Problem Solving and Decision Making",
+      "hours": 4,
+      "topics": "Introduction- Steps, Barriers to Problem Solving: Mental Set and Functional Fixedness- Unnecessary Constraints- Irrelevant Information. Problem-Solving Strategies: Heuristic- Algorithm- Abstraction- Hypothesis testing- Means-ends analysis- Root-cause analysis- Trial and error. Decision making, hypothetical thinking and rationality. Decision-making styles."
+    },
+    {
+      "n": 7,
+      "title": "Cognitive Development and Disorders",
+      "hours": 4,
+      "topics": "Cognitive Development Theories- Piaget’s cognitive development- Background and key concepts- Skills & Important Milestones. Cognitive disorders -Symptoms, Causes and Effects- Types- Developmental disorders, Motor skill disorders, Dementia - Confusion- poor motor co-ordination- Loss of memory- identity confusion- impaired judgement."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Assessment of Attention",
+      "hours": 3
+    },
+    {
+      "text": "Assessment of Memory",
+      "hours": 3
+    },
+    {
+      "text": "Assessment of Creativity",
+      "hours": 3
+    },
+    {
+      "text": "Assessment of Perception (Auditory/Spatial/Visual)",
+      "hours": 3
+    },
+    {
+      "text": "Assessment of Intelligence",
+      "hours": 3
+    },
+    {
+      "text": "Assessment of Critical Thinking",
+      "hours": 3
+    },
+    {
+      "text": "Assessment of Problem Solving/Decision Making",
+      "hours": 3
+    },
+    {
+      "text": "Assessment of Logical Reasoning/Inductive Reasoning/Diagrammatic Reasoning",
+      "hours": 3
+    },
+    {
+      "text": "Assessment of Error checking",
+      "hours": 3
+    },
+    {
+      "text": "Assessment of Psycholinguistic Abilities",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Galotti,K.M.(2017),Cognitive Psychology In and Out of the Laboratory, 6th Edition,Sage. Kellogg, R.T. (2015), Fundamentals of Cognitive Psychology, 3rdEdition, Sage",
+    "Publications."
+  ],
+  "references": [
+    "Goswami, U. C. (2020), Cognitive Development and Cognitive Neuroscience: The Learning Brain. London; New York: Routledge, Taylor & Francis Group.",
+    "Whiteley, C. (2020), Cognitive Psychology, CGD Publishing, 2nd edition.",
+    "Eysenck, M. W., & Brysbaert, M. (2018), Fundamentals of Cognition. Milton: Taylor and Francis.",
+    "Stemberg, R.J., Stenberg, K. (2016), Cognitive Psychology, 7th Edition. Wadsworth.",
+    "Groome, D., & Eysenck, M. W. (2016), An introduction to Applied Cognitive Psychology, London; New York: Routledge, Taylor & Francis."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Quizzes, Assignment, Final Assessment Test",
+    "Continuous Assessment Tests, Final Assessment Test"
+  ]
+}

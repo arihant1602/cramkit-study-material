@@ -1,0 +1,74 @@
+{
+  "code": "BACLE417",
+  "title": "Sustainability Practices in Design of Buildings",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To understand the principles of sustainable building design and the environmental, social, and economic dimensions of sustainability.",
+    "To apply sustainable design strategies, materials, and technologies for energy-efficient and resource-conserving buildings.",
+    "To analyze building performance in terms of energy use, water efficiency, indoor environmental quality, and life-cycle impacts."
+  ],
+  "outcomes": [
+    "Comprehend sustainable design, climatology, shading system and analyze heat transfer mechanism in buildings.",
+    "Assess the design considerations and parameters for thermal comfort, visual comfort, indoor air quality and acoustics.",
+    "Develop solutions for energy efficiency, water efficiency and waste management in buildings.",
+    "Adopt green project management methodology and evaluate building life cycle assessment",
+    "Implement green practices during construction and operation phase of the buildings for achieving green rating."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Sustainability Climatology and heat transfer in buildings",
+      "hours": 8,
+      "topics": "Overview of Sustainability and Green buildings, Selection of site - preservation and planning, Influence of climate on buildings, Basics of climatology, Earth - Sun relationship, Solar angles and sun path diagram, Design of shading systems. Basics of Thermodynamics, Convection/radiation heat transfer, Heat gain through various elements of a building."
+    },
+    {
+      "n": 2,
+      "title": "Comfort in Buildings",
+      "hours": 9,
+      "topics": "Thermal Comfort - Psychrometry and its applications, Thermal comfort models and case studies. Acoustics - Buildings acoustics, measures, defects and prevention of sound transmission, Indoor Air Quality - Effects, Design Consideration and integrated approach for IAQ management. Visual Comfort - Enhancement strategies for Daylighting and Artificial lighting."
+    },
+    {
+      "n": 3,
+      "title": "Resource and waste management in buildings",
+      "hours": 9,
+      "topics": "Energy Efficiency- Energy efficiency in building envelope, energy simulation, Energy Management System- lighting and renewable energy and Energy Audit. Water Efficiency- Planning and Design of Water Management System, Rainwater harvesting, Water Efficient design and fixtures, Treatment and reuse and Water efficient landscape system. Waste management - Types of waste and its treatment methods, Construction and demolition waste management, Waste management in residential, commercial buildings, healthcare facilities. Materials- Green product certifications, Features of Sustainable building materials and sustainable alternatives. Usage of data analytics for enhancing building efficiency."
+    },
+    {
+      "n": 4,
+      "title": "Life Cycle Assessment of Buildings and Green project management",
+      "hours": 9,
+      "topics": "Life Cycle assessment and its types - Modelling and Analysis, Greenhouse gas emission. Different phases of Green building project management"
+    },
+    {
+      "n": 5,
+      "title": "Sustainable rating systems",
+      "hours": 8,
+      "topics": "Green building rating systems- LEED, BREEAM and others, Indian Green building rating systems - IGBC & GRIHA, IGBC criteria for certification."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "L&T , \" EduTech \", LMS, 1st Edition, 2026",
+    "IGBC Green new building rating system , \"version 3.0 \", Abridged reference guide, 1st Edition, 2026"
+  ],
+  "references": [
+    "SP 7:2016, \"National Building Code of India 2016\", Bureau of Indian Standards New Delhi, 1st Edition, 2016",
+    "Bureau of Energy Efficiency, \"Energy Conservation and sustainable Building Code \", Bureau of Energy Efficiency New Delhi, 1st Edition, 2024"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Course Based Design Project, Case Study"
+  ]
+}

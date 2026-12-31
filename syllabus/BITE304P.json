@@ -1,0 +1,68 @@
+{
+  "code": "BITE304P",
+  "title": "Web Technologies Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BCSE103E",
+  "objectives": [
+    "To develop understanding of the web architecture and web languages.",
+    "To familiarize with web development tools, techniques and environment."
+  ],
+  "outcomes": [
+    "Develop interactive and responsive web pages using HTML, CSS, Bootstrap, JavaScript and JQuery.",
+    "Formulate web applications that employ the MVC architecture and integrate Client and Server using",
+    "Devise sophisticated full-stack web applications using advanced web frameworks and technologies with No-SQL databases."
+  ],
+  "experiments": [
+    {
+      "text": "Design interactive web pages using HTML5 and CSS",
+      "hours": 2
+    },
+    {
+      "text": "Design responsive web pages using HTML5 and Bootstrap.",
+      "hours": 2
+    },
+    {
+      "text": "Implement Client-Side Validations and Dynamic Object Manipulations with Events using JavaScript",
+      "hours": 4
+    },
+    {
+      "text": "Implement Client-Side scripting, Animations and Dynamic Object Manipulations using JQuery",
+      "hours": 2
+    },
+    {
+      "text": "Asynchronous Client, server and data storage interactions using AJAX.",
+      "hours": 2
+    },
+    {
+      "text": "Develop a Single Page Applications using Angular JS framework.",
+      "hours": 4
+    },
+    {
+      "text": "Design web applications with dynamic routing using Node JS, and Express framework",
+      "hours": 4
+    },
+    {
+      "text": "Develop a three-tier web application model and data manipulations using Node Js, Express, and Mongo DB.",
+      "hours": 4
+    },
+    {
+      "text": "Develop web applications with Session, Cookies, File upload and Email.",
+      "hours": 2
+    },
+    {
+      "text": "Develop component-based User Interface using REACT JS",
+      "hours": 4
+    }
+  ],
+  "evaluation": [
+    "Continuous Assessments, Final Assessment Test"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "code": "BITE202L",
+  "title": "Digital Logic and Microprocessors",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To acquire the basic knowledge of digital logic components and circuits.",
+    "To prepare students to perform the design and analysis of digital electronic circuits.",
+    "To understand the architecture and the 8086 programming for the Intel microprocessors."
+  ],
+  "outcomes": [
+    "Understanding the structure of various number systems and Illustrate simplification of Boolean functions to achieve optimized design of digital logic circuits.",
+    "Demonstrate the design, and analysis of various combinational logic circuits and sequential logic circuits using flip flops and logic gates.",
+    "Deploy the sequential logic design techniques for developing various counters and Registers.",
+    "Demonstrate the knowledge of 8086 Microprocessor architecture to develop assembly language programs by applying various addressing modes, instructions sets, and assembler directives of the 8086 microprocessors.",
+    "Organize the working of different peripherals interfaced with 8086 Microprocessor."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Digital Logic",
+      "hours": 6,
+      "topics": "Switching theory: Introduction to number systems, Logic gates: NAND, NOR gate as universal building blocks - Canonical Logic Forms, Simplification of two, three, four, and five -variable Boolean equations using the Karnaugh maps."
+    },
+    {
+      "n": 2,
+      "title": "Combinational Logic Circuits",
+      "hours": 8,
+      "topics": "Design and analysis of combinational logic circuits: Standard logic (MSI) vs. programmable logic (PLD). Half adder, Full adder, Half subtractor, Full subtractor - 4-bit parallel adder-subtractor, Look ahead Carry generator and Magnitude Comparator, Decoders: 2X4, 3X8, 4X16, Decimal to BCD encoder, Multiplexers: 4-to-1, 8-to-1, 16-to-1, De-multiplexers, Binary Codes, converters and applications."
+    },
+    {
+      "n": 3,
+      "title": "Sequential Logic Circuits: Design and Analysis",
+      "hours": 6,
+      "topics": "Latches to Flip flops: SR, JK, D and T, clock and triggering. Obtaining characteristic and excitation tables and flip flop conversions, Master-Slave flip flops. Design and analysis of sequential logic circuits and practice problems."
+    },
+    {
+      "n": 4,
+      "title": "Sequential Logic Circuits: Registers and Counters",
+      "hours": 7,
+      "topics": "Design of counters: Asynchronous (Ripple) Counters- Up and Down Counters, counters with MOD number < 2\" Cascading Counters. Synchronous (Parallel) counters, Decade counter – Registers: registers with parallel load, Shift registers (SISO, SIPO, PISO, PIPO) – Ring, Johnson counter."
+    },
+    {
+      "n": 5,
+      "title": "Microprocessor Architecture 8086",
+      "hours": 6,
+      "topics": "Programmer's Model, Block diagram, Pin diagram - CPU architecture – Flags, Segmentation- Minimum mode maximum mode operations."
+    },
+    {
+      "n": 6,
+      "title": "Programming model of 8086",
+      "hours": 6,
+      "topics": "Programming model of 8086, Addressing modes, Instruction set, Assembler directives and Assembly language Programming of 8086. Practice programs."
+    },
+    {
+      "n": 7,
+      "title": "Peripheral Chips",
+      "hours": 4,
+      "topics": "Block diagram – pin diagram, 8255 (PPI), 8254 (Timer), 8257 (DMA), 8259 (PIC), 8251 (USART)"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "M. Morris Mano, Digital Logic and Computer Design, 4th edition, Pearson Education, 2015.",
+    "K Kant, Microprocessors and Microcontrollers: Architecture, Programming and System Design 8085, 8086, 8051, 8096, PHI, 2013."
+  ],
+  "references": [
+    "D .P. Kothari and J. S. Dhillon, ‘Digital circuits and Design’, Pearson Education, 2016.",
+    "Abhishek Yadav, Microprocessor 8085, 8086, Laxmi Publisher 2015.",
+    "Yu Cheng Liu, Glenn A. Gibson, Microcomputer Systems: The 8086/8088 Fami, PearsonIN Pub, 2015.",
+    "Digital Electronics by Dr. k Kaushik, Dnanpat Rai Publication, August 2015."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ],
+  "scanned": true
+}

@@ -1,0 +1,87 @@
+{
+  "code": "BCSE412L",
+  "title": "Parallel Computing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce the fundamentals of parallel computing architectures and paradigms.",
+    "To understand the technologies, system architecture, and communication architecture that has driven the growth of parallel computing systems.",
+    "To develop and execute basic parallel applications using programming models and tools."
+  ],
+  "outcomes": [
+    "Comprehend the hardware and software organization of parallel computing systems.",
+    "Design and implement Parallel algorithms.",
+    "Experiment with mechanisms such as client/server and P2P algorithms, remote procedure calls (RPC/RMI).",
+    "Analyse the requirements for programming parallel systems and critically evaluate the strengths and weaknesses of parallel programming models.",
+    "Analyse the efficiency of a parallel processing system and evaluate the types of application for which parallel programming is useful."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Parallelism Fundamentals",
+      "hours": 4,
+      "topics": "Motivation – Key Concepts and Challenges – Overview of Parallel computing — Flynn’s Taxonomy – Multi-Core Processors – Shared vs Distributed memory."
+    },
+    {
+      "n": 2,
+      "title": "Parallel Architectures",
+      "hours": 7,
+      "topics": "Introduction - SIMD - Vector Processing – GPUs, TPUs- Instruction Level Support for Parallel Programming - Introduction to Open MP Programming."
+    },
+    {
+      "n": 3,
+      "title": "Parallel Algorithm Design",
+      "hours": 8,
+      "topics": "Decomposition Techniques – Characteristics of Tasks and Interactions – Mapping Techniques for Load balancing – Methods for Containing Interaction Over heads - Parallel Algorithm Models - Design concepts: Threading for Functionality, Threading for Performance, Turnaround , Throughput, Decomposing the work, Task Decomposition, Data Decomposition; Correctness concepts: Race Conditions, Critical Region, Mutual Exclusion, Synchronization, Barrier Synchronization |, Deadlock; Performance concepts: Speedup, Efficiency, Granularity, Load Balance;"
+    },
+    {
+      "n": 4,
+      "title": "Communication Operations",
+      "hours": 7,
+      "topics": "One-to-All Broadcast and All-to-One Reduction - All-to-All Broadcast and Reduction - Al-Reduce and Prefix-Sum Operations - Scatter and Gather - All-to-All Personalized Communication - Circular Shift - Improving the Speed of Some Communication Operations."
+    },
+    {
+      "n": 5,
+      "title": "Analytical Modeling",
+      "hours": 5,
+      "topics": "Sources of Overhead in Parallel Programs - Performance Metrics for Parallel Systems - Effect of Granularity and Data Mapping on Performance - Scalability of Parallel Systems - Minimum Execution Time and Minimum Cost-Optimal Execution Time —Analysis of PRAM - Asymptotic Analysis of Parallel Programs - Other Scalability Metrics."
+    },
+    {
+      "n": 6,
+      "title": "Parallel Programming",
+      "hours": 7,
+      "topics": "Shared Memory Programming - Distributed Memory Programming- Distributed Shared Memory – Message Passing – Programming Using the Message Passing Paradigm – Group Communication – Heterogeneous computing systems – Case Study (RPC and Java RMI)."
+    },
+    {
+      "n": 7,
+      "title": "Parallel Algorithms",
+      "hours": 5,
+      "topics": "Matrix Multiplication - Sorting Algorithms - Graph Algorithms – Applications"
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Ananth Grama, Anshul Gupta, George Karypis and Vipin Kumar, “Introduction to Parallel Computing”, Pearson, 2nd Edition, 2015.",
+    "David Kirk, Wen-mei W. Hwu, Programming Massively Parallel Processors - A Hands-on Approach, Morgan Kaufmann, 3rd Edition, 2016."
+  ],
+  "references": [
+    "Michael J. Quinn, Parallel Computing: Theory and Practice, 2nd edition, McGraw Hill Education, India, 2017.",
+    "lan Foster , Gerhard R. Joubert, Ludek Kucera, Wolfgang E. Nagel, Frans Peters, Parallel Computing: Technology Trends: Advances in Parallel Computing, 10S Press,2020."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ],
+  "scanned": true
+}

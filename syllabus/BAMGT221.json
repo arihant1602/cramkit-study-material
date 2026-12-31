@@ -1,0 +1,72 @@
+{
+  "code": "BAMGT221",
+  "title": "Personal Wealth Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Introduce students to the fundamental principles, tools, and processes of personal financial planning, including budgeting, saving, and debt management.",
+    "Develop the ability to analyze and evaluate diverse financial products and investment options suitable for varying income levels, life stages, and risk profiles.",
+    "Enable learners to design comprehensive personal wealth and retirement plans that incorporate financial protection, tax efficiency, and long-term sustainability."
+  ],
+  "outcomes": [
+    "Explain the fundamental principles of personal financial planning, including budgeting, saving, investing, and debt management.",
+    "Apply financial planning techniques to construct realistic budgets, savings goals, and investment plans aligned with individual financial capabilities.",
+    "Analyze the risk–return profiles of various financial instruments such as equities, debt, mutual funds, insurance, gold, and real estate.",
+    "Evaluate credit options, interpret credit scores, and apply debt management strategies for maintaining financial discipline and creditworthiness.",
+    "Formulate comprehensive wealth and retirement plans incorporating tax efficiency, insurance protection, and long-term sustainability."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Planning Personal Finance",
+      "hours": 5,
+      "topics": "Importance - Steps and Stages of Financial Planning - SMART Goals - Setting Targets & Achieving Goals - Basics of Risk & Returns - Differences: Needs & Wants - Savings, Investments, Expenditure - Importance of Budgeting and Savings - Loans and Other debts"
+    },
+    {
+      "n": 2,
+      "title": "Financial Products and Assets",
+      "hours": 10,
+      "topics": "Life Stages and Suitable Financial Products - Pre-retirement and Post-retirement Investment Products - Small savings - Post office Savings schemes - National Pension schemes - Company Fixed Deposits - Bank Deposits - Gold - Gold ETF - Gold Savings Schemes - Mutual Funds - Equity Investments - Investments in commodities - Government and Corporate Bonds - Real Estate - Chit Funds"
+    },
+    {
+      "n": 3,
+      "title": "Essentials of Financial Planning",
+      "hours": 10,
+      "topics": "Time Value of Money - Applications in loan EMI, SIP maturity, retirement corpus calculation. Simple vs. Compound interest - Power of Compounding - Annual, semi-annual, quarterly, monthly compounding - Impact of early investing vs. late investing - SIP vs. lump sum - Rule of 72, 115,144 - Inflation Indexing - Real Interest rate - Cost of Procrastination - Factors affecting Investment Returns - Systematic Investment Plan - Asset Allocation - Nominal vs. real rate of return - Financial Products and Tax - Income Tax returns - Tax calculations - Sections of importance - Tax Exemptions - Tax Savings - Sections of Tax - Tax Liability"
+    },
+    {
+      "n": 4,
+      "title": "Managing Debts",
+      "hours": 8,
+      "topics": "Good debt vs. bad debt - Secured loans (home loan, car loan) - Unsecured loans (personal loan, credit card debt) - Education loans - Understanding the differences: Fixed, Flat and Floating Interest rates - APR (Annual Percentage Rate) - Effective interest rate with hidden costs & fees - Flexible Principal repayment - CIBIL Score - Reverse Mortgage - Gold Pledging - Equated Monthly Instalment - Revolving Line of Credit - Credit Card Management - Debt Management Ratios - Debt-to-Income (DTI) ratio - Debt Service Coverage ratio (DSCR) - 28/36 rule (28% housing, 36% total debt) - Credit responsibility"
+    },
+    {
+      "n": 5,
+      "title": "Retirement Planning and Protection",
+      "hours": 10,
+      "topics": "Retirement Savings Vehicles - Government-backed: EPF, PPF, NPS, Atal Pension Yojana - Market-linked: Mutual fund SIPs, index funds, ETFs - Insurance-linked: Pension plans, annuity schemes - Other assets: Real estate, gold, business income - Phases of Retirement Planning - Accumulation phase (working years - savings/investing) - Transition phase (pre-retirement - risk reduction) - Distribution phase (withdrawals, annuities) - Life Insurance: Term plans (pure protection) - Whole life, endowment, ULIPs - Health Insurance: Individual, family floater, critical illness cover - Cashless vs. reimbursement - General Insurance: Motor, home, travel, personal accident - Government Insurance Schemes and Awareness"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Guest Lecture on recent trends in Financial Planning and Protection"
+    }
+  ],
+  "textbooks": [
+    "Jack R. Kapoor, Les R. Dlabay, Robert J. Hughes, Melissa M. Hart, \"PERSONAL FINANCE\", McGraw Hill, 12th Edition, 2020"
+  ],
+  "references": [
+    "Keown, J Arthur , \"Personal Finance: Turning Money into Wealth\", Pearson, 8th Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Course Project, Case Study"
+  ]
+}

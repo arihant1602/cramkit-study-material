@@ -1,0 +1,89 @@
+{
+  "code": "BHUM107L",
+  "title": "Sustainability and Society",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand holistic and critical perspective on sustainability.",
+    "To provide with clear understanding of social development and sustainability.",
+    "To educate the students to think practically and strategically about sustainability."
+  ],
+  "outcomes": [
+    "Familiarize the conceptual aspects of protection and reconcile economic growth, environmental balance and social progress.",
+    "Develop understanding of the labour welfare and human rights.",
+    "Discuss social mobility and integration.",
+    "Analyze and resolve conflict in equal manner.",
+    "Demonstrate understanding of the importance of education and equality.",
+    "Evaluate the factors that influence the sustainable society, design, develop the policies to achieve SDGs."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Understanding Social Sustainability",
+      "hours": 6,
+      "topics": "Concept and Context of Sustainability: Definition – Brief History – Sustainable Development in India – 17 SDGs - Importance and Challenges."
+    },
+    {
+      "n": 2,
+      "title": "Education",
+      "hours": 5,
+      "topics": "Role and Importance of Education in Sustainable Development – Education and Media for Sustainable Societies – Education for Climate Action."
+    },
+    {
+      "n": 3,
+      "title": "Labor Force and Reforms",
+      "hours": 6,
+      "topics": "Green Tribunals – Green Economy – Problem of Industries and Sustainability - Role of Government Initiatives for Labor Welfare in India."
+    },
+    {
+      "n": 4,
+      "title": "Human Rights",
+      "hours": 6,
+      "topics": "Human Rights: Migrants and Refugees – Human Trafficking – Children’s Rights: Prevention and Protection Measures."
+    },
+    {
+      "n": 5,
+      "title": "Gender Equality",
+      "hours": 7,
+      "topics": "Understanding Gender Equality and Inequality – Forms of Discrimination and Suppression - Education and Employment - Health and Well-being - LGBTQ and Sustainable Development."
+    },
+    {
+      "n": 6,
+      "title": "Social Hazards",
+      "hours": 7,
+      "topics": "Challenges: Poverty - Water Scarcity – Worldwide and in Indian Scenario - Impact of Globalization - Rapid Urbanization and Slums –Preventive Measure to Control CO2 Emission - Programmes and Schemes."
+    },
+    {
+      "n": 7,
+      "title": "Integration of Indigenous Groups",
+      "hours": 6,
+      "topics": "Demography and Definition of Indigenous Groups – Understanding Indigenous Knowledge and Health Practices - Challenges and Opportunities for Sustainability."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Lintsen, H., Veraart, F., Smits, J. P., & Grin, J. (2018). Well-being, Sustainability and Social Development: The Netherlands 1850–2050. Springer Nature.",
+    "Kaltenborn, M., Krajewski, M., & Kuhn, H. (2020). Sustainable Development Goals and Human Rights. Springer Nature."
+  ],
+  "references": [
+    "Pandey, U. C., & Kumar, C. (2020), SDG5 - Gender Equality and Empowerment of Women and Girls.",
+    "García - TejeroIván Francisco, & Hugo DuránZuazo Victor. (2018), Water Scarcity and Sustainable Agriculture in Semiarid Environment: Tools, Strategies and Challenges for Woody Crops. Academic Press, an imprint of Elsevier.\nBeeson, G. (2020), A Water Story Learning from the Past, Planning for the Future,",
+    "CSIRO Publishing.\nAnders B., Roy, K. (2020), Indigenous Knowledges and the Sustainable Development",
+    "Agenda. United Kingdom: Taylor & Francis.\nReading Material:\nMensah, J. (2019). Sustainable development: Meaning, history, principles, pillars, and 1. implications for human action: Literature review. Congent Social Sciences, 5 (1), 1653531. https://doi.org/10.1080/23311886.2019.1653531\n2. https://www.oecd.org/employment/emp/50318559.pdf\n3. Aliber, Michael. (2002). Poverty-eradication and Sustainable Development. 4. https://www.unicef.org/sdgs#sdg1",
+    "https://sdgs.un.org/goals"
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Quizzes, Assignment, Final Assessment Test"
+  ]
+}

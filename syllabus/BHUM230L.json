@@ -1,0 +1,82 @@
+{
+  "code": "BHUM230L",
+  "title": "Health Humanities in Biotechnological Era",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To sensitize the students about the complex entanglement between biomedicine, technology, and disability narratives.",
+    "To inform the students about the politics of health management, and the shame and stigma associated with the discourse of illness",
+    "To sensitize students about the possible consequences of biotechnological intervention in human lives."
+  ],
+  "outcomes": [
+    "Understand the intricate relationships between the body, illness, health management, and biopolitics.",
+    "Understand how socially constructed phenomena such as shame, stigma, and prejudices inform our understanding of body, health, and wellbeing."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Body, Biomedicine, and Biopolitics",
+      "hours": 4,
+      "topics": "Medical Gaze- Gender Medicine- Biomedicalization- Biopolitics- Citizenship- lliness, Disease, and Sickness- Dualism"
+    },
+    {
+      "n": 2,
+      "title": "Disability Studies",
+      "hours": 4,
+      "topics": "Madness and Civilization- Assistive Technology and the Prosthetic Self- Neurocognitive Disorders- Neurodiversity Movement- Chronic Pain- Ageing- Decadent Bodies"
+    },
+    {
+      "n": 3,
+      "title": "Mental Health and lliness",
+      "hours": 4,
+      "topics": "Depression and Life Narratives- Narrative of a Psychopath- Living with Individual Diagnosed with Bipolar Disorder- Stories of Alzheimer Disease- Stories of Post- Traumatic Stress Disorder- Addiction and Substance Abuse"
+    },
+    {
+      "n": 4,
+      "title": "Doctor’s Narrative",
+      "hours": 4,
+      "topics": "The Uncertain World of Medicine- Gender, Space, and Medical Profession- Occupational Hazard in Medical Profession- Stress, Trauma, and the Evolution of Machinic Self"
+    },
+    {
+      "n": 5,
+      "title": "Living with Dying",
+      "hours": 4,
+      "topics": "Family lliness Narratives of Chronic lliness and Trauma"
+    },
+    {
+      "n": 6,
+      "title": "Global Health",
+      "hours": 4,
+      "topics": "Infection and Inequalities: The Pandemic Era- Occupational Hazards- Chronic Diseases and the Pharmaceutical Industry- Insomnia"
+    },
+    {
+      "n": 7,
+      "title": "Bioethical Imperatives",
+      "hours": 4,
+      "topics": "Euthanasia: Death and Dying- Atrtificial Reproductive Technology (ART) and Surrogacy- Organ Transplantation- Brain Death"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Bleakley, Alan. (2015). Medical Humanities and Medical Education. London and New York: Routledge."
+  ],
+  "references": [
+    "Calo, Thomas R, Nathan S. Carlin, and Ronald A. Carson. (2015). Medical Humanities: An Introduction. Cambridge: Cambridge University Press.",
+    "Chadwick, R. F., & Schuklenk Udo. (2021). This is Bioethics: An introduction. Wiley Blackwell."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz, FAT and Seminar"
+  ],
+  "scanned": true
+}

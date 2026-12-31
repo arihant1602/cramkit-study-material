@@ -1,0 +1,95 @@
+{
+  "code": "BCSE355L",
+  "title": "AWS Solutions Architect",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Understand advanced AWS Cloud concepts, services, and architectural principles.",
+    "Gain expertise in designing and implementing highly available, scalable, and fault-tolerant AWS solutions.",
+    "Learn best practices for security, compliance, and cost optimization in AWS architecture.",
+    "Develop proficiency in selecting appropriate AWS services and resources to meet specific business requirements.",
+    "Acquire skills in designing and deploying multi-tier applications on AWS infrastructure."
+  ],
+  "outcomes": [
+    "Demonstrate an in-depth understanding of AWS Cloud architecture, services, and design patterns.",
+    "Apply security and compliance measures effectively in AWS architectures using encryption, access controls, and monitoring.",
+    "Optimize cost and performance by selecting appropriate AWS services and utilizing cost-effective resource management strategies.",
+    "Configure and manage advanced AWS networking features, storage solutions, database technologies, and compute resources."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "AWS Cloud Foundations & IAM",
+      "hours": 3,
+      "topics": "Introduction to Cloud Computing, Overview of AWS Global Infrastructure, AWS Shared Responsibility Model, AWS Identity and Access Management (IAM), IAM Users, Groups, and Policies, IAM Roles, IAM Best Practices"
+    },
+    {
+      "n": 2,
+      "title": "AWS Compute & Storage Services",
+      "hours": 6,
+      "topics": "AWS Compute Services, Amazon EC2 (Elastic Compute Cloud), EC2 Instance Types, EC2 Pricing Models, EC2 Instance Lifecycle, Auto Scaling, Elastic Load Balancing, AWS Storage Services, Amazon S3 (Simple Storage Service), S3 Storage Classes, S3 Lifecycle Policies, Amazon EBS (Elastic Block Store), Amazon Glacier, Amazon EFS (Elastic File System)"
+    },
+    {
+      "n": 3,
+      "title": "AWS Networking and Content Delivery",
+      "hours": 6,
+      "topics": "AWS Networking and Content Delivery, Amazon VPC (Virtual Private Cloud), VPC Subnets, Route Tables, Security Groups, VPC Peering, AWS Direct Connect, Amazon CloudFront"
+    },
+    {
+      "n": 4,
+      "title": "AWS Database Services",
+      "hours": 6,
+      "topics": "AWS Database ServiceS, Amazon RDS (Relational Database Service), RDS Multi- AZ Deployments, RDS Read Replicas, Amazon Aurora, Amazon DynamoDB, DynamoDB Streams"
+    },
+    {
+      "n": 5,
+      "title": "AWS Management Tools & Cost Management",
+      "hours": 4,
+      "topics": "AWS Management Tools, AWS CloudWatch, AWS CloudTrail, AWS Config, AWS Systems Manager, AWS Cost Management, AWS Free Tier, AWS Billing and Account Management, AWS Budgets, AWS Trusted Advisor"
+    },
+    {
+      "n": 6,
+      "title": "AWS Security and Compliance",
+      "hours": 4,
+      "topics": "AWS Security and Compliance, AWS Shared Responsibility Model, AWS Key Management Service (KMS), AWS WAF (Web Application Firewall), AWS Shield, AWS Security Best Practices"
+    },
+    {
+      "n": 7,
+      "title": "AWS Application Integration & Architectural Best Practices",
+      "hours": 8,
+      "topics": "AWS Application Integration, Amazon SQS (Simple Queue Service), Amazon SNS (Simple Notification Service), Amazon SWF (Simple Workflow Service), AWS Step Functions, AWS Well-Architected Framework, Design Principles for AWS Cloud Architectures, Scalability and Elasticity, High Availability and Fault Tolerance, Security, Cost Optimization."
+    },
+    {
+      "n": 8,
+      "title": "AWS Migration and Hybrid Architecture",
+      "hours": 8,
+      "topics": "AWS Migration and Hybrid Architecture, AWS Database Migration Service (DMS), AWS Server Migration Service (SMS), AWS Snowball, AWS Snowball Edge, AWS Snowmobile"
+    }
+  ],
+  "textbooks": [
+    "Saurabh Shrivastava, Neelanjali Srivastav, Alberto Artasanchez, “AWS for Solutions Architects - Second Edition: The definitive guide to AWS Solutions Architecture for migrating to, building, scaling, and succeeding in the cloud”, 28 April 2023, Packt Publishing",
+    "Alberto Artasanchez, “AWS for Solutions Architects: Design your cloud infrastructure by implementing DevOps, containers, and Amazon Web Services”, 19 February 2021, Packt Publishing"
+  ],
+  "references": [
+    "https://github.com/srijithsrk/AWS/blob/master/AWS-Certified-Solutions-Architect-Official-Study-Guide.pdf.pdf",
+    "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html?did=wp_card&trk=wp_card",
+    "https://docs.aws.amazon.com/whitepapers/latest/security-design-of-aws-nitro-system/security-design-of-aws-nitro-system.html?did=wp_card&trk=wp_card",
+    "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html",
+    "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html",
+    "https://docs.aws.amazon.com/cost-management/latest/userguide/what-is-costmanagement.html",
+    "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html",
+    "https://docs.aws.amazon.com/whitepapers/latest/hybrid-cloud-with-aws/hybrid-cloud-use-cases.html",
+    "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
+    "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/storage-services.html"
+  ],
+  "evaluation": [
+    "CAT, Quiz and FAT"
+  ]
+}

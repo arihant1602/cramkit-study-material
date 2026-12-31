@@ -1,0 +1,82 @@
+{
+  "code": "BCSE306L",
+  "title": "Artificial Intelligence",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To impart artificial intelligence principles, techniques and its history.",
+    "To assess the applicability, strengths, and weaknesses of the basic knowledge representation, problem solving, and learning methods in solving engineering problems",
+    "To develop intelligent systems by assembling solutions to concrete computational problems"
+  ],
+  "outcomes": [
+    "Evaluate Artificial Intelligence (AI) methods and describe their foundations.",
+    "Apply basic principles of AI in solutions that require problem-solving, inference, perception, knowledge representation and learning.",
+    "Demonstrate knowledge of reasoning, uncertainty, and knowledge representation for solving real-world problems",
+    "Analyse and illustrate how search algorithms play a vital role in problem-solving"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 6,
+      "topics": "Introduction- Evolution of AI, State of Art -Different Types of Artificial Intelligence- Applications of AI-Subfields of AI-Intelligent Agents- Structure of Intelligent Agents- Environments"
+    },
+    {
+      "n": 2,
+      "title": "Problem Solving based on Searching",
+      "hours": 6,
+      "topics": "Introduction to Problem Solving by searching Methods-State Space search, Uninformed Search Methods – Uniform Cost Search, Breadth First Search- Depth First Search-Depth-limited search, Iterative deepening depth-first, Informed Search Methods- Best First Search, A* Search"
+    },
+    {
+      "n": 3,
+      "title": "Local Search and Adversarial Search",
+      "hours": 5,
+      "topics": "Local Search algorithms – Hill-climbing search, Simulated annealing, Genetic Algorithm, Adversarial Search: Game Trees and Minimax Evaluation, Elementary two-players games: tic-tac-toe, Minimax with Alpha-Beta Pruning."
+    },
+    {
+      "n": 4,
+      "title": "Logic and Reasoning",
+      "hours": 8,
+      "topics": "Introduction to Logic and Reasoning -Propositional Logic-First Order Logic-Inference in First Order Logic- Unification, Forward Chaining, Backward Chaining, Resolution."
+    },
+    {
+      "n": 5,
+      "title": "Uncertain Knowledge and Reasoning",
+      "hours": 5,
+      "topics": "Quantifying Uncertainty- Bayes Rule -Bayesian Belief Network- Approximate Inference in Bayesian networks"
+    },
+    {
+      "n": 6,
+      "title": "Planning",
+      "hours": 7,
+      "topics": "Classical planning, Planning as State-space search, Forward search, backward search, Planning graphs, Hierarchical Planning, Planning and acting in Nondeterministic domains – Sensor-less Planning, Multiagent planning"
+    },
+    {
+      "n": 7,
+      "title": "Communicating, Perceiving and Acting",
+      "hours": 6,
+      "topics": "Communication-Fundamentals of Language -Probabilistic Language Processing -Information Retrieval- Information Extraction-Perception-Image Formation- Object Recognition."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Russell, S. and Norvig, P. 2015. Artificial Intelligence - A Modern Approach, 3rd Edition, Prentice Hall."
+  ],
+  "references": [
+    "Alpaydin, E. 2010. Introduction to Machine Learning. 2nd Edition, MIT Press."
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz, FAT"
+  ]
+}

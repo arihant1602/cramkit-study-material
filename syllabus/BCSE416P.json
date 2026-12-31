@@ -1,0 +1,89 @@
+{
+  "code": "BCSE416P",
+  "title": "Game Programming Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To provide an in-depth introduction to technologies and techniques currently used in the game industry",
+    "To understand game design and development",
+    "To understand the processes, mechanics, issues in game design, and game engine development",
+    "To understand modeling, techniques, handling situations, and logic",
+    "To build and then integrate technologies such as multimedia, artificial intelligence, and physics modeling into a cohesive, interactive game application."
+  ],
+  "outcomes": [
+    "Classify different Sensors & Actuators based on various physical phenomena and learn various sensor calibration techniques",
+    "Select the relevant sensors and actuators to design real-time data acquisition from ambience via case studies"
+  ],
+  "experiments": [
+    {
+      "text": "Game engines - UNITY Basics/ Unreal/ Scratch, etc.,",
+      "hours": 2
+    },
+    {
+      "text": "Model Creation Unity/ MAYA",
+      "hours": 4
+    },
+    {
+      "text": "2D Game environment",
+      "hours": 2
+    },
+    {
+      "text": "3D Game environment",
+      "hours": 2
+    },
+    {
+      "text": "Create a game environment to apply different types of light effects.",
+      "hours": 2
+    },
+    {
+      "text": "Create a physics based game play to realize all basic Newtonian effects",
+      "hours": 2
+    },
+    {
+      "text": "Create a Tile map based Game environment",
+      "hours": 2
+    },
+    {
+      "text": "Apply Multiple Levels for any of the Games developed",
+      "hours": 2
+    },
+    {
+      "text": "AI as Player",
+      "hours": 2
+    },
+    {
+      "text": "AI as Non Player Character (NPC) Navigation Mesh creation",
+      "hours": 2
+    },
+    {
+      "text": "Create a racing game",
+      "hours": 2
+    },
+    {
+      "text": "Create a board game using AR/VR",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Game Engine Architecture, 3rd Edition, Jason Gregory, A K Peters, 2019",
+    "Palmer G. Physics for game programmers. Berkeley: Apress; 2005",
+    "Artificial Intelligence and Games, Georgios N. Yannakakis and Julian Togelius, January 26, 2018, Springer"
+  ],
+  "references": [
+    "Sherrod A. Game Graphic Programming. Cengage Learning; 2008.",
+    "McShaffry M. Game coding complete. Nelson Education; 2014",
+    "Akenine-Mo, T., Haines, E. and Hoffman, N., 2018. Real-time rendering",
+    "Fundamentals of Game Design, 3rd Edition, Ernest Adams, New Riders; 2013",
+    "Game Design Foundations, Second Edition, Roger E. Pedersen, Jones & Bartlett Learning; 2009"
+  ],
+  "evaluation": [
+    "CAT / Mid-Term Lab/ FAT"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "code": "BMEE311L",
+  "title": "Welding Engineering",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE302L, BMEE302P",
+  "objectives": [
+    "Select their profession as an Engineer in Industries and expand areas of materials, power, and energy-related fields.",
+    "Practice effectively in the emerging Industrial environment with the lead role and make timely development toward establishing newer technology in welding-related fields or business.",
+    "Pursue their careers in academia and develop entrepreneur skills."
+  ],
+  "outcomes": [
+    "Select a suitable process for producing quality weldments based on materials and applications.",
+    "Design weld joints that serve under different loading and servicing.",
+    "Test and evaluate the weldments in various environments.",
+    "Assess the quality of weldments and suggest methods of producing quality joints.",
+    "Apply suitable consumables for welding involving different types of materials.",
+    "Develop and adopt energy-saving and eco-friendly techniques in the welding industry."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals and Principles of Arc Welding",
+      "hours": 5,
+      "topics": "Classification of welding processes: heat sources, power sources, arc phenomena, arc blow, power source characteristics, V-I, relationship, flux covering, different types of electrodes and their applications, gas welding and cutting, flame characteristics."
+    },
+    {
+      "n": 2,
+      "title": "Electrical aspects of welding",
+      "hours": 6,
+      "topics": "Basic principles, different methods of control of volt-ampere characteristics, operation, volt control, slope control, dual control, resistance welding transformers, welding rectifiers, choice of diode material; use of thyristors, inverters - Measurements of welding current, voltage, temperature, load and displacement."
+    },
+    {
+      "n": 3,
+      "title": "Welding metallurgy",
+      "hours": 7,
+      "topics": "Heat flow in welding: temperature distribution in welding, heat flow equations, simple problems, metallurgical effects of heat flow in welding. Solidification of Metals, - welding of stainless steels (austenitic, ferritic, martensitic, duplex and PH stainless steels), use of Schaffler and Delong diagrams, Welding of Cu, Al, Ti and Ni alloys – microstructures, defects and remedial measures. Preheating and post-heating."
+    },
+    {
+      "n": 4,
+      "title": "Design of Weldments",
+      "hours": 7,
+      "topics": "Joint design based on stresses in the structure; Joint design for structural elements such as bars, beams, plates, slabs, columns, trusses, plate girders, cylindrical shells and pressure vessels and pipe lines. Design for flanged connections, structural hollow sections and branch connections; Welded joint design to control distortion and shrinkage, residual stresses and cracking."
+    },
+    {
+      "n": 5,
+      "title": "Welding codes and standards",
+      "hours": 6,
+      "topics": "Structural Welding Codes: Design requirements, allowable stress values, workmanship and inspection. Petroleum Piping Fabrication: Process and product standards for manufacturing of pipe - welding procedure and welder qualification, field welding and inspection. Pressure Vessel Fabrication: Design requirements, fabrication methods, joint categories, welding and inspection, post weld heat treatment and hydro testing."
+    },
+    {
+      "n": 6,
+      "title": "Repair welding and Reclamation",
+      "hours": 6,
+      "topics": "Engineering aspects of repair, aspects to be considered for repair welding, techno-economics, repair welding procedures for components made of steel casting and cast iron, half bead, temper bead techniques, usage of Ni-base filler metals - Damaged bends in gas transmission pipeline, heat exchanger repair techniques-explosive expansion, plugging, etc.,"
+    },
+    {
+      "n": 7,
+      "title": "Welding applications",
+      "hours": 6,
+      "topics": "Materials, processes, fabrication and construction, use of automatic welding and systems in the automobile industry - Oil and gas industry - nuclear industry, materials, processes, fabrication, inspection and testing, case studies, recent trends and developments - Materials, processes, fabrication, inspection and testing."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Nadkarni S.V., Modern Arc Welding Technology, 2010, Oxford and IBH Publishing.",
+    "Khanna O. P., A Textbook of Welding Technology, 2009, Dhanpat Rai Publishers.",
+    "Radhakrishnan V. M. Welding Technology and Design 2005, Revised Second Ed., New Age International Publishers."
+  ],
+  "references": [
+    "Kou S., Welding Metallurgy, 2002, John Wiley, 2002.",
+    "John Norrish. Advanced welding processes Technologies and process control, 2006, Wood head Publishing and Maney Publishing. Cambridge, England.",
+    "Bhattacharya M. Weldment Design, Association of Engineers, 1991."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

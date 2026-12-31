@@ -1,0 +1,88 @@
+{
+  "code": "BECE204L",
+  "title": "Microprocessors and Microcontrollers",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BECE102L",
+  "objectives": [
+    "To acquaint students with architectures of Intel microprocessors, microcontroller and ARM processors.",
+    "To familiarize the students with assembly language programming in 8051 microcontroller and ARM processor.",
+    "To interface peripherals and I/O devices with the 8051 microcontroller."
+  ],
+  "outcomes": [
+    "Comprehend the various microprocessors including Intel Pentium Processors",
+    "Infer the architecture and Programming of Intel 8086 Microprocessor.",
+    "Comprehend the architectures and programming of 8051 microcontroller.",
+    "Deploy the implementation of various peripherals such as general purpose input/ output, timers, serial communication, LCD, keypad and ADC with 8051 microcontroller",
+    "Infer the architecture of ARM Processor",
+    "Develop the simple application using ARM processor."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Overview of Microprocessors",
+      "hours": 3,
+      "topics": "Introduction to Microprocessors, 8-bit/16-bit Microprocessor, Overview of Intel Pentium, I (i3, i5, i7) Series Processor."
+    },
+    {
+      "n": 2,
+      "title": "Microprocessor Architecture and Interfacing: Intel x86",
+      "hours": 8,
+      "topics": "16-bit Microprocessor: 8086 - Architecture and Addressing modes, Memory Segmentation, Instruction Set, Assembly Language Processing, Programming with DOS and BIOS function calls, minimum and maximum mode configuration, Programmable Peripheral Interface (8255), Programmable Timer Controller (8254), Memory Interface to 8086."
+    },
+    {
+      "n": 3,
+      "title": "Microcontroller Architecture: Intel 8051",
+      "hours": 7,
+      "topics": "Microcontroller 8051 - Organization and Architecture, RAM-ROM Organization, Machine Cycle, Instruction set: Addressing modes, Data Processing - Stack, Arithmetic, Logical; Branching – Unconditional and Conditional, Assembly programming."
+    },
+    {
+      "n": 4,
+      "title": "Microcontroller 8051 Peripherals",
+      "hours": 5,
+      "topics": "I/O Ports, Timers-Counters, Serial Communication and Interrupts."
+    },
+    {
+      "n": 5,
+      "title": "I/O interfacing with Microcontroller 8051",
+      "hours": 7,
+      "topics": "LCD, LED, Keypad, Analog-to-Digital Convertors, Digital-to-Analog Convertors, Sensor with Signal Conditioning Interface."
+    },
+    {
+      "n": 6,
+      "title": "ARM Processor Architecture",
+      "hours": 5,
+      "topics": "ARM Design Philosophy; Overview of ARM architecture; States [ARM, Thumb, Jazelle]; Registers, Modes; Conditional Execution; Pipelining; Vector Tables; Exception handling."
+    },
+    {
+      "n": 7,
+      "title": "ARM Instruction Set",
+      "hours": 8,
+      "topics": "ARM Instruction- data processing instructions, branch instructions, load store instructions, SWI Instruction, Loading instructions, conditional Execution, Assembly Programming."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "A.K. Ray, K.M. Bhurchandi, Advanced Microprocessor and Peripherals, 2012, 2nd Edition, Tata McGraw-Hill, India.",
+    "Mohammad Ali Mazidi, Janice G. Mazidi, Rolin D. McKinlay, The 8051 Microcontroller and Embedded Systems, 2014, 2nd Edition, Pearson, India."
+  ],
+  "references": [
+    "Muhammad Ali Mazidi, ARM Assembly Language Programming & Architecture: 1, 2016, 2nd Edition, Microdigitaled.com",
+    "A. Nagoor Kani, 8086 Microprocessors and its Applications, 2017, Second Edition, Tata McGraw-Hill Education Pvt. Ltd., New Delhi, India.",
+    "Joseph Yiu, The Definitive Guide to ARM® Cortex®-M0 and Cortex-M0+ Processors, 2015, 2nd Edition, Elsevier Science & Technology, UK"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz and Final Assessment Test"
+  ]
+}

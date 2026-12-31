@@ -1,0 +1,76 @@
+{
+  "code": "BAEIE307",
+  "title": "Artificial Intelligence",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60,
+    "tutorial": 15
+  },
+  "prerequisite": "BACSE101",
+  "objectives": [
+    "To introduce the foundational principles, techniques, and applications of Artificial Intelligence",
+    "To equip students with problem-solving strategies using search methods, knowledge representation, and reasoning techniques",
+    "To provide practical exposure to AI applications such as natural language processing, expert systems, and machine learning through programming and tools"
+  ],
+  "outcomes": [
+    "Apply problem-solving strategies using uninformed and informed search techniques",
+    "Demonstrate knowledge representation using logic-based and semantic methods",
+    "Apply reasoning and planning algorithms to solve real-world AI tasks",
+    "Implement basic machine learning algorithms for classification and prediction",
+    "Analyze real-world applications of AI in domains such as NLP, robotics, and decision-making systems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to AI and Problem Solving",
+      "hours": 12,
+      "topics": "Definition and history of AI, Intelligent agents, Types of agents. Problem-solving through Search: State-space representation, Uninformed search strategies (DFS, BFS,Uniformcost). Informed search strategies: Greedy, A*, Heuristic design."
+    },
+    {
+      "n": 2,
+      "title": "Knowledge Representation",
+      "hours": 10,
+      "topics": "Propositional logic and First-order logic. Inference rules, Resolution. Semantic networks, Frames, Ontologies. Constraint Satisfaction Problems (CSP)."
+    },
+    {
+      "n": 3,
+      "title": "Reasoning and Planning",
+      "hours": 10,
+      "topics": "Reasoning under uncertainty: Bayesian networks, probabilistic reasoning. Markov decision processes. Planning: STRIPS, Goal stack planning, Partial-order planning."
+    },
+    {
+      "n": 4,
+      "title": "Machine Learning Foundations",
+      "hours": 13,
+      "topics": "Supervised learning: Linear regression, Decision trees, k-NN. Unsupervised learning: Clustering (k-means,hierarchical). Introduction to Neural Networks and Deep Learning. Evaluation metrics: Accuracy, Precision, Recall, F1-score."
+    },
+    {
+      "n": 5,
+      "title": "AI Applications",
+      "hours": 12,
+      "topics": "Natural Language Processing: Syntax, Semantics, Sentiment analysis. Expert systems, Case studies. Robotics: Path planning and perception. AI in real-world domains: Healthcare, Finance, Autonomous systems."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Stuart Russell and Peter Norvig, \"Artificial Intelligence: A Modern Approach \", Pearson, 4th Edition, 2021",
+    "Elaine Rich and Kevin Knight, \"Artificial Intelligence\", McGraw Hill, 3rd Edition, 2017"
+  ],
+  "references": [
+    "Tom Mitchell, \"Machine Learning \", McGraw Hill, 1st Edition, 2017",
+    "Christopher Bishop, \"Pattern Recognition and Machine Learning \", Springer, 1st Edition, 2016",
+    "Ian Goodfellow, Yoshua Bengio, Aaron Courville, \"Deep Learning\", MIT Press, 1st Edition, 2016"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Course Project"
+  ]
+}

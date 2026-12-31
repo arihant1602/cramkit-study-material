@@ -1,0 +1,74 @@
+{
+  "code": "BABIT405",
+  "title": "Drug Discovery and Development",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Understand the fundamental principles and processes involved in drug discovery and development",
+    "Apply computational and experimental strategies for ligand-based and structure-based drug design",
+    "Analyze drug targets, biomolecular interactions, and intellectual property aspects in drug discovery"
+  ],
+  "outcomes": [
+    "Explain drug discovery history and lead optimization principles",
+    "Apply ligand- and structure-based drug discovery methods",
+    "Analyze peptide and protein engineering for drug stability",
+    "Evaluate classical drug targets and biomolecular interactions",
+    "Understand patents and intellectual property in drug discovery"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Drug Design and Discovery",
+      "hours": 7,
+      "topics": "Historical Perspective of Drug Discovery; Drug Development Process outline; Natural Products in Target Identification and Lead Structures; Basic Principles in Lead Development and Optimization - Bioisosteres, Stereochemistry, Membrane\nPenetration; Structure-Based Drug Design; Individualized Medicine."
+    },
+    {
+      "n": 2,
+      "title": "Ligand- based and Structure based Drug discovery",
+      "hours": 9,
+      "topics": "Process of Ligand-Based Drug Design - Determining Hit and Lead Compounds’ Building a Model of the Binding Site; Increasing the Affinity of Drugs for Their Protein Target; Functional Groups and Bioisosteres; Steric Occlusion Conformational Constraint and Chirality; Structure based Drug discovery - Anti- Influenza Drugs, HIV Protease Inhibitors, Membrane Proteins, Fast-Acting Insulins"
+    },
+    {
+      "n": 3,
+      "title": "Peptide and Protein Drug design",
+      "hours": 9,
+      "topics": "Peptide and Protein Protraction - Polymer Extension, Albumin as Protractor, Fc- Fusions and Conjugates; Peptide and protein Engineering - Increasing enzymatic stability, methods for structure-activity relationship; De Novo Design; Chemical and Biophysical stability; Immunogenicity."
+    },
+    {
+      "n": 4,
+      "title": "Classical targets in drug discovery",
+      "hours": 9,
+      "topics": "Protein structure, Enzymes, Inhibition of enzymes: G-protein-coupled receptors, Membrane transport proteins, nuclear receptors; Biomolecular interactions: protein/protein, protein/DNA, and protein/RNA interfaces"
+    },
+    {
+      "n": 5,
+      "title": "Intellectual property and patents in drug discovery",
+      "hours": 9,
+      "topics": "Patentable subject matter, Inherent properties and patentability; Novelty and the prior art, Obviousness and the prior art; Inventorship, Assignment and ownership; Classification of patents and patent applications; Impact of overlapping patents; Patent applications and their contents, Contents of a patent application; Case studies in drug discovery"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Industry expert lectures"
+    }
+  ],
+  "textbooks": [
+    "Kristian Stromgaard, Povl Krogsgaard-Larsen, and Ulf Madsen, \"Textbook of Drug Design and Discovery\", CRC Press, 5th Edition, 2016",
+    "Gautam B. Singh, \"Fundamentals of Bioinformatics and Computational Biology\", Springer Nature, 1st Edition, 2015"
+  ],
+  "references": [
+    "Benjamin E. Blass, \"Basic Principles of Drug Discovery and Development\", Elsevier, 2nd Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Presentaion"
+  ]
+}

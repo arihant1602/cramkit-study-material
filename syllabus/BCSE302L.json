@@ -1,0 +1,86 @@
+{
+  "code": "BCSE302L",
+  "title": "Database Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the concepts of File system and structure of the database; Designing an Entity-Relationship model for a real-life application and Mapping a database schema from the ER model.",
+    "To differentiate various normal forms, evaluate relational schemas for design qualities and optimize a query.",
+    "To impart the working methodologies of transaction management, understand concurrency control, recovery, indexing, access methods and fundamental view on unstructured data and its management."
+  ],
+  "outcomes": [
+    "Comprehend the role of database management system in an organization and design the structure and operation of the relational data model.",
+    "Develop a database project depending on the business requirements, considering various design issues.",
+    "List the concepts of indexing and accessing methods.",
+    "Explain the concept of a database transaction processing and comprehend the concept of database facilities including concurrency control, backup and recovery.",
+    "Review the fundamental view on unstructured data and describe other emerging database technologies."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Database Systems Concepts and Architecture",
+      "hours": 4,
+      "topics": "Need for database systems – Characteristics of Database Approach – Advantages of using DBMS approach - Actors on the Database Management Scene: Database Administrator - Classification of database management systems - Data Models - Schemas and Instances - Three-Schema Architecture - The Database System Environment - Centralized and Client/Server Architectures for DBMSs – Overall Architecture of Database Management Systems"
+    },
+    {
+      "n": 2,
+      "title": "Relational Model and E-R Modeling",
+      "hours": 6,
+      "topics": "Relational Model: Candidate Keys, Primary Keys, Foreign Keys - Integrity Constraints - Handling of Nulls - Entity Relationship Model: Types of Attributes, Relationships, Structural Constraints, Relational model Constraints – Mapping ER model to a relational schema – Extended ER Model - Generalization – Specialization – Aggregations."
+    },
+    {
+      "n": 3,
+      "title": "Relational Database Design",
+      "hours": 6,
+      "topics": "Database Design – Schema Refinement - Guidelines for Relational Schema - Functional dependencies - Axioms on Functional Dependencies- Normalization: First, Second and Third Normal Forms - Boyce Codd Normal Form, Multi-valued dependency and Fourth Normal form - Join dependency and Fifth Normal form"
+    },
+    {
+      "n": 4,
+      "title": "Physical Database Design and Query Processing",
+      "hours": 8,
+      "topics": "File Organization - Indexing: Single level indexing, multi-level indexing, dynamic multilevel Indexing - B+ Tree Indexing – Hashing Techniques: Static and Dynamic Hashing – Relational Algebra - Translating SQL Queries into Relational Algebra - Query Processing – Query Optimization: Algebraic Query Optimization, Heuristic query optimization Rules, Join Query Optimization using Indexing and Hashing - Tuple Relational Calculus."
+    },
+    {
+      "n": 5,
+      "title": "Transaction Processing and Recovery",
+      "hours": 8,
+      "topics": "Introduction to Transaction Processing – Transaction concepts: ACID Properties of Transactions, Transaction States - Serial and Serializable Schedules - Schedules based on recoverability – Schedules based on Serializability - Conflict Serializabilty - Recovery Concepts: Log Based Recovery Protocols, Recovery based on deferred update, Recovery techniques based on immediate update – Shadow Paging Algorithm"
+    },
+    {
+      "n": 6,
+      "title": "Concurrency Control In Transaction Processing",
+      "hours": 8,
+      "topics": "Concurrent Transactions – Lost Update Problem - Concurrency Control Techniques: Time Stamp Based Protocols, Thomas Write Rule, Lock Based Protocols, Lock Compatibility Matrix, - Two-Phase Locking Protocol - Lock Conversions - Graph Based Protocols for Concurrency Control - Tree Protocol for Concurrency Control – Deadlocks Based on Locks in Transactions – Deadlock Handling Techniques – Transaction Deadlock Detection Techniques – Transaction Deadlock Prevention Techniques – Multi-Granularity Locking for avoiding Transaction Deadlocks"
+    },
+    {
+      "n": 7,
+      "title": "NOSQL Database Management",
+      "hours": 3,
+      "topics": "Introduction, Need of NoSQL, CAP Theorem, different NoSQL data bases: Key-value data stores, Columnar families, Document databases, Graph databases"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "R. Elmasri & S. B. Navathe, Fundamentals of Database Systems, Addison Wesley, 7th Edition, 2016"
+  ],
+  "references": [
+    "A. Silberschatz, H. F. Korth & S. Sudarshan, Database System Concepts, McGraw Hill, 7th Edition 2019.",
+    "Raghu Ramakrishnan, Database Management Systems, Mcgraw-Hill, 4th Edition, 2018",
+    "C.J.Date, A.Kannan, S.Swamynathan,” An Introduction to Database Systems”, Pearson, Eighth Edition, 2006.",
+    "Gerardus Blokdyk, NoSQL Databases A Complete Guide, 5STARCooks, 2021"
+  ],
+  "evaluation": [
+    "CAT, Written assignments, Quiz and FAT."
+  ]
+}

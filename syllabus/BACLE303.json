@@ -1,0 +1,117 @@
+{
+  "code": "BACLE303",
+  "title": "Digital Management and Practices in Construction",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce students to the fundamental concepts and workflows of Building Information Modeling (BIM) and its role in digital construction.",
+    "To inculcate the ability to create, coordinate, and analyze BIM models using modern software tools for design and construction management.",
+    "To familiarize students with emerging digital technologies such as digital twins, AI, and VR that are shaping the future of the construction industry."
+  ],
+  "outcomes": [
+    "Explain the principles and need for digital construction and BIM adoption in the built environment.",
+    "Design coordinated architectural, structural, and MEP BIM models through collaboration techniques.",
+    "Develop BIM models for project scheduling, cost estimation, and construction management applications.",
+    "Comprehend digital systems and their applications in built environment.",
+    "Integrate emerging technologies for digital construction innovations."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Building Information Modeling",
+      "hours": 8,
+      "topics": "History and evolution of Computer Aided Design (CAD) to Building Information Modeling (BIM), Need for digital transformation in construction, BIM terminology and components, dimensions of BIM (3D to 7D), BIM standards and protocols, Overview of ISO19650, Benefits and challenges of BIM adoption."
+    },
+    {
+      "n": 2,
+      "title": "Modelling and Collaboration",
+      "hours": 10,
+      "topics": "BIM authoring tools overview, 3D modelling concepts, levels of development (LOD), LOD matrix, Level of Detail and Information, Common Data Environment (CDE), model coordination, clash detection, interoperability and open BIM (IFC format), Collaborative workflows."
+    },
+    {
+      "n": 3,
+      "title": "Digital Construction Management",
+      "hours": 9,
+      "topics": "BIM Maturity levels, 4D, 5D and nD BIM, BIM-based quantity take-off, Different data inputs for BIM, Construction simulation and visualization, BIM execution plans and lifecycle data management."
+    },
+    {
+      "n": 4,
+      "title": "Digital Twins",
+      "hours": 9,
+      "topics": "Definition and evolution of digital twins, Cyber-Physical systems, Digital twin types, Digital twin architecture, Data exchange in twin systems, Applications and use cases of digital twins, Challenges in digital twin implementation."
+    },
+    {
+      "n": 5,
+      "title": "Emerging Trends in Digital Construction",
+      "hours": 7,
+      "topics": "Scan-to-BIM processes, Reality capture, Laser scanning and photogrammetry, Use of AI and machine learning in digital construction, Virtual and augmented reality (VR/AR) for visualization, Blockchain and cloud-based BIM, Digital construction and sustainability."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Importing CAD data and Basic 3D Modeling.",
+      "hours": 2
+    },
+    {
+      "text": "Architectural Modelling - Creation of walls, doors, windows, roofs, and stairs for a small building project.",
+      "hours": 2
+    },
+    {
+      "text": "Structural Modelling - Modelling structural components such as beams, columns, and foundations.",
+      "hours": 2
+    },
+    {
+      "text": "MEP Modelling - Basic HVAC, plumbing, and electrical layout modelling.",
+      "hours": 2
+    },
+    {
+      "text": "Interdisciplinary Model Coordination - Linking architectural, structural, and MEP models, checking interferences.",
+      "hours": 2
+    },
+    {
+      "text": "BIM based quantity take off for a project.",
+      "hours": 4
+    },
+    {
+      "text": "Clash Detection - Importing models, performing clash detection, and generating coordination reports.",
+      "hours": 4
+    },
+    {
+      "text": "4D and 5D BIM Simulation - Linking information model with project schedule and cost data.",
+      "hours": 4
+    },
+    {
+      "text": "Scan-to-BIM using 3D Laser Scanner - Capturing point cloud data, importing and creating BIM model from scanned data.",
+      "hours": 4
+    },
+    {
+      "text": "VR/AR integration for BIM models and presenting project walkthroughs.",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Sacks, R., Lee, G., Burdi, L., and Bolpagni, M., \"BIM Handbook: A Guide to Building Information Modeling for Owners, Designers, Engineers, Contractors, and Facility Managers, \", Wiley USA, 4th Edition, 2025",
+    "Parn, E., Sacks, R., Brilakis, I., Soibelman, L., and Enzer, M. , \"Twin Systems: Digital Twins of the Built Environment\", Twin Systems Publisher UK, 1st Edition, 2024"
+  ],
+  "references": [
+    "ISO, \"ISO 19650 Series, Organization and digitization of information about buildings and civil engineering works, Including building information modelling (BIM) – International Organization for Standardization (ISO).\", ISO standards , 1st Edition, 2018",
+    "Succar, B., and Kassem, M., \"Building Information Modelling: Framework for Collaboration\", Routledge, 1st Edition, 2012",
+    "Andrzej Bargiela and Witold Pedrycz., \"Digital Twins for Digital Transformation: Emerging Enabling Technologies and Applications\", Springer, 1st Edition, 2023"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar, Course Project, Case Study"
+  ]
+}

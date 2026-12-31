@@ -1,0 +1,76 @@
+{
+  "code": "BMEE202P",
+  "title": "Mechanics of Solids Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BMEE201L",
+  "objectives": [
+    "To impart practical skills in investigating the mechanical behavior of materials.",
+    "To demonstrate the importance of testing standards in the determination of mechanical properties."
+  ],
+  "outcomes": [
+    "Evaluate elastic constants of engineering materials as per the ASTM standards.",
+    "Develop stress-strain diagram of engineering materials as per the ASTM standards.",
+    "Examine the impact behavior of ductile materials as per the ASTM standards."
+  ],
+  "experiments": [
+    {
+      "text": "Tensile and compression tests on the given specimens for determining Young’s modulus of materials using Universal Testing Machine."
+    },
+    {
+      "text": "Determination of the Poisson’s ratio of a metallic specimen in the linear elastic range of loading."
+    },
+    {
+      "text": "Estimation of Notch Toughness of the metallic bar using Charpy/Izod Impact Testing Machines."
+    },
+    {
+      "text": "Determination of the ultimate shear strength of mild steel specimen by double shear test."
+    },
+    {
+      "text": "Determination of Young’s modulus of the metallic/non-metallic beam using the deflection test method."
+    },
+    {
+      "text": "Verification of the Maxwell’s Reciprocal Theorem."
+    },
+    {
+      "text": "Determination of the Maximum bending stress of a mild steel beam using deflection test method."
+    },
+    {
+      "text": "Hardness tests using Brinell and Rockwell test rigs."
+    },
+    {
+      "text": "Estimation of the stiffness and the rigidity modulus of the given helical spring under axial loading."
+    },
+    {
+      "text": "Torsion test on mild steel or cast-iron specimens to find out modulus of rigidity."
+    },
+    {
+      "text": "Verification of the Euler buckling equations using steel columns subjected to different end conditions."
+    },
+    {
+      "text": "Strain measurement of the given beam using the Rosette Strain Gauge."
+    }
+  ],
+  "textbooks": [
+    "Ferdinand P. Beer, E. Russell Johnston, John T. DeWolf, David F. Mazurek, Sanjeev Sangh, Mechanics of Materials, 2020, 8th Edition, McGraw Hill Education, India.",
+    "Russell C. Hibbeler, Mechanics of Materials in SI Units, 2018, 9th Edition, Pearson Education, India.",
+    "Lab Manual prepared by course faculty members"
+  ],
+  "references": [
+    "James M. Gere, Barry J. Goodno, Mechanics of Materials, 2019, 9th Edition, Cengage Learning India Pvt. Ltd.",
+    "Rattan S. S, Strength of Materials, 2017, 3rd edition, McGraw Hill Education, India.",
+    "Ramamrutham S, Narayanan R, Strength of Materials, 2020, 20th Edition, Dhanpat Rai Publishing Company, India.",
+    "Popov E. P, Nagarajan S, Lu Z. A; Mechanics of materials, SI version, 2015, Prentice-Hall of India.",
+    "James M. Gere, and Stephen Timoshenko, Mechanics of Materials; 2004, 2nd edition, CBS publishers and distributors."
+  ],
+  "evaluation": [
+    "Viva-voce examination, Lab performance & FAT"
+  ]
+}

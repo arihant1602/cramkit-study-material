@@ -1,0 +1,89 @@
+{
+  "code": "BCSE401L",
+  "title": "Internet of Things",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To apprise students with basic knowledge of loT that paves a platform to understand physical, logical design",
+    "To teach a student how to analyze requirements of various communication models and protocols.",
+    "To analyze loT application and deploy for real-time scenario.",
+    "To understand the advanced computing technology of loT using Fog Computing"
+  ],
+  "outcomes": [
+    "Describe layers of 1oT and loT devices used for various applications.",
+    "Understand the standards, protocols and communication models of 10T",
+    "Comprehend advanced loT applications and technologies from the basics of loT.",
+    "Understand working principles of various sensor for different loT platforms.",
+    "Understand the challenges of loT using privacy and security metrics",
+    "Solve real-time problems and demonstrate loT applications in various domains using prototype models"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Things & Internet",
+      "hours": 6,
+      "topics": "Introduction, Things: About sensors & actuators, Internet: Devices at Different Layers, IPv4 Addresses, IPv6Addresses, Interior Gateway Routing Protocol, Exterior Gateway Routing Protocol"
+    },
+    {
+      "n": 2,
+      "title": "Standards and Protocols",
+      "hours": 7,
+      "topics": "IEEE 802.11, IEEE 802.15.4, LoRaWAN,6LowPAN, Application Protocols"
+    },
+    {
+      "n": 3,
+      "title": "Things Data Analytics",
+      "hours": 6,
+      "topics": "Supervised Learning, Unsupervised Learning, Bias and Variance Tradeoff, Artificial Neural Networks, Evaluation Method"
+    },
+    {
+      "n": 4,
+      "title": "Privacy and Security of Things Data",
+      "hours": 8,
+      "topics": "Data Privacy, Elliptic Curve Cryptography, Blockchain"
+    },
+    {
+      "n": 5,
+      "title": "Smart Device Localization, Clustering and Data Fusion",
+      "hours": 8,
+      "topics": "Distance-based Localization Methods, Distance-free Localization Methods, clustering Technique, Sensor Data Fusion"
+    },
+    {
+      "n": 6,
+      "title": "Fog Computing",
+      "hours": 5,
+      "topics": "Introduction, Technologies for Fog Computing, Mobility in Fog Framework, Fog Orchestration"
+    },
+    {
+      "n": 7,
+      "title": "Applications of loT",
+      "hours": 3,
+      "topics": "Introduction, Smart Healthcare, Smart City"
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Sudhir Kumar, Fundamentals of Internet of Things, 1st edition, 2022",
+    "John Davies, Carolina Fortuna, The Internet of Things: From Data to Insight, 6 March 2020."
+  ],
+  "references": [
+    "Ryan Betts, Architecting for the Internet of Things, Published by O'Reilly Media, Inc.,2016",
+    "Rajkumar Buyya (Editor), Amir VahidDastjerdi, Internet of Things: Principles and Paradigms 15t edition By Morgan Kaufmann ,2016"
+  ],
+  "evaluation": [
+    "CAT, written assignment , Quiz, FAT"
+  ],
+  "scanned": true
+}

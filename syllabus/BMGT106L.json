@@ -1,0 +1,87 @@
+{
+  "code": "BMGT106L",
+  "title": "Digital Marketing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To evaluate digital marketing and digital media.",
+    "To get exposed to various digital marketing channels.",
+    "To develop online ads and assess the performance of ads."
+  ],
+  "outcomes": [
+    "Create digital marketing strategies for a given business scenario.",
+    "Develop search engine marketing strategy with the use of SEO and AdWords.",
+    "Formulate strategies for various digital marketing channels.",
+    "Develop ad campaigns on any one of the social media platforms and analyze its outcomes.",
+    "Know the tabs on google analytics dashboard and measure campaign performance.",
+    "Ascertain contemporary technologies of DM and its effects on DM."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Digital Marketing (DM) Fundamentals",
+      "hours": 6,
+      "topics": "Marketing basics, introduction to DM, origin and development of DM, traditional Vs digital marketing, digital marketing channels, digital customer journey and mapping, digital marketing funnel, creating buyer persona, types of digital media (paid, shared, owned, and earned), IMC in DM, developing DM strategy and objectives, and challenges to DM."
+    },
+    {
+      "n": 2,
+      "title": "Search Engine Optimization (SEO)",
+      "hours": 6,
+      "topics": "Building websites and web pages, web hosting, subdomains and subfolders, website navigation, social media icons, advanced website features, setting up google analytics, search engine work mechanism, pillars of SEO, on-page and off-page optimization, SEO - visual and voice search, SEO tactics - white-hat and black-hat SEO, SEO - UX and UI, content marketing for SEO success, and external link building."
+    },
+    {
+      "n": 3,
+      "title": "Display Advertising & Search Engine Advertising",
+      "hours": 7,
+      "topics": "Display advertising media, digital/ad metrics, types of display ads, targeting categories, geographic and language tagging, programmatic display advertising, ad server, ad exchange, challenges to display advertising. Search engine payments, google AdWords, Ad placements, Ad ranks, enhancing ad campaign, performance reports, and e-commerce ads Vs google ads."
+    },
+    {
+      "n": 4,
+      "title": "Social Media Marketing – Facebook, LinkedIn, & Instagram",
+      "hours": 8,
+      "topics": "Developing social media ad strategy - listening, goal setting, strategy, implementation, measurement, social entertainment, and gamification. Facebook marketing - organic marketing, paid marketing, marketing with 3D posts, FB ads manager, FB pixel, FB business manager, and useful design tools. Importance of LinkedIn presence, LinkedIn strategy, LinkedIn website demographics, content strategy, LinkedIn native videos, LinkedIn analytics, and ad campaign. Instagram: objectives, content strategy, style guidelines, hashtags, sponsored ads, and apps."
+    },
+    {
+      "n": 5,
+      "title": "Twitter, Mobile, and Video Marketing",
+      "hours": 6,
+      "topics": "Twitter building blocks, content strategy, Twitter usage, Twitter ads, Twitter analytics, Twitter tools and tips for marketers. Mobile advertising model, mobile marketing (MM) media (paid and owned), MM features, mobile apps, website and mobile responsive ads, MM strategy, and MM analytics. Needs of video marketing (VM), VM channels, VM strategy, and types of marketing videos, video production process, video optimization, and video analytics."
+    },
+    {
+      "n": 6,
+      "title": "Digital Analytics and Online Reputation Management (ORM)",
+      "hours": 6,
+      "topics": "Data collection, key metrics, affiliate marketing, multi-channel attribution, types of tracking codes, and competitive intelligence. ORM Vs SEO, social commerce: reviews and ratings, user generated content, blogs, marketing partners, native advertising, landing page, and influencer marketing."
+    },
+    {
+      "n": 7,
+      "title": "Technological Advancements in DM",
+      "hours": 4,
+      "topics": "Voice search, beacon strategy, micro-moment marketing, cross device marketing, anthropomorphic AI, virtual reality (VR), augmented reality (AR), mixed reality (MR), extended reality (XR), chat bots, block chain technology, and role of virtual agents in customer relationship management."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Seema Gupta, Digital Marketing, 2020, 2nd Edition, McGraw-Hill Education, India",
+    "Alan Charlesworth, Digital Marketing: A practical Approach, 2018, 3rd Edition, Routledge, UK"
+  ],
+  "references": [
+    "Jeremy Kagan and Siddharth Shekhar Singh, Digital Marketing: Strategy and Tactics, 2020, 1st Edition, Wiley, USA",
+    "David Meerman Scott, The new rules of marketing and PR: How to use Content Marketing, Podcasting, Social Media, AI, Live Video, And NewsJacking to reach buyers directly, 2020, 7th Edition, Wiley, USA",
+    "Dave Chaffey and Paul Russell Smith, Digital Marketing Excellence: Planning, Optimizing and Integrating Online Marketing, 2017, 5th Edition, Routledge, UK"
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz, and FAT."
+  ]
+}

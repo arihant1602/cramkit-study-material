@@ -1,0 +1,65 @@
+{
+  "code": "BCSE202P",
+  "title": "Data Structures and Algorithms Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To impart basic concepts of data structures and algorithms.",
+    "To differentiate linear, non-linear data structures and their operations.",
+    "To comprehend the necessity of time complexity in algorithms."
+  ],
+  "outcomes": [
+    "Apply appropriate data structures to find solutions to practical problems.",
+    "Identify suitable algorithms for solving the given problems."
+  ],
+  "experiments": [
+    {
+      "text": "Implementation of stack data structure and its applications"
+    },
+    {
+      "text": "Implementation of queue data structure and its applications"
+    },
+    {
+      "text": "Implementation linked list and its application"
+    },
+    {
+      "text": "Implementation of searching algorithms"
+    },
+    {
+      "text": "Implementation of sorting algorithms"
+    },
+    {
+      "text": "Binary Tree Traversal implementation"
+    },
+    {
+      "text": "Binary Search Tree implementation"
+    },
+    {
+      "text": "Graph Traversal – Depth First Search and Breadth First Search algorithm"
+    },
+    {
+      "text": "Minimum Spanning Tree – Prim’s and Kruskal’s algorithm"
+    },
+    {
+      "text": "Single Source Shortest Path Algorithm - Dijkstra’s algorithm"
+    }
+  ],
+  "textbooks": [
+    "Mark A. Weiss, Data Structures & Algorithm Analysis in C++, 2013, 4th Edition, Pearson."
+  ],
+  "references": [
+    "Alfred V. Aho, Jeffrey D. Ullman and John E. Hopcroft, Data Structures and Algorithms, 1983, Pearson Education.",
+    "Horowitz, Sahni and S. Anderson-Freed, Fundamentals of Data Structures in C, 2008, 2nd Edition, Universities Press.",
+    "Thomas H. Cormen, C.E. Leiserson, R L. Rivest and C. Stein, Introduction to Algorithms, 2009, 3rd Edition, MIT Press."
+  ],
+  "evaluation": [
+    "Continuous assessments and FAT."
+  ]
+}

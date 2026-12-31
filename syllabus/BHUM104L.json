@@ -1,0 +1,86 @@
+{
+  "code": "BHUM104L",
+  "title": "Macro Economics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To enable students to identify the determinants of macroeconomic aggregates and the major challenges associated with the measurement of these aggregates.",
+    "Enable students to critically evaluate the consequences of macroeconomic aggregates under differing economic conditions.",
+    "To discuss the linkages between financial markets and the real economy."
+  ],
+  "outcomes": [
+    "Describe the macroeconomics aggregates.",
+    "Compute different measures of macroeconomic activity such as the national income.",
+    "Explain the general principles of consumption function and Investment function.",
+    "Develop the skills to use theories of multiplier and accelerator models to analyze everydayproblems in real world situations and evaluate economic policies.",
+    "Analyse macroeconomics concepts such as growth and inflation.",
+    "Evaluate how the government and central bank can influence the economy andthe markets through fiscal and monetary policies."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Macroeconomic Principles",
+      "hours": 5,
+      "topics": "Introduction to Macroeconomics – Macroeconomic issues – Importance of Macroeconomics – Macroeconomic Aggregates."
+    },
+    {
+      "n": 2,
+      "title": "National Income",
+      "hours": 5,
+      "topics": "Circular flow of income, National income: Meaning, - Concepts – Nominal and real income -Methods of measurement – Importance – Problems in measurement."
+    },
+    {
+      "n": 3,
+      "title": "Theory of Income and Employment Determination",
+      "hours": 5,
+      "topics": "Classical dichotomy – Keynesian income determination model – Money illusion, wage price rigidity – stability of equilibrium– stabilization of fiscal policy, Labour market and unemployment – Aggregate demand, aggregate supply and price level."
+    },
+    {
+      "n": 4,
+      "title": "Consumption and Investment Function",
+      "hours": 7,
+      "topics": "Consumption: Meaning - Components – Determinants - Consumption function: Meaning – Kinds - Investment: Meaning - Components – Determinants - Investment function: Meaning – Kinds –Application."
+    },
+    {
+      "n": 5,
+      "title": "Multiplier and Accelerator",
+      "hours": 7,
+      "topics": "Multiplier: Meaning – Working of multiplier – Accelerator: meaning – Working of accelerator – Super multiplier."
+    },
+    {
+      "n": 6,
+      "title": "Inflation and Deflation",
+      "hours": 7,
+      "topics": "Inflation: Meaning - Types - Causes – Philips curve - The long-run Phillips curve. Inflation\nExpectations. The rational expectations - Deflation: Meaning – Causes – Consequences."
+    },
+    {
+      "n": 7,
+      "title": "Money, Banking and Financial Market and Institution",
+      "hours": 7,
+      "topics": "Demand and Supply of money – The IS curve. Money Market and the LM curve. Liquidity trap. The IS-LM model – C e n t r a l B a n k - Monetary policy: meaning – Objectives – Variables – The instruments of Monetary control. Financial Markets - Savings, Investment and Financial System – Financial Markets and Financial Intermediaries. Financial Institution. Global Economic Indicators."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Mankiw, G. (2019), Macroeconomics, Worth Publishers, 10th Edition."
+  ],
+  "references": [
+    "Frederic S. Mishkin (2017), “The Economics of Money Banking and Financial Markets”, Pearson, 12th Edition.",
+    "Blanchard, O. (2016), “Macroeconomics”, Pearson Education Inc. 17th Edition.",
+    "Paul A Samuelson Williamson (2017), “Macroeconomics”, Gaurav- APM2NBMGSCY9L,19th Edition."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Quizzes, Assignment, Final Assessment Test"
+  ]
+}

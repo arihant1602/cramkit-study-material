@@ -1,0 +1,86 @@
+{
+  "code": "BCSE419L",
+  "title": "Speech and Language Processing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Be competent with fundamental concepts for natural language processing and automatic speech recognition",
+    "To understand technologies involved in developing speech and language applications.",
+    "To demonstrate the use of deep learning for building applications in speech and natural language processing"
+  ],
+  "outcomes": [
+    "Describe the importance of different NLP modules in Text processing and fundamentals of speech production",
+    "Describe ways to represent speech and text",
+    "Demonstrate the working of sequence models for text",
+    "Use signal processing techniques to analyze/represent the speech signal",
+    "Execute trials of speech/language systems"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Natural Language Processing",
+      "hours": 7,
+      "topics": "Overview of NLP - Introduction to Levels of NLP - Morhpology: Derivational & Inflectional Morphology - POS tagging - Parsing: Shallow and Dependency Parsing, Semantics: Word Level Semantics and Thematic roles."
+    },
+    {
+      "n": 2,
+      "title": "Text Preprocessing & Feature Representation",
+      "hours": 8,
+      "topics": "Introduction to Corpora, Sentence Segmentation, Stemming: Porter Stemmer, Bag of words and Vector Space Model, Topic Modeling, N-gram Language Model, Smoothing, Word Embeddings: Word2Vec, Glove and Fasttext."
+    },
+    {
+      "n": 3,
+      "title": "Applications of NLP-1",
+      "hours": 6,
+      "topics": "Sentiment Classification using ML & DL models, Named Entity Recognition - CRF and LSTMs, Text Summarization - Statistical and Deep Learning models."
+    },
+    {
+      "n": 4,
+      "title": "Applications of NLP-2",
+      "hours": 4,
+      "topics": "Machine Translation - Encoder & Decoder Model, Attention Models, Question Answering - Knowledge based Q&A and Deep Learning models for Q&A."
+    },
+    {
+      "n": 5,
+      "title": "Introduction to Speech Processing",
+      "hours": 6,
+      "topics": "Fundamentals of speech production Perception of sound Vocal tract model - Phonetics - Short-Time analysis of the signal Energy Zero crossing Autocorrelation Short time Fourier analysis."
+    },
+    {
+      "n": 6,
+      "title": "Feature Representaion of Speech Signal",
+      "hours": 4,
+      "topics": "Mel Frequency Cepstral Coeffecients, Perceptual linear prediction (PLP), Linear prediction cepstral coefficients (LPCC), Gammatone Frequency Cepstral Coefficients (GFCC), i-vector."
+    },
+    {
+      "n": 7,
+      "title": "Automatic Speech and Speaker Recognition",
+      "hours": 8,
+      "topics": "Automatic Speech recognition formulation: Isolated word recognition Large vocabulary continuous speech recognition - HMM/GMM based speech recognition DNN/HMM model -- CNN based speech recognition - RNN language Models Evaluation metrics, Speaker recognition model Alexa/Google assistant based application development."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Dan Jurafsky, James H. Martin Speech and Language Processing Draft of 3rd Edition,Prentice Hall 2022.",
+    "Jacob Benesty, M. M. Sondhi, Yiteng Huang \"Springer Handbook of Speech Processing\", Springer, 2008."
+  ],
+  "references": [
+    "Uday Kamath, John Liu, James Whitaker \"Deep Learning for NLP and Speech Recognition\" Springer, ,2019.",
+    "Steven Bird, Ewan Klein, Edward Loper \"Natural Language Processing with Python\", O'Reilly Media. 2009.",
+    "Ben Gold, Nelson Morgan, Dan Ellis"
+  ],
+  "evaluation": [
+    "CAT / Written Assignment / Quiz / FAT"
+  ]
+}

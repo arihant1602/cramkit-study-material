@@ -1,0 +1,88 @@
+{
+  "code": "BHUM206L",
+  "title": "International Economics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand trade related concepts and their applications in international trade",
+    "To understand the importance and role of foreign capital and foreign exchange for the economic development of the nations",
+    "To understand the nature of trade related issues and its solutions"
+  ],
+  "outcomes": [
+    "Comprehend the concepts of international economics through the nature of trade issues and the importance of international cooperation.",
+    "Assess the importance of international trade and its contribution to economic development and growth.",
+    "Ascertain the basics of international trade theories and the role of factor movement at the global level.",
+    "Examine the essence of foreign capital flow, foreign exchange reserve and the method of exchange rate determination.",
+    "Review trade policies for trade promotion and trade restriction.",
+    "Analyse the importance and impact of balance of trade and balance of payment in the national economy."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Trade and Economy",
+      "hours": 4,
+      "topics": "Introduction to International Economics – Subject matter - Internal trade and International Trade – Current International Economic problems and challenges – Categories of Economies - Global Economic Integration – New Economic Policy."
+    },
+    {
+      "n": 2,
+      "title": "International Trade and Economic Development",
+      "hours": 5,
+      "topics": "Introduction – Importance of trade and development – Terms of trade and economic development – trade problems and economic development – Foreign debt and economic development – Export instability and economic development."
+    },
+    {
+      "n": 3,
+      "title": "Theories of Trade",
+      "hours": 4,
+      "topics": "Comparative cost theory – Hicksion theory of trade - Factor endowment theory – International factor movement - gains from trade."
+    },
+    {
+      "n": 4,
+      "title": "Trade Policies and Regional Co-operation",
+      "hours": 6,
+      "topics": "Trade promotion: export promotion, Export subsidies, and Custom union – Export Oriented Units (EOU) – Special Economic Zones (SEZ) - Trade restriction: Tariff and Quota – Effects of Tariff and Quota - Import substitution – Dumping – World Trade Organization (WTO) - Regional economic co-operation (ASEAN, NAFTA, EU, and SAARC)."
+    },
+    {
+      "n": 5,
+      "title": "Capital Flow",
+      "hours": 9,
+      "topics": "Foreign capital – Foreign Direct Investment (FDI) - FDI policy in India - FDI Cap-reforms – initiatives - Foreign Investment Promotion Board (FIPB) and Foreign Portfolio Investment (FPI) – FDI in retailing – world investment reports, IMF reports - International Financial Institutions – (World Bank, UNCTAD, International Monetary Fund, Asian Development Bank) – Financial crisis."
+    },
+    {
+      "n": 6,
+      "title": "Foreign Exchange",
+      "hours": 9,
+      "topics": "Foreign exchange market: Meaning, functions – risks - IMF classification of exchange rate – IMF AREAER Report - Rate of exchange: Determination – Effects – Fixed, Flexible and Floating exchange rate - exchange rate models – Foreign exchange reserve - exchange rate risk (case studies of Indian IT industries) - risk management – Currency Crises - Currency Wars."
+    },
+    {
+      "n": 7,
+      "title": "Balance of Payment",
+      "hours": 6,
+      "topics": "Balance of trade – meaning - favorable and unfavorable - Balance of payment – meaning – favorable and unfavorable – current account and capital account – Disequilibrium in balance of payment – measures to correct disequilibrium."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Paul R. Krugman, Maurice Obstfeld and Marc J. Melitz (2017), International Economics.11th Edition, Pearson Education.",
+    "Francis Cherunilam (2020), International Economics. 6th Edition, Tata MC Graw Hill Companies, New Delhi."
+  ],
+  "references": [
+    "Dominick Salvatore (2021), International Economics. 13th Edition, John. Wiley",
+    "and Sons, Inc.\nHendrik Van Den Berg (2016), International Economics. 3rd Edition, Taylor &",
+    "Francis.\nJames Rickards (2012), Currency Wars: The Making of the Next Global Crisis,",
+    "Penguin Books."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT."
+  ]
+}

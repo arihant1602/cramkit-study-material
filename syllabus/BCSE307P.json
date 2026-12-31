@@ -1,0 +1,66 @@
+{
+  "code": "BCSE307P",
+  "title": "Compiler Design Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To provide fundamental knowledge of various language translators.",
+    "To make students familiar with phases of compiler.",
+    "To provide foundation for study of high-performance compiler design."
+  ],
+  "outcomes": [
+    "Apply the skills on devising, selecting and using tools and techniques towards compiler design",
+    "Develop language specifications using context free grammars (CFG).",
+    "Apply the ideas, the techniques, and the knowledge acquired for the purpose of developing software systems.",
+    "Constructing symbol tables and generating intermediate code.",
+    "Obtain insights on compiler optimization and code generation."
+  ],
+  "experiments": [
+    {
+      "text": "Implementation of LEXR using LLVM."
+    },
+    {
+      "text": "Implementation of handwritten parser using LLVM"
+    },
+    {
+      "text": "Generating code with the LLVM backend."
+    },
+    {
+      "text": "Defining a real programming language."
+    },
+    {
+      "text": "Write a recursive descent parser for the CFG language and implement it using LLVM."
+    },
+    {
+      "text": "Write a LR parser for the CFG language and implement it in the using LLVM."
+    },
+    {
+      "text": "Intro to Flex and Bison\nModify the scanner and parser so that terminating a statement with \"; b\" instead of \";\" results in the output being printed in binary."
+    },
+    {
+      "text": "Using LLVM-style RTTI for the AST and Generating IR from the AST."
+    },
+    {
+      "text": "Converting types from an AST description to LLVM types."
+    },
+    {
+      "text": "Emitting assembler text and object code."
+    }
+  ],
+  "textbooks": [
+    "Learn LLVM 12: A beginner's guide to learning LLVM compiler tools and core libraries with C++"
+  ],
+  "references": [
+    "Watson, Des. A Practical Approach to Compiler Construction. Germany, Springer International Publishing, 2017."
+  ],
+  "evaluation": [
+    "CAT, FAT"
+  ]
+}

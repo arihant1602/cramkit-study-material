@@ -1,0 +1,118 @@
+{
+  "code": "BAMEE308",
+  "title": "Industrial Internet of Things",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To provide an understanding of the concepts, architecture, and technologies underlying the Industrial Internet of Things (IIoT).",
+    "To enable students to analyze and integrate IIoT devices, edge systems, communication protocols, and data management within industrial environments",
+    "To develop the ability to design and implement secure, data-driven IIoT solutions for smart manufacturing and digital transformation"
+  ],
+  "outcomes": [
+    "Describe IIoT architecture, layers, and components",
+    "Configure and integrate sensors, edge devices, and gateways",
+    "Implement industrial protocols and interoperability frameworks.",
+    "Apply edge analytics and cybersecurity best practices",
+    "Deploy digital twin and dashboard solutions for smart factories"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "IIoT Fundamentals and Intelligent Sensing",
+      "hours": 9,
+      "topics": "Overview of IoT vs IIoT - Key differences, architectures, and use cases. Introduction to IIoT reference architecture and layered communication models. Sensors and actuators in industrial settings: principles, classification, selection, calibration and Interfacing. Sensor fusion and smart transducers (IEPE, 4-20 mA, IO-Link). Edge-fog-cloud computing models and hybrid architectures. Industrial use cases: manufacturing lines, logistics, process plants"
+    },
+    {
+      "n": 2,
+      "title": "Communication Protocols and Networking",
+      "hours": 9,
+      "topics": "Review of industrial communication protocols (Modbus TCP/RTU, MQTT, OPC UA, DDS). Time-sensitive networking (TSN) and real-time communication principles. Edge gateway architecture and protocol conversion. Data acquisition layers and real-time streaming architectures. Security and reliability considerations in industrial communication"
+    },
+    {
+      "n": 3,
+      "title": "Interoperability and Standards",
+      "hours": 8,
+      "topics": "Interoperability concepts and challenges in IIoT systems. RAMI 4.0 framework and its application to manufacturing systems. Asset Administration Shell (AAS) - structure, submodels, and implementation. Integration of sensors/actuators in semantic models. ISA-95 integration with ERP and MES systems. Digital thread concepts and mapping sensor data flows"
+    },
+    {
+      "n": 4,
+      "title": "Edge Analytics and Cyber security",
+      "hours": 9,
+      "topics": "Introduction to edge analytics and local control loops. Real-time analytics frameworks and KPI calculation (OEE, FPY, Energy metrics). Closed-loop IIoT systems: using analytics to actuate devices in real time. Anomaly detection techniques at the edge (rule-based and ML-based). Industrial cybersecurity standards (IEC 62443, NIST 800-82). Network segmentation, zones and conduits, threat modelling for IIoT"
+    },
+    {
+      "n": 5,
+      "title": "Digital Twin Intelligent Actuation and Industry Applications",
+      "hours": 8,
+      "topics": "Digital Twin architecture - physical to virtual synchronization. ISO 23247 Digital Twin Framework and best practices. Integration of IIoT with Digital Twin platforms (Azure, AWS, Siemens MindSphere). Closed-loop digital twins with actuator control and feedback. Predictive maintenance and production optimization using digital twins. Industry 4.0 and 5.0 trends and applications"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Setting up and networking an IIoT gateway (Raspberry Pi/Arduino).",
+      "hours": 3
+    },
+    {
+      "text": "Interfacing smart sensors and actuators for monitoring and control",
+      "hours": 3
+    },
+    {
+      "text": "Using MQTT for device communication and data logging to the cloud",
+      "hours": 3
+    },
+    {
+      "text": "Creating a wireless sensor network (Zigbee/Bluetooth/WiFi)",
+      "hours": 3
+    },
+    {
+      "text": "Edge device programming for real-time analytics",
+      "hours": 3
+    },
+    {
+      "text": "Developing a web dashboard for IIoT manufacturing data visualization",
+      "hours": 3
+    },
+    {
+      "text": "Integrating PLCs with IIoT platforms in a simulated manufacturing process",
+      "hours": 3
+    },
+    {
+      "text": "Implementing basic IIoT cybersecurity features and risk assessment",
+      "hours": 3
+    },
+    {
+      "text": "Designing predictive maintenance solutions using sensor data analytics",
+      "hours": 3
+    },
+    {
+      "text": "Achieving autonomous control and feedback in manufacturing using smart IoT devices",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Gubbi, J, \"Internet of Things (IoT): A Hands-On-Approach\", Wiley, 2nd Edition, 2023",
+    "Rajkumar Buyya, \"Internet of Things Principles and Paradigms\", Elsevier, 2nd Edition, 2022",
+    "Al-Fuqaha A, \" A Industrial IoT: Technologies and Applications\", CRC Press, 1st Edition, 2021"
+  ],
+  "references": [
+    "Alasdair Gilchrist,, \" Industry 4.0: The Industrial Internet of Things,\", Springer Nature, 1st Edition, 2016",
+    "Yingfeng Zhang, Fei Tao,, \" Optimization of Manufacturing Systems using the Internet of Things,\", Academic Press Elsevier, 1st Edition, 2016",
+    "Ovidiu Vermesan and Peter Friess,, \" Internet of Things – From Research and Innovation to Market Deployment, \", River Publishers , 1st Edition, 2014"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentation"
+  ]
+}

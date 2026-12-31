@@ -1,0 +1,90 @@
+{
+  "code": "BHUM201L",
+  "title": "Mass Communication",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the basics of mass communication theories and models",
+    "To analyze the role of different medium of mass communication",
+    "To develop perspectives on positive and negative aspects of mass communication on society"
+  ],
+  "outcomes": [
+    "Explore the basic conceptual knowledge of mass communication.",
+    "Familiarise the communication models and theories associated with it.",
+    "Assess the tools of mass communication used for effective communication.",
+    "Evaluate the impact of mass communication on social institutions.",
+    "Explain the role of contemporary media towards society.",
+    "Analyse the impact of mass communication on social problems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Mass Communication",
+      "hours": 6,
+      "topics": "Mass Communication: Meaning & definitions, Characteristics, Functions of Mass Communication, Importance, patterns, Techniques of Communication, Formal/informal, verbal / written, downward & upward. Forms of Communication, Barriers of Communication, Communication Process. 7 C’s of communication, Factors affecting process of communication."
+    },
+    {
+      "n": 2,
+      "title": "Communication Models",
+      "hours": 6,
+      "topics": "Linear communication model. Aristotle's communication model. Laswell's communication model. The Shannon-Weaver communication model. Berlo's S-M- C-R communication model. Interactive communication model. The Osgood- Schramm communication model. The Westleyand Maclean communication model."
+    },
+    {
+      "n": 3,
+      "title": "Communication Theories",
+      "hours": 7,
+      "topics": "Theories of Mass Communication: Cognitive Theory, Dissonance Theory, Agenda Setting Theory, Cultivation Theory, Authoritarian Theory, Libertarian Theory, Social Responsibility theory, Soviet communist theory, Magic Bullet theory, Two step flow theory, Uses and Gratification theory. Social Media Integration Theory."
+    },
+    {
+      "n": 4,
+      "title": "Tool of Mass Communication",
+      "hours": 6,
+      "topics": "Tools of Mass Communication: Newspapers, Magazines, Radio, TV, Films, Internet, mobiles. Advertising, Public Relations & Public Affairs, Traditional & Folk Media, Media and modern society, Media and democracy-Mass Media-Social Media."
+    },
+    {
+      "n": 5,
+      "title": "Mass Communication and Social Institutions",
+      "hours": 6,
+      "topics": "Impact on Society: Family, Marriage, Culture, Religion, Economy Health, Education and Polity."
+    },
+    {
+      "n": 6,
+      "title": "Mass Communication and Development",
+      "hours": 6,
+      "topics": "Social Development, Rural and Urban Development, Environmental Protection, Gender and Development, Mass Communication and Globalization."
+    },
+    {
+      "n": 7,
+      "title": "Mass Communication and Emerging Issues",
+      "hours": 6,
+      "topics": "Pornography – Crime - Juvenile Delinquency - Terrorism – Case Studies - Social media issues - Artificial Intelligence."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Abhay Chawla (2021), Introduction to Mass Communication, Pearson Publishers.",
+    "Ralph E. Hanson (2016), Mass Communication: Living in a Media World, Sage Publications."
+  ],
+  "references": [
+    "Keval J. Kumar (2020), Mass Communication in India, 5th Edition, Jaico Publishing House.",
+    "Terhi Rantanen (2019), Globalization and the Media (4-vol. set) Routledge.",
+    "Prabakar. N (2017), Mass Media and Contemporary Social Issues, Common Wealth Publishers.",
+    "Stanley J Baran (2013), Mass Communication Theory: Foundations, Ferment, and Future Wadsworth Publishing Co Inc.",
+    "Joseph Turow (2022), Media Today: Mass Communication in a Converging World, Routledge.",
+    "D. S. Mehta (2006), Mass Communication and Journalism In India, Allied Publishers."
+  ],
+  "evaluation": [
+    "CAT / Quiz / Assignment / FAT"
+  ]
+}

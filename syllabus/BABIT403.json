@@ -1,0 +1,77 @@
+{
+  "code": "BABIT403",
+  "title": "Biological Data Analytics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BABIT306 - Systems Biology",
+  "objectives": [
+    "Understand the nature and structure of various biological datasets, including genomics, transcriptomics, phenomics, and health records",
+    "Apply machine learning and AI techniques to analyze complex biological datasets",
+    "Evaluate model performance using cross-validation, biological validation metrics, and domain-specific applications in medicine, plant biology, and health data"
+  ],
+  "outcomes": [
+    "Understand various biological datasets and their characteristics",
+    "Apply preprocessing and feature engineering techniques to high-dimensional biological data",
+    "Use machine learning algorithms to classify, cluster, and model biological datasets, and evaluate model performance using biological metrics",
+    "Implement deep learning techniques for sequence and image-based biological datasets",
+    "Design AI/ML pipelines for real-world biological problems, such as disease prediction, biomarker discovery, and precision medicine"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Microarray Data Analysis",
+      "hours": 8,
+      "topics": "Overview of microarray data and its applications in genomics and transcriptomics; Data normalization techniques: RMA, MAS5, quantile normalization; Differential expression analysis; Feature selection and dimensionality reduction (PCA, t-SNE); Supervised learning algorithms (e.g., SVM, Random Forest) for gene expression classification; Cluster analysis (k- means, hierarchical clustering) for gene expression patterns."
+    },
+    {
+      "n": 2,
+      "title": "Transcriptomics and Single-Cell RNA (scRNA) Data Analysis",
+      "hours": 9,
+      "topics": "Basics of transcriptomics data and scRNA sequencing; Data preprocessing for scRNA datasets: quality control, filtering, and normalization; Clustering techniques: hierarchical clustering, k-means, t-SNE, UMAP; Autoencoders for single-cell data; Differential gene expression analysis using DESeq2 and edgeR; Machine learning for gene expression pattern recognition in scRNA."
+    },
+    {
+      "n": 3,
+      "title": "Spatial Transcriptomics and Phenomic Data Analysis",
+      "hours": 10,
+      "topics": "Spatial transcriptomics and its applications in understanding tissue architecture ; Data analysis techniques: spatial correlation analysis; spatial clustering; and gene expression mapping; Phenomic data analysis: integrating high-throughput phenotypic data with genomics; AI methods for phenomics: regression models , support vector machines; CNN and deep learning for image-based phenotyping."
+    },
+    {
+      "n": 4,
+      "title": "Metabolomics, Health Records, and Histopathological Data",
+      "hours": 8,
+      "topics": "Metabolomics and its relevance in disease modeling; Data preprocessing for metabolomics: peak detection, alignment, normalization; Machine learning for metabolomics: clustering, classification, and biomarker discovery; Analysis of health records using AI for disease prediction and patient stratification; Histopathological data analysis: deep learning models (CNNs) for image classification (tumor identification, grading)."
+    },
+    {
+      "n": 5,
+      "title": "Plant Genomics and Multi Omics Integration",
+      "hours": 8,
+      "topics": "Plant genomics datasets and their applications; Data analysis techniques for plant genomics: genome-wide association studies (GWAS); trait prediction; multi-omics integration: combining genomic, transcriptomic, and phenomic data for plant Breeding; Machine learning for predicting plant traits and resistance to diseases."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Contemporary Topics"
+    }
+  ],
+  "textbooks": [
+    "Michael S. Glick, \"Bioinformatics Data Analysis\", Taylor and Francis, 2019",
+    "Gerald Quon, Rafael A. Irizarry,, \"Genomics Data Analysis\", CRC Press Taylor and Francis Group, 2020",
+    "Pierre Baldi and Soren Brurak, \"Bioinformatics: The machine learning approach\", MIT Press England, 2nd Edition, 1998"
+  ],
+  "references": [
+    "Bharath Ramsundar, Peter Eastman, Patrick Walters, Vijay Pande, \"Deep Learning for the Life Sciences \", O Reilly Media India, 1st Edition, 2019",
+    "Benjamin M. Bolstad, \"Statistical Genomics:Linkage, Mapping, and QTL Analysis\", Springer, 1st Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Presentaion"
+  ]
+}

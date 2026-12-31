@@ -1,0 +1,88 @@
+{
+  "code": "BHUM108L",
+  "title": "Urban Community Development",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Provides the basic understanding on urban society and its way of living",
+    "Orient the students about urban community issues",
+    "Sensitize the students to know about various supporting agencies and its initiatives for urban development."
+  ],
+  "outcomes": [
+    "Explain the concepts and approaches of urban community development.",
+    "Analyze the key issues of urban community.",
+    "Familiarize the administrative and local bodies structure, power and function of urban community.",
+    "Describe the core agencies in addressing various problems of urban community",
+    "Evaluate the policies and programmes of urban governance and development.",
+    "Develop professional awareness and learning on various developmental initiatives Implemented in community."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Urban Society",
+      "hours": 5,
+      "topics": "Urban Society: Concept – Characteristics. City:Meaning – Classification -Rural Urban linkages and contrast:Urban Community Development:Concept -Objectives and Historical background."
+    },
+    {
+      "n": 2,
+      "title": "Urbanization and Urban Living",
+      "hours": 5,
+      "topics": "Urbanisation: Concept – Definition- Theories of Urbanization. Urbanism: Characteristics - Urbanization trends in urbanization and Urban Development -Modernization and Urbanization."
+    },
+    {
+      "n": 3,
+      "title": "Urban Community Issues",
+      "hours": 7,
+      "topics": "Urban Poverty and Inequality – Unemployment-Housing - Water – Sanitation-Waste Management – Health - Education-Drug Addiction - Juvenile Delinquency."
+    },
+    {
+      "n": 4,
+      "title": "Urban Administration and Local Bodies",
+      "hours": 4,
+      "topics": "Town Panchayat – Municipalities – Corporations: Structures, Powers and Functions."
+    },
+    {
+      "n": 5,
+      "title": "Urban Development Agencies",
+      "hours": 7,
+      "topics": "Non-Governmental Organisations (NGOs) - Voluntary Organisations - State Industrial Development Corporations (SIDCs) - Public Works Department (PWD)- Housing and Urban Development Corporation (HUDCO) -Metropolitan Development Authorities - Slum Clearance Board."
+    },
+    {
+      "n": 6,
+      "title": "Urban Development Policies and Programs",
+      "hours": 8,
+      "topics": "Urban Development Policies: Urban Basic Services-Urban Development Policy in India- Urban Development Planning: Town and Country Planning Act, 1971. Urban Development Programmes: Five Year Plans and Urban Development-Urban Basic Services Programmes (UBSP), Jawaharlal Nehru National Urban Renewal Mission (JNNURM) - Nehru Rozgar Yojana (NRY) -Urban Renewal Programme - Problems in Implementation of Urban Community Development Programmes."
+    },
+    {
+      "n": 7,
+      "title": "Urban Growth and Challenges",
+      "hours": 7,
+      "topics": "Smart Cities and Development - Urban Environment and Pollutions – Globalization-Urban Reforms -Disaster Management –Displacement –Migration -Population Growth and its Impact (social and physical) -Suitable Approaches and Strategies."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Vanita Pandey (2021), Urban Sociology, Rawat Publication",
+    "Sidhartha.K (2019), Cities Urbanisation and Urban Systems New edition Kitab Mahal Daryaganj Delhi"
+  ],
+  "references": [
+    "Dr.Mohd Akhter Ali, M.Kamraju, Dr.Muzafar Ahmad Wani (2020), Urbanisation and Urban Systems, Rajesh Publication",
+    "Talja Blokland (2017), Community As Urban Practice, Edited by Talja Blokland, Polity Press",
+    "Zacchaeus Ogunnika (2017), Critical Issues in Community Development: An Introduction to Rural and Urban Sociology, Trafford Publishing",
+    "Pablo Shiladitya Bose (2015), Urban Development in India Global Indians in the Remaking of Kolkata, Routledge"
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Quizzes, Assignment, Final Assessment Test."
+  ]
+}

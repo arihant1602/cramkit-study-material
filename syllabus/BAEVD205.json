@@ -1,0 +1,117 @@
+{
+  "code": "BAEVD205",
+  "title": "VLSI Circuit Design",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAEVD102 Digital System Design",
+  "objectives": [
+    "Introduce the basic concepts and techniques of modern integrated circuit design.",
+    "Describe the fundamental principles underlying digital design using CMOS logic and analyze the performance characteristics of these digital circuits.",
+    "Verify that a design meets its functionality, timing constraints, both analytically and through computer-aided design tools."
+  ],
+  "outcomes": [
+    "Illustrate the stages of the VLSI design process, MOSFET characteristics, and the operation of CMOS inverters.",
+    "Demonstrate CMOS process technologies and the key layout design rules.",
+    "Interpret the DC transfer characteristics, power dissipation, CMOS logic families, sequential logic and timing analysis.",
+    "Demonstrate basic interconnects and memories.",
+    "Implement CMOS digital circuits, inverters, logic gates, memory cells, and arithmetic circuits."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "MOSFET Theory",
+      "hours": 9,
+      "topics": "VLSI Design Flow, Device Structure, Electrical behavior of MOS transistors, Capacitance- Voltage Characteristics and Non-ideal Effects; Effects of scaling on MOSFETs. CMOS Inverter and complex logic gates."
+    },
+    {
+      "n": 2,
+      "title": "CMOS Layout Design",
+      "hours": 9,
+      "topics": "CMOS Process Technologies: N-well, P-well, Latch-up in CMOS, Stick Diagram using Euler’s Theorem, Layout Design Rules. Layouts of complex logic gates."
+    },
+    {
+      "n": 3,
+      "title": "CMOS Performance analysis",
+      "hours": 8,
+      "topics": "MOS Inverter: DC Transfer Characteristics, Static and Dynamic Behavior, Delay Estimation, Logical Effort and Transistor Sizing, Static and Dynamic Power Dissipation."
+    },
+    {
+      "n": 4,
+      "title": "CMOS Combinational and Sequential Logic circuits",
+      "hours": 7,
+      "topics": "CMOS Logic Families: Pass Transistor Logic, Transmission Gates, Pseudo NMOS, Cascode Voltage Switch Logic and dynamic logic. CMOS Sequential Logic circuits: Latches and Flip Flops, Dynamic Flip Flops, Setup Time, Hold Time calculation."
+    },
+    {
+      "n": 5,
+      "title": "Interconnects and Memories",
+      "hours": 10,
+      "topics": "Interconnect Modeling: resistance, Capacitance, Interconnect Impact: Delay, crosstalk. Interconnect Engineering: Width, Spacing of layers and Repeaters. Introduction to Memory Systems, Read-Only Memory (ROM) Circuits, Static RAM (SRAM) Circuits, Dynamic RAM (DRAM) Circuits. Memory peripherals."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Parameter extraction for basic cell structure (NMOS and PMOS devices).\nAnalysis of MOS with width variation, body effect and estimation of channel length modulation",
+      "hours": 2
+    },
+    {
+      "text": "Design Layout of CMOS logic circuits and perform post-layout simulation.",
+      "hours": 4
+    },
+    {
+      "text": "Design and Analysis of CMOS inverter for arbitrary sizing. Estimation of Power, Delay, Noise Margin.\nImpact of load on performance metrics.",
+      "hours": 4
+    },
+    {
+      "text": "Analysis of CMOS inverter for given specification",
+      "hours": 2
+    },
+    {
+      "text": "Analysis of inverter chains using progressive sizing to improve delay performance",
+      "hours": 2
+    },
+    {
+      "text": "Design and Analysis of Universal gates in static CMOS logic",
+      "hours": 2
+    },
+    {
+      "text": "Design and Analysis of Combinational circuits (adder, decoder, mux, Barrel shifter)",
+      "hours": 2
+    },
+    {
+      "text": "Design and Analysis of Pass transistor and Transmission gate-based circuits",
+      "hours": 4
+    },
+    {
+      "text": "Design and Analysis of CMOS sequential circuits (Latches and Flip Flops) – Setup and hold time calculations.",
+      "hours": 4
+    },
+    {
+      "text": "Design a CMOS Memory cell (SRAM, DRAM).",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Neil H.Weste, Harris, A. Banerjee, \"CMOS VLSI Design, A circuits and System Perspective\", Pearson Education, 4th Edition, 2015",
+    "Jan M. Rabaey, Anantha Chadrakasan, Borivoje Nikolic, \"Digital Integrated Circuits: A Design Perspective\", Pearson Education, 2nd Edition, 2021"
+  ],
+  "references": [
+    "Yu, Shimeng., \"Semiconductor Memory Devices and Circuits.\", CRC Press, 1st Edition, 2022",
+    "Sung-Mo Kang, Yusuf Liblebici, Chulwoo Kim,, \"CMOS Digital Integrated Circuits: Analysis and Design\", Tata Mc Graw Hill, 4th Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

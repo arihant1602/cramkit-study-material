@@ -1,0 +1,85 @@
+{
+  "code": "BITE407L",
+  "title": "Quantum Computing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce quantum computing concepts and principles.",
+    "To provide comprehensive understanding and applications of quantum algorithms."
+  ],
+  "outcomes": [
+    "Analyze various quantum computing principles and properties.",
+    "Apply matrix algebra techniques for quantum algorithms.",
+    "Design Quantum gate and circuit operations",
+    "Distinguish classical and quantum information theory, and analyse the techniques for quantum algorithms",
+    "Apply and evaluate quantum algorithms."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 4,
+      "topics": "Introduction to Quantum Computing – Motivation - Difference between Classical and Quantum Computing - Reversible Computing - Probabilistic Computing - Quantum Properties: Wave Particle Duality – Superposition – Entanglement — Coherence – Measurement."
+    },
+    {
+      "n": 2,
+      "title": "Mathematics of Quantum Computing",
+      "hours": 6,
+      "topics": "Matrix Algebra: Basis Vectors and Orthogonality - Inner Product and Hilbert Spaces - Matrices and Tensors - Tensor Product of Vector Spaces - Dirac Notation - Density Operators - Probabilities and Measurements - Measurements in Bases."
+    },
+    {
+      "n": 3,
+      "title": "Quantum Computing Building Blocks",
+      "hours": 8,
+      "topics": "Qubits - Bra-Ket Notation - Multi-qubits States - Bloch Sphere Representation - Superposition of Qubits - Quantum Entanglement - Operations on Qubits Quantum Gates: NOT - Hadamard, T, CNOT, Toffoli, Z. - Quantum Measuring and Transforming using Gates - Design of Quantum Circuits."
+    },
+    {
+      "n": 4,
+      "title": "Quantum Information",
+      "hours": 6,
+      "topics": "Quantum State Machines - Comparison between Classical and Quantum Information Theory - Bell States - Quantum Teleportation - No Cloning Theorem - Quantum Key Distribution - Quantum Error Correction Codes."
+    },
+    {
+      "n": 5,
+      "title": "Techniques for Quantum Algorithms",
+      "hours": 6,
+      "topics": "Quantum Fourier Transform - Phase Kick-back - Quantum Phase Estimation - Quantum Walks."
+    },
+    {
+      "n": 6,
+      "title": "Quantum Algorithms",
+      "hours": 7,
+      "topics": "Deutsch-Jozsa Algorithm - Grover's Search Algorithm - Simmon's Periodicity Algorithm - Shor's Algorithm."
+    },
+    {
+      "n": 7,
+      "title": "Quantum Programming Models",
+      "hours": 6,
+      "topics": "Quantum Programming Languages - Development Libraries for Quantum Programs - Applications and Quantum Supremacy."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Bernhardt. C., 2019. Quantum computing for everyone. MIT Press."
+  ],
+  "references": [
+    "Hidary. J.D., 2019. Quantum Computing: An Applied Approach Springer.",
+    "Nielsen. M.A. and Chuang. [, 2010. Quantum computation and quantum information. Cambridge University Press.",
+    "Yanofsky. N.S. and Mannucci. M.A., 2008. Quantum computing for computer scientists. Cambridge University Press."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ],
+  "scanned": true
+}

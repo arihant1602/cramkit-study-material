@@ -1,0 +1,113 @@
+{
+  "code": "BCSE354E",
+  "title": "Information Security Management",
+  "credits": 2,
+  "weekly": {
+    "lecture": 1,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 15,
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce information security devices and their management",
+    "To provide the knowledge of installation, configuration and troubleshooting of information security devices",
+    "To make students familiarize on data and information management"
+  ],
+  "outcomes": [
+    "Understand and manage information security Devices",
+    "Configure and install information security devices",
+    "Organize a healthy, safe and secure working environment",
+    "Interpret the data/information in standard formats",
+    "Develop knowledge, skills and competence in information security"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Information Security Devices",
+      "hours": 2,
+      "topics": "Identify and Access Management (IdAM), Networks (Wired And Wireless) Devices, Endpoints/Edge Devices, Storage Devices, Servers, Infrastructure Devices (e.g. Routers, Firewall Services), Computer Assets, Servers And Storage Networks, Content management."
+    },
+    {
+      "n": 2,
+      "title": "Security Device Management",
+      "hours": 2,
+      "topics": "Different types of information security devices and their functions, Technical and configuration specifications, architecture concepts and design patterns and how these contribute to the security of design and devices."
+    },
+    {
+      "n": 3,
+      "title": "Device Configuration",
+      "hours": 2,
+      "topics": "Common issues in installing or configuring information security devices, Methods to resolve these issues, Methods of testing installed/configured information security devices."
+    },
+    {
+      "n": 4,
+      "title": "Team Work and Communication",
+      "hours": 2,
+      "topics": "Communicate with colleagues clearly, concisely and accurately, Work with colleagues to integrate their work effectively, Pass on essential information to colleagues in line with organizational requirements."
+    },
+    {
+      "n": 5,
+      "title": "Managing Health and Safety",
+      "hours": 2,
+      "topics": "Comply with organization’s current health, safety and security policies and procedures, Report any identified breaches in health, safety, and Security policies and procedures, Identify, report and correct any hazards, Organization’s emergency procedures, Identify and recommend opportunities for improving health, safety, and security."
+    },
+    {
+      "n": 6,
+      "title": "Data and Information Management",
+      "hours": 2,
+      "topics": "Fetching the data/information from reliable sources, checking that the data/information is accurate, complete and up-to-date, Rule-based analysis of the data/information, Insert the data/information into the agreed formats, Reporting unresolved anomalies in the data/information."
+    },
+    {
+      "n": 7,
+      "title": "Learning and Self Development",
+      "hours": 2,
+      "topics": "Identify accurately the knowledge and skills needed, Current level of knowledge, skills and competence and any learning and development needs, Plan of learning and development activities to address learning needs."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 1
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Install and configure information security devices"
+    },
+    {
+      "text": "Penetration Testing"
+    },
+    {
+      "text": "MySQL SQL Injection"
+    },
+    {
+      "text": "Intrusion Detection/Prevention"
+    },
+    {
+      "text": "Port Redirection and Tunneling"
+    },
+    {
+      "text": "Working with Commercial Tools like HP Web Inspect and IBM AppScan etc.,"
+    },
+    {
+      "text": "Explore Open Source tools like sqlmap, Nessus, Nmap etc"
+    }
+  ],
+  "textbooks": [
+    "Rhodes-Ousley, Mark. Information Security: The Complete Reference, Second Edition,. Information Security Management: Concepts and Practice. New York, McGraw-Hill, 2013.",
+    "Christopher J. Alberts, Audrey J. Dorofee , Managing Information Security Risks, Addison-Wesley Professional, 2004."
+  ],
+  "references": [
+    "Andrew Vladimirov Michajlowski, Konstantin, Andrew A. Vladimirov, Konstantin V. Gavrilenko, Assessing Information Security: Strategies, Tactics, Logic and Framework, IT Governance Ltd, O’Reilly 2010.",
+    "Christopher J. Alberts, Audrey J. Dorofee, Managing Information Security Risks, Addison-Wesley Professional, 2004.",
+    "Chuck Easttom, System Forensics Investigation and Response, Second Edition, Jones & Bartlett Learning, 2014.",
+    "David Kennedy, Jim O’Gorman, Devon Kearns, and Mati Aharoni, Metasploit The Penetration Tester’s Guide, No Starch Press, 2014.",
+    "Ref Links: https://www.iso.org/isoiec-27001-information-security.html https://www.sans.org/reading-room/whitepapers/threats/paper/34180 https://csrc.nist.gov/publications/detail/sp/800-40/version-20/archive/2005-11-16 https://www.sscnasscom.com/qualification-pack/SSC/Q0901/"
+  ],
+  "evaluation": [
+    "CAT, Quiz and FAT",
+    "CAT / FAT"
+  ]
+}

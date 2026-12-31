@@ -1,0 +1,75 @@
+{
+  "code": "BAMAT205",
+  "title": "Discrete Mathematics and Linear Algebra",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "Multivariable Calculus and Differential Equations",
+  "objectives": [
+    "To develop logical reasoning and problem-solving skills by understanding mathematical logic, inference theory, and predicate calculus for engineering applications.",
+    "To apply counting techniques, algebraic structures, and lattice theory to optimize combinatorial problems and system designs in engineering.",
+    "To utilize vector spaces, linear transformations, and inner product spaces for efficient representation, computation, and analysis in engineering modeling and simulations."
+  ],
+  "outcomes": [
+    "apply proof techniques in solving logical problems",
+    "solve engineering problems involving counting principles.",
+    "relate algebraic structures to enhance problem-solving techniques.",
+    "understand the concepts of vector space, subspaces and linear transformations.",
+    "apply vector normalization techniques to generate orthonormal basis."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Mathematical Logic",
+      "hours": 9,
+      "topics": "Statements and Notation-Connectives–Tautologies-Equivalence - Implications–Normal forms - The Theory of Inference for the Statement Calculus - Predicate Calculus – Inference Theory of the Predicate Calculus.\nApplications: Validity of Algorithms by Inference"
+    },
+    {
+      "n": 2,
+      "title": "Counting Techniques",
+      "hours": 8,
+      "topics": "Basics of counting-Pigeonhole principle- Permutations and combinations-Inclusion-exclusion principle-Recurrence relations - Solving recurrence relations-Generating functions. Applications: Analyzing Recursive Functions, Complexity of Algorithms"
+    },
+    {
+      "n": 3,
+      "title": "Algebraic Structures and Lattices",
+      "hours": 8,
+      "topics": "Groups – Subgroups – Lagrange’s Theorem Homomorphism –Properties- Partially Ordered Relations -Lattices as Posets – Hasse Diagram – Properties of Lattices. Boolean Algebra.\nApplications: Coding Theory -Error Correction and Detection in Communication."
+    },
+    {
+      "n": 4,
+      "title": "Vector Spaces and Linear Transformations",
+      "hours": 10,
+      "topics": "The Euclidean space 𝑅 Vector space and subspace, linear combination, span, linear 𝑛 dependence and independence, basis and dimension. Row space, column space, null space, and Rank-Nullity Theorem. Linear transformations – definition, properties, matrix representation, invertibility, and change of basis.\nApplications: Computer Graphics - Rotation, Scaling and Translations, JPEG & MPEG Compression."
+    },
+    {
+      "n": 5,
+      "title": "Inner Product Spaces",
+      "hours": 8,
+      "topics": "Dot and inner products, length of a vector, angle between vectors, and matrix representation of inner products. Gram-Schmidt orthogonalization, orthonormal basis. Quadratic forms and their nature – positive definite, negative definite, and indefinite forms. Applications: Modeling Signals with Orthonormal Basis, Computer Vision."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "J.P.Trembley and R. Manohar, Discrete Mathematical Structures with Applications to Computer Science, 2017, 35th Reprint, Tata Mc Graw Hill, New Delhi.",
+    "Stephen Andrilli and David Hecker, Elementary Linear Algebra, 5th Edition, Academic Press, 2016"
+  ],
+  "references": [
+    "Kenneth H. Rosen, Discrete Mathematics and its applications, 2019, 8th Edition, Tata McGraw Hill, Noida.",
+    "Gilbert Strang, Introduction to Linear Algebra, 2023, 6th Edition, Wellesley- Cambridge Press."
+  ],
+  "evaluation": [
+    "Quizzes, Assignments, CATs and FAT"
+  ]
+}

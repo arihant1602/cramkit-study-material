@@ -1,0 +1,75 @@
+{
+  "code": "BAECE339",
+  "title": "Fundamentals of Robotics and Automation",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To develop a foundational understanding of robotics and automation principles.",
+    "To illustrate the role and importance of various sensors and drive mechanisms in robotic systems",
+    "To enable students to comprehend robotic kinematics, path planning strategies, and trajectory generation methods."
+  ],
+  "outcomes": [
+    "Identify different categories of robots and provide an overview of their functions across a wide range of application domains.",
+    "Explain the operating principles of fundamental electrical, electronic, and other drive mechanisms utilized in robotic systems.",
+    "Differentiate among various types of sensors used in robotics and automation, and interpret their suitability for specific applications.",
+    "Develop mathematical representations of robotic systems and evaluate their kinematic characteristics.",
+    "Conceptualize and design robotic systems capable of operating in diverse environments, executing different motion types along multiple paths and trajectories"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Robotics and Automation",
+      "hours": 9,
+      "topics": "Introduction to Robotics, Classification and Types of Robots, Robot Mobility and Degrees of Freedom, Mobility in structured vs unstructured environments, Robot Components and Performance Characteristics, Industrial Robots and Automation Systems, Automatic assembly systems, Flexible Manufacturing Systems (FMS), CNC and PLC integration overview, Human-Robot Interaction (HRI) and Emerging Trends."
+    },
+    {
+      "n": 2,
+      "title": "Drives for Robotics",
+      "hours": 9,
+      "topics": "Introduction to Robotic Drives, Electric Drives for Robotics, DC Motor Drives, AC Motor Drives, Motor Drivers and Controllers: H-Bridge circuits, Motor driver ICs, Feedback mechanisms (encoders, tachometers), Introduction to PID control in motor drives, Hydraulic Drives, Pneumatic Drives, Advanced and Emerging Drive Technologies: Direct drive systems, Harmonic drives and gear reduction systems"
+    },
+    {
+      "n": 3,
+      "title": "Sensors and Vision Systems in Robotics",
+      "hours": 9,
+      "topics": "Introduction to Robotic Sensors, Tactile and Contact Sensors, Proximity and Range Sensors, Optical and Limit Switch Sensors Acoustic Sensors, Vision Sensor Systems: Components of machine vision systems, Image Processing and Analysis, Advanced Image Analysis Techniques: Image segmentation techniques (thresholding, edge detection, region-based methods) Feature extraction (edges, corners, blobs), Shape and pattern recognition, Object recognition basics, Overview of AI-based vision"
+    },
+    {
+      "n": 4,
+      "title": "Robot Kinematics and Dynamics",
+      "hours": 9,
+      "topics": "Introdcution to Robot Kinematics, Coordinate Systems and Transformations: Rotation matrices (2D and 3D), Translation vectors, Homogeneous Transformation Matrix, Forward Kinematics of Manipulators : Kinematic chain representation, Denavit-Hartenberg (D-H) convention,Inverse Kinematics, Differential Kinematics and Jacobian,Introduction to Robot Dynamics : overview on Newton-Euler formulation, Lagrangian formulation"
+    },
+    {
+      "n": 5,
+      "title": "Robot Path Planning Programming and Applications",
+      "hours": 7,
+      "topics": "Types of trajectories, trajectory planning and avoidance of obstacles, path planning, skew motion, joint integrated motion and straight-line motion., Robot programming: ROS2, languages and software packages MATLAB/Simulink, RoboDK, Applications of robotics in diverse sectors, including industrial automation, humanoid robots, medical robotics, underwater robots, and aerial drones"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues and Case Studies",
+      "hours": 2,
+      "topics": "Contemporary Issues in Robotics"
+    }
+  ],
+  "textbooks": [
+    "John J. Craig, \" Introduction to Robotics: Mechanics and Control \", Pearson Education Ltd, 5th Edition, 2020",
+    "W. Bolton, \" Mechatronics: Electronic Control Systems in Mechanical and Electrical Engineering \", Pearson Education Ltd, 7th Edition, 2021"
+  ],
+  "references": [
+    "Ramkumar Gandhinathan, Lentin Joseph, \"ROS Robotics Projects-Build and Control Robots Powered by the Robot Operating System, Machine Learning, and Virtual Reality\", Packt Publishing , 2nd Edition, 2019",
+    "Hutchinson, S., Spong, M. W., Vidyasagar, M.2020, , \"Robot Modeling and Control\", Wiley publications United Kingdom, 2nd Edition, 2020",
+    "Kevin M. Lynch, Frank C. Park, , 2017, , \"Modern Robotics- Mechanics, Planning, and Control\", Cambridge University Press, 1st Edition, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Course Based Design Project, Case Study"
+  ]
+}

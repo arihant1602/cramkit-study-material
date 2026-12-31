@@ -1,0 +1,90 @@
+{
+  "code": "BMEE309L",
+  "title": "Lean Manufacturing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide practical level understanding of the key elements of lean production systems.",
+    "To impart knowledge on systematic approach for implementing value stream mapping.",
+    "To inculcate the practice of operational excellence through Toyoto’s way."
+  ],
+  "outcomes": [
+    "Identify key requirements and concepts in lean production system.",
+    "Apply the stability and standardized work systems.",
+    "Demonstrate the JIT and Jidoka and implement Lean culture.",
+    "Map the value chain, predict the value addition and apply the value stream.",
+    "Implement the 14 principles of Toyoto’s operational excellence."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Lean Production System",
+      "hours": 5,
+      "topics": "Birth of lean production: Types of production systems-Craft Production-Mass Production- Ford System, Growing Dysfunction, Birth of lean production, Virtue of necessity, Lean revolution at Toyota.\nLean production system: Why lean production? Systems and Systems thinking, Basic image of lean production, Customer focus, Muda, Mura, Muri."
+    },
+    {
+      "n": 2,
+      "title": "Stability and Standardized work",
+      "hours": 7,
+      "topics": "Stability: Standards in lean system, 5S system, Total Productive Maintenance. Standardized work: Lean thinking, Why standardized work? Elements of standardized work, Charts Used to Defne Standardized Work, Manpower reduction, Overall efficiency versus Individual efficiency, Standardized Work and Kaizen, Common layouts."
+    },
+    {
+      "n": 3,
+      "title": "Just-in-Time Production",
+      "hours": 7,
+      "topics": "Why JIT, Principles of JIT, JIT system, Kanban, Kanban rules, Expanded role of conveyance, Production levelling, Three types of pull systems, Value stream mapping. Jidoka Concept: Development of Jidoka concept, Why Jidoka, Poka-Yoke, Inspection systems and zone control, using Poka-Yokes and Implementing Jidoka"
+    },
+    {
+      "n": 4,
+      "title": "Involvement, Hoshin planning, and Culture",
+      "hours": 6,
+      "topics": "Involvement: Why involvement? Terrible waste of humanity, Activities supporting involvement, Kaizen circle activity, Practical kaizen training, Suggestion programs. Hoshin planning: What is planning? Why plan? Problems with planning, Hoshin planning, Hoshin planning system, Four phases of hoshin planning.\nThe culture of Lean Production: What is lean culture? How does lean culture feel?"
+    },
+    {
+      "n": 5,
+      "title": "Value Stream Management Process",
+      "hours": 6,
+      "topics": "Why Use Value Stream Management? Attributes of Value Stream Management, Commit to Lean: Management Push or Worker Pull? Key Management Activities, Invest in Your People, Short-Term Pains and Long-Term Gains, Implementing Lean Transforms a Business Culture, Commitment checklist.\nChoose the Value Stream: What Is a Value Stream? Selecting Value Streams for Improvement, Additional Considerations for Value Stream Selection. Learn about Lean: Training and Doing, Key Concepts of Lean, Three Stages of Lean Application, Identify Non-Lean Conditions"
+    },
+    {
+      "n": 6,
+      "title": "Value Stream Mapping",
+      "hours": 6,
+      "topics": "Map the Current State: Value Stream Mapping, How to Map the Current State, Case Study.\nIdentify Lean Metrics: Fundamentals, Steps for Identifying Lean Metrics, Premiere Manufacturing Case Study, Help Identify Wastes, Lean Manufacturing Assessment. Map the Future State: Focus on three stages - Customer demand - Continuous flow - Leveling.\nCreate and Implement Kaizen Plans: Value Stream “Kaizen” Events, Planning Recap, Prepare for Implementation, Recommendations."
+    },
+    {
+      "n": 7,
+      "title": "The world-class power of the Toyota way",
+      "hours": 6,
+      "topics": "The Toyota Way: using operational excellence as a Strategic Weapon, A storied history: How Toyota became the World’s Best Manufacturer, 14 principles of Toyota way (Part 1 Philosophy: long-term systems thinking; Part 2 Process: struggle to flow value to each customer; Part 3 People: respect, challenge, and grow your people and partners toward a vision of excellence; Part 4 Problem Solving: think and act scientifically to improve toward a desired future, Part 5 Conclusion: Be thoughtful and evolve your enterprise)."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Pascal Dennis, Lean Production Simplified: A Plain-Language Guide to the World's Most Powerful Production System, 2015, Third Edition, CRC Press-Taylor & Francis, UK.",
+    "Don Tapping, Tom Luyster and Tom Shuker, Value Stream Management: Eight Steps to Planning, Mapping, and Sustaining Lean Improvements, Productivity Press, New York, 2002",
+    "Jeffrey K. Liker, The Toyota Way: 14 management principles from the world’s greatest manufacturer, 2021, Second edition, MaGraw-Hill Edition."
+  ],
+  "references": [
+    "Masaaki Imai, Gemba Kaizen: A Commonsense, Low-Cost Approach to Management, 1997, MaGraw-Hill.",
+    "James P. Womack and Daniel T. Jones, Lean Thinking: Banish Waste & Create Wealth in Your Corporation, 2001, Revised Edition, Simon & Shuster.",
+    "Mike Rother, Learning to See: Value Stream Mapping to Create Value & Eliminate MUDA, 2003, Lean Enterprise Institute.",
+    "Jeffrey K Liker and Divid Meier, The Toyota Way Field Book: A Practical Guide for Implementing Toyota’s 4Ps, 2006, Tata MaGraw-Hill Edition.",
+    "John Allen, Charles Robinson and David Stewart, Lean Manufacturing: A Plant Floor Guide, 2001, Society of Manufacturing Engineers, Michigan.",
+    "Mike Rother, “Toyota Kata: Managing People for Improvement, Adaptiveness, and Superior Results”, 2010, Tata MaGraw-Hill Edition."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "code": "BHUM223L",
+  "title": "Options, Futures and other Derivatives",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To identify the basic principles of Derivatives Market",
+    "To define the nature of risk and identify hedging strategies",
+    "To describe the principles of risk management and the role of the risk manager"
+  ],
+  "outcomes": [
+    "Examine the role of Risk Manager in the Financial Planning Process.",
+    "Analyze and evaluate various risk exposures.",
+    "Compare and contrast the different types of derivatives.",
+    "Identify the different types of options.",
+    "Critically evaluate Option Pricing Mechanism.",
+    "Explain the concept of commodity derivatives."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Financial Risks – An Overview",
+      "hours": 7,
+      "topics": "Financial Risk - Types - Market Risk - Credit Risk - Liquidity Risks - Operational Risk - Commodity Price Risk - Trading Risk - Portfolio Risk. Global Financial Crises and Risk Management – Hedging - Tools and Techniques."
+    },
+    {
+      "n": 2,
+      "title": "Derivatives",
+      "hours": 6,
+      "topics": "Derivatives – definition - classification. Risk - risk management. Futures Vs. forwards, Over the Counter (OTC) Vs. exchange traded contracts. Futures and options on stocks, indices, commodities, exchange rates etc., understanding quotes."
+    },
+    {
+      "n": 3,
+      "title": "Futures and Forwards",
+      "hours": 6,
+      "topics": "Futures: Specification-spot, forward and future relationship convergence – delivery and settlement. Margi-margin call. Hedging strategies using futures. Determination of forward and future prices."
+    },
+    {
+      "n": 4,
+      "title": "Options",
+      "hours": 7,
+      "topics": "Options: Mechanics of option market - option properties – Put, Call, American and European options. Put - Call parity - underlying asset. Option pricing model: Black- Scholes option pricing model assumptions - theoretical Vs market price – volatility - historical and implied volatility- volatility estimation - volatility smile. Option Greeks: Delta - delta hedging – theta – Gamma - Vega-Rho - relationship between them."
+    },
+    {
+      "n": 5,
+      "title": "Option Trading Strategies",
+      "hours": 5,
+      "topics": "Single option strategies - Multiple option strategies – Neutral and Volatility based strategies."
+    },
+    {
+      "n": 6,
+      "title": "Credit Derivatives",
+      "hours": 5,
+      "topics": "Credit derivatives: Credit risk - credit default swap – Asset backed Securities – collateralized securities. Swaps: LIBOR – interest rate swaps - currency swaps-total return swaps – other types."
+    },
+    {
+      "n": 7,
+      "title": "Commodity Derivatives",
+      "hours": 7,
+      "topics": "Commodity derivatives: Commodity market – commodity price risk – futures and options on commodities – hedging using commodity derivatives."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Hull, John.C and Shankarshan Basu (2022), Options, Futures and other Derivatives, Pearson, 11th Edition",
+    "Don M Chance, Robert Brooks and Sanjay Dhamija (2019), An Introduction to Derivatives and Risk Management, Cengage India, 10th Edition."
+  ],
+  "references": [
+    "John Hull (2012), Risk Management and Financial Institutions, Wiley.",
+    "Robert A. Strong (2016), Derivatives An Introduction Second Edition, South- Western."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT"
+  ]
+}

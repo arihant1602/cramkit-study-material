@@ -1,0 +1,81 @@
+{
+  "code": "BEEE201L",
+  "title": "Electronic Materials",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Familiarize the relevant concepts, principles and characteristics of electronic materials.",
+    "Understand and comprehend the various laws and mechanisms of semiconductor, dielectric and magnetic materials.",
+    "Analyze and compare the unique properties, characteristics and applications of materials in electronic devices."
+  ],
+  "outcomes": [
+    "Understand the fundamental physics of electronic materials.",
+    "Classify and interpret various types of current carrying mechanisms in semiconductor materials.",
+    "Comprehend the categories of magnetic materials and its characteristics.",
+    "Analyze the various types of dielectric materials based on the nature of electric field.",
+    "Distinguish and examine the various optical properties of materials."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Physics of Materials",
+      "hours": 6,
+      "topics": "Atomic structure and atomic number, electron spin and Pauli’s exclusion principle, bonding and types of solids, concepts of Fermi level, energy bands in solids; Classification of materials - metals, semiconductors and insulators; Potential barrier problems, crystal directions and planes, crystal properties, defects and vacancies."
+    },
+    {
+      "n": 2,
+      "title": "Semiconductor Materials",
+      "hours": 10,
+      "topics": "Classification of semiconductors, doping of semiconductor, temperature dependence, metal-semiconductor junction; Carrier concentration, carrier generation and recombination, Carrier actions, diffusion and conduction equations, continuity equation; Organic semiconductor; Direct and indirect band gaps, optical absorption, Piezo-resistivity; Applications of semiconductor materials: PN junction diodes, BJT, JFET, MOSFET."
+    },
+    {
+      "n": 3,
+      "title": "Magnetic Materials",
+      "hours": 6,
+      "topics": "Classification of magnetic materials, concept of ferromagnetism, saturation magnetization, Curie and Neel temperature; Temperature dependence of conductivity materials; Magnetostriction, magnetic anisotropy, spin-orbit interaction; Superconductivity."
+    },
+    {
+      "n": 4,
+      "title": "Dielectric Materials and Insulation",
+      "hours": 8,
+      "topics": "Requirements of insulating materials: Electrical and molecular properties, dependence of permittivity on temperature, pressure & humidity; Dipole moment and electronic polarization, Clausius-Mossotti equation, polarization mechanisms; Behaviour of dielectrics under static and alternating fields; Frequency dependence; Complex dielectric constants and dielectric loss, bipolar relaxation and characteristics."
+    },
+    {
+      "n": 5,
+      "title": "Optical Properties of Materials",
+      "hours": 8,
+      "topics": "Light propagation in a homogeneous medium, refractive index, group velocity and group index, complex refractive index and light absorption; Light scattering, attenuation in optical fibers; Luminescence, phosphors, Light Emitting Diode (LED), Liquid Colour Display (LCD), electro optic effects."
+    },
+    {
+      "n": 6,
+      "title": "Semiconductor Nanomaterials",
+      "hours": 5,
+      "topics": "Flexible energy storage devices, flexible chemical sensors, flexible solar cells"
+    },
+    {
+      "n": 7,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "S.0. Kasap, Principles of Electronic Materials and Devices, 2018, 4th Edition, McGraw Hill Education",
+    "Yugang Sung, John A Rogers, William Andrew, Semiconductor Nanomaterials for Flexible Technologies: From Photovoltaics and Electronics to Sensors and Energy Storage/ Harvesting Devices, 2010, 1st Edition, Elsevier"
+  ],
+  "references": [
+    "T.K. Basak, Electrical Engineering Materials, 2012, 1st Edition, New Academic Science Limited",
+    "Rolf E. Hummel,Electronic Properties of Materials, 2001, 3rd Edition, Springer",
+    "C. S. Indulkar, S. Thiruvengadam, An Introduction to Electrical Engineering Materials,2011, 6th Edition, S. Chand & Company"
+  ],
+  "evaluation": [
+    "CAT, Digital Assignments, Quiz and FAT"
+  ],
+  "scanned": true
+}

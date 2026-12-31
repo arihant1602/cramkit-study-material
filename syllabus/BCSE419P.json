@@ -1,0 +1,88 @@
+{
+  "code": "BCSE419P",
+  "title": "Speech and Language Processing Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "Be competent with fundamental concepts for natural language processing and automatic speech recognition",
+    "To understand technologies involved in developing speech and language applications.",
+    "To demonstrate the use of deep learning for building applications in speech and natural language processing"
+  ],
+  "outcomes": [
+    "Describe the importance of different NLP modules in text processioning and fundamentals of speech production",
+    "Describe ways to represent speech and text",
+    "Demonstrate the working of sequence models for text",
+    "Use signal processing techniques to analyze/represent the speech signal",
+    "Execute trials of speech/language systems"
+  ],
+  "experiments": [
+    {
+      "text": "Installing various packages for text and Speech Processing: NLTK, Spacy, Speech Recognition etc.",
+      "hours": 3
+    },
+    {
+      "text": "POS Tagging and Parsing using various python packages",
+      "hours": 2
+    },
+    {
+      "text": "Implementation of BOW, topic models for text representation and classification",
+      "hours": 2
+    },
+    {
+      "text": "Implementing N-gram language models for next word prediction",
+      "hours": 2
+    },
+    {
+      "text": "Implementing Word embedding based text classification",
+      "hours": 2
+    },
+    {
+      "text": "Implementing CNN for sentiment analysis",
+      "hours": 2
+    },
+    {
+      "text": "Implementing RNN for Named Entity recognition",
+      "hours": 2
+    },
+    {
+      "text": "Implementing text summarization using deep learning",
+      "hours": 2
+    },
+    {
+      "text": "Implementing chatbot using deep learning",
+      "hours": 2
+    },
+    {
+      "text": "Implementing machine translation using encoder -decoder models",
+      "hours": 2
+    },
+    {
+      "text": "Developing speech recognition system to recognize voice commands",
+      "hours": 3
+    },
+    {
+      "text": "Developing speech recognition system to recognize continuous speech",
+      "hours": 3
+    },
+    {
+      "text": "Implementing CNN based speech recognition using mel spectal images",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Build st Edition, O'Reilly Media."
+  ],
+  "references": [
+    "st\nNo Starch Press."
+  ],
+  "evaluation": [
+    "CAT / Mid-Term Lab/ FAT"
+  ]
+}

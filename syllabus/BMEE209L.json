@@ -1,0 +1,88 @@
+{
+  "code": "BMEE209L",
+  "title": "Materials Science and Engineering",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BPHY101L, BPHY101P, BCHY101L, BCHY101P",
+  "objectives": [
+    "To impart knowledge on the correlation between structure-property of materials.",
+    "To provide knowledge on mechanical properties of materials and strengthening mechanisms.",
+    "To give insight into advanced materials such as polymers, ceramics and composites and their applications."
+  ],
+  "outcomes": [
+    "Compare different structures based on the atomic arrangement.",
+    "Examine various phases of metals and alloys using phase diagrams.",
+    "Assess the mechanical behaviour of materials according to the standards.",
+    "Recommend suitable heat treatment and surface hardening processes.",
+    "Propose the suitable material based on the structure-property relationships."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals to Materials engineering",
+      "hours": 3,
+      "topics": "Historical perspective of materials, materials science, Materials engineering, Materials classification, Materials tetrahedron, Engineering requirement of advanced materials and smart materials – Diversified applications."
+    },
+    {
+      "n": 2,
+      "title": "Crystallography and Defects",
+      "hours": 6,
+      "topics": "Fundamental Concepts, Crystal geometry, Unit Cell, Classification of Lattices – Bravais Lattice - Point coordinates, Crystallographic Directions and Planes, Weiss zone law applications - Single and Poly crystalline materials, Non-crystalline/Amorphous Materials. Crystal Structure of Metals, Ceramics and Polymers, Defects in crystals – point defects, line defects (dislocations), Characteristics of Dislocations, Slip Systems, Slip in Single Crystal, Deformation by Twining, surface defects and volume defects, Microscopic examination."
+    },
+    {
+      "n": 3,
+      "title": "Solidification, Diffusion and Phase Transformation",
+      "hours": 8,
+      "topics": "Nucleation - Homogeneous and Heterogeneous Nucleation- Growth of crystals- Planar growth – dendritic growth. Diffusion: Introduction – Fick’s Law of Diffusion - Diffusion Mechanisms, Steady state and non-steady state diffusion. Basics of phase diagram, Gibb’s phase rule, Lever rule, Unary phase Diagrams, Binary Isomorphous and Eutectic Systems, Interpretation of Phase Diagram, Iron – iron carbide phase diagram – Slow cooling of hypo and hyper eutectoid steels, Phase transformations in steels and cast iron."
+    },
+    {
+      "n": 4,
+      "title": "Mechanical behaviour of Materials",
+      "hours": 7,
+      "topics": "Hardness Testing of Materials, Tensile properties of the materials, Effect of strain rate, Impact Testing, Fracture of Metals – Ductile Fracture, Brittle Fracture, Ductile to Brittle Transition Temperature (DBTT), Fatigue – Endurance limit, Fatigue test, S-N curves, factors affecting fatigue, structural changes accompanying fatigue; Creep and stress rupture– mechanism of creep – stages of creep and creep test, Mechanisms of Strengthening in Metals and alloys."
+    },
+    {
+      "n": 5,
+      "title": "Heat Treatment",
+      "hours": 7,
+      "topics": "Isothermal Transformation diagrams and Continuous Cooing Transformation diagram. Principles of heat treatment, Annealing, Concept of Recovery, Recrystallization and Grain Growth, Normalizing, Hardening, Tempering, Solutionizing, Ageing, Special heat treatment processes: Austemepering, Martempering, Ausforming, Hardenability of steel, Microstructure changes during heat treatment.\nSurface hardening processes - Carburizing – Nitriding – Cyaniding and carbo-nitriding, Induction and flame hardening, Laser and Electron beam hardening."
+    },
+    {
+      "n": 6,
+      "title": "Metallic Materials",
+      "hours": 6,
+      "topics": "Steels – Types of Steels, Effect of alloying elements on structure and properties of steels, Alloy Steel – Tool and Die Steel, Stainless steel, Speciality steel, Cast iron- White, Grey, Malleable and Nodular - Properties and application of cast irons. Non-ferrous Alloys, Aluminium, copper, Nickel, Magnesium and Titanium."
+    },
+    {
+      "n": 7,
+      "title": "Non-metallic and Composite Materials & Economic, Environmental, and societal issues in materials Science and",
+      "hours": 6,
+      "topics": "Engineering\nCeramics: types, properties and application of ceramics; Glass: classification of glass, properties and application of glass; Polymer: classification of polymers - properties and application of polymers; Fibers: Natural Fibers/Synthetic Fibers; Composites: Classification of Composite Materials, Properties and Application of Composite Materials."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "William D. Callister Jr., David G. Rethwisch, Callister's Materials Science and Engineering, 2018, 10th edition, John Wiley & Sons, Inc., United states.",
+    "William F Smith, Javad Hasemi and Ravi Prakash, Materials science and Engineering, 2017, 5th edition, McGraw Hill Publications."
+  ],
+  "references": [
+    "Michael F. Ashby, Materials Selection in Mechanical Design, 2016, 5th edition, Elsevier Butterworth-Heinemann.",
+    "Donald R. Askeland, Science and Engineering of Materials, SI Edition, 2015, 7th edition, Springer, Boston, MA.",
+    "Raghavan V, Materials Science and Engineering, 2015, 6th edition, Prentice Hall India Learning Private Limited, United Kingdom.",
+    "Sidney Avner, Introduction to Physical Metallurgy, 2017, 2nd edition, McGraw Hill Education"
+  ],
+  "evaluation": [
+    "CAT / Written assignment / Quiz / FAT"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "code": "BAITE401",
+  "title": "Graph Data Science and Network Analysis",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To explore the fundamentals of graph data science and network analysis",
+    "To impart the concepts of social network graph analysis",
+    "To apply graph-based machine learning algorithms to perform predictive and analytic tasks"
+  ],
+  "outcomes": [
+    "Gain fundamental knowledge on graph data science and network analysis",
+    "Demonstrate exploratory graph analysis by experimenting with Cypher Query Language",
+    "Understand social network graph analysis",
+    "Construct co-occurrence and nearest neighbor similarity network",
+    "Impart the concepts of graph machine learning based algorithms",
+    "NA"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Graph Data Science and Network Analysis",
+      "hours": 9,
+      "topics": "Graphs and network science - Introduction - Understanding data through the relationship - Spotting of graph - Shaped problem - Self referencing relationship - Path finding networks - Bipartite graph - Complex networks - Network structure - Graph Terminology - Network representations - Designing the first labeled- property graph model - Extracting knowledge from text."
+    },
+    {
+      "n": 2,
+      "title": "Exploratory Graph Analysis",
+      "hours": 8,
+      "topics": "Cypher Query Language - Clauses - Importing CSV files with cypher - Exploratory Graph Analysis - Exploring social media network - Aggregating data with Cypher Query language - Filtering graph patterns - Counting sub queries - Multiple aggregation in sequence."
+    },
+    {
+      "n": 3,
+      "title": "Social Network Graph Analysis",
+      "hours": 9,
+      "topics": "Follower Network - Introduction to graph data science libraries - Network Characterization - Identifying central nodes - Projecting mono partite Networks - Translating an indirect multi-hop path into a direct relationship - Retweet network characterization - Identifying the most influential content creators - Projecting on bi-partite networks."
+    },
+    {
+      "n": 4,
+      "title": "Co-Occurrence Networks and Nearest Neighbor Similarity Network",
+      "hours": 8,
+      "topics": "Extracting hashtags from tweets - Constructing the Co-Occurrence network - Jaccard similarity co-efficient - Node similarity algorithm - Characterization of the co-occurrence network - Node degree centrality - Weakly connected components - Community detection with the label propagation algorithm - Dropping the projected in-memory graphs."
+    },
+    {
+      "n": 5,
+      "title": "Graph Neural Network",
+      "hours": 9,
+      "topics": "General Graph Neural Network Frameworks - A General Framework for Node- Focused Tasks - A General Framework for Graph - Focused tasks - Graph filters - Spectral-based graph filters - Spatial based graph filters - Graph Polling - Flat Graph Polling - Hierarchical Graph Polling - Parameter learning for node classification - Parameter learning for Graph Classification"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Toma Bratanic, \"Graph Algorithms for Data Science: With Examples in NEO4J\", Manning Publications, 1st Edition, 2024",
+    "Ma, Y. and Tang, J, \"Deep learning on graphs\", Cambridge University Press, 1st Edition, 2021"
+  ],
+  "references": [
+    "Jure Leskovec, Anand Rajaraman, Jeffrey D. Ullman, \"Mining of Massive Datasets\", Cambridge university press, 1st Edition, 2020",
+    "Timothy Eastridge, \"Graph Data Science with Python and Neo4j\", Orange Education Pvt Limited Publications, 1st Edition, 2024"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion"
+  ]
+}

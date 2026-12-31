@@ -1,0 +1,79 @@
+{
+  "code": "BMEE201L",
+  "title": "Engineering Mechanics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To enable students to apply fundamental laws and basic concepts of rigid body mechanics to solve problems of bodies under rest or in motion.",
+    "To enable the students to apply conditions of static equilibrium to analyse physical systems.",
+    "To compute the properties of areas and bodies."
+  ],
+  "outcomes": [
+    "Compute the resultant and analyse equilibrium (without and with friction) of system of forces acting on particles and rigid bodies in plane and space.",
+    "Predict the support-reactions and the internal forces of the members of trusses and frames.",
+    "Apply transfer theorems to determine properties of various sections.",
+    "Calculate motion parameters of particles and rigid bodies."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Statics of Particles",
+      "hours": 5,
+      "topics": "Fundamental concepts and principles - Resolution of a force -Resultant of forces in a plane- Equilibrium of a particle in a plane; Addition of concurrent forces in space- Equilibrium of a particle in space."
+    },
+    {
+      "n": 2,
+      "title": "Statics of Rigid Bodies",
+      "hours": 7,
+      "topics": "Equivalent systems of forces- Principle of Transmissibility - Moment of a force about a point and an axis- Couples and force-couple systems- Equilibrium of rigid bodies in two and three dimensions- Types of beams, supports and reactions; Principle of virtual work – System of connected rigid bodies."
+    },
+    {
+      "n": 3,
+      "title": "Analysis of Structures",
+      "hours": 5,
+      "topics": "Analysis of plane trusses - Method of joints and method of sections- Frames"
+    },
+    {
+      "n": 4,
+      "title": "Friction",
+      "hours": 5,
+      "topics": "The laws of dry friction – Coefficients of Friction- Angles of Friction- Types of Friction Problems - Wedges and Ladder friction- Belt friction."
+    },
+    {
+      "n": 5,
+      "title": "Properties of Surfaces and Solids",
+      "hours": 7,
+      "topics": "First moments of areas and lines- Centroids of composite areas and lines- - Theorems of Pappus-Guldinus- Second moment of area- Parallel axis theorem- Rectangular and Polar Moments of inertia of composite areas- Radius of Gyration- Product of Inertia- Principal Axes and Principal Moments of Inertia- Mass moments of inertia of thin plates."
+    },
+    {
+      "n": 6,
+      "title": "Dynamics of Particles",
+      "hours": 8,
+      "topics": "Kinematics of Particles: Displacement, Velocity and Acceleration – Rectilinear motion — Curvilinear motion – Tangential and Normal components – Radial and Transverse components.\nKinetics of Particles: Newton’s Second Law- Energy and Momentum Methods-Principle of Work and Energy-Principle of Impulse and Momentum- Direct Central Impact"
+    },
+    {
+      "n": 7,
+      "title": "Dynamics of Rigid Bodies",
+      "hours": 8,
+      "topics": "Kinematics of rigid bodies: Translation and fixed-axis rotation- General plane motion: velocity- Instantaneous centre of rotation- General plane motion: acceleration. Kinetics of rigid bodies:Equations of motion -Angular momentum- Plane motion of a rigid body- Principle of work and energy for rigid bodies- Principle of impulse and momentum for rigid bodies."
+    }
+  ],
+  "textbooks": [
+    "Beer, Johnston, Cornwell, David Mazurek, and Sanghi, Vector Mechanics for Engineers: Statics and Dynamics, 12th Edition, McGraw-Companies, Inc., New York, 2019."
+  ],
+  "references": [
+    "Russell C Hibbeler, Engineering Mechanics: Statics and Dynamics (14th Edition), Pearson Education Inc., Prentice Hall, 2016.",
+    "Meriam J.L and Kraige L.G., Engineering Mechanics, Volume - Statics, Volume Il - Dynamics, 9th Edition, John Wiley & Sons, New York, 2018."
+  ],
+  "evaluation": [
+    "CAT, Assignment , Quiz and FAT"
+  ],
+  "scanned": true
+}

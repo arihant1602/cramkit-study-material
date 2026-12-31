@@ -1,0 +1,83 @@
+{
+  "code": "BSTS302P",
+  "title": "Advanced Competitive Coding – II",
+  "credits": 1.5,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 3
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To deploy algorithms in real time applications.",
+    "To develop the step by step approach in solving problems with the help programming techniques of data structures."
+  ],
+  "outcomes": [
+    "Identify List, Stack based algorithms for solving real world problems.",
+    "Illustrate various techniques for searching, sorting and hashing",
+    "Understand and implement Dynamic Programming.",
+    "Design new algorithms or modify existing algorithms for new application."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Linked list",
+      "hours": 6,
+      "topics": "Loop Detection, Sort the bitonic DLL, Segregate even & odd nodes in a LL, Merge sort for DLL, Minimum Stack, The Celebrity problem."
+    },
+    {
+      "n": 2,
+      "title": "Stack and Queue",
+      "hours": 6,
+      "topics": "Iterative Tower of Hanoi, Stock Span problem, Priority Queue using DLL, Sort without extra Space, Max Sliding Window Stack permutations"
+    },
+    {
+      "n": 3,
+      "title": "Trees",
+      "hours": 6,
+      "topics": "Recover the BST, Views of tree, Vertical order traversal, Boundary traversal."
+    },
+    {
+      "n": 4,
+      "title": "Graphs",
+      "hours": 3,
+      "topics": "BFS, DFS, Dial's Algorithm, Bellman-Ford Algorithm"
+    },
+    {
+      "n": 5,
+      "title": "Heaps",
+      "hours": 3,
+      "topics": "Topological Sort, Heap Sort, Binomial heap, K-array heap Winner tree."
+    },
+    {
+      "n": 6,
+      "title": "Maps, Sets and Hashing",
+      "hours": 6,
+      "topics": "HashMap to TreeMap, Types of Sets , Distributing items when a person cannot take more than two items of same type"
+    },
+    {
+      "n": 7,
+      "title": "Dynamic Programming",
+      "hours": 9,
+      "topics": "Longest Common Subsequence, Longest Increasing Subsequence, Longest Bitonic Subsequence, Longest Palindromic Subsequence, Subset sum problem, 0-1 Knapsack, Traveling Salesman, Coin Change, Shortest Common Super sequence, Levenshtein Distance problem , Rod Cutting problem, Wildcard pattern matching, Pots of gold game"
+    },
+    {
+      "n": 8,
+      "title": "Product Company Specific Interview Preparation -2",
+      "hours": 6,
+      "topics": "Operating Systems, Data Base Management Systems, Relational Data Base Management Systems."
+    }
+  ],
+  "textbooks": [
+    "Mark Allen Weiss, “Data structures and algorithm analysis in C++”, 2019, 4th Edition, Pearson Education."
+  ],
+  "references": [
+    "J.P. Tremblay and P.G. Sorenson, “An Introduction to Data Structures with applications”, 2017, Second Edition, Tata Mc Graw Hill.",
+    "Richard M. Reese, Jennifer L. Reese, Alexey Grigorev, Java: Data Science Made Easy, 2019 Pocket Publishing."
+  ],
+  "evaluation": [
+    "Written Assignment, Quiz, Project & FAT."
+  ]
+}

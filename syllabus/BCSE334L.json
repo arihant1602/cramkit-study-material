@@ -1,0 +1,85 @@
+{
+  "code": "BCSE334L",
+  "title": "Predictive Analytics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Learn the fundamental principles of analytics for business and learn how to Visualize and explore data to better understand relationships among variables.",
+    "To understand the techniques of modeling and examine how predictive analytics can be used in decision making.",
+    "Apply predictive models to generate predictions for new data."
+  ],
+  "outcomes": [
+    "Understand the importance of predictive analytics and processing of data for analysis.",
+    "Describe different types of predictive models.",
+    "Apply regression and classification model on applications for decision making and evaluate the performance.",
+    "Analyze the impact of class imbalance on performance measure for model predictions and models that can mitigate the issue during training.",
+    "Define and apply time series forecasting models in a variety of business contexts."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Analytics",
+      "hours": 5,
+      "topics": "Introduction to predictive analytics – Business analytics: types, applications- Models: predictive models – descriptive models – decision models - applications - analytical techniques."
+    },
+    {
+      "n": 2,
+      "title": "Data Pre-processing and Model Tuning",
+      "hours": 6,
+      "topics": "Data transformations: Individual predictors, Multiple predictors, Dealing with missing values, Removing. Adding, Binning Predictors, Computing, Model Tuning, Data Splitting, Resampling."
+    },
+    {
+      "n": 3,
+      "title": "Predictive Modeling",
+      "hours": 6,
+      "topics": "Propensity models, cluster models, collaborative filtering, applications and fundamental limitations. Statistical Modeling- Formal Definition, Model Comparison, Classification."
+    },
+    {
+      "n": 4,
+      "title": "Comparison of Regression Models",
+      "hours": 7,
+      "topics": "Measuring Performance in Regression Models - Linear Regression and Its Cousins - Non- Linear Regression Models - Regression Trees and Rule-Based Models Case Study: Compressive Strength of Concrete Mixtures."
+    },
+    {
+      "n": 5,
+      "title": "Comparison of Classification Models",
+      "hours": 7,
+      "topics": "Measuring Performance in Classification Models - Discriminant Analysis and Other Linear Classification Models - Non-Linear Classification Models - Classification Trees and Rule- Based Models - Model Evaluation Techniques."
+    },
+    {
+      "n": 6,
+      "title": "Remedies for Severe Class Imbalance",
+      "hours": 6,
+      "topics": "The Effect of Class Imbalance - Model Tuning - Alternate Cutoffs - Adjusting Prior Probabilities - Unequal Case Weights - Sampling Methods - Cost-Sensitive Training. Measuring Predictor Importance - Factors that can affect Model Performance."
+    },
+    {
+      "n": 7,
+      "title": "Time Series Analysis",
+      "hours": 6,
+      "topics": "Methods for time series analyses – Analysis: Motivation – Exploratory analysis – Prediction and forecasting – Classification – Regression analysis – Signal estimation – Segmentation. Models – Autoregressive model - Partial autocorrelation function."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Kuhn, Max, and Kjell Johnson. Applied Predictive Modeling, 3rd Edition, Springer, 2019.",
+    "Jeffrey Strickland, Predictive analytics using R, Simulation educators, Colorado Springs, 2015."
+  ],
+  "references": [
+    "Anasse Bari, Mohamed Chaouchi, Tommy Jung, Predictive Analytics for dummies, 2nd edition Wiley, 2016.",
+    "Daniel T.Larose and Chantal D.Larose, Data Mining and Predictive Analytics, 2nd edition Wiley, 2015."
+  ],
+  "evaluation": [
+    "CAT / Assignment / Quiz / FAT / Project / Seminar"
+  ]
+}

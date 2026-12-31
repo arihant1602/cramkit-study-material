@@ -1,0 +1,71 @@
+{
+  "code": "BMAT101P",
+  "title": "Calculus Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To familiarize with the basic syntax, semantics and library functions of MATLAB which serves as a tool not only in calculus but also many courses in engineering and sciences",
+    "To visualize mathematical functions and its related properties.",
+    "To evaluate single and multiple integrals and understand it graphically."
+  ],
+  "outcomes": [
+    "Demonstrate MATLAB code for challenging problems in engineering",
+    "Using plots/displays, interpret and illustrate elementary mathematical functions and procedures."
+  ],
+  "experiments": [
+    {
+      "text": "Introduction to MATLAB through matrices and general Syntax"
+    },
+    {
+      "text": "Plotting and visualizing curves and surfaces in MATLAB – Symbolic computations using MATLAB"
+    },
+    {
+      "text": "Evaluating Extremum of a single variable function"
+    },
+    {
+      "text": "Understanding integration as Area under the curve"
+    },
+    {
+      "text": "Evaluation of Volume by Integrals (Solids of Revolution)"
+    },
+    {
+      "text": "Evaluating maxima and minima of functions of two variables"
+    },
+    {
+      "text": "Applying Lagrange multiplier optimization method"
+    },
+    {
+      "text": "Evaluating Volume under surfaces"
+    },
+    {
+      "text": "Evaluating triple integrals"
+    },
+    {
+      "text": "Evaluating gradient, curl and divergence"
+    },
+    {
+      "text": "Evaluating line integrals in vectors"
+    },
+    {
+      "text": "Applying Green's theorem to real world problems"
+    }
+  ],
+  "textbooks": [
+    "Brian H. Hahn, Daniel T. Valentine, Essential MATLAB for Engineers and Scientists, Academic Press, 7th edition, 2019."
+  ],
+  "references": [
+    "Amos Gilat, MATLAB: An Introduction with Applications, Wiley, 6/e, 2016.",
+    "Maritn Brokate, Pammy Manchanda, Abul Hasan Siddiqi, Calculus for Scientists and Engineers, Springer, 2019"
+  ],
+  "evaluation": [
+    "DA and FAT"
+  ],
+  "scanned": true
+}

@@ -1,0 +1,85 @@
+{
+  "code": "BHUM221L",
+  "title": "Economics of Money: Banking and Financial Markets",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To create awareness about Financial Markets",
+    "To make students understand the nuances of Financial Economics",
+    "To create awareness about the working of Banks and Financial Institutions"
+  ],
+  "outcomes": [
+    "Describe financial markets and institutions.",
+    "Explain the functions of money",
+    "Define and apply interest rate dynamics",
+    "Critically evaluate monetary policy and its tools",
+    "Interpret exchange rate changes and its impact",
+    "Articulate the interconnected dynamics of the financial system."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Financial System and Economic Indicators",
+      "hours": 7,
+      "topics": "Financial System – Financial Markets - Banking and Financial Institutions - Regulatory Framework. Global and National Macroeconomic Indicators – Economic Growth, Money Supply, Inflation and Interest Rates. Business Cycles. Role of Commodity Markets. Monetary Policy and its uses."
+    },
+    {
+      "n": 2,
+      "title": "Money Supply, Liquidity and Credit",
+      "hours": 6,
+      "topics": "Money – Meaning and Functions - Money Supply - Types – Liquidity Theory – RBI’s Monetary and Liquidity Aggregates - Factors influencing Supply and Demand for Money. Credit Multiplier – Determinants of Credit."
+    },
+    {
+      "n": 3,
+      "title": "Interest Rates",
+      "hours": 6,
+      "topics": "Understanding Interest Rates and Return. Real and Nominal Interest Rates. Changes in interest rates. Term Structure of Interest Rates. Behavior of Interest Rates - Asset Demand – Demand in Bond and Money Markets – Equilibrium Interest Rates – Shifts in Equilibrium Rates."
+    },
+    {
+      "n": 4,
+      "title": "Central Banking and Monetary Policy",
+      "hours": 5,
+      "topics": "Central Bank – Role and Functions. Central Bank’s Balance Sheet and the Control of Monetary Base. Monetary Policy – Goals and Tools. Monetary Transmission Mechanism – Channels. Reserve Bank of India – Objectives, Organization, Functions and Role. Financial Stability - Regulation and Enforcement – Debt Management - Currency Management."
+    },
+    {
+      "n": 5,
+      "title": "The Foreign Exchange Market",
+      "hours": 7,
+      "topics": "Foreign Exchange Market – Foreign Exchange Rates – Determination – Changes in the Exchange Rates. Law of One Price – Purchasing Power Parity Theory. Exchange Rates in the Short run and Long run. Big Mac Index. Currency War."
+    },
+    {
+      "n": 6,
+      "title": "The Keynesian IS-LM Model",
+      "hours": 5,
+      "topics": "Aggregate Demand – Keynesian View, Shifts in Aggregate Demand and Aggregate Supply - Determination of Aggregate Output, Investment and the Role of the Government. The ISLM Model – Equilibrium in the Goods Market and Money Market. Monetary and Fiscal Policy in ISLM Model."
+    },
+    {
+      "n": 7,
+      "title": "Financial Crises and Learning",
+      "hours": 7,
+      "topics": "Great Depression in the US 1929 - South Asian Financial Crises - 1997-98. Financial Crisis in Mexico 1994-95 and Argentina - 2001-02. Subprime Financial Crisis - 2007-08. Banking Crises. Factors causing financial Crises – Agency Problem – Housing Price Bubbles – Financial Innovations."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Frederic S Mishkin (2021), The Economics of Money, Banking and Financial Markets, Pearson Education Limited, 13th Edition."
+  ],
+  "references": [
+    "N. Gregory Mankiw (2022), Principles of Macroeconomics, Cengage India, 9th Edition.",
+    "O. Blanchard (2020), Macroeconomics, Pearson Education, 7th Edition."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT"
+  ]
+}

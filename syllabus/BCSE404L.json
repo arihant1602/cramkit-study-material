@@ -1,0 +1,85 @@
+{
+  "code": "BCSE404L",
+  "title": "Internet and Web Programming",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide a practical approach to learning web technologies and programming.",
+    "To enable full-stack web development by learning every aspect of building a database driven web application.",
+    "To demonstrate how the client-server model of Internet programming works"
+  ],
+  "outcomes": [
+    "ldentify the different protocols used in the web and comprehend the architecture of the web.",
+    "Apply frontend technologies such as markup, styling and interactivity to the web pages.",
+    "Build full database-driven web applications using server-side programming.",
+    "Create asynchronous processes thereby creating effective web pages.",
+    "Construct complete websites using the latest web technologies and MVC pattern"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction To Internet",
+      "hours": 3,
+      "topics": "Internet Overview- Networks – WWW —-Web Protocols – Web Organization and Addressing - Internet Service Providers, DNS Servers, Connection Types, Internet Addresses - Web Browsers and Web Servers -Security and Vulnerability-Web System Architecture – URL - Domain Name – Web Content Authoring - Webserver Administration – Search Engines"
+    },
+    {
+      "n": 2,
+      "title": "Web Designing",
+      "hours": 8,
+      "topics": "HTMLS5 - Text tags; Graphics, Video and Sound Tags; Link and Anchor Tags; Table Tags; Form elements, HTML 5 Input types, semantic tags, CSS3 - Selectors, Box Model, Backgrounds and Borders, Text Effects, Animations, Multiple Column Layouts"
+    },
+    {
+      "n": 3,
+      "title": "Client Side Scripting",
+      "hours": 8,
+      "topics": "JavaScript -Variables and Data Types - Statements – Operators- Literals- Functions- Objects- Arrays- Built-in Objects - Exceptions, Event handling, Validation - DOM - Canvas- JQuery"
+    },
+    {
+      "n": 4,
+      "title": "Server Side Scripting",
+      "hours": 6,
+      "topics": "Structure of PHP – Expressions and Control Flow – Functions and Objects – Arrays — Form Handling – File Handling – Email - Validation and Error Handling – Cookies — Session"
+    },
+    {
+      "n": 5,
+      "title": "Database Connectivity",
+      "hours": 6,
+      "topics": "MySQL - Introduction - database design concepts - the Structured Query, Language (SQL) - communicating with a MySQL backend via the PHP - MySQL API - More MySQL database access – PHP Data Objects - JSON"
+    },
+    {
+      "n": 6,
+      "title": "Developing Interactive Web Applications",
+      "hours": 6,
+      "topics": "XML Basics – Namespaces – Transforming XML documents - XSL, XSLT, XML Schema- DTD,XSD - AJAX —AJAX calls - XML http – request - response – AJAX with PHP - Data Formats - AJAX with Database – Processing Server Response - AJAX Security"
+    },
+    {
+      "n": 7,
+      "title": "Application Development",
+      "hours": 6,
+      "topics": "Introduction to Node.js- NPM - Events, Timers, and Callbacks in Node.js – file upload - email – Express framework – request —response —routing - templates- view engines. Introduction to Mongo DB- creating DB, collection – CRUD operations - Accessing MongoDB from Node.js. – Accessing online Mongo DB from Node JS."
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "T\nPaul J. Deitel, Harvey M. Deitel, Abbey Deitel, \"Internet & World Wide Web How to Program”, Deitel series, 5th edition, 2012\nSimon Holmes, GETTING MEAN: with MONGO,EXPRESS, ANGLUAR JS, & NODE JS, Second edition, Manning Publications, 2015"
+  ],
+  "references": [
+    "DT Editorial Services, HTML 5 Black Book, 2nd edition, Dream Tech press, 2018."
+  ],
+  "evaluation": [
+    "CAT, Assignments, Quiz and FAT"
+  ],
+  "scanned": true
+}

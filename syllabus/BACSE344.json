@@ -1,0 +1,74 @@
+{
+  "code": "BACSE344",
+  "title": "Cloud Infrastructure and Architecture",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To evaluate cloud models and strategies to meet business goals.",
+    "To examine strategies for resilient infrastructure using core and containerized mechanisms.",
+    "To impart knowledge of cloud governance frameworks that ensure secure, cost-effective services, with emphasis on robust Service Level Agreements (SLAs)."
+  ],
+  "outcomes": [
+    "Understand cloud service and deployment models to align with strategic business goals.",
+    "Analyze cloud infrastructure mechanisms including virtualization, storage, network perimeter, CloudWatch monitoring and replication.",
+    "Interpret the interactions between Docker packaging and Kubernetes orchestration in achieving scalable operation.",
+    "Develop a pattern-driven solution outline for dynamic scalability and cloud bursting under variable load.",
+    "Apply security and cost-management principles to cloud services using SLA, billing, resource-management mechanisms."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Cloud Architecture",
+      "hours": 8,
+      "topics": "Business Drivers and Technology Innovations: Grid Computing - Serverless - Roles and Boundaries - Goals and Benefits - Cloud Characteristics - Infrastructure as a Service (IaaS) - Platform as a Service (PaaS) - Software as a Service (SaaS) Service Models - Cloud Deployment Models - National Institute of Standards and Technology (NIST) Reference Architectures - Web Services and Representational State Transfer (REST), Application Programming Interfaces (APIs)."
+    },
+    {
+      "n": 2,
+      "title": "Virtualization and Cloud Infrastructure",
+      "hours": 9,
+      "topics": "Data Center Technology - Service Agents and Middleware - Logical Network Perimeter Mechanism - Fundamentals of Virtualization - Virtualization Technology - Virtual Server - Hypervisor - Cloud Storage Device - Cloud Usage Monitor: CloudWatch - Resource Replication."
+    },
+    {
+      "n": 3,
+      "title": "Containerization and Orchestration",
+      "hours": 9,
+      "topics": "Automated Scaling Listener - Load Balancer - Failover System - Resource Cluster - Containerization - Container vs. Virtual Machine - Common Container Technologies - Docker Server and Components - Kubernetes Node - Pod - Kubelet - Kubernetes Cluster and Control Plane."
+    },
+    {
+      "n": 4,
+      "title": "Architectural Design, Patterns and Composition",
+      "hours": 9,
+      "topics": "Workload Distribution Architecture - Resource Pooling - Dynamic Scalability - Elastic Resource Capacity - Service Load Balancing - Cloud Bursting - Load-Balanced Virtual Server Instances - Zero Downtime and Non-Disruptive Relocation - Virtual Private Cloud (VPC) and Multi Cloud Architectures - Specialized Cloud Architecture: Edge and Fog Computing Architectures"
+    },
+    {
+      "n": 5,
+      "title": "Cloud Security and Management",
+      "hours": 8,
+      "topics": "Threat Agents - Common Threats - Hashing - Single Sign On - Multifactor Authentication (MFA) - Hardened Images - Trusted Platform Module (TPM) - Cloud Management Mechanism: Remote Administration System - Resource Management System - SLA Management System - Billing Management System - Compliance and regulatory standards: Health Insurance Portability and Accountability Act (HIPAA) - General Data Protection Regulation (GDPR)"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Thomas Erl and Eric Barcelo Monroy, \"Cloud Computing: Concepts, Technology, Security, and Architecture\", Pearson, 2nd Edition, 2023",
+    "Kyle Brown, Bobby Woolf and Joseph Yoder, \"Cloud Application Architecture Patterns\", O Reilly Media, 1st Edition, 2024"
+  ],
+  "references": [
+    "Rajkumar Buyya, Christian Vecchiola and S. Thamarai Selvi, \"Mastering Cloud Computing: Foundations and Applications Programming\", Morgan Kaufmann, 1st Edition, 2013",
+    "Justin Garrison and Kris Nova, \"Cloud Native Infrastructure: Patterns for Scalable Infrastructure and Applications in a Dynamic Environment\", O Reilly Media, 1st Edition, 2017",
+    "Fang Liu, Jin Tong, Jian Mao, Robert Bohn, John Messina, Lee Badger and Dawn Leaf, \"NIST Cloud Computing Reference Architecture\", NIST Special Publication, 1st Edition, 2011"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Course Project, Case Study"
+  ]
+}

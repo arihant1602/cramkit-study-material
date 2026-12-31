@@ -1,0 +1,85 @@
+{
+  "code": "BITE403L",
+  "title": "Embedded Systems and IoT",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BITE301L",
+  "objectives": [
+    "Understand the design level of modern embedded systems with a hardware platform.",
+    "Explore the IoT devices for physical world and cyber space integration.",
+    "Comprehend the programming skills and IT tools necessary for embedded product development"
+  ],
+  "outcomes": [
+    "Interpret embedded systems components for a real time product applying all the relevant Standards with realistic constraints across all domains.",
+    "Build a hardware platform encompassing microcontrollers, sensors and peripherals.",
+    "Make use of modern real-time operating systems in embedded systems for engineering practices.",
+    "Analyze complex real-world problems through challenges posed by IoT leading to new low-cost architectural models."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Processor Trends in Embedded Systems",
+      "hours": 6,
+      "topics": "Embedded Systems Vs. General Computing Systems – Architecture of Embedded Systems- Classification of Embedded Systems - Characteristics and Quality attributes of Embedded Systems. Embedded Firmware - System on Chip (SoC) -CISC and RISC Architectures- FPGA Architecture."
+    },
+    {
+      "n": 2,
+      "title": "RTOS Based Embedded System Design and Development",
+      "hours": 6,
+      "topics": "Types of Real-time Operating Systems - Context switching mechanisms - CPU Scheduling policies; Rate-monotonic and Earliest Deadline First scheduling - Priority inversion - Embedded Firmware Development Languages – Assemblers - Compilers – Simulators – Emulators."
+    },
+    {
+      "n": 3,
+      "title": "Embedded Design Programming",
+      "hours": 8,
+      "topics": "8051 Microcontroller and Assembly language programming - Embedded C Programming - Arithmetic, Logic Instructions and Programs - I/O port programming – Timers - Interrupts and Serial Port Programming."
+    },
+    {
+      "n": 4,
+      "title": "Introduction to Internet of Things",
+      "hours": 5,
+      "topics": "Basic Building blocks of an IoT Device - Physical and Logical Design of IoT – Communication Protocols - IoT Deployment Levels - IoT Physical Servers and Cloud offerings - IoT and M2M."
+    },
+    {
+      "n": 5,
+      "title": "IoT Hardware Platforms",
+      "hours": 5,
+      "topics": "Overview of PIC - AVR and ARM family of processors - Raspberry pi – Arduino – NodeMCU - Intel Galileo boards – Beagle Bone Black."
+    },
+    {
+      "n": 6,
+      "title": "Python in IoT Development",
+      "hours": 7,
+      "topics": "Python Packages for IoT - Programming Raspberry Pi with Python - Python Web application Framework - Rapid Prototyping IoT Applications."
+    },
+    {
+      "n": 7,
+      "title": "Sensors and Actuators",
+      "hours": 6,
+      "topics": "Data Acquisition Sensors: Temperature, Pressure, Humidity, Water Quality, Soil Moisture, Gas and Smoke, Proximity - Infrared Sensors (IR), Ultrasonic, GPS, Accelerometers – Actuators-Servo motors – Relay switches."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Shibu K V, “Introduction to Embedded Systems”, 2017, 2nd Edition, Mc Graw Hill, New Delhi, India.",
+    "Arshdeep Bahga and Vijay Madisetti, “Internet of Things - A Hands-on Approach”, 2016, 1st Edition-Reprint, Universities Press, Hyderabad, India."
+  ],
+  "references": [
+    "Rajkumar Buyya and Amir Vahid Dastjerdi, “Internet of Things: Principles and Paradigms”, 2016, 1st Edition, Morgan Kaufmann, Elsevier, USA.",
+    "Gary Smart, “Practical Python Programming for IoT: Build Advanced IoT Projects using a Raspberry Pi 4, MQTT, RESTful APIs”, 2020, 1st Edition, Packt Publishing Ltd., UK."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ]
+}

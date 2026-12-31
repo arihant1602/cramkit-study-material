@@ -1,0 +1,25 @@
+{
+  "code": "BITE398J",
+  "title": "Simulation Project",
+  "credits": 3,
+  "objectives": [
+    "Students will be able to simulate a real system.",
+    "ldentify the variables which affect the system.",
+    "Describe the performance of a real system."
+  ],
+  "outcomes": [
+    "Demonstrate the ability to simulate and critically analyse the working of a real system.",
+    "ldentify and study the different variables which affect the system elaborately.",
+    "Evaluate the impact and performance of the real system."
+  ],
+  "sections": [
+    {
+      "title": "Course content",
+      "text": "The student is expected to simulate and critically analyse the working of a real system. Role of different variables which affect the system has to be studied extensively such that the impact of each step in the process is understood, thereby the performance of each step of the engineering process is evaluated."
+    }
+  ],
+  "evaluation": [
+    "Evaluation involves periodic reviews by the faculty with whom the student has registered. Assessment on the project – Mark weightage of 20:30:50 — project report to be submitted, presentation and project reviews."
+  ],
+  "scanned": true
+}

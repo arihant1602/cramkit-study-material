@@ -1,0 +1,120 @@
+{
+  "code": "BMEE412E",
+  "title": "Manufacturing Systems Design",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To design and control manufacturing systems through a science-based understanding of production system operations and flow.",
+    "To impart the knowledge of various manufacturing systems configuration and analysis.",
+    "To describe the concept of information systems for manufacturing excellence."
+  ],
+  "outcomes": [
+    "Describe the concepts, structure and functions of manufacturing systems.",
+    "Develop mathematical modelling and analysis for various manufacturing systems.",
+    "Analyse the impact of variability on the key performance measures of a manufacturing system.",
+    "Apply various methods and algorithms for production scheduling problems.",
+    "Comprehend the significance of information flow in manufacturing systems design.",
+    "Interpret the manufacturing systems through simulation modelling."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Essentials of Manufacturing Systems",
+      "hours": 5,
+      "topics": "Structural, transformational and procedural aspects of manufacturing systems- Integrated manufacturing management systems: Basic functions and structures of management systems, framework of an integrated manufacturing system."
+    },
+    {
+      "n": 2,
+      "title": "Cellular Manufacturing Systems",
+      "hours": 7,
+      "topics": "Cellular Manufacturing: Composite Part Concept, Machine Cell Design - Analysis of Cellular Manufacturing: Rank-order Clustering, Hollier heuristic approach – Mathematical program for group formation - Performance Metrics in Cell Operations."
+    },
+    {
+      "n": 3,
+      "title": "Scheduling for Manufacturing Systems",
+      "hours": 7,
+      "topics": "Optimization of single machine scheduling problem: Dynamic programming approach, branch and bound approach-Flow shop scheduling: Two-machine problem, minimization of makespan-Job shop scheduling: Bottleneck procedure, neighbourhood search heuristics."
+    },
+    {
+      "n": 4,
+      "title": "Flexible manufacturing systems",
+      "hours": 6,
+      "topics": "Introduction – System components – System design – System setup: mathematical modelling for part selection and loading problems – Heuristic approach – Analysis of flexible manufacturing systems."
+    },
+    {
+      "n": 5,
+      "title": "Assembly Systems",
+      "hours": 7,
+      "topics": "Fundamentals of Manual Assembly Lines - Analysis of Single-Model Assembly Lines - Line Balancing Algorithms - Workstation Details – Fundamentals of Automated Assembly Systems - Analysis of Automated Assembly Systems."
+    },
+    {
+      "n": 6,
+      "title": "Information Systems for Manufacturing",
+      "hours": 6,
+      "topics": "Management information system and strategic information system-Information networking-Parts-oriented production information systems-Computerised production scheduling: Interactive group scheduling technique, Computer-aided line balancing-On-line production control systems-Computerised production management-Computerised manufacturing information systems."
+    },
+    {
+      "n": 7,
+      "title": "Simulation for Manufacturing Systems",
+      "hours": 5,
+      "topics": "Introduction: Discrete and continuous simulation - Simulation modelling: Serial lines, Flexible manufacturing."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Manufacturing system with multiple work stations"
+    },
+    {
+      "text": "Machine failure and repair"
+    },
+    {
+      "text": "Batch processing"
+    },
+    {
+      "text": "Assembly operations"
+    },
+    {
+      "text": "Line balancing"
+    },
+    {
+      "text": "Manufacturing system with multiple products"
+    },
+    {
+      "text": "Part selection and loading"
+    },
+    {
+      "text": "Kanban flow"
+    },
+    {
+      "text": "Material handling systems"
+    },
+    {
+      "text": "Shop floor scheduling etc."
+    }
+  ],
+  "textbooks": [
+    "Katsundo Hitomi, Manufacturing Systems Engineering, Taylor and Francis, 2017",
+    "Mikell P. Groover, Automation, Production Systems, and Computer- Integrated Manufacturing, 2015, 4th Edition, Pearson Higher Education, Inc., Upper Saddle River, New Jersey",
+    "Ronald G. Askin, Charles R. Standridge, Modeling and Analysis of Manufacturing Systems, 1993, John Wiley & Sons, Inc., New York"
+  ],
+  "references": [
+    "Kenneth R. Baker and Dan Trietsch, Principles of Sequencing and Scheduling, Prentice Hall, 2019, Second Edition",
+    "Jerry Banks, John S. Carson, Barry L. Nelson, David M. Nicol, Discrete Event system Simulation, 2010, 5th Edition, Pearson Education, Inc."
+  ],
+  "evaluation": [
+    "Continuous assessment, and FAT"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "code": "BMEE317L",
+  "title": "Mechatronic Systems Design",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE210L, BMEE210P",
+  "objectives": [
+    "To emphasize an understanding of multi-disciplinary study dealing with the integration of elements, mechanical devices, actuators, sensors, electronics, and intelligent controllers.",
+    "To impart knowledge of mechatronics device integration, conceptual design, analysis, modelling, synthesis, prototyping, validation, installation, and testing.",
+    "To raise an awareness and provide pertinent engineering methodologies and generate a know-how core in the integration of complex automation."
+  ],
+  "outcomes": [
+    "Demonstrate the knowledge of basic concepts, applications, and elements of mechatronic systems.",
+    "Develop on integration of different hardware components of mechatronic systems.",
+    "Recommend to design the software that interacts with the hardware elements.",
+    "Familiarize with data acquisition and human machine interfaces.",
+    "Analyse the model-based design of mechatronics system.",
+    "Design mechatronics systems to solve real-world problems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Mechatronics",
+      "hours": 5,
+      "topics": "Introduction to Mechatronics system, Key elements, Mechatronics system design process, Types of design, Comparison between Traditional and Mechatronics approach."
+    },
+    {
+      "n": 2,
+      "title": "Elements of Mechatronics Systems",
+      "hours": 7,
+      "topics": "Hardware Components in Mechatronics systems, Mechanisms, Sensors, Actuators, Controllers – Power and Data transfer, signal conditioning and processing, Issues with interfacing and Troubleshooting."
+    },
+    {
+      "n": 3,
+      "title": "Software Integration",
+      "hours": 6,
+      "topics": "Software for Mechatronics, Needs and implementation, Control and Intelligence through Software integration for embedded controllers, Issues with software design and Troubleshooting."
+    },
+    {
+      "n": 4,
+      "title": "Realtime System Interfacing",
+      "hours": 6,
+      "topics": "Introduction to data acquisition- Interface and communication standards, User interfaces in automation, Real time interfacing, Human Machine Interfaces, Fundamentals of graphical programming, DAQ Interfacing and Control systems design."
+    },
+    {
+      "n": 5,
+      "title": "Model based design and development",
+      "hours": 5,
+      "topics": "Modelling and Simulation, Model based Design techniques, Hardware-in-loop Simulations – Code Implementation and Automatic Code generation – Validation and Verification - Installation and testing."
+    },
+    {
+      "n": 6,
+      "title": "Case Studies- I",
+      "hours": 7,
+      "topics": "Case studies in design and integration of components in mechatronics systems such as industrial robot, motion control systems, Embedded vehicle control system, 3D printers, micro-robot, mechatronic control in automated manufacturing, machine tool control systems, automated dispensing systems."
+    },
+    {
+      "n": 7,
+      "title": "Case Studies- II",
+      "hours": 7,
+      "topics": "Cyber-Physical Systems- home security using IoT, ADAS systems, electronic stability control, Online surface measurement using image processing, automated testing and inspection systems, bio mechatronics, bionic arm, waste management, precision agriculture-crop monitoring and analysis."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Bolton W., Mechatronics – Electronic Control Systems in Mechanical and Electrical Engineering, 2018, 7th Edition, Pearson Education.",
+    "Robert H. Bishop, The Mechatronics Handbook, 2017, CRC Press."
+  ],
+  "references": [
+    "Nitaigour Premchand Mahalik, Mechatronics Principles, Concepts and Applications, 2015, McGraw Hill Education, New Delhi.",
+    "Peter Hehenberger, David Bradley, Mechatronic Futures: Challenges and Solutions for Mechatronic Systems and their Designers, 2016, Springer International.",
+    "Andy Judge, Mechatronics and Dynamic System Design, 2019, 3rd Edition.",
+    "Devadas Shetty, Richard A.Kolk, Mechatronics System Design, 2012, PWS Publishing Company."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

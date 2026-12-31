@@ -1,0 +1,117 @@
+{
+  "code": "BACSE317",
+  "title": "Data Visualization and Analytics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To design effective data visualizations to communicate insights and trends in data.",
+    "To apply data analytics methods to identify patterns, relationships, and trends in data under study.",
+    "To develop data storytelling, dashboard design skills to convey complex data insights to stakeholders."
+  ],
+  "outcomes": [
+    "Comprehend data visualization and analytics design principles.",
+    "Apply data analytic methods for better visualization.",
+    "Infer the importance of visual encoding and visualize variability in data distributions.",
+    "Practice applied advanced data analytics strategies",
+    "Design ethical and effective data dashboards that tell clear, impactful stories."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Data Visualization and Analytics",
+      "hours": 8,
+      "topics": "Data Visualization and Analytics- Role of Visualization- Data Visualization for Exploration and Explanation- Data Visualization in Practice- Data Analytics Lifecycle Phases- Principles of Data Visualization Design: Pre-attentive Attributes- Gestalt Principles- Data-Ink Ratio- Other Data Visualization Design issues, Mistakes in data visualization design."
+    },
+    {
+      "n": 2,
+      "title": "Data Analytic Methods for Visualization",
+      "hours": 9,
+      "topics": "Attribute and Data Types- Descriptive Statistics- Data Preparation and Transformation - Exploratory Data Analysis (EDA) - Techniques for Summarizing, Visualizing, and Understanding data. Statistical Measures. Outlier Detection using Visualization. Analyzing Variables One at a Time- Relationships between Variables - Analysis of Missing Data."
+    },
+    {
+      "n": 3,
+      "title": "Visual Encoding and Visualizing Variability",
+      "hours": 9,
+      "topics": "Data Representation using Charts: Selecting a Chart Type - Scatter Charts and Bubble Charts-Line, Bar, Column, Maps, and Tables. Purposeful use of Color- Color and Perception- Color Schemes and Types of Data- Custom Color using the HSL Color System- Common Mistakes in the use of Color in Data Visualization. Creating Distributions from Data. Statistical Analysis of Distributions of Quantitative Variables- Uncertainty in Sample Statistics- Uncertainty in Predictive Models."
+    },
+    {
+      "n": 4,
+      "title": "Applied Data Analytics for Insight Generation",
+      "hours": 8,
+      "topics": "Trend and Pattern Analysis – Time-Series Trends, Seasonality, Multivariate Patterns - Visualizing Geospatial Data - Sequential Data, Text, Image Data. Statistical Methods for Evaluation - ARIMA Model. Example Case Studies: Analyzing Retail data – finding sales patterns - detecting product-level anomalies; Analyzing Environmental data – Identifying trends and irregularities in pollution and weather datasets."
+    },
+    {
+      "n": 5,
+      "title": "Data Storytelling and Dashboard Design",
+      "hours": 9,
+      "topics": "Influence the visualization with data: storytelling with charts- storytelling and presentation Design. Data Dashboards: Principles of Effective Data Dashboards- Data Dashboards Taxonomies- Data Dashboard Design- Using Excel Tools to Build a Data Dashboard- Common Mistakes in Data Dashboard Design- Biased Data- Adjusting for Inflation - Deceptive design. Data Science Ethics – Ethical Data Gathering – Ethical Modeling – Ethical Evaluation – Ethical Deployment, Global Standards for Data Ethics, Digital Trust."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Introduction to Data Analysis and Tools\n• Introduction to Python for Data Analytics (NumPy, Pandas)\n• Loading and exploring datasets",
+      "hours": 3
+    },
+    {
+      "text": "Data Preprocessing and Cleaning\n• Handling missing data\n• Data transformation and normalization",
+      "hours": 3
+    },
+    {
+      "text": "Basic Data Visualization Techniques\n• Creating bar charts, line graphs, and scatter plots using Matplotlib and Seaborn",
+      "hours": 3
+    },
+    {
+      "text": "Advanced Data Visualization Techniques\n• Heatmaps, box plots, violin plots\n• Understanding color schemes in visualizations",
+      "hours": 3
+    },
+    {
+      "text": "Statistical Analysis and Visualizing Variability\n• Creating histograms and KDE plots\n• Visualizing data distributions and summary statistics",
+      "hours": 3
+    },
+    {
+      "text": "Exploratory Data Analysis (EDA) and Interactive Visualizations\n• Performing EDA using Python libraries such as Pandas, Matplotlib, and Seaborn\n• Creating interactive visualizations and dashboards using Plotly and Dash",
+      "hours": 3
+    },
+    {
+      "text": "Visualizing and Analyzing Various Types of Data\n• Analyze time-series data to identify trends, seasonality, and moving averages\n• Detect multivariate patterns using correlation plots and heatmaps\n• Visualize geospatial data with maps using Folium or GeoPandas\n• Represent sequential data using timelines or flow-based visualizations\n• Explore text data through word clouds and frequency-based charts\n• Visualize image data by analyzing pixel distributions and sample displays",
+      "hours": 3
+    },
+    {
+      "text": "Ethical Considerations in Data Visualization\n• Identifying and avoiding deceptive visualizations\n• Addressing bias in data representations",
+      "hours": 3
+    },
+    {
+      "text": "Predictive Analytics and Visualization\n• Introduction to predictive modeling with Scikit-learn\n• Visualizing model performance (confusion matrix, ROC curves)",
+      "hours": 3
+    },
+    {
+      "text": "Detecting and Addressing Bias in Predictive Analytics\n• Identifying biased datasets and evaluating their impact on predictive models\n• Implementing techniques such as resampling and fairness-aware machine learning to mitigate bias",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Jeffrey Camm, James Cochran, Michael Fry and Jeffrey Ohlmann, \"Data Visualization: Exploring and Explaining with Data\", Cengage Learning India Pvt Ltd, 1st Edition, 2021",
+    "Dietrich, D., Heller, B., & Yang, B. , \"Data science & big data analytics: discovering, analyzing, visualizing and presenting data\", Wiley, 1st Edition, 2015"
+  ],
+  "references": [
+    "Rituraj Dixit, \"Data Analysis with Python\", BPB publications, 1st Edition, 2022",
+    "Wes McKinney, \"Python for Data Analysis: Data Wrangling with pandas, NumPy, and Jupyter\", O Reilly Media, 3rd Edition, 2022",
+    "Martens, D, \"Data science ethics: Concepts, techniques, and cautionary tales\", Oxford University Press, 1st Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Seminar, Group Discussion, Presentaion"
+  ]
+}

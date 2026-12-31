@@ -1,0 +1,87 @@
+{
+  "code": "BITE314L",
+  "title": "Multimedia Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To comprehend the fundamental concepts of multimedia",
+    "To learn the basics of multimedia technologies and protocols.",
+    "To realize the importance of multimedia applications towards developing real-world problems."
+  ],
+  "outcomes": [
+    "Demonstrate knowledge of the fundamental elements and concepts related to multimedia systems.",
+    "Understand the basic ideas of compression algorithms related to multimedia components.",
+    "Demonstrate the principles, standards and their applications with an emphasis on underlying technologies and performance.",
+    "Acquire the knowledge in the implementation of inter-process communication in multimedia operating systems.",
+    "Deploy the right multimedia communication models."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Multimedia",
+      "hours": 4,
+      "topics": "Branch overlapping aspects of Multimedia – Content - Global Structure – Medium - Main Properties of Multimedia System - Traditional Data Stream Characteristics - Information Units – Multimedia Architecture."
+    },
+    {
+      "n": 2,
+      "title": "Sound and Audio",
+      "hours": 6,
+      "topics": "Basic Sound Concepts - Computer Representation of Sound - Audio Formats – MIDI - Speech Analysis - Speech Generation - Speech Transmission."
+    },
+    {
+      "n": 3,
+      "title": "Image and Graphics",
+      "hours": 6,
+      "topics": "Digital Image Representation - Image Format - Graphics Format - Image Processing Operations: Image Enhancement, Image Segmentation, Image Synthesis, Image Analysis, Image Transmission."
+    },
+    {
+      "n": 4,
+      "title": "Video and Animation",
+      "hours": 6,
+      "topics": "Video Signal Representation - Computer Video Format – Television - Computer Based Animation - Animation Languages - Methods of Controlling Animation - Display Animation - Transmission of Animation."
+    },
+    {
+      "n": 5,
+      "title": "Multimedia Compression",
+      "hours": 7,
+      "topics": "Coding requirements – Source - Entropy and Hybrid Coding - JPEG Compression - MPEG 1, 2, 4 Compression - H.264 Compression Video Coding"
+    },
+    {
+      "n": 6,
+      "title": "Multimedia Operating Systems",
+      "hours": 7,
+      "topics": "Introduction - Real time and Multimedia - Resource Management - Process Management - Earliest Deadline First Scheduling - Rate Monotonic Algorithm - Traditional File Systems - Multimedia File Systems"
+    },
+    {
+      "n": 7,
+      "title": "Multimedia Communication Systems",
+      "hours": 7,
+      "topics": "Application Subsystem - Collaborative Computing - Session Management - Transport Subsystem - Requirements - Transport Layer-Network Layer - QoS and Resource Management - Multimedia Communication Protocols: RTP, RTCP, RTSP, SIP - Multimedia Database systems: Characteristics of MDBMS - Data Analysis - Data Structure - Operations on Data - Relational and Object-Oriented Database Models"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Multimedia and Applications, Hemant Kapila, Evergreen Publications India Ltd., 2016."
+  ],
+  "references": [
+    "Fundamentals of Multimedia, Dr. Ze-Nian Liand Dr. Mark S. Drew, Dr. Jiangchuan Liu, 2\"d Edition, Springer, 2015.",
+    "Henry F Korth, Abraham Silberschatz, S. Sudharshan, \"Database System Concepts”, Sixth Edition, McGraw Hill, 2011.",
+    "Mario Marques da Silva, \"Multimedia Communications and Networking”, CRC Press, 2012.",
+    "Multimedia: Computing Communications &Application, Ralf Steinmetz and Klara Nahrstedt, Pearson Education, 2009."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ],
+  "scanned": true
+}

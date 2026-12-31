@@ -1,0 +1,78 @@
+{
+  "code": "BAMGT303",
+  "title": "Financial Management",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "Financial and Cost Accounting",
+  "objectives": [
+    "Develop a comprehensive understanding of core concepts in financial management—time value of money, risk and return, capital structure, and cost of capital—and their application to managerial decision-making.",
+    "Enable students to analyze and evaluate investment, financing, and dividend decisions using traditional and technology-assisted (AI/ML) financial models.",
+    "Equip learners with practical skills to manage working capital, optimize liquidity, and forecast financial performance through data-driven insights and predictive analytics."
+  ],
+  "outcomes": [
+    "Explain the objectives, scope, and environment of financial management, including the importance of time value of money in financial decision-making.",
+    "Apply valuation models to estimate the worth of securities and analyze risk–return relationships using both traditional and AI-based predictive tools.",
+    "Analyze the impact of operating and financial leverage on profitability and assess the cost of capital using quantitative and computational methods.",
+    "Evaluate capital budgeting alternatives and project proposals by incorporating uncertainty, risk, and machine learning–based forecasting techniques.",
+    "Apply principles of working capital, cash, and receivable management to optimize liquidity and short-term financing decisions."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 7,
+      "topics": "Introduction: Introduction to Financial Management - Goals of the firm - Financial Environments. Time Value of Money: Simple and Compound Interest Rates, Amortization, Computing more than once a year, Annuity Factor. (AI/ML Application: Use of AI tools for predictive cash flow modeling and scenario analysis.)"
+    },
+    {
+      "n": 2,
+      "title": "Valuation of Securities Risk and Return",
+      "hours": 11,
+      "topics": "Valuation of Securities: Bond Valuation, Preferred Stock Valuation, Common Stock Valuation, Concept of Yield and YTM. Risk & Return: Defining Risk and Return, Using Probability Distributions to Measure Risk, Attitudes Toward Risk, Risk and Return in a Portfolio Context, Diversification, The Capital Asset Pricing Model (CAPM). (AI/ML Application: Machine learning for portfolio optimization and risk prediction.)"
+    },
+    {
+      "n": 3,
+      "title": "Leverage Cost of Capital",
+      "hours": 7,
+      "topics": "Operating & Financial Leverage: Operating Leverage, Financial Leverage, Total Leverage, Indifference Analysis in leverage study. Cost of Capital: Concept, Computation of Specific Cost of Capital for Equity - Preference - Debt, Weighted Average Cost of Capital - Factors affecting Cost of Capital. (AI/ML Application: AI-driven sensitivity analysis for cost of capital scenarios.)"
+    },
+    {
+      "n": 4,
+      "title": "Capital Budgeting",
+      "hours": 7,
+      "topics": "The Capital Budgeting Concept & Process - An Overview, Generating Investment Project Proposals, Estimating Project, After Tax Incremental Operating Cash Flows, Capital Budgeting Techniques, Project Evaluation and Selection - Alternative Methods. (AI/ML Application: Predictive analytics for project cash flow estimation and ROI forecasting.)"
+    },
+    {
+      "n": 5,
+      "title": "Working Capital Cash and Receivables Management",
+      "hours": 11,
+      "topics": "Overview: Working Capital Issues, Financing Current Assets (Short Term and Long Term Mix). Cash Management: Motives for Holding Cash, Speeding Up Cash Receipts, Slowing Down Cash Payouts, Electronic Commerce, Outsourcing, Cash Balances to Maintain, Factoring. Accounts Receivable Management: Credit & Collection Policies, Analyzing the Credit Applicant, Credit References, Selecting Optimum Credit Period. (AI/ML Application: AI-based tools for cash flow forecasting, automated credit scoring, and receivables optimization.)"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary issues",
+      "hours": 2,
+      "topics": "Emerging trends in financial management, including the role of AI/ML in financial decision-making, algorithmic trading, and blockchain applications."
+    }
+  ],
+  "textbooks": [
+    "Chandra, P. , \"Financial Management: Theory & Practice\", McGraw Hill Education, 11th Edition, 2020",
+    "Pandey, I. M. , \"Financial Management\", Vikas Publishing House, 13th Edition, 2021"
+  ],
+  "references": [
+    "López de Prado, M. , \"Advances in Financial Machine Learning\", Wiley, 1st Edition, 2018",
+    "Hilpisch, Y., \"Artificial Intelligence in Finance: A Python-Based Guide\", O Reilly Media, 1st Edition, 2020",
+    "Ross, S. A., Westerfield, R. W., & Jaffe, J. F. , \"Corporate Finance\", McGraw Hill Education, 12th Edition, 2016",
+    "Brigham, E. F., & Houston, J. F. , \"Fundamentals of Financial Management \", Cengage Learning, 15th Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Presentation"
+  ]
+}

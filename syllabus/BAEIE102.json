@@ -1,0 +1,137 @@
+{
+  "code": "BAEIE102",
+  "title": "Sensors and Signal Conditioning",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAEEE102",
+  "objectives": [
+    "Understand the fundamental concepts of sensors, transducers, and the essential principles of signal conditioning.",
+    "Describe the trade-offs between conflicting objectives in sensor system design, such as accuracy, cost, and power consumption.",
+    "Develop the knowledge for applying various design issues related to interfacing sensors with digital systems."
+  ],
+  "outcomes": [
+    "Interpret the functionality of different sensor types, their structures, and apply principles of signal acquisition.",
+    "Design and analyze signal conditioning circuits for amplifying, filtering, and converting sensor outputs.",
+    "Apply and analyze techniques for analog-to-digital conversion and interfacing sensors with microcontrollers.",
+    "Implement data interpretation algorithms to compensate for sensor non-linearity and noise.",
+    "Differentiate modern sensor systems, including networked and smart sensors, and evaluate their application in IoT and Industry 4.0."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Sensors and Measurement Systems",
+      "hours": 8,
+      "topics": "Introduction to Measurement Systems: Functionality of sensors and transducers - Structuring methods of measurement systems: direct, null, differential, Static and dynamic characteristics- Influence of environmental factors on sensor performance."
+    },
+    {
+      "n": 2,
+      "title": "Sensor Principles and Types",
+      "hours": 9,
+      "topics": "Physical principles of sensing (resistive, capacitive, inductive, piezoelectric, photoelectric) - System/Application Interface - Protection circuits. Overview of major sensor types: Temperature- RTD, thermistor, Position-Potentiometer, LVDT, Force/Pressure- Strain Gauge, Piezoelectric, Capacitive Sensor for thickness measurement, Optical - Photodiode, Phototransistor, Motion-Accelerometer, Gyroscope, Hall effect sensor"
+    },
+    {
+      "n": 3,
+      "title": "Signal Conditioning Fundamentals",
+      "hours": 9,
+      "topics": "The need for signal conditioning - Amplification: Instrumentation amplifiers for small signals - Filtering: Passive and active filters-low-pass, high-pass, band-pass to reduce noise - Linearization techniques for sensor outputs - Signal transmission and grounding/shielding techniques to prevent interference."
+    },
+    {
+      "n": 4,
+      "title": "Analog-to-Digital Conversion and Interfacing",
+      "hours": 8,
+      "topics": "The ADC process: Sampling, Quantization, Encoding - Key ADC parameters: resolution, sampling rate- Types of ADCs-Successive Approximation, Delta-Sigma. Interfacing sensors with microcontrollers: Digital protocols (I2C, SPI) for communication - Synchronization of data acquisition from multiple sensors."
+    },
+    {
+      "n": 5,
+      "title": "Data Interpretation and System Integration",
+      "hours": 9,
+      "topics": "Converting raw digital data to engineering units - Software-based compensation for sensor errors-non-linearity, temperature drift - Sensor data fusion principles - Implementing simple data processing algorithms on a microcontroller. Smart Sensors and IoT: Sensors with embedded intelligence, Wireless communication-Zigbee, LoRaWAN - Energy Harvesting for self-powered sensor nodes - Introduction to Sensor Networks and their role in Industry 4.0 - Emerging trends: Flexible/stretchable sensors, bio-sensors and AI-driven sensor data analytics."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Temperature measurement using RTD and thermistor",
+      "hours": 2
+    },
+    {
+      "text": "Displacement measurement using an inductive transducer (LVDT)",
+      "hours": 2
+    },
+    {
+      "text": "Torque measurement using a Strain gauge",
+      "hours": 2
+    },
+    {
+      "text": "Pressure measurement using Bourdon tube and Diaphragm pressure gauges",
+      "hours": 2
+    },
+    {
+      "text": "Level measurement using capacitive pickup",
+      "hours": 2
+    },
+    {
+      "text": "Thickness measurement using a capacitive sensor",
+      "hours": 2
+    },
+    {
+      "text": "Force/pressure measurement using a piezoelectric sensor",
+      "hours": 2
+    },
+    {
+      "text": "Current and Voltage measurement using the Hall Effect sensor",
+      "hours": 2
+    },
+    {
+      "text": "V-I characteristics of the photodiode under varying light intensity",
+      "hours": 2
+    },
+    {
+      "text": "Design and develop signal conditioning circuits for the Pt100 sensor and the NTC thermistor",
+      "hours": 2
+    },
+    {
+      "text": "Design and development of a signal conditioning circuit for an inductive sensor",
+      "hours": 2
+    },
+    {
+      "text": "Design and development of a signal conditioning circuit for a capacitive sensor",
+      "hours": 2
+    },
+    {
+      "text": "Design and development of a signal conditioning circuit for a self-generating sensor",
+      "hours": 2
+    },
+    {
+      "text": "Study the characteristics of a strain gauge under different loads",
+      "hours": 2
+    },
+    {
+      "text": "Study the characteristics of an Analog-to-Digital (ADC) converter",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Ernest O. Doebelin, Dhanesh N. Manik, \"Measurement Systems: Application and Design \", McGraw Hill Education, 7th Edition, 2007",
+    "John Turner & Martyn Hill, \"Instrumentation for Engineers and Scientists \", Oxford Science Publications, 1st Edition, 1999"
+  ],
+  "references": [
+    "Ramon Pallas-Areny, John G. Webster, \"Sensors and Signal Conditioning\", Wiley, 2nd Edition, 2012",
+    "Jacob Fraden, \"Handbook of Modern Sensors: Physics, Designs, and Applications\", Springer, 5th Edition, 2004"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar"
+  ]
+}

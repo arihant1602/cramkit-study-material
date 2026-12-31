@@ -1,0 +1,75 @@
+{
+  "code": "BAMGT218",
+  "title": "Entrepreneurial Finance",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Introduce students to the principles, processes, and challenges of entrepreneurial finance across different stages of a venture’s lifecycle.",
+    "Equip learners with the ability to prepare financial statements, forecasts, and valuation models to support venture growth and investor engagement.",
+    "Enable students to design effective fundraising strategies, comply with legal and regulatory framework"
+  ],
+  "outcomes": [
+    "Explain the concepts, scope, and significance of entrepreneurial finance and differentiate it from traditional corporate finance.",
+    "Analyze financial statements, breakeven points, and performance indicators to evaluate the financial health and sustainability of startups.",
+    "Compare funding alternatives—including bootstrapping, angel investing, venture capital, and crowdfunding—based on venture needs and growth stages",
+    "Apply valuation techniques and financial planning models to determine startup worth and structure growth-stage financing decisions.",
+    "Critique financial, legal, and strategic perspectives to develop and present comprehensive business plans and investor pitch decks."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 7,
+      "topics": "Entrepreneurship-fundamentals - traits - opportunities -sources of opportunities. Corporate finance vs Entrepreneurial finance- principles of entrepreneurial finance. Entrepreneurial ecosystems: accelerators, incubators, angel networks, VCs. Venture life cycle -stages- seed, start-up, growth, expansion and exit. Financing through the venture life cycle. Surviving the “Death Valley Curve―. Risk-return dynamics in new ventures. Business plans and pitching."
+    },
+    {
+      "n": 2,
+      "title": "Financing the New Venture",
+      "hours": 7,
+      "topics": "Bootstrapping strategies and founder financing - Friends, family & fools (FFF) funding. Angel investors: motivations, deal structures. Venture capital financing process: term sheets, valuation, staged financing. Crowdfunding and alternative finance platforms. Government schemes, grants, and development finance."
+    },
+    {
+      "n": 3,
+      "title": "Financial Performance",
+      "hours": 12,
+      "topics": "Understanding of financial statements and its components - balance sheet, assets, liabilities and equity. Profit and loss statement - sales, expenses and profits. Statement of cash flows. Operating break even analysis and survival break even analysis. Breakeven drivers. Financial ratios- cash burn out rate - liquidity, leverage, and profitability and efficiency ratios. Short and long term financial planning. Cost of capital."
+    },
+    {
+      "n": 4,
+      "title": "Valuation and Growth Stage Financing",
+      "hours": 10,
+      "topics": "Valuing early-stage ventures-mechanics of valuation-accounting vs equity valuation cash flow. Venture capital valuation methods - earning multiplier and dividend discounting. Multiple round financing - approaches. Growth stage financing - investment cycle-financing alternatives-capital structure and instruments. Exit and turn around strategies."
+    },
+    {
+      "n": 5,
+      "title": "Legal and Regulatory Aspects",
+      "hours": 7,
+      "topics": "Company types and registration -Startup India and DPIIT Recognition tax holiday. PAN, TAN & GST registrations. DSC and DIN. Shops and Establishment Act. Labour laws and Provident fund compliance. Patent, trademark and copyrights. Regulatory filings. SEBI Venture capital investor regulations. Issues and challenges related to foreign capital-FDI and RBI guidelines. IPO and listing in stock exchanges."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "External Invited Lecture on Contemporary Topics."
+    }
+  ],
+  "textbooks": [
+    "J Chris Leach and Roland W. Melicher, \"Entrepreneurial Finance \", Cengage India, 7th Edition, 2023",
+    "Marco Da Rin and Thomas Hellmann, \"Fundamentals of Entrepreneurial Finance\", Oxford University Press, 1st Edition, 2020"
+  ],
+  "references": [
+    "Simon Hulme, Chris Drew and Mauricio Pettinato Lucio, \"Entrepreneurial Finance\", Bloomsbury, 2nd Edition, 2025",
+    "Luisa Alemany & Job J. Andreoli, \"Entrepreneurial Finance: The Art and Science of Growing Ventures\", Cambridge, 1st Edition, 2018",
+    "Denise Lee, \"Entrepreneurial Finance\", SAGE Publications, 1st Edition, 2025"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Presentation, Case Study"
+  ]
+}

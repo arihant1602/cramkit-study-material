@@ -1,0 +1,61 @@
+{
+  "code": "BCSE311P",
+  "title": "Sensors and Actuator Devices Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To create a conceptual understanding of the basic principles of sensors, actuators, and their operations",
+    "To analyze the real-world problems and provide solutions using sensors and actuators",
+    "To promote awareness regarding recent developments in the fields of sensors and actuators"
+  ],
+  "outcomes": [
+    "Classify different Sensors & Actuators based on various physical phenomena and learn various sensor calibration techniques",
+    "Select the relevant sensors and actuators to design real-time data acquisition from ambience via case studies"
+  ],
+  "experiments": [
+    {
+      "text": "Hands-on with the Arduino Programming Environment (IDE) and the different Sensors and Actuators available with the Arduino Kit"
+    },
+    {
+      "text": "Design a data logger with different types of sensors and learn various sensor calibration techniques"
+    },
+    {
+      "text": "Design and implementation of Breath analyzer using temperature sensors"
+    },
+    {
+      "text": "Design and implementation of Liquid Level Indicator using optical Sensors"
+    },
+    {
+      "text": "Design and implementation of odometer prototype to sense speed of an automobile"
+    },
+    {
+      "text": "Design and implementation of a prototype to monitor real-time tire-pressure"
+    },
+    {
+      "text": "Develop and validate a prototype for sensing PH and humidity parameters using polymer-based sensors"
+    },
+    {
+      "text": "Design and demonstrate a water quality monitoring system"
+    },
+    {
+      "text": "Demonstrate a simple parking system using ultrasonic sensors"
+    }
+  ],
+  "textbooks": [
+    "Volker Ziemann, “A Hands-On Course in Sensors Using the Arduino and Raspberry Pi”, 2018, 1st Edition, CRC Press, United States."
+  ],
+  "references": [
+    "Inamuddin, Rajender Boddula, Abdullah M. Asiri, “Actuators and Their Applications: Fundamentals, Principles, Materials, and Emerging Technologies”, 2020, 1st Edition, Wiley-Scrivener, United States.",
+    "Peng Zhang, \"Industrial Control Technology: A Handbook for Engineers and Researchers\", 2008, 1st Edition, William Andrew Inc, United States."
+  ],
+  "evaluation": [
+    "CAT / Mid-Term Lab/ FAT"
+  ]
+}

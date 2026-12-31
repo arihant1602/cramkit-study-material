@@ -1,0 +1,25 @@
+{
+  "code": "BITE396J",
+  "title": "Reading Course",
+  "credits": 3,
+  "objectives": [
+    "The student will be able to analyse and interpret published literature for information pertaining to niche areas.",
+    "Scrutinize technical literature and arrive at conclusions.",
+    "Use insight and creativity for a better understanding of the domain of interest."
+  ],
+  "outcomes": [
+    "Retrieve, analyse, and interpret published literature/books providing information related to niche areas/focused domains.",
+    "Examine technical literature, resolve ambiguity, and develop conclusions.",
+    "Synthesize knowledge and use insight and creativity to better understand the domain of interest."
+  ],
+  "sections": [
+    {
+      "title": "Course content",
+      "text": "This is oriented towards reading published literature or books related to niche areas or focussed domains under the guidance of a faculty."
+    }
+  ],
+  "evaluation": [
+    "Evaluation involves periodic reviews by the faculty with whom the student has registered. Assessment on the project – Mark weightage of 20:30:50 - Report to be submitted, presentation and project reviews."
+  ],
+  "scanned": true
+}

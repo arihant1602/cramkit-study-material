@@ -1,0 +1,88 @@
+{
+  "code": "BCSE402L",
+  "title": "Big Data Analytics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce the fundamental concepts and importance of big data analytics, emphasizing its relevance in various domains.",
+    "To equip students with the necessary skills and tools to effectively manage and analyze large-scale data sets, including hands-on experience on relevant technologies.",
+    "To illustrate the practical application of big data analytics methods and techniques in solving strategic business problems, showcasing real-world examples and case studies."
+  ],
+  "outcomes": [
+    "Recall the characteristics of digital data, data sources, data storage and the applications of big data in different fields.",
+    "Utilize Hadoop ecosystem tools and Hadoop YARN functions for parallel processing of application tasks.",
+    "Comprehend the Map Reduce programming model and the Map Reduce Daemon framework.",
+    "Apply NoSQL databases for data store management to solve big data problems",
+    "Analyze and evaluate the use of spark stack components with RDDs, ETL built-in functions for handling big data."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Overview of BigData Analytics",
+      "hours": 5,
+      "topics": "Introduction - Need of BigData – BigData : Definitions - Characteristics – Evolution - Challenges - Scalability and Parallel processing - Classification of Analytics - Data Storage and Analysis – Use cases of BigData Applications"
+    },
+    {
+      "n": 2,
+      "title": "Hadoop for Big data",
+      "hours": 7,
+      "topics": "Hadoop and Ecosystem core components – Features, Streaming, pipes Interacting with Hadoop Ecosystem, HDFS: The Design of HDFS- HDFS Concepts - Blocks - Name nodes and Data nodes; Processing Data with Hadoop - Basic File system Operations, Hadoop File systems - Interfaces – I/O - Managing Resources and Applications with Hadoop YARN - Hadoop ecosystem - Hive : Data Types – HQL - Pig : Grunt Shell - Pig Latin data Model & Data Scripts"
+    },
+    {
+      "n": 3,
+      "title": "Map Reduce",
+      "hours": 6,
+      "topics": "MapReduce Framework - Programming Model – Map Reduce: Map Tasks - Key value pair - Reduce Tasks - Grouping by key – Partitioning – Combiners – Reduce Tasks - MapReduce Execution - Composing Map Reduce for Calculations and Algorithms"
+    },
+    {
+      "n": 4,
+      "title": "NoSQL Big Data Management",
+      "hours": 5,
+      "topics": "NoSQL Data Store – Data Architecture Patterns – Mongo DB : Data Types - Query Languages - Database commands - Cassandra : CQL Data Types - CRUD - Import and Export - HBase"
+    },
+    {
+      "n": 5,
+      "title": "Spark for Big Data Analytics",
+      "hours": 6,
+      "topics": "Introduction to Data Analysis with Spark – Functional Programming Basics - Parallel Programming using Resilient Distributed Datasets - Spark SQL - Data Analysis Operations – Spark RDD - Characteristics - Transform and Action Commands - Data Frame Operations - Spark for ETL - Analytics Reporting and Data Visualization"
+    },
+    {
+      "n": 6,
+      "title": "Data Stream and Real-Time Analytics",
+      "hours": 7,
+      "topics": "Data Stream – Concepts & Data Stream Management - Stream Computing Aspects : Sampling, Filtering & Counting Distinct Elements in Streams – Estimating Moments - Frequent Item sets – Handling Larger Datasets for Finding Frequent Item sets – Limited Passes Algorithms"
+    },
+    {
+      "n": 7,
+      "title": "Graph and Social Network Analytics",
+      "hours": 7,
+      "topics": "Graph Model - Representing Graph as Triples – RDF for Graph Databases - SPARQL - Network Organization and Graph Analytics – Social Network Graph Analysis – Topological – Centralities – K-Core - Clustering - Ranking - Counting and Graph matches"
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Raj Kamal, PreetiSaxena, \"Big Data Analytics: Introduction to Hadoop, Spark, and Machine-Learning”, 2019, 1st Edition, McGraw Hill."
+  ],
+  "references": [
+    "Sayan Goswami, Amit Kumar Das, Sourabh Mukherjee, \"Big Data Simplified”, 2019, 1st Edition, Pearson Education.",
+    "Subhashini Chellappan, Seema Acharya, \"Big Data and Analytics”, 2019, 2nd Edition, Wiley.",
+    "Tom White,\"Hadoop: The Definitive Guide\",2009, O'Reilly Media, Inc.",
+    "Jure Leskovec, Anand Rajaraman, Jeff Ullman, \"Mining of Massive Datasets”, 2020, 3rd Edition, Cambridge University Pres."
+  ],
+  "evaluation": [
+    "CAT, Assignments, Quiz, FAT"
+  ],
+  "scanned": true
+}

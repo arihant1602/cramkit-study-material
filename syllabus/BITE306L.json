@@ -1,0 +1,86 @@
+{
+  "code": "BITE306L",
+  "title": "Theory of Computation",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "prerequisite": "BMAT205L",
+  "objectives": [
+    "To introduce the mathematical foundations of computation",
+    "To develop mathematical proofs for computation and algorithms.",
+    "To prepare students in automation theory, formal languages, algorithms & logic."
+  ],
+  "outcomes": [
+    "Analyze the deterministic finite machine and non-deterministic finite automata to accept the languages.",
+    "Use and apply important properties of finite automaton to derive regular expressions from finite automation and vice versa.",
+    "Analyze the context free grammar to simplify, remove ambiguity and perform conversion.",
+    "Design push down automata for information technology related applications and to perform. Conversion between context free grammar and push down automation.",
+    "Design unrestricted and context sensitive grammar for information technology related applications, and linear bounded automata for context sensitive languages.",
+    "Design Turing machine for information technology related applications; demonstrate the knowledge of decidability and undecidability."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Deterministic Finite Automata (DFA)",
+      "hours": 8,
+      "topics": "Chomsky hierarchy of languages- Introduction to Finite automata (FA) and examples – Language acceptance and string acceptance by a DFA - Closure Properties - Minimization of finite automata - Regular languages - Non regular languages."
+    },
+    {
+      "n": 2,
+      "title": "Non- Deterministic Finite Automata(NFA)",
+      "hours": 9,
+      "topics": "Introduction and examples - Conversion from DFA to NFA Finite Automata with Epsilon transitions - Equivalence of NFA and DFA - FA with output-Moore and mealy machine."
+    },
+    {
+      "n": 3,
+      "title": "Regular Expression (RE)",
+      "hours": 8,
+      "topics": "Recursive definition of regular expression - Regular Set-Identities of RE - Equivalence of RE-Identity Rules -Inter Conversion RE and FA, Pumping lemma."
+    },
+    {
+      "n": 4,
+      "title": "Context-free Grammar (CFG)",
+      "hours": 9,
+      "topics": "Introduction - Definition, right linear grammar - left linear grammar - Conversion from right linear grammar to left linear grammar - Derivation and ambiguity - Simplification of CFG - Normal forms"
+    },
+    {
+      "n": 5,
+      "title": "Push down automata (PDA)",
+      "hours": 8,
+      "topics": "Definition - Construction of pushdown automata - Equivalence of push down automata and context-free grammar."
+    },
+    {
+      "n": 6,
+      "title": "Context Sensitive and Unrestricted Grammars",
+      "hours": 8,
+      "topics": "Unrestricted Grammar - Definition, Examples - Context-Sensitive Grammars and Languages - Definition, Examples, Linear Bounded Automata"
+    },
+    {
+      "n": 7,
+      "title": "Turing machine (TM) and Decidability",
+      "hours": 8,
+      "topics": "Definition - Design of Turing machine - Types of Turing machines - Introduction to Context sensitive grammar and languages - Linear bounded automata.\nDecidable Languages - Decidable problems concerning regular languages, Decidable problems concerning context-free languages Undecidability: The diagonalization method - Recursively enumerable and recursive languages - Undecidable problems - Halting and PCP problem - A Turing-unrecognizable language - Halting problem is undecidable."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Peter Linz, Jones & Bartlet, “Introduction to Formal Languages and Automata”, 2016, 6th Edition, Jones & Bartlett."
+  ],
+  "references": [
+    "John E. Hopcroft, “Introduction to Automata Theory, Languages and Computation”, 2014, 3rd Edition, Pearson Education.",
+    "Michael Sipser, “Introduction to the Theory of Computation”, 2014, 3rd Edition, Cengage Publisher."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ]
+}

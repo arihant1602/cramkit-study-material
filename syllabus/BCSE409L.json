@@ -1,0 +1,87 @@
+{
+  "code": "BCSE409L",
+  "title": "Natural Language Processing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce the fundamental concepts and techniques of Natural language Processing for analyzing words based on Morphology and CORPUS.",
+    "To examine the NLP models and interpret algorithms for classification of NLP sentences by using both the traditional, symbolic and the more recent statistical approach.",
+    "Togetacquainted with the algorithmic description of the main language levels that includes morphology, syntax, semantics, and pragmatics for information retrieval and machine translation applications."
+  ],
+  "outcomes": [
+    "Understand the fundamental concepts of Natural Language Processing.",
+    "Develop useful systems for language processing and related tasks involving text processing and demonstrate text-based processing of natural language with respect to morphology.",
+    "Check the syntactic and semantic correctness of natural language.",
+    "Select a suitable language modelling & Feature Representation to develop real-world applications.",
+    "Develop computational methods for real-world applications using deep learning."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to NLP",
+      "hours": 4,
+      "topics": "Introduction to NLP – Ambiguous nature of NLP - Morphological Analysis - Syntax Analysis— Semantic Analysis —Pragmatic Analysis – Discourse Analysis - Introduction to real-life applications of NLP – Introduction to corpora – Corpora Analysis."
+    },
+    {
+      "n": 2,
+      "title": "Morphological Analysis and POS Tagging",
+      "hours": 7,
+      "topics": "Sentence Segmentation – Language Specific issues – Text Normalization - Stemming - Inflectional and Derivation Morphology - Morphological Analysis and Generation using finite state transducers - Introduction to POS Tagging, Hidden Markov Models for POS Tagging - Viterbi Decoding for HMM."
+    },
+    {
+      "n": 3,
+      "title": "Syntax Analysis",
+      "hours": 6,
+      "topics": "Ambiguities in Syntax Analysis - Issues with Context Free Grammar based parsing- Shallow parsing- Conditional Random Fields (CRF), Dependency Grammar- Dependency Parsing, Neural Network Dependency Parser."
+    },
+    {
+      "n": 4,
+      "title": "Semantic Analysis",
+      "hours": 7,
+      "topics": "Semantics - Lexical Semantics- Word Senses - Relations between Senses - Word Sense Disambiguation (WSD) – Word Similarity Analysis using Thesaurus and Distributional methods – Word2vec - fastText word Embedding - Lesk Algorithm — Thematic Roles, Semantic Role labelling - Pragmatics Analysis - Anaphora Resolution."
+    },
+    {
+      "n": 5,
+      "title": "N Gram Modeling & Word Embeddings",
+      "hours": 7,
+      "topics": "Vector space representation - The role of language models - Simple N-gram models - Estimating parameters - Evaluating language models - Basic smoothing – Laplace Smoothing – BERT."
+    },
+    {
+      "n": 6,
+      "title": "Applications Of NLP-I",
+      "hours": 5,
+      "topics": "Text Categorization: Sentiment Analysis, Named Entity Recognition- Neural Machine Translation (NMT)."
+    },
+    {
+      "n": 7,
+      "title": "Applications Of NLP-II",
+      "hours": 7,
+      "topics": "Text Summarization – Abstractive Summarization – Extractive Summarization — Question Answering Systems (QA) - Information Retrieval based QA - Knowledge Based QA -Question answering Systems using GPT model."
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Daniel Jurafsky and James H. Martin \"Speech and Language Processing”, 3rd edition, Prentice Hall, 2017.",
+    "Christopher D. Manning and HinrichSchutze, \"Foundations of Statistical Natural Language Processing”, The MIT Press – Reprint 2016."
+  ],
+  "references": [
+    "Hobson Lane, Hannes Hapke, Cole Howard,\" Natural Language Processing in Action\", Manning Publications, 2019.",
+    "SowmyaVajjala, Bodhisattwa Majumder, Anuj Gupta, HarshitSurana, Practical Natural Language Processing, O'Reilly Media, Inc. 2020."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT / Project"
+  ],
+  "scanned": true
+}

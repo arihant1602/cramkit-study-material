@@ -1,0 +1,76 @@
+{
+  "code": "BAEIE308",
+  "title": "Biomedical Instrumentation",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BAPHY101/BAPHY103/BAPHY105/BAPHY106",
+  "objectives": [
+    "Understand the fundamentals of bio-signals, electrodes, and bio-potential generation used in biomedical instrumentation",
+    "Apply the principles of bio-signal conditioning, diagnostic, and therapeutic instruments for healthcare applications.",
+    "Analyze medical imaging systems, clinical instruments, and emerging trends in biomedical instrumentation"
+  ],
+  "outcomes": [
+    "Understand the origin and characteristics of physiological bio-signals and electrodes",
+    "Apply appropriate bio-signal conditioning circuits and biomedical instruments for diagnostic and monitoring purposes",
+    "Analyze the working principles of therapeutic and life-support equipment used in medical practice",
+    "Examine the operating principles and applications of clinical instruments and biomedical sensors",
+    "Illustrate the fundamentals and applications of medical imaging techniques"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Bio-signals Electrodes and signal conditioning",
+      "hours": 8,
+      "topics": "Bio-signal characteristics: frequency and amplitude ranges; Origin of bio-potentials: resting potential and action potential; Electrode-electrolyte and electrode-skin interface; Half-cell potential, motion artifacts, noise sources; Types of electrodes: surface, needle, microelectrodes; Electrodes for ECG, EEG, EMG. Bio-signal conditioning requirements; Instrumentation amplifiers and isolation amplifiers; Biomedical filters and noise reduction; Analog-to-digital conversion in biomedical systems; Recording and data acquisition systems; Bioelectric safety and electrical hazards; Biomedical standards and regulations (IEC, AAMI, ISO - overview)"
+    },
+    {
+      "n": 2,
+      "title": "Diagnostic and Patient Monitoring Equipment",
+      "hours": 9,
+      "topics": "Electrocardiograph (ECG): lead systems and basic interpretation; Electroencephalograph (EEG): 10-20 electrode system; Electromyograph (EMG) and Electrooculograph (EOG); Blood pressure measurement techniques; Pulse oximeter and heart rate monitors; Spirometer and pulmonary function testing; Patient monitoring systems (ICU overview)- multi-parameter patient monitoring systems, wearable monitoring systems, Neonatal and fetal monitoring systems"
+    },
+    {
+      "n": 3,
+      "title": "Therapeutic and Life-Support Equipment",
+      "hours": 8,
+      "topics": "Cardiac pacemakers and implantable devices; Defibrillators and cardiac resynchronization therapy; Nerve and muscle stimulators; Dialysis systems; Ventilators and respiratory support systems; Surgical diathermy and electrosurgical units"
+    },
+    {
+      "n": 4,
+      "title": "Clinical Instruments and Biomedical Sensors",
+      "hours": 8,
+      "topics": "Blood analysis: measurement of pH, pO₂ and pCO₂; Photometers and spectrophotometers; Hematology instruments and blood cell counters; Electrophoresis: principles and applications; Biosensors: glucose sensors and enzyme-based sensors; point-of-care diagnostic devices; Wearable biosensors for healthcare applications"
+    },
+    {
+      "n": 5,
+      "title": "Medical Imaging Techniques and Emerging Trends",
+      "hours": 10,
+      "topics": "Basics of diagnostic radiology; X-ray imaging systems and radiation safety; Computer Tomography (CT): principles and system components; Magnetic Resonance Imaging (MRI): fundamentals and applications; Ultrasonic imaging systems; Nuclear medicine imaging: PET and SPECT; Thermal imaging and clinical applications; IoT-based medical devices and Telemedicine."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "John G. Webster & Amit J. Nimunkar , \"Medical Instrumentation: Application and Design\", Wiley, 5th Edition, 2020",
+    "R.S. Khandpur , \"Handbook of Biomedical Instrumentation,\", McGraw-Hill, 4th Edition, 2021"
+  ],
+  "references": [
+    "BadnjeviÄ‡, A., SpahiÄ‡, L., Bego, T. and DeumiÄ‡, S, \"Biomedical Instrumentation: Concepts, Technologies, and Future Innovations\", Cham Springer Nature., 1st Edition, 2026",
+    "Carr, J.J. and Brown, J.M. , \"Introduction to Biomedical Equipment Technology\", (Pearson/Prentice Hall Series) Upper Saddle River, New Jersey, Prentice Hall., 4th Edition, 2001",
+    "Haidekker, M.A, \"Medical imaging technology \", Springer, 1st Edition, 2013",
+    "Cromwell, L., Weibell, F.J., Pfeiffer, E.A. and Usselman, L.B.,, Englewood Cliffs, N. J., , \" Biomedical Instrumentation and Measurements\", Prentice- Hall, Inc4, 1st Edition, 1990"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Course Project, Case Study"
+  ]
+}

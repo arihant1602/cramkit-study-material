@@ -1,0 +1,124 @@
+{
+  "code": "BAPHY105",
+  "title": "Engineering Physics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "Understand the origin and importance of quantum mechanics.",
+    "To study the principles of quantum mechanics",
+    "To apply quantum mechanics for the understanding of quantum computing"
+  ],
+  "outcomes": [
+    "Identify limitations of classical physics through experimental observations.",
+    "Apply matrix algebra and Dirac notation for the understanding of quantum mechanical problems involving linear operators, eigenvalues and eigenvectors.",
+    "Solve the particle in 1-D and 3-D potential box problem using the principles of quantum mechanics.",
+    "Apply fundamental concepts of quantum states and operators to understand the principles of quantum computing.",
+    "Demonstrate quantum and optical phenomena through experiments and quantum operations through simulations."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Wave-Particle Duality",
+      "hours": 8,
+      "topics": "Dual nature of radiation – Young’s double slit experiment – Blackbody radiation – Planck’s hypothesis – de Broglie hypothesis – Wavefunction – Stern-Gerlach"
+    },
+    {
+      "n": 2,
+      "title": "Mathematical Foundations of Quantum Mechanics",
+      "hours": 10,
+      "topics": "Introduction to linear vector space – Basis vectors – Orthonormal sets – Hilbert space - Representation of quantum states using Dirac notation – Inner and outer products – Tensor product of vector spaces – Linear operators – Matrix algebra – Hermitian, Unitary and Projection operators – Eigenvalues and eigenvectors – Pauli matrices – Commutation relations."
+    },
+    {
+      "n": 3,
+      "title": "Postulates of Quantum Mechanics",
+      "hours": 8,
+      "topics": "Observables • Expectation values • Measurement in Quantum Mechanics – Sequential Stern-Gerlach Experiment – Time-dependent and time-independent Schrödinger equations."
+    },
+    {
+      "n": 4,
+      "title": "Applications of Quantum Mechanics",
+      "hours": 7,
+      "topics": "Particle in a one-dimensional potential well – Extension to three-dimensional potential wells – Energy eigenvalues and eigenfunctions – Degeneracy of energy levels – Quantum tunneling phenomenon – Tunneling probability"
+    },
+    {
+      "n": 5,
+      "title": "Elements of Quantum Computing",
+      "hours": 10,
+      "topics": "Introduction to qubits – Single qubit states and the Bloch Sphere – Two-qubit systems – Quantum entanglement and Bell states – Single-qubit gates: Pauli and Hadamard – Two-qubit gates: CNOT – Generation of entangled states."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Exploring the wave nature of electrons through diffraction."
+    },
+    {
+      "text": "Determine the fundamental quantum constant through the analysis of semiconductor junction characteristics."
+    },
+    {
+      "text": "Elemental analysis through photoelectron spectroscopy."
+    },
+    {
+      "text": "Unveiling stellar composition through quantum simulations of hydrogen spectral lines."
+    },
+    {
+      "text": "Modeling time dependent behaviour of quantum wave packets."
+    },
+    {
+      "text": "Designing a solar cell based renewable energy device circuits for electric power generation."
+    },
+    {
+      "text": "Analyze photodiode I–V characteristics under different light intensities to extract device parameters."
+    },
+    {
+      "text": "Visualize the uncertainty principle by simulating position-momentum evolution of quantum wave packets."
+    },
+    {
+      "text": "Simulate the Schrödinger equation to demonstrate quantum superposition and state collapse."
+    },
+    {
+      "text": "Model tunneling through barriers of different profiles and study dependence on particle energy."
+    },
+    {
+      "text": "Visualize the Bloch sphere representation of a single qubit through simulation."
+    },
+    {
+      "text": "Demonstrate the fundamental operations of single-qubit quantum gates via simulation."
+    },
+    {
+      "text": "Simulating a 2-Qubit Quantum Gate (CNOT or Bell State Creation)"
+    },
+    {
+      "text": "Simulate the superposition state of a single qubit using the Hadamard."
+    },
+    {
+      "text": "Generate and analyze Bell states using quantum circuit simulation."
+    }
+  ],
+  "textbooks": [
+    "D. J. Griffiths, Introduction to Quantum Mechanics, 2018, 3rd Edition, Cambridge University Press, India.",
+    "A. C. Philips, Introduction to Quantum Mechanics, 2014, Wiley India.",
+    "Michael A. Nielsen & Isaac L. Chuang, Quantum Computation and Quantum . Information, 2010, Cambridge University Press, India"
+  ],
+  "references": [
+    "Robert Eisberg and Robert Resnick, Quantum Physics, 2004, 2nd Edition. Wiley India.",
+    "Michael A. Nielsen and Isaac L. Chuang, Quantum Computation and Quantum Information, 2010, Cambridge Universities Press, India.",
+    "Aurthur Beiser, Concepts of Modern Physics, 2009, McGraw - Hill, 6th Edition, . India"
+  ],
+  "evaluation": [
+    "Quiz, Assignment, CAT and FAT",
+    "Continuous assessment, FAT, Oral examination"
+  ]
+}

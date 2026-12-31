@@ -1,0 +1,157 @@
+{
+  "code": "BCSE432E",
+  "title": "Reinforcement Learning",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To understand the main concepts of reinforcement learning and its scope",
+    "To identify and apply classic Reinforcement Learning methods and Approximate solution methods for problem solving",
+    "To understand and apply deep reinforcement learning for complex real-world problems"
+  ],
+  "outcomes": [
+    "Articulate the fundamental concepts of reinforcement learning (RL) underlying finite Markov Decision Processes, optimal policies, and value functions.",
+    "Demonstrate proficiency in implementing/formulating RL algorithms to solve real-world problems with finite state spaces for prediction, control, and planning.",
+    "Critically analyze and compare approximate solution methods, policy gradient methods, actor-critic methods etc., evaluating the efficiency and trade-offs of these methods for complex reinforcement learning challenges.",
+    "Evaluate the effectiveness of deep reinforcement learning algorithms in solving problems in diverse domains"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 4,
+      "topics": "Reinforcement learning, Examples, Elements of reinforcement learning, An extended example: Tic-Tac-Toe, Limitations and Scope"
+    },
+    {
+      "n": 2,
+      "title": "Tabular solution methods",
+      "hours": 7,
+      "topics": "Finite Markov Decision Processes, Optimal Policies and Optimal Value Functions, Dynamic Programming and its efficiency, Monte Carlo methods, Monte Carlo Prediction & Control."
+    },
+    {
+      "n": 3,
+      "title": "Other tabular solution methods, Planning & Learning",
+      "hours": 8,
+      "topics": "Temporal-difference learning, Temporal-difference prediction, SARSA, Q-learning, n-step bootstrapping; Models and Planning, Dyna: Integrated Planning, Acting, and Learning, Trajectory Sampling, Real-time Dynamic Programming, Planning at Decision Time, Monte Carlo Tree Search"
+    },
+    {
+      "n": 4,
+      "title": "Approximate solution methods",
+      "hours": 6,
+      "topics": "On-policy Prediction with Approximation, On-policy Control with Approximation, Policy Gradient Methods, Actor-Critic methods."
+    },
+    {
+      "n": 5,
+      "title": "Applications & Case Studies",
+      "hours": 4,
+      "topics": "TD-Gammon, Samuel's Checkers Player, Watson's Daily-Double Wagering, Optimizing Memory Control, Human-level Video Game Play, Mastering the Game of Go, Personalized Web Services, Reinforcement learning in robotics"
+    },
+    {
+      "n": 6,
+      "title": "Deep Reinforcement Learning",
+      "hours": 8,
+      "topics": "Introduction to Deep Learning, Deep Q-Learning, Value-based Deep RL: Deep Q-network, Policy-based Deep RL: REINFORCE, Asynchronous Methods for Deep RL: Advantage Actor-Critic (A2C), Model-based Deep RL"
+    },
+    {
+      "n": 7,
+      "title": "Other Deep RL Algorithms",
+      "hours": 6,
+      "topics": "Real world applications of Algorithms: Deep Deterministic Policy Gradient - Off Policy Methods: Proximal Policy Optimization – Soft Actor Critic. Multi-Agent reinforcement Learning, Inverse Reinforcement Learning, Reinforcement Learning with Human Feedback."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Solving Tic Tac Toe with Reinforcement learning"
+    },
+    {
+      "text": "GRID WORLD - DYNAMIC PROGRAMMING"
+    },
+    {
+      "text": "GRID WORLD - MONTE CARLO"
+    },
+    {
+      "text": "GRID WORLD - TEMPORAL DIFFERENCE"
+    },
+    {
+      "text": "Implementing Value iteration agents"
+    },
+    {
+      "text": "Policy Iteration for the Grid World"
+    },
+    {
+      "text": "TD SARSA - Taxi-v2"
+    },
+    {
+      "text": "Q-Learning - Taxi-v2"
+    },
+    {
+      "text": "DQN - implementation - financial markets"
+    },
+    {
+      "text": "Double DQN"
+    },
+    {
+      "text": "REINFORCE with baseline"
+    },
+    {
+      "text": "Actor Critic Algorithms A2C A3C"
+    },
+    {
+      "text": "PPO Algorithm"
+    },
+    {
+      "text": "DDPG Algorithm – train ticket booking"
+    },
+    {
+      "text": "Multi-armed bandits"
+    },
+    {
+      "text": "Comparing TD(0) and constant alpha MC learning on the Random Walk Example"
+    },
+    {
+      "text": "Comparison of the number of planning steps in Dyna maze planning"
+    },
+    {
+      "text": "Reinforcement learning with Mario Bros"
+    },
+    {
+      "text": "Crypto trading – Soft actor Critic algorithm"
+    },
+    {
+      "text": "Games with multiple RL Algorithms"
+    }
+  ],
+  "textbooks": [
+    "Richard S. Sutton and Andrew G. Barto. Reinforcement Learning: An Introduction (Adaptive Computation and Machine Learning series) 2018, 2nd edition, A Bradford Book. ISBN 978-0262039246",
+    "Dong, Hao, Ding, Zihan, Zhang, Shanghang (Eds.), Deep Reinforcement Learning Fundamentals, Research and Applications. 2020. Springer. ISBN 978-981-15-4094-3"
+  ],
+  "references": [
+    "Aske Plaat Learning to Play: Reinforcement Learning and Games, 2020, Springer ISBN 978-3-030-59237-0",
+    "Taweh Beysolow, Applied Reinforcement Learning with Python With OpenAl Gym, Tensorflow, and Keras, 2019 Apress, ISBN 978-1-4842-5126-3",
+    "Chong Li and Meikang Qiu, Reinforcement Learning for Cyber-Physical Systems with Cybersecurity Case Studies, 2020 Chapman and Hall/CRC, ISBN 9780367656638",
+    "Hadelin de Ponteves, Al Crash Course: A fun and hands-on introduction to machine learning, reinforcement learning, deep learning, and artificial intelligence with Python, 2019 Packt, ISBN: 978-1838645359",
+    "Wen Yu, Adolfo Perrusquia, Human-Robot Interaction Control Using Reinforcement Learning, 2021, Wiley-IEEE Press ISBN: 978-1-119-78274-2",
+    "Andrea Lonza, Reinforcement Learning Algorithms with Python, 2019, Packt.",
+    "Miguel Morales, grokking Deep Reinforcement Learning, 2020, Manning",
+    "Mohit Sewak, Deep Reinforcement Learning: Frontiers of Artificial Intelligence, 2019 Springer, ISBN 978-981-13-8287-1",
+    "Sudharsan Ravichandiran Deep Reinforcement Learning with Python: Master classic RL, deep RL, distributional RL, inverse RL, and more with OpenAl Gym and TensorFlow, 2020 2nd Edition, Packt, ISBN-13 : 978-1839210686",
+    "Laura Graesser and Wah Loon Keng, Foundations of Deep Reinforcement Learning: Theory and Practice in Python, 2019 1st edition Addison-Wesley Professional;, ISBN: 978-0135172384"
+  ],
+  "evaluation": [
+    "CAT, written assignment, Quiz, FAT, Seminar",
+    "Continuous assessment, FAT"
+  ],
+  "scanned": true
+}

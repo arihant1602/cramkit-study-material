@@ -1,0 +1,87 @@
+{
+  "code": "BECE203L",
+  "title": "Circuit Theory",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "prerequisite": "BEEE101L, BEEE101P",
+  "objectives": [
+    "To prepare the students to analyse the given electrical network using phasors and graph theory.",
+    "To introduce the students with the basic knowledge of Laplace transform, Fourier Transform and Fourier series and to analyse the network using suitable technique.",
+    "To prepare the students to analyse the two-port networks, passive filters, and attenuators."
+  ],
+  "outcomes": [
+    "Apply the knowledge of various circuit analysis techniques such as mesh analysis, nodal analysis, and network theorems to investigate the given network.",
+    "Analyse the resonance and transient response of the first order, second order circuits",
+    "Able to solve the networks using graphical approach.",
+    "Design and analyse two-port networks, passive filters and attenuators.",
+    "Able to analyse the given network by transforming from time domain to S domain.",
+    "Analyse the given network using Fourier series and transforming from time domain to frequency domain."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Sinusoidal Steady-State Analysis",
+      "hours": 10,
+      "topics": "Review of steady state sinusoidal analysis using phasors. Node voltage and Mesh current analysis, special cases. Network theorems: Superposition, Thevenin, Norton and maximum power transfer theorems."
+    },
+    {
+      "n": 2,
+      "title": "Transient Response of first order, second order circuits and Resonance",
+      "hours": 10,
+      "topics": "Time response in inductance (L) and capacitance (C), steady state response of circuits with RLC components. Response (forced & natural) of first order circuits (RL & RC): series, parallel, source free, complex circuits with more than one resistance, power sources and switches. Response of second order circuit (RLC): series, parallel and complex circuits. Series and parallel resonance condition."
+    },
+    {
+      "n": 3,
+      "title": "Network Graphs",
+      "hours": 6,
+      "topics": "Definition of terms. Matrices associated with graphs: incidence, reduced incidence, fundamental cut-set and fundamental tie-set."
+    },
+    {
+      "n": 4,
+      "title": "Two-Port Networks",
+      "hours": 8,
+      "topics": "Significance and applications of one port and two port networks. Two port network analysis using Admittance (Y) parameters, Impedance (Z) parameters and Hybrid (h) parameters. Interconnection of Two port networks"
+    },
+    {
+      "n": 5,
+      "title": "Filters, Attenuators and equalizers",
+      "hours": 8,
+      "topics": "Concept of filtering. Filter types: Low-pass, High-pass, Band-pass and Band-stop and their characteristics. Design of attenuators: T, Lattice and Bridged-T types, Equalizers."
+    },
+    {
+      "n": 6,
+      "title": "Circuit Analysis in the S domain",
+      "hours": 8,
+      "topics": "Introduction to Laplace transform (LT), poles, zeros and transfer functions. Analysis of first and second order circuits subjected to periodic and aperiodic excitations using Laplace transforms."
+    },
+    {
+      "n": 7,
+      "title": "Application of Fourier series and Fourier transforms in Circuit Analysis",
+      "hours": 8,
+      "topics": "Trigonometric Fourier series, Symmetry conditions, Applications in circuit solving, Fourier transforms. Properties, Applications in circuit solving, Comparisons of Fourier and Laplace transforms."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Charles K. Alexander, Matthew N. O. Sadiku, “Fundamentals of Electric Circuits,” 2020, Seventh Edition, McGraw Hill Higher Education."
+  ],
+  "references": [
+    "W.H.Hayt, J.E.Kemmerly & S.M.Durbin, “Engineering Circuit Analysis”, 2019, Ninth Edition, McGraw Hill Higher Education.",
+    "Allan R. Hambley, “Electrical Engineering – Principles & applications”, 2016, Sixth Edition, Pearson Education, Noida, India."
+  ],
+  "evaluation": [
+    "Internal Assessment (CAT, Quizzes, Digital Assignments) & Final Assessment Test (FAT)"
+  ],
+  "scanned": true
+}

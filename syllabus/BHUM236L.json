@@ -1,0 +1,88 @@
+{
+  "code": "BHUM236L",
+  "title": "Taxation",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the structure and practical workings of India's tax system.",
+    "To analyse income tax laws, calculate taxes accurately, and solve real-world scenarios.",
+    "To assess Goods and Services Tax provisions."
+  ],
+  "outcomes": [
+    "Appreciate the fundamentals for residential status of different individuals in India.",
+    "Calculate taxable income for salaries and house property incomes.",
+    "Recognize deductible expenses in business and professional income calculations.",
+    "Estimate taxable capital gains after deducting the exemptions.",
+    "Evaluate and apply deductions to the gross total income to arrive at taxable income.",
+    "Analyse the Indian Goods and Services Tax framework and its potential benefits"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Incidence of Tax",
+      "hours": 3,
+      "topics": "Basic Concepts – Residential status and its effect on tax incidence – Income exempted under section 10 of the Income Tax Act, 1961 – Tax evasion, tax avoidance and tax planning."
+    },
+    {
+      "n": 2,
+      "title": "Income from Salaries",
+      "hours": 12,
+      "topics": "Taxation of different forms of Salary and Allowances - Valuation of perquisites – Tax treatment of provident fund, gratuity and leave salary- Permissible deductions from salary income – Computation of salary income."
+    },
+    {
+      "n": 3,
+      "title": "Income from Salaries",
+      "hours": 4,
+      "topics": "Determination of annual value of the house property – Deductions under section 24 – Inadmissible Deductions. - Computation of house property income."
+    },
+    {
+      "n": 4,
+      "title": "Income from Business or Profession",
+      "hours": 8,
+      "topics": "Basic principles arriving business or profession income – Admissible and Inadmissible business or professional expenses – Computation of profit and gains from business/profession"
+    },
+    {
+      "n": 5,
+      "title": "Income from Capital Gains",
+      "hours": 4,
+      "topics": "Capital Gains – Types of capital assets – Exemptions – Computation of capital gains."
+    },
+    {
+      "n": 6,
+      "title": "Computation of Total Income",
+      "hours": 4,
+      "topics": "Income from other sources – Permissible deductions – Deductions from gross total income- Computation of total income – Filing of returns"
+    },
+    {
+      "n": 7,
+      "title": "Fundamentals of Goods and Services Tax",
+      "hours": 8,
+      "topics": "Introduction – Indirect Taxes – Pre-GST indirect tax structure in India - Constitutional powers of taxation - One Nation One Tax – Dual GST Model – Central Goods and Services Tax (CGST) - State Goods and Services - Tax (SGST) - Union Territory Goods and Services Tax (UTGST) - Integrated Goods and Services Tax (IGST) - GST Council – Functions of GST Council - Rate of Tax – Taxable supply vs Exempted supply"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "External Invited Lecture"
+    }
+  ],
+  "textbooks": [
+    "CA (Dr.) K.M. Bansal and Dr. Sanjay Kumar Bansal, Taxation: Taxmann Publications.(Latest)"
+  ],
+  "references": [
+    "Dr H. C. Mehrotra and S. P. Goyal, Income Tax Law and Accounts: Sahitya Bhawan Publications (Latest)",
+    "V. P. Gaur, Rajeev Puri and Puja Gaur, Income Tax Law and Practice: Kalyani Publications (Latest)",
+    "V.S. Datey, Indirect Taxes Law and Practice: Taxmann publications (Latest)",
+    "Dr H. C. Mehrotra and Dr S. P. Goyal, Goods and Service Tax and Customs Duty: Sahitya Bhawan Publications (Latest)"
+  ],
+  "evaluation": [
+    "CAT, Quiz, Digital Assignments and FAT"
+  ]
+}

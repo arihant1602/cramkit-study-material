@@ -1,0 +1,73 @@
+{
+  "code": "BAITE306",
+  "title": "Cyber Forensics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To understand the foundational concepts of cyber and digital forensics and investigation methodologies",
+    "To gain knowledge on memory and file systems forensics",
+    "To interpret forensic data from computer systems, networks, and online platforms"
+  ],
+  "outcomes": [
+    "Demonstrate the role of digital forensics and investigation",
+    "Apply the hard disk forensics concepts and implications",
+    "Illustrate file system forensic on computer systems",
+    "Demonstrate operating system forensics",
+    "Comprehend network forensic investigations and online fraud detection"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Digital Forensics Investigations",
+      "hours": 9,
+      "topics": "Outline digital forensics - Digital forensics methodologies, Types of digital forensics - Digital Investigation Processes - Digital Forensics Investigation Stages - Phases of Digital Forensics - Data Preservation - Digital Forensic Imaging Tools - Uncovering Digital Evidence - Data Analysis"
+    },
+    {
+      "n": 2,
+      "title": "Memory Forensics",
+      "hours": 9,
+      "topics": "Storage Media - Hard Disk Forensic Features - Hard Disk Settings - Linux Commands for Digital Forensics Basics - Python Scripts for Digital Forensics Basics - Hard Disk Forensic Concepts - DOS-Based Partitions - Forensic Implications – Forensics using WinHex Tool – Recovering Deleted Partitions - Investigating Cyber Threat and Discovering Evidence - Hard Disk Analysis"
+    },
+    {
+      "n": 3,
+      "title": "File System Forensics",
+      "hours": 9,
+      "topics": "File System Analysis - Methods for Recovering Data from Deleted Files - Practices for Using Hashing and Data Acquisition - File Allocation Table (FAT) - FAT Layout Analysis - Implementation of Data Acquisition and Analysis in Windows - New Technology File System (NTFS) - NTFS Architecture - NTFS Analytical Implications - Analysis and Presentation of NTFS Partition - FAT and NTFS File Recovery - Recycle Bin and Forensics Insights - File Recovery and Data Carving Tools for File Systems"
+    },
+    {
+      "n": 4,
+      "title": "Operating Systems Forensics",
+      "hours": 7,
+      "topics": "Linux Kernel - Linux File System - Hard Disk Analysis in Linux - Mount File Systems in Linux - Data Acquisition in Linux - Generic Linux File System Layout - Accessing Block Group Information in Linux - EXT File System Versions and Characteristics - Forensic Implications of EXT File Systems - Data Analysis and Presentation in Linux"
+    },
+    {
+      "n": 5,
+      "title": "Network Forensics and Online Fraud",
+      "hours": 9,
+      "topics": "Network forensic basics - Challenges of Network Forensics - Networking Basics - Network Forensic Investigations - Network Traffic Capture for Forensics Analysis - NetworkMiner Tool for Network Forensics - Identity Theft - Email-Based Scams - Phishing Emails - Data Breaches and Identity Crimes - Identity Theft and Fraud Laws - Investigating and Regulating Fraud Globally - Need Artificial Intelligence (AI) in Digital Forensics - AI for Digital Forensics - Machine Learning (ML) for Digital Forensics - Applications of ML Models"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Nour Moustafa , \"Digital Forensics in the Era of Artificial Intelligence\", CRC Press, 1st Edition, 2022"
+  ],
+  "references": [
+    "Holt, Thomas, Adam Bossler, and Kathryn Seigfried-Spellar, \" Cybercrime and digital forensics: An introduction\", Routledge, 1st Edition, 2022",
+    "Dejey, S. Murugan , \"Cyber Forensics\", Oxford University Press, 1st Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar"
+  ]
+}

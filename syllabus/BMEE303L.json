@@ -1,0 +1,87 @@
+{
+  "code": "BMEE303L",
+  "title": "Thermal Engineering Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE203L",
+  "objectives": [
+    "To guide the students to apply the laws of thermodynamics in applications of thermal systems.",
+    "To help students gain essential and basic knowledge of various types of internal and external combustion engines and train them with the procedures for the testing of engines and fuels.",
+    "To equip the students to analyse steam turbine, gas turbine cycles, refrigeration and air – conditioning systems."
+  ],
+  "outcomes": [
+    "Apply the thermodynamics laws to the working of IC engines.",
+    "Analyze performance parameters of IC engines.",
+    "Design a steam nozzle for thermal power plant and analyze the performance of reciprocating air compressors.",
+    "Analyze the performance parameters of steam and gas power cycles.",
+    "Compare various refrigeration systems based on their performance.",
+    "Evaluate the cooling load requirements for conditioned space."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "IC Engines",
+      "hours": 7,
+      "topics": "Working principle of 2-stroke and 4-stroke SI and CI engines - Valve and port timing diagrams, Wankel engine, simple carburettor - Ignition system - Combustion stages in SI and CI engine - Knocking and detonation - Fuel injection system - MPFI, CRDI, GDI – Rating of fuels - Cooling system, Lubrication system - super charging and Turbo charging."
+    },
+    {
+      "n": 2,
+      "title": "IC Engines Performance",
+      "hours": 6,
+      "topics": "Performance test - Measurement of Brake power, Indicated power and Frictional power, Fuel consumption, Air consumption - Heat balance test - Morse test and Retardation test on IC engine."
+    },
+    {
+      "n": 3,
+      "title": "Air Compressor",
+      "hours": 6,
+      "topics": "Reciprocating compressors - Construction - Working - Effect of clearance volume – Multi-staging – Volumetric efficiency – Isothermal efficiency."
+    },
+    {
+      "n": 4,
+      "title": "Steam nozzle",
+      "hours": 6,
+      "topics": "Steam Nozzles – One-dimensional steady flow of steam through a convergent and divergent nozzle – Metastable flow."
+    },
+    {
+      "n": 5,
+      "title": "Steam turbine and Gas turbine",
+      "hours": 6,
+      "topics": "Steam turbine – Impulse and Reaction turbine – Performance\nGas turbine - Open and Closed cycle gas turbine, Reheating, Regeneration and Intercooling."
+    },
+    {
+      "n": 6,
+      "title": "Refrigeration",
+      "hours": 6,
+      "topics": "Air refrigeration system - Vapour compression refrigeration system - Components - Working - P-H and T-S diagrams - Calculation of COP - Effect of sub-cooling and super-heating – Selection and properties of refrigerant - Vapour absorption system - NH3 - water system, Vapour adsorption system. Cryogenic engineering - Introduction, Application, Cryo-coolers."
+    },
+    {
+      "n": 7,
+      "title": "Air-conditioning",
+      "hours": 6,
+      "topics": "Types of air-conditioning system and its working principle – Psychrometry - Psychrometric properties, processes and chart – heating and cooling load calculations."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Rajput R.K., Thermal Engineering, 2017, 10th Edition, Laxmi Publications (P) Ltd."
+  ],
+  "references": [
+    "Ganesan, V., Internal combustion engines. 2012, McGraw Hill Education (India) Pvt Ltd.",
+    "Manohar Prasad., Refrigeration and Air Conditioning, 2015, 3rd Edition, New Age International.",
+    "Soman, K., Thermal Engineering. 2011, PHI Learning Pvt. Ltd."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT."
+  ]
+}

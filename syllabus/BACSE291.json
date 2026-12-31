@@ -1,0 +1,36 @@
+{
+  "code": "BACSE291",
+  "title": "Innovative Design Project",
+  "credits": 2,
+  "totalHours": {
+    "lecture": 120
+  },
+  "objectives": [
+    "To apply engineering design principles to real-world problems.",
+    "To develop engineering models and prototypes using appropriate tools.",
+    "To conduct testing, validation, and optimization of designs.",
+    "To prepare technical reports and deliver professional presentations."
+  ],
+  "outcomes": [
+    "Apply engineering design methodology to solve practical problems, integrating creativity with technical feasibility.",
+    "Develop skills in modeling, simulation, prototyping, and testing, while evaluating solutions for performance, safety, cost-effectiveness, and sustainability.",
+    "Develop strong teamwork and project management skills",
+    "Communicate engineering solutions effectively through reports and presentations."
+  ],
+  "sections": [
+    {
+      "title": "One Year Project",
+      "text": "Engineering design process, encompassing problem identification, research, modeling, prototyping, and testing. It concludes with the development of optimized prototypes, comprehensive technical documentation, and professional presentations, enabling graduates to integrate creativity with technical practicality and effectively communicate engineering solutions.\nEach project team should be minimum of 2 to 3 students.",
+      "hours": 120
+    }
+  ],
+  "textbooks": [
+    "Jack, Hugh. Engineering design, planning, and management. Academic press, 2021."
+  ],
+  "references": [
+    "Ulrich, Karl, and Steven Eppinger. EBOOK: Product Design and Development. McGraw Hill, 2011."
+  ],
+  "evaluation": [
+    "Reviews and Report Writing"
+  ]
+}

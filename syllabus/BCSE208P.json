@@ -1,0 +1,67 @@
+{
+  "code": "BCSE208P",
+  "title": "Data Mining Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce the fundamental processes data warehousing and major issues in data mining.",
+    "To impart the knowledge on various data mining concepts and techniques that can be applied to text mining, web mining etc.",
+    "To develop the knowledge for application of data mining and social impacts of data mining."
+  ],
+  "outcomes": [
+    "Interpret the contribution of data warehousing and data mining to the decision-support systems.",
+    "Construct the data needed for data mining using preprocessing techniques.",
+    "Discover interesting patterns from large amounts of data using Association Rule Mining.",
+    "Extract useful information from the labeled data using various classifiers and Compile unlabeled data into clusters applying various clustering algorithms.",
+    "Demonstrate capacity to perform a self-directed piece of practical work that requires the application of data mining techniques."
+  ],
+  "experiments": [
+    {
+      "text": "Introduction to exploratory data analysis using R."
+    },
+    {
+      "text": "Demonstrate the Descriptive Statistics for a sample data like mean, median, variance and correlation etc.,"
+    },
+    {
+      "text": "Demonstrate Missing value analysis using sample data."
+    },
+    {
+      "text": "Demo of Apriori algorithm on various data sets with varying confidence and support."
+    },
+    {
+      "text": "Demo of FP Growth algorithm on various data sets with varying confidence and support."
+    },
+    {
+      "text": "Demo on Classification Techniques such as Decision Tree (ID3 / CART), Bayesian etc., and using sample data."
+    },
+    {
+      "text": "Demonstration of Clustering Techniques K-Medoid and Hierarchical."
+    },
+    {
+      "text": "Demonstration on Document Similarity Techniques and measurements."
+    },
+    {
+      "text": "Simulation of Page Rank Algorithm."
+    },
+    {
+      "text": "Demonstration on Hubs and Authorities."
+    }
+  ],
+  "textbooks": [
+    "Jiawei Han and Micheline Kamber, Data Mining: Concepts and Techniques, Morgan Kaufmann Publishers, third edition, 2013."
+  ],
+  "references": [
+    "Parteek Bhatia, Data Mining and Data Warehousing: Principles and Practical Techniques, Cambridge University Press, 2019.",
+    "Pang-Ning Tan, Michael Steinbach, Anuj Karpatne, Vipin Kumar, Introduction to Data Mining, Pearson, 2nd Edition, 2019."
+  ],
+  "evaluation": [
+    "Continuous Assessment / FAT / Oral examination and others"
+  ]
+}

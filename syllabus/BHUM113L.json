@@ -1,0 +1,92 @@
+{
+  "code": "BHUM113L",
+  "title": "Welfare Economics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the fundamental concepts and theories of Welfare Economics",
+    "To apply concepts and theories to practical domestic and global policy debates",
+    "To develop a basic understanding of main topics in the economics of welfare state in democratic market economies.",
+    "To analyse and measure poverty traps to make decisions for the society in economic contexts"
+  ],
+  "outcomes": [
+    "Students can acquaint the knowledge of General equilibrium and Pareto optimality conditions of social welfare.",
+    "Student will be able analyze in a logical manner on motivations of public intervention through the theoretical framework of the",
+    "Students will formulate and implement the welfare policies for the state",
+    "Students will be able to conduct welfare programs and projects of public and private institutions"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Welfare economics",
+      "hours": 6,
+      "topics": "Welfare economics: Concepts, meaning and theories. Objectives of welfare state. Ideology and welfare state. Markets, Pareto efficiency, two fundamental theorems of welfare economics."
+    },
+    {
+      "n": 2,
+      "title": "State and Markets",
+      "hours": 6,
+      "topics": "State and markets: market failures and public sector. State intervention: - reasons of efficiency and social justice - types of intervention. Public goods."
+    },
+    {
+      "n": 3,
+      "title": "Welfare state models",
+      "hours": 6,
+      "topics": "Origins of welfare state. Insurance and social insurance: theory, practice and contemporary challenges. Pension economics: types of pensions, methods of financing, reform issues. social insurance provisions."
+    },
+    {
+      "n": 4,
+      "title": "Social Welfare",
+      "hours": 6,
+      "topics": "The Scitovsky double criterion; Samuelson’s utility possibility curve; Choice Functions and Revealed Preference; Social Choice; Social Welfare Function; Arrow’s Impossibility Theorem. Economics of happiness."
+    },
+    {
+      "n": 5,
+      "title": "Efficiency and State Intervention",
+      "hours": 7,
+      "topics": "Pigovian tax and subsidy; Divergence between private and social costs; Externalities of production and consumption; Problem of public goods; The Role of The State; Second-best optima."
+    },
+    {
+      "n": 6,
+      "title": "Welfare Analysis",
+      "hours": 6,
+      "topics": "Marginal cost pricing; Cost-benefit analysis; Welfare Analysis of Risky Projects; The Value of Information and Irreversible Consequences; Welfare Theory and International Trade."
+    },
+    {
+      "n": 7,
+      "title": "Choice of Public",
+      "hours": 6,
+      "topics": "Collective decision making and voting rules; Voting and median voter model; Rent seeking, Lobbying and corruption; Fiscal policies and taxation; Local public goods; Market failure vs. Government failure."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Subhash, (2023). An Introduction to The Welfare Economics, Redshine Publication."
+  ],
+  "references": [
+    "Sen, Amartya (1997). Choice, Welfare and Measurement. Harvard University Press.",
+    "Avent, R., 2016. The Wealth of Humans: Work, Power, and Status in the Twenty-first Century. New York: St. Martin Press.",
+    "Atkinson, A. B., 2015. Inequality: What Can Be Done? The President and Fellows of Harvard College.",
+    "Atkinson, T., Cantillon, B., Marlier, E. and Nolan, B., 2002. Social Indicators. The EU and Social Inclusion. Oxford University Press.",
+    "Boadway, R.W. & Neil, B. (1991). Welfare Economics. Wiley.",
+    "Backhouse, R., Bateman, B. W., Nishizawa, T., Plehwe, D., 2017. Liberalism and the Welfare State: Economists and Arguments for the",
+    "Welfare State. Oxford University Press.\nBarr, N., Diamond, P., 2008. Reforming Pensions: Principles and Policy",
+    "Choices. New York and Oxford: Oxford University Press",
+    "Little, I.M.D. (2002). A critique of Welfare Economics. Oxford University Press.",
+    "Feldman, A. M. & Serrano, R. (2006). Welfare Economics and Social Choice Theory. Springer."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz, FAT and Seminar"
+  ]
+}

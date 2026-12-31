@@ -1,0 +1,87 @@
+{
+  "code": "BHUM207L",
+  "title": "Engineering Economics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce the basic concepts of economics in engineering decision making, theories and tools of economics in engineering applications",
+    "To analyze cost and revenue data and carry out economic analysis to justify or reject alternatives and projects based on an economic perception",
+    "To analyze the risk and project uncertainty and to provide guidance to use the appropriate approach to handle the project uncertainty"
+  ],
+  "outcomes": [
+    "Comprehend the basic principles of engineering economics.",
+    "Evaluate the methods of cost estimation and forecast the present and future values of cash flows.",
+    "Identify project appraisal techniques and evaluate the key factor of the project which defines the viability of a project proposal.",
+    "Determine the depreciation and understand the tax impact while calculating depreciation.",
+    "Identifying, analyse and manage various types of risk.",
+    "Make decisions on investing funds in the most appropriate and efficient projects."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Overview of Engineering Economics",
+      "hours": 4,
+      "topics": "The Principles of Engineering Economics – Engineering Economics and the Design Process – Engineering Economic Analysis."
+    },
+    {
+      "n": 2,
+      "title": "Cost Concepts and Cost Estimation Techniques",
+      "hours": 6,
+      "topics": "Cost Concepts - Cost terminology - The General Economic Environment - Cost-Driven Optimisation. Cost Estimation Techniques – An Integrated Approach - Selected Estimating Techniques (Models) and Parametric Cost Estimating."
+    },
+    {
+      "n": 3,
+      "title": "The Time Value of Money",
+      "hours": 8,
+      "topics": "Simple Interest - Compound Interest - The concept of Equivalence. Cash flows – Relating present and future equivalent values of single Cash Flows - Relating a uniform series (Annuity) to its present and future equivalent values – Deferred Annuities – Equivalence calculations involving multiple interest formulas – uniform (Arithmetic) Gradient of cash flow – Geometric sequences of cash flow – Interest rates that varies with time - Nominal and effective interest rate – compounding more often than once per year – continuous compounding and discrete cash flow."
+    },
+    {
+      "n": 4,
+      "title": "Project Estimation and Evaluation Techniques",
+      "hours": 8,
+      "topics": "Determining the minimum attractive rate of interest (MARR) – The present worth method – The future worth method - The annual worth method - The internal rate of return method - The external rate of return method and payback (payout) period method. Evaluation of Alternatives – comparison and selection among alternatives - Techniques of Evaluation. Cost-Benefit Analysis – Perspective and terminology for analysing public projects and evaluating independent projects."
+    },
+    {
+      "n": 5,
+      "title": "Depreciation and Income Taxes",
+      "hours": 6,
+      "topics": "Depreciation concepts and terminology - The classical depreciation methods – The modified accelerated cost recovery system – Income taxes – The effective corporate income rate – Gain (loss) on the disposal of an asset – General procedure for making After-tax economic analysis and Economic value added."
+    },
+    {
+      "n": 6,
+      "title": "Project Risk Analysis",
+      "hours": 5,
+      "topics": "Breakeven analysis – Sensitivity analysis – Multiple factor sensitivity analysis. Probabilistic risk analysis – Sources of uncertainty – Distribution of random variables – Evaluation of projects – Discrete random variables and Continuous random variables - Evaluation of risk and Uncertainty by Monte Carlo Simulation."
+    },
+    {
+      "n": 7,
+      "title": "The Capital Budgeting Process and Decision Making",
+      "hours": 6,
+      "topics": "Debt Capital – Equity capital – The weighted average cost of capital (WACC) – Project selection – Budgeting of Capital Investments and Management Perspective – Leasing decision and Capital allocation. Multi-attributes – Choices of attributes, Selection of a measurement scale, and Dimensionality of the problem – Compensatory and Non-compensatory models."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Sullivan G William, Elin M Wicks and C. Patrick Koelling (2018),",
+    "Engineering Economy. Pearson Education, 17th Edition."
+  ],
+  "references": [
+    "Blank, Leland and Anthony Tarquin (2017), Engineering Economy. Tata Mc",
+    "Graw Hill, 8th Edition.\nChan S.Park (2019), Fundamentals of Engineering Economics. Pearsons",
+    "Education, 4th Edition."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT."
+  ]
+}

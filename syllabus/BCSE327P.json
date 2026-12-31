@@ -1,0 +1,64 @@
+{
+  "code": "BCSE327P",
+  "title": "Smart Contracts Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To understand the Smart Contracts in Blockchain.",
+    "To learn the tools and programming skills required to generate Smart Contracts.",
+    "To assess the efficiency of the security issues."
+  ],
+  "outcomes": [
+    "Evaluate the various functionalities and features in an Ethereum to generate Smart Contracts.",
+    "Assess the security issues and effectiveness of a Smart Contracts in real world scenarios."
+  ],
+  "experiments": [
+    {
+      "text": "Setting up Ethereum network by using Geth command line interface."
+    },
+    {
+      "text": "Identifying and setting up a testnet, like Ropsten or Kovan, so that free ethers can be used as transaction."
+    },
+    {
+      "text": "Transfer ethers from one account to another on an Ethereum testnet."
+    },
+    {
+      "text": "Constructing Solidity code for a decentralized application where the owner can create a contracts (with a tenant) which can be replicated to all nodes."
+    },
+    {
+      "text": "In a rented house setup with the owner and the tenants, the tenant can submit a deposit and the contracts’s state changes on all the decentralized nodes."
+    },
+    {
+      "text": "The owner should be able to check the balance of the contracts from any one of the nodes."
+    },
+    {
+      "text": "Using Remix on the Solidity code to develop, compile and deploy the contracts."
+    },
+    {
+      "text": "Using setter and getter functions to interact with the contracts"
+    },
+    {
+      "text": "Withdrawing funds from a contracts to a restricted account, preferably the owner’s, with different levels of security restrictions."
+    },
+    {
+      "text": "Deploying a contracts on an external blockchain by using Ganache and/or MyEtherwalllet, Metamask."
+    }
+  ],
+  "textbooks": [
+    "Gavin Zheng, Longxiang Gao, Liqun Huang, Jian Guan, Ethereum Smart Contracts Development in Solidity, 2021, 1st Edition, Springer Singapore."
+  ],
+  "references": [
+    "Modi, Ritesh. Solidity Programming Essentials: A beginner's guide to build smart contracts for Ethereum and blockchain. 2018, Packt Publishing Ltd, United Kingdom.",
+    "Arvind Narayanan, Joseph Bonneau, Edward Felten, Andrew Miller, Steven Goldfeder, Bitcoin and cryptocurrency technologies: a comprehensive introduction, 2016, Princeton University Press."
+  ],
+  "evaluation": [
+    "Continuous assessment / FAT"
+  ]
+}

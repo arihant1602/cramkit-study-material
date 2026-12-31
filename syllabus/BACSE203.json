@@ -1,0 +1,117 @@
+{
+  "code": "BACSE203",
+  "title": "Computer Networks",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To foster students' understanding of the core concepts of computer networking, including protocols, architectures, and their applications.",
+    "To empower students with the knowledge to design, implement, and analyze the performance of OSI and TCP/IP architectures effectively.",
+    "To identify appropriate application layer protocols for specific applications and their corresponding security mechanisms."
+  ],
+  "outcomes": [
+    "Interpret the different building blocks of networks.",
+    "Analyze the error and flow control mechanisms for connecting a network.",
+    "Design and configure efficient networks using switching, IP, routing, NAT multicast, and IPv6, to optimize scalability and performance",
+    "Examine the essential factors for reliable transport layer services, flow control, connection management and analyze the consequences of congestion on their performance.",
+    "Assess the significance of application layer services and their associated protocols for seamless network communication and functionality"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Networking Foundations",
+      "hours": 8,
+      "topics": "Layering and Protocols-Network Topology - Encapsulation -Multiplexing and De-multiplexing - OSI Model, TCP/IP model- Basics of Physical Layer-Internet Architecture-Application Programming Interface (Sockets) - Performance Metrics (Throughput, Bandwidth, Delay and Latency) - High-Speed Networks."
+    },
+    {
+      "n": 2,
+      "title": "Direct Links",
+      "hours": 9,
+      "topics": "Connecting to a Network - Encoding – Framing: Byte-Oriented Protocols (PPP), Bit-Oriented Protocols (HDLC); Ethernet (IEEE 802.3); Error Detection: Internet Checksum Algorithm, Cyclic Redundancy Check –Error Correction- Hamming Code; Reliable Transmission: Stop-and-Wait, Sliding Window - Multiple-access Networks: Access Protocol, Wireless Networks: 802.11/Wi-Fi, Bluetooth (802.15.1) - Access Networks, Cellular Network."
+    },
+    {
+      "n": 3,
+      "title": "Internetworking",
+      "hours": 10,
+      "topics": "Switching Basics – Datagrams, Virtual Circuit Switching, Virtual LANs (VLANs); Internet (IP) – Internetwork, Service Model, Global Addresses, Datagram Forwarding in IP, Classful addressing, Subnetting and Classless Addressing, Address Resolution Protocol (ARP), Dynamic Host Configuration Protocol (DHCP), Error Reporting-ICMP, Network Address Translation (NAT), Routing - Network as a Graph, Distance-Vector-RIP, Link State-OSPF, Metrics, Implementation-Performance Analysis- Packet Tracer; Global Internet - Routing Areas, Interdomain Routing -BGP; IP Version 6 - Addresses and Routing, Packet Format, Advanced Capabilities; Multicast - Multicast Addresses, Multicast Routing -DVMRP"
+    },
+    {
+      "n": 4,
+      "title": "End to End Protocols",
+      "hours": 8,
+      "topics": "Simple Demultiplexer (UDP), Reliable Byte Stream (TCP) - End-to-End Issues, Segment Format, Connection Establishment and Termination, Sliding Window, Triggering Transmission, Adaptive Retransmission, Record Boundaries, TCP Extensions, Performance, Alternative Design Choices-SCTP. Remote Procedure Call (RPC)- Fundamentals, Quality of Service -Allocating Resources - Issues in Resource Allocation; Queuing Disciplines - FIFO, Fair Queuing; TCP Congestion Control; Advanced Congestion Control, Quality of Service"
+    },
+    {
+      "n": 5,
+      "title": "End to End Data",
+      "hours": 8,
+      "topics": "Security Attacks - Trust and Threats, IP Security (IPsec), Firewalls; Applications - Electronic Mail ( SMTP, MIME, POP3), World Wide Web (HTTP), FTP, Telnet, Infrastructure Applications-DNS, SNMP; Software Defined Network (SDN)- introduction."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Industry practices like Netconf and Telemetry"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Study of Basic Network Commands, Demonstration of all networking hardware and their functionalities.",
+      "hours": 2
+    },
+    {
+      "text": "Error detection and Correction mechanisms (CRC, Checksum, Hamming Code)",
+      "hours": 2
+    },
+    {
+      "text": "Flow control mechanisms (Stop and Wait, Sliding Window)",
+      "hours": 4
+    },
+    {
+      "text": "IP Addressing and Subnetting",
+      "hours": 2
+    },
+    {
+      "text": "Cisco Packet Tracer Simulation – LAN, Static routing, VLANs",
+      "hours": 4
+    },
+    {
+      "text": "Socket programming – UDP, TCP, multi-client chatting",
+      "hours": 4
+    },
+    {
+      "text": "Adaptive Retransmission- Nagle’s Algorithm, Karn’s Patridge Algorithm, Jacobson/Karels algorithm",
+      "hours": 4
+    },
+    {
+      "text": "Remote Procedure Call",
+      "hours": 2
+    },
+    {
+      "text": "Hands on WireShark - Capture filter, Display filter, simple attacks",
+      "hours": 2
+    },
+    {
+      "text": "Implementing basic SDN topology with Mininet",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Larry L. Peterson, Bruce S. Davie, \"Computer Networks : A Systems Approach\", The Morgan Kaufmann Series in Networking, 6th Edition, 2021"
+  ],
+  "references": [
+    "Behrouz A. Forouzan, \"Data communication and Networking\", McGraw Hill Education, 6th Edition, 2022",
+    "James F. Kurose and Keith W.Ross, \"Computer Networking: A Top-Down Approach\", Pearson Education, 9th Edition, 2025",
+    "William Stallings, \"Data and Computer Communication\", Pearson India Education Services Pvt Ltd, 10th Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar, Group Discussion, Presentaion"
+  ]
+}

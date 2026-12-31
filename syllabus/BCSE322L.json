@@ -1,0 +1,84 @@
+{
+  "code": "BCSE322L",
+  "title": "Digital Forensics",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To present a comprehensive perception of digital forensic principles, collection, preservation, and analysis of digital evidence.",
+    "To enlighten the importance of forensic procedures, legal considerations, digital evidence controls, and the documentation of forensic analysis.",
+    "To develop a comprehension of the different tools and methods for conducting digital forensic acquisition and analysis."
+  ],
+  "outcomes": [
+    "Understand the responsibilities and liabilities of a computer forensic investigator",
+    "Seize a computer from a crime scene without damage and follow the legal procedures and standards.",
+    "Demonstrate the ability to perform forensic data acquisition and analysis.",
+    "Analyze and retrieve hidden and damaged files from different operating systems.",
+    "Apply forensics to recent technologies such as smart phones, email, cloud and social media."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Understanding Digital Forensics and Legal Aspects",
+      "hours": 3,
+      "topics": "Understanding computer forensics - Preparing for computer investigation – Maintaining professional conduct – understanding computer investigations – Taking a systematic approach – Corporate Hi-Tech investigations – Conducting an investigation."
+    },
+    {
+      "n": 2,
+      "title": "Acquisition and Storage of Data",
+      "hours": 4,
+      "topics": "Understanding Storage Formats for Digital Evidence - Determining the Best Acquisition Method - Contingency Planning for Image Acquisitions - Using Acquisition Tools - Validating Data Acquisitions - Performing RAID Data Acquisitions - Using Remote Network Acquisition Tools - Storing Digital Evidence - Obtaining a Digital Hash - Sample Cases."
+    },
+    {
+      "n": 3,
+      "title": "Working with Windows",
+      "hours": 5,
+      "topics": "Understanding File Systems - Exploring Microsoft File Structures - Examining NTFS Disks - Understanding Whole Disk Encryption - Understanding the Windows Registry - Understanding Microsoft Startup Tasks - Understanding MS-DOS Startup Tasks - Evaluating Computer Forensics Tool Needs - Computer Forensics Software and Hardware Tools."
+    },
+    {
+      "n": 4,
+      "title": "Working with Linux/Unix Systems",
+      "hours": 4,
+      "topics": "UNIX and Linux Overview - Inodes - Boot Process - Drives and Partition Schemes - Examining disk Structures - Understanding Other Disk Structures - Ownership and Permissions, File Attributes, Hidden Files, User Accounts - Case studies - Validating Forensic Data – Addressing Data-Hiding Techniques – Locating and Recovering Graphics File."
+    },
+    {
+      "n": 5,
+      "title": "Email and Social Media Forensics",
+      "hours": 4,
+      "topics": "Investigating E-mail crimes and Violations – Applying Digital Forensics Methods to Social Media Communications - Social Media Forensics on Mobile Devices - Forensics Tools for Social Media Investigations."
+    },
+    {
+      "n": 6,
+      "title": "Mobile Forensics",
+      "hours": 4,
+      "topics": "Mobile phone basics – Acquisition procedures for mobile - Android Device –Android Malware – SIM Forensic Analysis – Case study."
+    },
+    {
+      "n": 7,
+      "title": "Cloud Forensics",
+      "hours": 4,
+      "topics": "Working with the cloud vendor, obtaining evidence, reviewing logs and APIs."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "B. Nelson, A. Phillips, F. Enfinger, and C. Steuart, Guide to Computer Forensics and Investigations, 2019, 6th ed. CENGAGE, INDIA (ISBN: 9789353506261)"
+  ],
+  "references": [
+    "André Årnes, Digital Forensics, 2018, 1st ed., Wiley, USA(ISBN No.: 9781119262411)",
+    "Nihad A Hassan, Digital Forensics Basics: A Practical Guide to Using Windows OS, 2019, 1st ed, APress, USA (ISBN: 9781484238387)"
+  ],
+  "evaluation": [
+    "CAT, assignment, Quiz and FAT"
+  ]
+}

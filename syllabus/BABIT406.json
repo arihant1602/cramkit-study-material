@@ -1,0 +1,76 @@
+{
+  "code": "BABIT406",
+  "title": "Toxicology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 47,
+    "tutorial": 15
+  },
+  "prerequisite": "BABIT101 - Biochemistry",
+  "objectives": [
+    "Understanding the principles, classification, and mechanisms of toxicants, along with their metabolic and molecular interactions in biological systems",
+    "Examining the ecological impacts of toxicants, including biodegradation and biomagnification, as well as exploring genotoxicity testing and biotechnological applications like biosensors and bioremediation",
+    "Learning about toxicological risk assessment, regulatory frameworks, and ethical responsibilities in toxicology research"
+  ],
+  "outcomes": [
+    "Explain key toxicological concepts and classify toxicants based on their source, impact, and mechanism of action.",
+    "Demonstrate an understanding of ADME (Absorption, Distribution, Metabolism, Excretion) processes and molecular mechanisms associated with toxicant effects.",
+    "The environmental fate of toxicants and evaluate their effects on ecosystems using ecotoxicological knowledge",
+    "Gain proficiency in conducting toxicity assays such as LD50 determination, Ames tests, and heavy metal detection",
+    "Apply toxicological principles to biotechnological innovations and critically analyze case studies to address real-world toxicological challenges"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Toxicology",
+      "hours": 9,
+      "topics": "Definition and Scope of Toxicology. Types of Toxicants: Natural and synthetic. Dose-Response Relationships: Threshold, potency, and efficacy. Routes of Exposure: Inhalation, ingestion, dermal absorption."
+    },
+    {
+      "n": 2,
+      "title": "Toxicant Metabolism and Molecular Mechanisms",
+      "hours": 9,
+      "topics": "Absorption, Distribution, Metabolism, and Excretion (ADME) of toxicants. Biotransformation: Phase I and Phase II reactions. Molecular Mechanisms of Toxicity: Oxidative stress and cellular damage. Repair Mechanisms in Cells: DNA repair, protein folding."
+    },
+    {
+      "n": 3,
+      "title": "Environmental and Ecotoxicology",
+      "hours": 9,
+      "topics": "Environmental Pollutants: Heavy metals, pesticides, and industrial chemicals. Concepts of Biodegradation and Biomagnification. Ecotoxicological Effects: Impact on flora, fauna, and human health. Environmental Monitoring Techniques in Biotechnology."
+    },
+    {
+      "n": 4,
+      "title": "Genetic and Molecular Toxicology",
+      "hours": 9,
+      "topics": "Genotoxicity and Mutagenicity: Causes and implications. Tests for Genotoxicity: Ames test, comet assay. Impact of Toxicants on DNA and RNA. Applications of Biotechnology in Toxicology: Bioremediation and biosensors."
+    },
+    {
+      "n": 5,
+      "title": "Applied and Regulatory Toxicology",
+      "hours": 9,
+      "topics": "Pharmacogenomics and Toxicology: Role in personalized medicine. Toxicological Risk Assessment: Hazard identification and exposure assessment. Regulatory Guidelines: WHO, FDA, and international standards. Ethics and Biosafety in Toxicology Research."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Guest lectures and/or a visit to the Toxicological Institute will be organized"
+    }
+  ],
+  "textbooks": [
+    "Curtis D. Klaassen. , \"Casarett & Doull's Toxicology: The Basic Science of Poisons\", McGraw Hill Education, 9th Edition, 2018",
+    "A. Wallace Hayes, \"Principles and Methods of Toxicology\", CRC Press, 6th Edition, 2015"
+  ],
+  "references": [
+    "Ernest Hodgson, \"Textbook of Modern Toxicology\", Wiley, 4th Edition, 2015",
+    "Michael J. Derelanko and Carol S. Auletta, \"Handbook of Toxicology\", CRC Press, 3rd Edition, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Presentaion"
+  ]
+}

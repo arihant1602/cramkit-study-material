@@ -1,0 +1,74 @@
+{
+  "code": "BAMGT212",
+  "title": "Sensory Branding: Engaging Consumers Through 5 Senses",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Introduce sensorial marketing as a strategic approach in consumer behaviour and brand management.",
+    "Understand how sight, sound, smell, taste, and touch influence consumer psychology.",
+    "Explore advanced strategies in sensorial branding and develop integrated sensorial campaigns for emerging markets."
+  ],
+  "outcomes": [
+    "Interpret sensory-specific marketing jargons.",
+    "Analyze visual branding strategies.",
+    "Analyze auditory branding strategies.",
+    "Apply taste and smell branding concepts in marketing.",
+    "Assess touch-based and integrated sensorial branding strategies."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Sensory Marketing",
+      "hours": 7,
+      "topics": "Definition and scope of sensory marketing - Sensation vs. perception - Role of senses in decision-making and memory - Embodied cognition, limbic branding, experiential economy- Cultural variations in sensory and emotional influence - Attention scarcity: multisensory engagement as competitive differentiator"
+    },
+    {
+      "n": 2,
+      "title": "Visual Branding Seeing is Believing",
+      "hours": 9,
+      "topics": "Visual Merchandising- Color Psychology & Semiotics: Warm vs. cool hues in brand positioning; Brand Palette - Typography & Font Identity - Logos & Symbols - Packaging & product design impact - Retail & Digital Atmospherics: Lighting, store layout, website design, and visual merchandising."
+    },
+    {
+      "n": 3,
+      "title": "Auditory Branding The Sound of Brands",
+      "hours": 9,
+      "topics": "Sonic Branding: Audio logos, jingles, and brand mnemonics - Phonetic Symbolism - Role of music in retail environments: tempo, genre and their effects on mood and pace of shopping - Voice Branding - Brand tonality - Emerging audio persuasion formats - Voice and sound effects in advertising"
+    },
+    {
+      "n": 4,
+      "title": "Taste and Smell Branding Flavors as Identity and Invisible Trigger of Smell",
+      "hours": 9,
+      "topics": "Olfactory marketing: Scent-Memory Link - Ambient Scenting in Retail - Product fragrance design: Differentiation via proprietary scents - Cultural Dimensions: Divergent olfactory norms in global markets. Gustatory (taste) marketing - role of taste in food and beverage branding, flavour innovation, taste tests and free sampling as marketing tools, and the interplay of taste with other senses: olfactory-gustatory synergy"
+    },
+    {
+      "n": 5,
+      "title": "Touch Branding Feel the Brand",
+      "hours": 9,
+      "topics": "Science of haptics in marketing - Relevance of texture, weight, and form in product design - Packaging ergonomics -The Need for Touch concept - Online shopping challenges: haptic gaps and VR/AR solutions - Designing holistic sensory experiences - Principles of multisensory integration: congruence vs. contrast, sensory dominance, and cross-modal effects"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Guest Lectures from Industry Experts, Recent Trends"
+    }
+  ],
+  "textbooks": [
+    "Hulten, B. , \"Sensory Marketing: An Introduction\", SAGE Publications, 1st Edition, 2020",
+    "Krishna, A. , \"Customer Sense: How the 5 Senses Influence Buying Behavior\", Palgrave Macmillan, 1st Edition, 2015"
+  ],
+  "references": [
+    "Harrington, B. , \"Sensory Branding \", Publifye AS, 1st Edition, 2025",
+    "Dyer, S. , \"Shopping and the Senses, 1800-1970: A Sensory History of Retail and Consumption\", Palgrave Macmillan, 1st Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Group Discussion, Course Project, Case Study"
+  ]
+}

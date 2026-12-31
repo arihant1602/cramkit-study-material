@@ -1,0 +1,85 @@
+{
+  "code": "BCLE201L",
+  "title": "Construction Materials",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "Learn the various properties of building materials.",
+    "Acquire the knowledge on application of various materials such as bricks, stones, timber.",
+    "Use the various materials such as cement, aggregates, mortars and miscellaneous materials for construction."
+  ],
+  "outcomes": [
+    "Understand the various properties of building materials.",
+    "Classify stones and masonry construction.",
+    "Examine timber products and its applications.",
+    "Acquire the knowledge on various properties of cement, aggregates and mortars.",
+    "Analyse the various miscellaneous construction materials for its respective application."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Properties of Building Materials",
+      "hours": 4,
+      "topics": "Introduction-Physical and Mechanical properties of building materials-Bricks-Classification of bricks-Manufacturing process-Testing of bricks as per Indian Standards-Clay and its products."
+    },
+    {
+      "n": 2,
+      "title": "Stone and Masonry Construction",
+      "hours": 4,
+      "topics": "Classification of rocks-Characteristics of good building stones-Testing of stones-Artificial stones-Applications of stones-Stone Masonry-Brick Masonry."
+    },
+    {
+      "n": 3,
+      "title": "Timber and Timber Products",
+      "hours": 4,
+      "topics": "Classification of Trees-Structure of timber-Seasoning of timber-Defects in timber- Preservation-Process of timber-Testing of timbers as per Indian Standards-Various properties of timber-Timber products and its applications."
+    },
+    {
+      "n": 4,
+      "title": "Cement and its properties",
+      "hours": 4,
+      "topics": "Portland cement-Chemical composition of raw materials-Manufacturing process of cement- Hydration of cement-Classification of cement-Testing of cement and its properties."
+    },
+    {
+      "n": 5,
+      "title": "Aggregates and aggregate properties",
+      "hours": 4,
+      "topics": "Classification of aggregates-Characteristics of aggregates-Various properties of aggregates- Coarse aggregate-Testing of coarse aggregates as per Indian Standards-Fine aggregates- Testing of fine aggregates as per Indian Standards."
+    },
+    {
+      "n": 6,
+      "title": "Mortars and its applications",
+      "hours": 4,
+      "topics": "Introduction-Classification of Mortars-Properties-Lime mortar-Cement mortar-Selection of mortar-Testing of mortars-Applications."
+    },
+    {
+      "n": 7,
+      "title": "Miscellaneous Materials",
+      "hours": 4,
+      "topics": "Structures of ferrous metals-Classification of ferrous metals-Iron-Steel-Manufacturing process-Applications-Testing-various forms of steel sections-Aluminium-Uses-Properties- Copper-Uses-Properties-Ceramic materials-Classification of Ceramics-Manufacturing process of glass and its applications-Plastics and its applications-Rubber and its applications."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Varghese, P. C., Building Materials, 2015, Second Edition, PHI Learning Pvt. Ltd., New Delhi."
+  ],
+  "references": [
+    "Edward Allen, Joseph Iano, Fundamental Building Materials, 2014, Sixth Edition, John Wiley & Sons inc.",
+    "Rangwala, Building Construction, 2016, Charotar Publishers, India.",
+    "IS 2386-1:1963 (R2016), Indian Standard Methods of test for Aggregates for concrete."
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz, FAT."
+  ]
+}

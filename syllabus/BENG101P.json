@@ -1,0 +1,59 @@
+{
+  "code": "BENG101P",
+  "title": "Technical English Communication Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To use appropriate grammatical structures in professional communication",
+    "To improve English communication skills for better employability",
+    "To enhance meaningful communication skills in writing and public speaking"
+  ],
+  "outcomes": [
+    "Demonstrate professional rhetoric and articulate ideas effectively",
+    "Interpret material on technology and deliver eloquent presentations",
+    "Apply receptive and productive skills in real life situations and develop workplace communication"
+  ],
+  "experiments": [
+    {
+      "text": "Grammar & Vocabulary Error Detection Activity: -Worksheets"
+    },
+    {
+      "text": "Listening to Narratives\nInterviews of eminent personalities & Ted Talks Activity: Listening Comprehension / Summarising"
+    },
+    {
+      "text": "Video Resume\nSWOT Analysis & digital resume techniques Activity: Preparing a digital résumé for mock interview"
+    },
+    {
+      "text": "Product & Process Description\nDescribing and Sequencing\nActivity: Demonstration of product and process"
+    },
+    {
+      "text": "Mock Meetings\nTypes of meetings and meeting etiquette\nActivity: Conduct of meetings and drafting minutes of the meeting"
+    },
+    {
+      "text": "Reading research article Scientific and Technical articles Activity: Writing Literature review"
+    },
+    {
+      "text": "Analytical Reading\nCase Studies on Communication, Team Building and Leadership Activity: Group Discussion"
+    },
+    {
+      "text": "Presentations\nPreparing Conference/Seminar paper Activity: Individual/ Group presentations"
+    },
+    {
+      "text": "Intensive Listening\nScientific documentaries\nActivity: Note taking and Summarising"
+    },
+    {
+      "text": "Interview Skills\nInterview questions and techniques Activity: Mock Interviews"
+    }
+  ],
+  "evaluation": [
+    "Continuous Assessment / FAT / Written Assignments / Quiz/ Oral Presentation and Group Activity."
+  ],
+  "scanned": true
+}

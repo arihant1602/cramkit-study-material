@@ -1,0 +1,87 @@
+{
+  "code": "BHUM218L",
+  "title": "Financial Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To develop through understanding of the role of the financial manager",
+    "To learn financial decision making relates to Working Capital, Investment, Capital structure and Dividend.",
+    "To attain application level knowledge in financial decision making."
+  ],
+  "outcomes": [
+    "Understand role and functions of a Financial Manager",
+    "Assess the linkages between the economic environment and corporate.",
+    "Apply Working Capital Management techniques",
+    "Use various capital budgeting tools and techniques",
+    "Critically evaluate and implement different financial decisions.",
+    "Demonstrate professional level financial managerial skills."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Financial Management – An Overview",
+      "hours": 4,
+      "topics": "Finance and Related Disciplines; Scope of Financial Management; Objectives of Financial Management; Primary Objective of Corporate Management; Agency Problem; Organization of Finance Function; and Emerging Role of Finance Managers in India - Economic Environment and Businesses."
+    },
+    {
+      "n": 2,
+      "title": "Risk and Return of Portfolio",
+      "hours": 5,
+      "topics": "Time Value of Money, Conceptual Framework of Risk and Return: Type of Risks; Risk and Return of a Single Asset; Risk and Return of Portfolio; Portfolio Selection; and Capital Asset Pricing Model (CAPM)"
+    },
+    {
+      "n": 3,
+      "title": "Capital Budgeting Decision",
+      "hours": 7,
+      "topics": "Capital budgeting process - Estimation of relevant cash flows – Payback Period method - Accounting Rate of Return - Net Present Value - Net Terminal Value - Internal Rate of Return - Profitability Index - Capital Budgeting Under Risk –Certainty Equivalent Approach and Risk Adjusted Discount Rate."
+    },
+    {
+      "n": 4,
+      "title": "Financing Decision",
+      "hours": 7,
+      "topics": "Cost of Capital and Financing Decision - Estimation of Components of Cost of Capital: Equity Capital - Retained Earnings - Debt and Preference Capital –Weighted Average Cost of Capital and Marginal Cost of Capital - Sources of Long-Term Financing – Capital Structure - Operating and Financial Leverage - Determinants of Capital Structure."
+    },
+    {
+      "n": 5,
+      "title": "Working Capital Management",
+      "hours": 7,
+      "topics": "Meaning and Nature of Working Capital - Determination of Working Capital Requirement - A Brief Overview of Cash Management, Inventory Management and Receivables Management."
+    },
+    {
+      "n": 6,
+      "title": "Dividend Decision",
+      "hours": 4,
+      "topics": "Meaning – Types – Dividend Decision Policy – Factors Affecting Dividend Decisions - Dividend Decisions Theories."
+    },
+    {
+      "n": 7,
+      "title": "Business Valuations",
+      "hours": 9,
+      "topics": "Nature and Purpose of the Valuation of Business and Financial Assets - Models for the Valuation of Shares - Valuation of Debt and Other Financial Assets - Efficient Market Hypothesis (EMH) and Practical Considerations in the Valuation of Shares."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "I.M. Pandey, (2021) Financial Management. Pearson New Delhi. Eugene. Brigham, Joel. Houston (2021),Fundamentals of Financial",
+    "management, South & Western Cengage Learning India (PVT) Ltd."
+  ],
+  "references": [
+    "Prasanna Chandra, (2022), Financial Management, Theory and Practice, Tata McGraw Hill Publishing Company, New Delhi.",
+    "M Y Khan and P K Jain, (2018), Financial Management: Text, Problems and Cases | 8th Edition Tata McGraw Hill Publishing Company, New Delhi.",
+    "James.C. Van Horne, (2015), Fundamentals of Financial Management, Pearson ,UK"
+  ],
+  "evaluation": [
+    "CAT / Assignment / Quiz / Seminar / FAT"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "code": "BITE409L",
+  "title": "Mobile Application Development",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To impart fundamental concepts of Mobile Application Development",
+    "To design user interfaces for interacting with apps and triggering actions",
+    "To identify options to save persistent application data"
+  ],
+  "outcomes": [
+    "Determine the design and development principles for mobile applications",
+    "Implement interactive user interfaces that work across a wide range of devices",
+    "Create, test and debug mobile application by setting up a development environment",
+    "Analyse the Interface operations",
+    "Propose methods for storing and retrieving data in mobile applications",
+    "Analyse performance of mobile applications and understand the role of permissions and security"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Mobile Application",
+      "hours": 6,
+      "topics": "History of mobile devices -Mobile ecosystem -Designing for context - Developing a Mobile Strategy - Mobile Information Architecture - Mobile Design -Types of mobile application."
+    },
+    {
+      "n": 2,
+      "title": "Integrated Development Environment",
+      "hours": 6,
+      "topics": "Exploring Development Environments - Installation - Creating a New Project — Architecture - The Manifest File- Activity Class – Types of Activity – Lifecycle of Activity."
+    },
+    {
+      "n": 3,
+      "title": "Application Essentials",
+      "hours": 6,
+      "topics": "Components: Service, Broadcast Receiver, Content Provider - Application resources and assets -Resource Management - Managing Intents and Intent Filters."
+    },
+    {
+      "n": 4,
+      "title": "Ul Design & Operations",
+      "hours": 7,
+      "topics": "Ul Elements - View Class - Creating Custom Views - Using Layout - Layout types — Fragments - Dialogs – Adapters: Listview, Gridview – Menu and its types."
+    },
+    {
+      "n": 5,
+      "title": "Hybrid Mobile Applications",
+      "hours": 6,
+      "topics": "Native vs. Hybrid Mobile Applications – Building Blocks of Hybrid Applications — Development and Packaging Frameworks- Creating Hybrid Mobile Applications."
+    },
+    {
+      "n": 6,
+      "title": "Services and Data Storages",
+      "hours": 6,
+      "topics": "Services – Service Lifecycle – Communicating with Services - Preferences- External storage – SQLite database – Firebase."
+    },
+    {
+      "n": 7,
+      "title": "Securing Mobile Applications",
+      "hours": 6,
+      "topics": "Security Concepts: Signatures and Keys, Permissions, Protecting User data — Client-side Data Encryption – Key Chain Management – Device Management API."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "J F DiMarzio, \"Beginning Android Programming with Android Studio”, 4th Edition, Wiley India Pvt. Ltd, 2016."
+  ],
+  "references": [
+    "Erik Hellman, \"Android Programming – Pushing the Limits\", 15t Edition, Wiley India Pvt. Ltd., 2014.",
+    "Brian fling, Mobile Design and Development, 2009, 1st Edition, O'Reilly Media.",
+    "Google Developer Training, \"Android Developer Fundamentals Course - Concept Reference”, Google Developer Training Team, 2017. https://www.gitbook.com/book/gooale-developer-trainina/android-developerfundamentals-course-concepts/details (Download pdf file from the above link)",
+    "Dawn Griffiths and David Griffiths, \"Head First Android Development’, 1st Edition, O'Reilly SPD Publishers, 2015.",
+    "Mahesh Panhale, \"Beginning Hybrid Mobile Application Development’, 1st Edition, Apress, 2016."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ],
+  "scanned": true
+}

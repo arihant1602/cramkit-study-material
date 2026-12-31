@@ -1,0 +1,84 @@
+{
+  "code": "BCSE321L",
+  "title": "Malware Analysis",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To introduce the malware taxonomy and malware analysis tools.",
+    "To identify and analyze malware samples using static, dynamic analysis, and reverse engineering techniques.",
+    "To detect and analyze malicious documents and mobile malware."
+  ],
+  "outcomes": [
+    "Possess the skills to carry out static and dynamic malware analysis on various malware samples.",
+    "Understand the executable formats, Windows internals, and APIs.",
+    "Apply techniques and concepts to unpack, extract, and decrypt malware.",
+    "Comprehend reverse-engineering of malware and anti-malware analysis techniques.",
+    "Achieve proficiency with industry-standard malware analysis tools."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Malware Analysis",
+      "hours": 5,
+      "topics": "Malware taxonomy - Malware analysis techniques – Packed and Obfuscated Malware - Portable Executable File Format: Headers and Sections, Malware Analysis in Virtual Machines - Malware Analysis Tools: ProcMon/ ProcExplore, BinText, FileAlyzer, OllyDbg, etc."
+    },
+    {
+      "n": 2,
+      "title": "Static Analysis",
+      "hours": 4,
+      "topics": "File signature analysis and Identifying file dependencies -Database of file hashes. String analysis - Local and online malware sandboxing - Levels of Abstraction - x86 Architecture - x86/x86_64 Assembly - Static Analysis Tools: PeiD, Dependency Walker, Resource Hacker."
+    },
+    {
+      "n": 3,
+      "title": "Dynamic Analysis",
+      "hours": 4,
+      "topics": "Source level vs. Assembly level Debuggers - Kernel vs. User-Mode Debugging – Exceptions - Modifying Execution with a Debugger - Modifying Program Execution in Practice - DLL analysis - Dynamic Analysis Tools: Virustotal, Malware Sandbox, Windows Sysinternals"
+    },
+    {
+      "n": 4,
+      "title": "Reverse Engineering",
+      "hours": 4,
+      "topics": "Reverse engineering malicious code - Identifying malware passwords - Bypassing authentication -Advanced malware analysis: Virus, Trojan and APK Analysis - Reverse Engineering Tools: IDA Pro and OLLYDBG"
+    },
+    {
+      "n": 5,
+      "title": "Malicious Document Analysis",
+      "hours": 3,
+      "topics": "PDF and Microsoft Office document structures – Identify PDF and office document vulnerabilities - Analysis of suspicious websites - Examining malicious documents: word, XL, PDF, and RTF files - Malware extraction and analysis tools."
+    },
+    {
+      "n": 6,
+      "title": "Anti-Reverse-Engineering",
+      "hours": 3,
+      "topics": "Anti-Disassembly - Anti-Debugging - Anti-Forensic Malware - Packers and Unpacking – Shellcode Analysis - 64-Bit Malware"
+    },
+    {
+      "n": 7,
+      "title": "Mobile Malware Analysis",
+      "hours": 5,
+      "topics": "Mobile application penetration testing - Android and iOS Vulnerabilities - Exploit Prevention - Handheld Exploitation - Android Root Spreading and Distribution Android Debugging - Machine learning techniques for malware analysis: Support Vector Machine (SVM), K-Nearest Neighbor (KNN), Random Forest (RF), Decision Trees (DT), Naïve Bayes (NB), and Neural Networks (NN)."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Abhijit Mohanta, Anoop Saldanha, Malware Analysis and Detection Engineering a Comprehensive Approach to Detect and Analyze Modern Malware, 2020, 1st edition, Apress (ISBN 978-1-4842-6192-7), United States.",
+    "M. Sikorski and A. Honig, Practical Malware Analysis: The Hands-on Guide to Dissecting Malicious Software. 2012, 1st edition, No Starch Press San Francisco, CA. (ISBN No.: 9781593272906), United States."
+  ],
+  "references": [
+    "Monnappa K A, Learning Malware Analysis- Explore the concepts, tools, and techniques to analyze and investigate Windows malware, 2018, 1st edition, Packt Publishing, (ISBN 978-1-78839-250-1), United Kingdom."
+  ],
+  "evaluation": [
+    "CAT / Assignment / Quiz / FAT / Seminar"
+  ]
+}

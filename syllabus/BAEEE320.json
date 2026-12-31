@@ -1,0 +1,78 @@
+{
+  "code": "BAEEE320",
+  "title": "Renewable Energy Technologies",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BAEEE101",
+  "objectives": [
+    "To understand the working principles, characteristics, and operational aspects of renewable energy sources with emphasis on grid-connected applications",
+    "To design and analyze renewable energy systems including their power electronic interfaces and grid interconnection requirements",
+    "To evaluate renewable energy systems integrated with energy storage for reliable, efficient, and compliant grid operation"
+  ],
+  "outcomes": [
+    "Understand the principles of renewable energy conversion systems with grid integration aspects",
+    "Design and evaluate grid-connected solar energy systems considering performance and compliance parameters",
+    "Analyze grid-integrated wind energy conversion systems and their control strategies",
+    "Evaluate bio and tidal energy systems with respect to grid interfacing and operational characteristics",
+    "Assess energy storage technologies for renewable energy integration and grid support applications"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Solar Energy Conversion Systems",
+      "hours": 8,
+      "topics": "Solar radiation; Solar radiation geometry and measurement techniques; Collectors: principles, types, characteristics and efficiency; Photovoltaic (PV) systems: principles of PV energy conversion, PV cell physics, module and array configuration; I-V and P-V characteristics under varying irradiance and temperature; Maximum Power Point Tracking techniques; Types of solar PV systems: standalone, grid-connected and hybrid systems; Grid interface requirements, inverter synchronization and compliance with grid standards for PV integration."
+    },
+    {
+      "n": 2,
+      "title": "Design of Solar Energy Conversion System",
+      "hours": 9,
+      "topics": "Basic PV system sizing concepts; Design methodology for standalone solar PV systems; Configuration of grid-connected solar PV systems; Components of grid-connected systems: PV array, Combiner box, DC/AC distribution systems, Grid-connected inverter, Protection devices; Performance ratio and efficiency estimation; Grid interconnection studies including voltage regulation, harmonic compliance, anti-islanding protection and impact on distribution networks; Role of power electronics in grid integration; Simulation-based performance evaluation."
+    },
+    {
+      "n": 3,
+      "title": "Wind Energy Conversion Systems",
+      "hours": 9,
+      "topics": "Energy from wind; Aerodynamic theory of wind energy conversion; Types of wind turbines; Performance and efficiency; Wind energy generation schemes; MPPT in wind systems; Standalone and grid-connected wind energy systems; Wind resource assessment and wind power estimation; Role of power electronics in grid integration; Grid-connected wind generators (SCIG, DFIG, PMSG), reactive power control, fault ride-through capability, grid code compliance and wind farm interconnection studies."
+    },
+    {
+      "n": 4,
+      "title": "Bio Energy Conversion Systems and Tidal Energy",
+      "hours": 9,
+      "topics": "Biomass conversion techniques; Biogas generation and classification; Energy from industrial, municipal and agricultural wastes; Biomass gasifiers and thermochemical processes; Tidal energy: working principles and energy estimation; Grid synchronization of biomass generators, dispatchable renewable operation, power conditioning systems for tidal plants, and integration challenges in coastal grids."
+    },
+    {
+      "n": 5,
+      "title": "Energy Storage Systems",
+      "hours": 8,
+      "topics": "Hydrogen energy: production and storage; Fuel cells: principles, types and applications; Battery energy storage systems: fundamentals and characteristics; Battery sizing concepts; Parameters: terminal voltage, SoC, DoD, C-rating; Role of energy storage in renewable grid integration: peak shaving, load leveling, frequency regulation, microgrid operation and hybrid renewable-storage systems."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Frank Kreith, Susan Krumdeick, \"Principles of Sustainable Energy Systems\", CRC press, 2nd Edition, 2014",
+    "Gilbert M Masters, \"Renewable and Efficient Electric Power Systems\", John Wiley and Sons, 2nd Edition, 2013",
+    "Janaka Ekanayake, Kithsiri Liyanage, Jianzhong Wu, Akihiko Yokoyama, Nick Jenkins, \"Smart grid: Technology and Applications\", John Wiley and Sons, 1st Edition, 2012"
+  ],
+  "references": [
+    "John Twidell and Tony Weir, \"Renewable Energy Resources\", Taylor and Francis, 2nd Edition, 2006",
+    "Kothari, Dwarkadas Pralhaddas, K. C. Singal, and Rakesh Ranjan , \"Renewable Energy Sources and Emerging Technologies\", PHI Learning Private Limited, 3rd Edition, 2011",
+    "Arthur Pecher and Jens Peter Kofoed, \"Handbook of Ocean Wave Energy\", Springer , 1st Edition, 2017",
+    "Thomas Ackermann, \"Wind power in Power Systems\", John Wiley and Sons, 1st Edition, 2012"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Course Based Design Project, Case Study"
+  ]
+}

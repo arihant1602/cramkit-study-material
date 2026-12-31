@@ -1,0 +1,87 @@
+{
+  "code": "BCSE209L",
+  "title": "Machine Learning",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To teach the theoretical foundations of various learning algorithms.",
+    "To train the students better understand the context of supervised and unsupervised learning through real-life examples.",
+    "To understand the need for Reinforcement learning in real – time problems.",
+    "Apply all learning algorithms over appropriate real-time dataset.",
+    "Evaluate the algorithms based on corresponding metrics identified."
+  ],
+  "outcomes": [
+    "Understand, visualize, analyze and preprocess the data from a real-time source.",
+    "Apply appropriate algorithm to the data.",
+    "Analyze the results of algorithm and convert to appropriate information required for the real – time application.",
+    "Evaluate the performance of various algorithms that could be applied to the data and to suggest most relevant algorithm according to the environment."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Machine Learning and Pre- requisites",
+      "hours": 4,
+      "topics": "Introduction to Machine Learning – Learning Paradigms – PAC learning – Version Spaces – Role of Machine Learning in Artificial Intelligence applications."
+    },
+    {
+      "n": 2,
+      "title": "Supervised Learning – I",
+      "hours": 7,
+      "topics": "Linear and Non-Linear examples – Multi–Class & Multi-Label classification – Linear Regression – Multiple Linear Regression – Naïve Bayes Classifier – Decision Trees – ID3 – CART – Error bounds."
+    },
+    {
+      "n": 3,
+      "title": "Supervised Learning – II",
+      "hours": 8,
+      "topics": "K-NN classifier – Logistic regression – Perceptron – Single layer & Multi-layer – Support Vector Machines – Linear & Non-linear – Metrics & Error Correction."
+    },
+    {
+      "n": 4,
+      "title": "Unsupervised Learning",
+      "hours": 9,
+      "topics": "Clustering basics (Partitioned, Hierarchical and Density based) - K-Means clustering – K- Mode clustering – Self organizing maps – Expectation maximization – Principal Component Analysis – Kernel PCA – tSNE (t-distributed stochastic neighbor embedding) - Metrics & Error Correction."
+    },
+    {
+      "n": 5,
+      "title": "Ensemble Learning",
+      "hours": 5,
+      "topics": "Bias – Variance Tradeoff – Bagging and Boosting (Random forests, Adaboost, XG boost inclusive) – Metrics & Error Correction."
+    },
+    {
+      "n": 6,
+      "title": "Machine Learning in Practice",
+      "hours": 3,
+      "topics": "Class Imbalance – SMOTE – One Class SVM – Optimization of hyper parameters."
+    },
+    {
+      "n": 7,
+      "title": "Reinforcement Learning (RL)",
+      "hours": 8,
+      "topics": "Basics of RL – RL Framework – Markov Decision Process – Exploration Vs Exploitation - Polices, Value Functions and Bellman Equations – Solution Methods – Q-learning."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 1
+    }
+  ],
+  "textbooks": [
+    "Ethem Alpaydin, Introduction to Machine Learning, MIT Press, Prentice Hall of India, Third Edition 2014.\nRichard S. Sutton and Andrew G. Barto, Reinforcement Learning: An Introduction nd",
+    "(Adaptive Computation and Machine Learning series) 2 edition, A Bradford Book; 2018."
+  ],
+  "references": [
+    "Mehryar Mohri, Afshin Rostamizadeh, Ameet Talwalkar, Foundations of Machine Learning, MIT Press, 2012.",
+    "Tom Mitchell, Machine Learning, McGraw Hill, 3rd Edition, 1997.",
+    "Charu C. Aggarwal, Data Classification Algorithms and Applications, CRC Press, 2014"
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Quizzes, Assignment, Final Assessment Test"
+  ]
+}

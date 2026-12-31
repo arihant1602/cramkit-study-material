@@ -1,0 +1,79 @@
+{
+  "code": "BAMEE338",
+  "title": "Introduction to Aeronautics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To introduce students to the history of aeronautics, aircraft evolution, basic aerodynamics, and flight performance",
+    "To explain aircraft stability, control, and propulsion, including different engine types and their uses",
+    "To familiarize students with aircraft structures, materials, systems, and safety/airworthiness standards"
+  ],
+  "outcomes": [
+    "To describe the history of aeronautics and the types and uses of modern aircraft",
+    "To apply basic aerodynamics to understand lift, drag, performance, and stability",
+    "To explain aircraft stability, control, and different propulsion systems",
+    "To analyze aircraft structures, materials, and construction for strength and safety",
+    "To evaluate aircraft systems, design, certification, and airworthiness for safe operation"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Evolution of Aeronautics",
+      "hours": 9,
+      "topics": "History-and-Progress-of-Aviation; Indian-Aerospace Activities-and-Applications; Classification-of- Aircraft-and-Space Vehicles; Major-Airplane Components-and-Functions; Types-of-Flight-Vehicles - Airplanes, Helicopters, Hovercrafts, V/STOL, Modern Developments; Standard-Atmosphere - Physical Properties, Geometric-and-Geopotential Altitude, Hydrostatic Equation, Pressure, Density, and Temperature Altitudes."
+    },
+    {
+      "n": 2,
+      "title": "Airplane Aerodynamics and Performance",
+      "hours": 9,
+      "topics": "Nomenclature used in Aerodynamics, different parts of airplane. Wing as lifting surface, Types of wing plan forms, Aerodynamic features like Aerofoil pressure distribution, Aerodynamic forces and moments, Lift and Drag. Drag polar, L/D ratio, high lift devices, Airplane performance like Thrust and Power available, climb and glide, maximum range and endurance, take off and landings. Illustrations through plots."
+    },
+    {
+      "n": 3,
+      "title": "Stability Control and Propulsion",
+      "hours": 9,
+      "topics": "Airplane-Stability-and-Control - Axis System, Forces-and-Moments, Wing-and-Tail Equilibrium, Centre-of-Gravity, Control Surfaces (Elevators, Ailerons, Rudder); Airplane-Propulsion - Gas-Turbine Cycles, Propellers, Jet Engines, Engine Types-and-Locations, Thrust Mechanisms; Rocket-Propulsion - Liquid-and-Solid Propellant Rockets."
+    },
+    {
+      "n": 4,
+      "title": "Structures Materials and Production",
+      "hours": 8,
+      "topics": "Aircraft-Structure - Functions, Configurations, and Construction Types; Materials-for-Aircraft - Metallic, Non-Metallic, and Composites; Wing, Tail, and Fuselage Joints; Stress-and-Strain Analysis - Plane-and- Space Trusses, Component Loads, V-n Diagram; Mechanical-Properties-of-Materials; Aircraft- Production Methods-and-Equipment."
+    },
+    {
+      "n": 5,
+      "title": "Aircraft Systems Design and Airworthiness",
+      "hours": 8,
+      "topics": "Aircraft-Systems - Hydraulic-and-Pneumatic Systems, Pressurization, Temperature-and-Oxygen Control, System Integration, and Accessories; Electrical-System - Generation-and-Distribution-of-Electricity; Flight-Control, Fuel, Fire-Protection, and Ice-and-Rain Protection Systems; Airplane-Design, Type- Certification, and Airworthiness - Design Steps, Part-and-Component Specifications, Certification- Testing, Airworthiness-and-Safety Standards."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Anderson, J.D, \"Introduction to Flight\", McGraw Hill Education, 8th Edition, 2016",
+    "Lalit Gupta and O P Sharma , \"Fundamentals of Flight \", Himalayan Books, 1st Edition, 2011",
+    "Kermode A C, \"Flight Without Formulae\", Pearson Education, 5th Edition, 2009",
+    "Rathakrishnan E , \"Fundamentals of Engineering Aeronautics\", PHI Learning Pvt Ltd, 1st Edition, 2011"
+  ],
+  "references": [
+    "Anderson, J.D. , \"Aircraft Performance and Design\", McGraw Hill Education, 1st Edition, 1999",
+    "Nicolai, L.M., and Carichner, G.E, \"Fundamentals of Aircraft and Airship Design\", AIAA Education Series, 1st Edition, 2010",
+    "Megson, T.H.G., \"Aircraft Structures for Engineering Students\", Elsevier, 6th Edition, 2017",
+    "Stinton, D, \"The Design of the Aeroplane\", BSP Professional Books, 2nd Edition, 1998",
+    "Farokhi, S, \"Aircraft Propulsion\", Wiley, 2nd Edition, 2014"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Course Project, Case Study"
+  ]
+}

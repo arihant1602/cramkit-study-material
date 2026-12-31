@@ -1,0 +1,87 @@
+{
+  "code": "BHUM222L",
+  "title": "Security Analysis and Portfolio Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To create awareness about functions and structure of financial markets and institutions",
+    "To make students understand the nuances of investment decision making",
+    "To achieve investment advisory skills"
+  ],
+  "outcomes": [
+    "Describe the linkages between Macroeconomic environment and financial markets.",
+    "Explain theoretical foundations of financial markets.",
+    "Demonstrate skills in financial statement analysis.",
+    "Apply financial security analysis.",
+    "Execute portfolio construction and evaluation techniques.",
+    "Demonstrate professional investment advisory skills."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Macroeconomics and Financial Market",
+      "hours": 6,
+      "topics": "Financial Markets and the Economy- Economic Growth, Business Cycles, Inflation, Interest Rates, Commodity Prices. Monetary and Fiscal Policy. Global Economic Indicators. Financial Market - Instruments – Institutions - Regulatory Framework. Trading: Trading mechanics – Types of Orders – Margins."
+    },
+    {
+      "n": 2,
+      "title": "Investment Theories",
+      "hours": 7,
+      "topics": "Risk and Return – Mean, Variance, Covariance and Standard Deviation. Efficient Market Hypotheses- Random Walk – Modern Portfolio Theory – Dow Theory. Mean – Variance Portfolio Theory - Beta – Capital Asset Pricing Model (CAPM). Security Market Line (SML) Efficient Frontier. Portfolio Models. Index Models – Single and Multi -Index Models. Fama- French Model."
+    },
+    {
+      "n": 3,
+      "title": "Financial Statement Analysis",
+      "hours": 6,
+      "topics": "Financial Statements – Standalone Vs Consolidated – Analysis of Balance Sheet, Profit and Loss and Cash flow Statement. Ratio Analysis – Investment Related Ratios (Return, Operating and Profitability Ratios). Common size and Comparative size Statement Analysis."
+    },
+    {
+      "n": 4,
+      "title": "Fundamental and Technical Analysis",
+      "hours": 5,
+      "topics": "Economy – Industry - Company Analysis - Top down approach-Value investing principles - Short term vs Long term investing - Qualitative and Quantitative factors. Valuation models. Technical Analysis - Chart Types – Candle Chart, Bar Chart, Line Chart – Chart Patterns – Candle Patterns. Technical Indicators – Oscillators – Rule Based Trading Strategies."
+    },
+    {
+      "n": 5,
+      "title": "Equity Valuation",
+      "hours": 7,
+      "topics": "Cost of capital – Weighted Average Cost of Capital (WACC) - Growth estimation - cash flow estimation – Discounted Cash Flow (DCF) models. Stock Valuation: Stock Valuation models - Dividend Discount Models, Price-Earnings Ratio, Free Cash flow - Valuation Approaches."
+    },
+    {
+      "n": 6,
+      "title": "Fixed Income Securities",
+      "hours": 5,
+      "topics": "Bonds - Corporate and Government securities - Treasury Securities - Types. Bond - Yield, Maturity and Bond valuation - duration and modified duration - Bond Portfolio Strategies."
+    },
+    {
+      "n": 7,
+      "title": "Portfolio Management",
+      "hours": 7,
+      "topics": "Diversification and Portfolio Risk, Combination of risky assets – Portfolio possibilities curve. Portfolio Management Process - tools and techniques, Sharpe Ratio, Jensen Alpha and Treynor Index. Coffee Can Investing. Mutual Funds and Alternate Investments - Mutual Funds – Classification – Mutual Fund Investments – Systematic Investment Plan (SIP) - Hedge Funds - Real Estate Investment Trusts (REITs)."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Zvi Bodie, Alex Kane, Alan J. Marcus and Pitabas Mohanty (2019), Investments, McGrawHill, 11th Edition.",
+    "Prasanna Chandra (2021), Investment Analysis and Portfolio Management, McGraw Hill, 6th Edition."
+  ],
+  "references": [
+    "Frank Reilly and Keith C Brown (2019), Investment Analysis and Portfolio Management, Cengage, 11th Edition.",
+    "Charles P Jones (2016), Investments: Principles and Concepts. Wiley Finance, 12th Edition. Edwin J Elton, Martin J Gruber, Stephen J Brown and",
+    "William N.Goetzmann (2015), Modern Portfolio Theory and Investment Analysis. John Wiley, 9th Edition."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT"
+  ]
+}

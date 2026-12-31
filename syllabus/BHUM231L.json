@@ -1,0 +1,55 @@
+{
+  "code": "BHUM231L",
+  "title": "Reproductive Choices for a Sustainable Society",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "modules": [
+    {
+      "n": 1,
+      "title": "Reproductive Choices",
+      "hours": 4
+    },
+    {
+      "n": 2,
+      "title": "Organizational Policies",
+      "hours": 4
+    },
+    {
+      "n": 3,
+      "title": "The Collective Labour of Childbirth",
+      "hours": 4
+    },
+    {
+      "n": 4,
+      "title": "Reproductive Choices and Decision-Making",
+      "hours": 4
+    },
+    {
+      "n": 5,
+      "title": "Abortion and Stillbirth",
+      "hours": 4
+    },
+    {
+      "n": 6,
+      "title": "Representation of Motherhood in Popular Culture",
+      "hours": 4
+    },
+    {
+      "n": 7,
+      "title": "Bioethical Imperatives",
+      "hours": 5
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ]
+}

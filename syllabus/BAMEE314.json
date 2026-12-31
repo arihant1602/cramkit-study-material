@@ -1,0 +1,116 @@
+{
+  "code": "BAMEE314",
+  "title": "Energy Audit and Conservation",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To understand the principles of energy auditing and techniques for energy efficiency in thermal and electrical systems",
+    "To examine the current energy scenario along with relevant Electricity Acts and regulatory frameworks.",
+    "To assess the consequences of over-exploitation of energy resources and implement best practices for energy conservation and renewable energy adoption"
+  ],
+  "outcomes": [
+    "Explain the global and Indian energy scenario, various forms of energy, and the methodologies and instrumentation used in energy audits.",
+    "Analyze the performance of electrical energy systems and recommend appropriate energy conservation measures.",
+    "Evaluate thermal energy systems to identify opportunities for efficiency improvement and energy savings.",
+    "Apply financial evaluation techniques (NPV, IRR, Payback) and utilize monitoring and targeting tools for effective energy management and continuous performance enhancement.",
+    "Assess national energy policies, standards, and renewable energy technologies to integrate them into sustainable and energy-efficient systems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Energy Scenario and Introduction to Energy Audits",
+      "hours": 8,
+      "topics": "Types of Energy resources, Global and Indian energy scenario and consumption, Energy resources and forms of energy, energy needs of growing economy. Energy flow diagrams, Sankey diagram, Instruments for energy audits, Energy audit reports"
+    },
+    {
+      "n": 2,
+      "title": "Electrical Energy systems and conservation",
+      "hours": 9,
+      "topics": "Electrical Energy system basics, Motors, types, load analysis, various control strategies, transformers, losses and efficiency, power factor, reactive power compensation and harmonics, Energy efficiency in lighting systems, LED and retrofits, UJALA, SLNP programmes in India, Energy efficiency in compressed air systems"
+    },
+    {
+      "n": 3,
+      "title": "Energy efficiency in Thermal Systems and utilities",
+      "hours": 9,
+      "topics": "Fuels and combustion, calorific value estimation, stoichiometry and flue gas analysis, Performance assessment of IC engines and Boilers, Steam systems, traps and condensate recovery systems, heat balance in furnaces and kilns, Estimation of COP and EER in Refrigeration systems, cooling towers, pumps and fans and various energy saving opportunities"
+    },
+    {
+      "n": 4,
+      "title": "Financial evaluation monitoring and targeting",
+      "hours": 8,
+      "topics": "Economic analysis of Energy Projects- NPV, IRR, Payback period, Life cycle costing, bench marking and performance indicators Defining monitoring & targeting, elements of monitoring & targeting, data and information-analysis, techniques - energy consumption, production, cumulative sum of differences (CUSUM). Energy Management Information Systems (EMIS), Introduction to ISO 50001:2018 Energy management system"
+    },
+    {
+      "n": 5,
+      "title": "Energy efficiency policies and Integration of Renewable energy systems",
+      "hours": 9,
+      "topics": "Energy conservation act 2001 and amendments, Roles of ECBC, BEE, Demand side management and energy efficient technologies, Cogeneration and trigeneration systems, Renewable energy technologies, Solar, wind, biomass, fuel cells, waste to energy systems, Case studies based on Green building concepts, certification of Green buildings"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Energy audit with basic instruments",
+      "hours": 3
+    },
+    {
+      "text": "Power factor measurement, power factor improvement techniques",
+      "hours": 3
+    },
+    {
+      "text": "Lighting system efficiency, audit and Lux measurement with devices and suggestion of energy conservation measures",
+      "hours": 3
+    },
+    {
+      "text": "Estimation of calorific value of fuels, fuel properties and load test in IC engines",
+      "hours": 3
+    },
+    {
+      "text": "Performance assessment of cooling systems",
+      "hours": 3
+    },
+    {
+      "text": "Performance assessment of heating systems",
+      "hours": 3
+    },
+    {
+      "text": "Estimation of heat losses in thermal systems using non-contact measuring device",
+      "hours": 3
+    },
+    {
+      "text": "Assessment of renewable energy integration and cost analysis",
+      "hours": 3
+    },
+    {
+      "text": "Preparation of energy balance sheet",
+      "hours": 3
+    },
+    {
+      "text": "Preparation of energy conservation proposal",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "S. Babu, Karthik, \"Energy audit approach for beginners\", Green Energy academy of India, 1st Edition, 2021",
+    "L. Ashok Kumar, Gokul Ganesan, \"Energy Audit and Management: Concept, Methodologies, Procedures, and Case Studies\", Routledge, 1st Edition, 2023"
+  ],
+  "references": [
+    "Bureau of Energy Efficiency, Govt. of India., \"BEE Energy Auditor Guide Books (Vol. 1–4)\", Bureau of Energy Efficiency Government of India, 1st Edition, 2015",
+    "Y.P. Abbi and Shashank Jain, TERI Press (latest edition), \"Handbook on Energy Audit and Environment Management\", TERI Press, 1st Edition, 2024"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentation, Course Project, Case Study"
+  ]
+}

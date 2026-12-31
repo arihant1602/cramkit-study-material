@@ -1,0 +1,116 @@
+{
+  "code": "BAECE305",
+  "title": "Optical Communications and Networks",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAECE207",
+  "objectives": [
+    "Introduce the fundamental principles of Optical fiber communication, light propagation, transmission characteristics and Signal impairments.",
+    "Analyze the design and performance of Optical Transmitters, Receivers, Amplifiers and Wavelength division multiplexing (WDM) systems.",
+    "Explore Optical networking architectures, switching techniques, and emerging AI based optical communication technology."
+  ],
+  "outcomes": [
+    "Apply optical fiber fundamentals, transmission mechanisms, and fiber dispersion characteristics.",
+    "Analyze the working principles of optical transmitters, receivers, their performances and the system requirements for point to point communications.",
+    "Interpret concepts of wavelength division multiplexing (WDM) and Amplifiers, for efficient high-speed optical communication systems.",
+    "Compare optical network architectures, switching technologies and AI-driven optical communication.",
+    "Design and simulate optical communication systems and networks."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Optical fibers and Transmission Characteristics",
+      "hours": 12,
+      "topics": "Overview of optical fiber communication system, optical bands, basic optical laws and definitions. Optical fiber modes, types of optical fibers, Attenuation mechanisms: Absorption, scattering and bending losses. Signal dispersion: Material dispersion, Waveguide dispersion, Polarization mode dispersion and intermodal dispersion, non-linear effects-SPM, XPM, FWM."
+    },
+    {
+      "n": 2,
+      "title": "Optical Transmitters and Receivers",
+      "hours": 10,
+      "topics": "Optical Transmitter- Operating principles and characteristics Light-emitting diodes (LEDs) and Laser diodes, Modulators, Receivers -PIN photodiodes and avalanche photodiodes, Noise sources in optical detectors, BER, quantum limit, signal-to-noise ratio (SNR)"
+    },
+    {
+      "n": 3,
+      "title": "System consideration and Digital links",
+      "hours": 4,
+      "topics": "Point to point links, System consideration, Link Power Budget, Rise time budget"
+    },
+    {
+      "n": 4,
+      "title": "Wavelength Division Multiplexing (WDM) Components and Amplifiers",
+      "hours": 8,
+      "topics": "Principles of WDM , Passive components: Couplers, Isolators, Circulators, Fiber Bragg Grating(FBG) , Optical multiplexers and demultiplexers, Optical add-drop multiplexers (OADM), Optical amplifiers- EDFA,SOA,RAMAN, Dispersion compensation in high-speed WDM networks, AI-Driven WDM Optimization for 5G Networks."
+    },
+    {
+      "n": 5,
+      "title": "Optical Networks",
+      "hours": 9,
+      "topics": "Optical network architectures and topologies, SONET/SDH , Optical switching and routing, Optical packet switching and burst switching, FTTX, Optical Transport Networks, Security challenges in optical networks, AI-Based Predictive Maintenance in Optical Networks, Green optical networking and energy-efficient solutions."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Industry expert guest lectures"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Design and Performance Analysis of Optical Transmission Link under Various Line Coding Schemes and Fiber Lengths",
+      "hours": 4
+    },
+    {
+      "text": "Measurement of Attenuation in Optical Fiber Cable and Evaluation of Signal Loss over varying Fiber Lengths and Bends",
+      "hours": 4
+    },
+    {
+      "text": "Analysis of Dispersion Compensation Techniques",
+      "hours": 4
+    },
+    {
+      "text": "Study of Nonlinear Effects such as SPM, XPM and FWM in optical fibers.",
+      "hours": 2
+    },
+    {
+      "text": "Characterization of Optical Amplifiers (EDFA/SOA)",
+      "hours": 4
+    },
+    {
+      "text": "Design of WDM System using Passive Optical Components -Coupler, Isolator.",
+      "hours": 4
+    },
+    {
+      "text": "Design of WDM System using Circulator, FBG, and OADM",
+      "hours": 2
+    },
+    {
+      "text": "Estimation of Power and Rise-Time Budget in Point-to-Point Optical Link and Fault Localization using OTDR",
+      "hours": 2
+    },
+    {
+      "text": "Design of Passive optical network and analyse their performance.",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Gerd Keiser , \"Optical Fiber Communications\", McGraw Hill, 5th Edition, 2021",
+    "Rajiv Ramaswami, Kumar Sivarajan , \"Optical Networks: A Practical Perspective\", Morgan Kaufmann, 4th Edition, 2018"
+  ],
+  "references": [
+    "John M. Senior, \" Optical Fiber Communications: Principles and Practice\", Pearson Education, 3rd Edition, 2014",
+    "Govind P. Agrawal , \" Fiber-Optic Communication Systems\", wiley, 5th Edition, 2023",
+    "Krishna m. Sivalingam and Suresh Subramaniam , \"Optical WDM Networks - Principles and Practice \", Kluwer academic publishers, 1st Edition, 2010",
+    "Gurjit Kaur, Akanksha Srivastava , \"Green Communication Technologies for Future Networks\", Green Communication Technologies , 1st Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

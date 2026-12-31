@@ -1,0 +1,85 @@
+{
+  "code": "BITE415L",
+  "title": "Engineering Optimization",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the role of optimization in engineering design and its importance",
+    "To introduce the different optimization algorithms in linear as well as non-linear programming problems",
+    "To understand the application of non-traditional optimization algorithms"
+  ],
+  "outcomes": [
+    "Identify appropriate optimization method to solve complex problems involved in various industries and understand the concept of single variable and multi variable optimization methods",
+    "Recognize and solve linear and nonlinear optimization methods",
+    "Enumerate fundamentals of quadratic programming technique to solve various optimization problems of engineering",
+    "Design the various bio inspired optimization methods",
+    "Apply various advanced non-linear and fuzzy based optimization"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Classical Optimization Techniques",
+      "hours": 9,
+      "topics": "Introduction - Engineering Applications of Optimization - Classification of Optimization Problems-Single Variable and Multivariable Optimization with no Constraints - Multivariable Optimization with Equality and Inequality Constraints: Lagrange Multipliers Method - Kuhn-Tucker conditions"
+    },
+    {
+      "n": 2,
+      "title": "Linear Programming Problem",
+      "hours": 5,
+      "topics": "Linear Programming Problem - Graphical Methods - Simplex Algorithms – Two Phase Simplex Method – Revised Simplex Method – Dual Simplex Method."
+    },
+    {
+      "n": 3,
+      "title": "Unconstrained Nonlinear Direct Optimization",
+      "hours": 4,
+      "topics": "Direct Search Methods - Univariate Method - Pattern Directions - Hook and Jeeves' Method"
+    },
+    {
+      "n": 4,
+      "title": "Unconstrained Nonlinear Indirect Optimization",
+      "hours": 8,
+      "topics": "Indirect Search Methods - Gradient of a Function - Cauchy Method - Fletcher- Reeves Method."
+    },
+    {
+      "n": 5,
+      "title": "Constrained Non-linear Optimization",
+      "hours": 8,
+      "topics": "Characteristics of a Constrained Optimization Problem - Direct Methods: Cutting Plane Method, Methods of Feasible Directions – Indirect Methods - Interior and Exterior Penalty Function Methods"
+    },
+    {
+      "n": 6,
+      "title": "Quadratic programming",
+      "hours": 4,
+      "topics": "Introduction – Applications - Necessary Conditions - Solution to Quadratic Programming Problem using Wolfe's Method."
+    },
+    {
+      "n": 7,
+      "title": "Bio Inspired Optimization",
+      "hours": 5,
+      "topics": "Introduction - Particle Swarm Optimization - Ant Colony Optimization - Firefly Algorithm - Cuckoo Search Optimization"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Singiresu S. Rao, (2019), Engineering Optimization - Theory and Practice, John Wiley & Sons, Inc., 4th edition"
+  ],
+  "references": [
+    "C. B Gupta, Optimization Techniques in Operation Research, I.K. International House Pvt. Ltd. 2012.",
+    "Sherali, H.D., Shetty, C.M., Optimization with Disjunctive Constraints, Springer, 2016."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ],
+  "scanned": true
+}

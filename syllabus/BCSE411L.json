@@ -1,0 +1,87 @@
+{
+  "code": "BCSE411L",
+  "title": "Robotics and Automation",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce the parts, working aspects and types of robots.",
+    "To make the students familiar with machine operations and automation using robots.",
+    "To discuss the various domain applications and implementation of robot control systems."
+  ],
+  "outcomes": [
+    "Explain the basic working concepts of robots and to understand the kinematics of robot.",
+    "Analyze the various sensors and drive mechanism in robot for automation.",
+    "Understand the basic control system concepts for robot-controlled engineering.",
+    "Able to classify the actuation system and select appropriate type for their application.",
+    "Able to understand about robots and its applications in automation field"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Robotics",
+      "hours": 5,
+      "topics": "Introduction to robotics - law of robotics - History of robotics - Types and components of a robot - Classification of robots"
+    },
+    {
+      "n": 2,
+      "title": "End effectors",
+      "hours": 5,
+      "topics": "End Effectors: Types of end effectors - Mechanical Gripper: Gripper force analysis - Vacuum cup - Magnetic gripper - Special types of grippers"
+    },
+    {
+      "n": 3,
+      "title": "Robot Kinematics",
+      "hours": 7,
+      "topics": "Kinematics systems: Definition of mechanisms and manipulators, social issues and safety. Kinematic Modelling: Translation and Rotation Representation, Coordinate transformation, DH parameters."
+    },
+    {
+      "n": 4,
+      "title": "Sensors and Imaging System",
+      "hours": 8,
+      "topics": "Sensor: Contact and Proximity - Position, Velocity, Force - Tactile. Introduction to image processing- types of image dimensions - acquisition of images – Resolution and quantization of images - Vision system applications in robotics."
+    },
+    {
+      "n": 5,
+      "title": "Control system concepts for robotics",
+      "hours": 6,
+      "topics": "Closed-loop and open-loop control systems for robotics - Basics of control: Transfer functions - Non-linear and advanced controls."
+    },
+    {
+      "n": 6,
+      "title": "Actuation Systems",
+      "hours": 6,
+      "topics": "Actuators: Electric, Hydraulic and Pneumatic - Transmission: Gears - Timing Belts and Bearings - Parameters for selection of actuators"
+    },
+    {
+      "n": 7,
+      "title": "Automation in robotics and its applications",
+      "hours": 6,
+      "topics": "Overview of automation: Architecture of automation and integration with sensors — actuators – components - Robot Applications in automation field like Machine loading, Pick and place operations, Inspection"
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "John J. Craig, \"Introduction to Robotics Mechanics and Control”, Pearson Education Limited 2022.",
+    "Saeed B. Niku, \"Introduction to Robotics Analysis, Control, Applications”, John Wiley & Sons Ltd 2020."
+  ],
+  "references": [
+    "Saha S.K. \"Introduction to Robotics\", 2nd Edition, McGraw-Hill Higher Education, New Delhi, 2014.",
+    "Ghosal A., \"Robotics\", Oxford, New Delhi, 2006."
+  ],
+  "evaluation": [
+    "CAT, written assignment, Quiz, FAT"
+  ],
+  "scanned": true
+}

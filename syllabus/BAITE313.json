@@ -1,0 +1,74 @@
+{
+  "code": "BAITE313",
+  "title": "Machine Learning for Finance",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To understand the core principles and practical relevance of machine learning in the financial domain",
+    "To explore various machine learning approaches and their roles in financial analysis and decision-making",
+    "To apply machine learning techniques for solving complex problems in real-world financial environments"
+  ],
+  "outcomes": [
+    "Recognize the significance of machine learning techniques in financial domain",
+    "Apply Bayesian inference and neural networks to financial data modeling",
+    "Analyze time-series and sequential data to identify financial trends",
+    "Assess reinforcement learning methods for portfolio and risk management",
+    "Demonstrate algorithmic trading systems using machine learning models"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Machine Learning for Financial Data",
+      "hours": 7,
+      "topics": "Introduction - Importance of Machine Learning(ML) in finance - Big Data in Finance - Dealing with Multi-Product Series - Statistical Model vs ML Model - Robo Warning - Feature Engineering for Financial Data - Bias - Variance Tradeoff for Estimators - Model Selection and Averaging- Model Averaging in Portfolio Management"
+    },
+    {
+      "n": 2,
+      "title": "Bayesian Inference and Neural Networks in Finance",
+      "hours": 9,
+      "topics": "Bayesian Inference with Linear Regression – Gaussian Process Regression – Massively Scalable Gaussian Processes – Multi Response Gaussian Processes – Feedforward Neural Networks – Architecture – Convexity and Inequality Constrains – Training, Validation and Testing – Stochastic Gradient Descent – Bayesian Neural Networks – Interpretability – Explanatory – Interaction Effects – Bounds on the Variance of the Jacobian – Factor Modeling"
+    },
+    {
+      "n": 3,
+      "title": "Sequential Learning in Finance",
+      "hours": 9,
+      "topics": "Sequential Modeling – Autoregressive and Time Series Modeling for Finance- Principal Component Analysis - Probabilistic Sequential Modeling- Hidden Markov Models – Particle Filtering–Point Calibration and Bayesian Calibration of Stochastic Filters – Neural Networks for Finance – Recurrent Neural Network – Gated Recurrent Units – Convolutional Neural Network – Autoencoder"
+    },
+    {
+      "n": 4,
+      "title": "Reinforcement Learning in Finance",
+      "hours": 9,
+      "topics": "Reinforcement Learning – Elements of Reinforcement Learning - Markov Decision Processes and Dynamic Programming in Finance- Reinforcement Learning for Portfolio Optimization and Wealth Management- QLBS Model for Option Pricing- G- Learning for Stock Trading Strategies- Risk Management using RL- Inverse RL and Imitation Learning - Maximum Entropy Inverse RL- Generative Adversarial Imitation Learning"
+    },
+    {
+      "n": 5,
+      "title": "Algorithmic Trading and Frontiers in Finance",
+      "hours": 9,
+      "topics": "Vectorized Backtesting - Strategy - SMA - Daily DNN - Intraday DNN - Event Based Backtesting - Risk Management - Training Bot – Assessing Risk – Backtesting Risk Measures - Frontiers of ML and Finance – Market Dynamics – Quantum Equilibrium Disequilibrium model - Langevin Equation – GBM Model –Grand Unification of Machine Learning"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Matthew, F. Dixon, Igor Halperin, Paul Bilokon, \"Machine learning in finance: From theory to practice\", Springer, 1st Edition, 2021",
+    "Yves Hilpisch , \"Artificial Intelligence in Finance - A Python-Based Guide\", O’Reilly, 1st Edition, 2021"
+  ],
+  "references": [
+    "Hariom Tatsat, Sahil Puri, Brad Lookabaugh, \"Machine Learning and Data Science Blueprints for Finance\", O’Reilly, 1st Edition, 2020",
+    "Marcos Lopez De Prado, \"Advances in Financial Machine Learning \", Wiley, 1st Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

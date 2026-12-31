@@ -1,0 +1,55 @@
+{
+  "code": "BHUM234L",
+  "title": "Indian Psychology",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 6
+    },
+    {
+      "n": 2,
+      "title": "Psychology In Upanishads",
+      "hours": 6
+    },
+    {
+      "n": 3,
+      "title": "Psychology In Advaita Vedanta",
+      "hours": 6
+    },
+    {
+      "n": 4,
+      "title": "Psychology in Visistadvaita",
+      "hours": 6
+    },
+    {
+      "n": 5,
+      "title": "Mental Functions as described in Indian Philosophy",
+      "hours": 6
+    },
+    {
+      "n": 6,
+      "title": "Ancient Indian Medical Systems",
+      "hours": 6
+    },
+    {
+      "n": 7,
+      "title": "Applying Indian Psychology",
+      "hours": 6
+    },
+    {
+      "n": 8,
+      "title": "Review and Integration",
+      "hours": 3
+    }
+  ]
+}

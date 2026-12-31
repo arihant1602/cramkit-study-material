@@ -1,0 +1,124 @@
+{
+  "code": "BACSE321",
+  "title": "Cyber Crime and Forensics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To understand Cyber Crime and Legal Frameworks.",
+    "To learn Digital Forensic Tools and Techniques.",
+    "To develop Incident Response and Prevention Strategies."
+  ],
+  "outcomes": [
+    "Demonstrate a comprehensive understanding of hacking and malware ecosystems.",
+    "Critically explain digital piracy and analyze diverse online fraud techniques.",
+    "Analyze the causes, methodologies, and consequences of online harassment, cyberterrorism, and cyber warfare.",
+    "Identify and evaluate digital threats, and apply preventive and mitigation strategies.",
+    "Critically assess legal frameworks and ethical issues in cybersecurity, and apply forensic techniques to design innovative solutions."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Computer Hackers and Malwares",
+      "hours": 8,
+      "topics": "Cyber Crime - Human aspects of the Hacker Subculture - Enforcing and Investigating Hacker Activity - Global impact of Malware - Hackers and Malware Writers - Coordination and Management in Addressing Malware."
+    },
+    {
+      "n": 2,
+      "title": "Digital Piracy and Online Frauds",
+      "hours": 9,
+      "topics": "Intellectual Property – Counterfeiting - Online Money Laundering - E-commerce and Intellectual Property Theft -Evolution of Piracy and Pirating Methods - Identity Thefts – Email based Scams - Phishing Emails - Data Breaches - Identity Crimes – Pornography – Image based Sexual Abuse - Information Technology Act, 2000 - Digital Personal Data Protection Act 2023."
+    },
+    {
+      "n": 3,
+      "title": "Cyber Warfare",
+      "hours": 9,
+      "topics": "Cyber Bullying - Predictors of Online and Offline Bullying -Differentiating Online Harassment and Stalking - Understanding Victims -Reporting Online - Cyber Terror and Hacktivism - Offensive and Defensive Cyber Operations - Securing Cyberspace from the Threat of Cyberwar."
+    },
+    {
+      "n": 4,
+      "title": "Methods of Forensic Investigations",
+      "hours": 9,
+      "topics": "Computer Forensics to Digital Forensics - Stages of Digital Forensic Investigation - Types of Hardware - Peripherals and Electronic Evidence - Evidence Integrity - Data Preservation - Digital Forensic Imaging Tools - Uncovering Digital Evidence - Data Analysis - Reporting of Findings."
+    },
+    {
+      "n": 5,
+      "title": "Cyber Laws",
+      "hours": 8,
+      "topics": "Cyber International and Indian Laws – Challenges – Evidence – Wrongful Cyber Acts – State Responsibility and Consequences – Self Defense."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Introduction to digital forensics tools (e.g., EnCase, FTK).",
+      "hours": 2
+    },
+    {
+      "text": "Digital evidence collection and analysis using Encase / FTK.",
+      "hours": 2
+    },
+    {
+      "text": "File system analysis and data recovery using Encase / FTK.",
+      "hours": 2
+    },
+    {
+      "text": "Introduction to network forensics tools (e.g., Wireshark, TCP dump).",
+      "hours": 2
+    },
+    {
+      "text": "Perform network reconnaissance using hping and exploit a known vulnerability using Metasploit Framework in a controlled lab environment.",
+      "hours": 2
+    },
+    {
+      "text": "Network intrusion detection and prevention using Wireshark / TCP dump.",
+      "hours": 2
+    },
+    {
+      "text": "Tracking anonymized cyberstalks using Wireshark packet analysis.",
+      "hours": 2
+    },
+    {
+      "text": "Investigate a simulated ransomware attack on a server using FTK.",
+      "hours": 4
+    },
+    {
+      "text": "Identify and analyze fake news and bot-driven propaganda using Botometer/ Hoaxy.",
+      "hours": 3
+    },
+    {
+      "text": "Introduction to incident response and disaster recovery Autopsy & Sleuth Kit.",
+      "hours": 2
+    },
+    {
+      "text": "Incident response planning and procedures using Autopsy & Sleuth Kit.",
+      "hours": 3
+    },
+    {
+      "text": "Extract and compare data obtained through logical and physical acquisition of mobile device using Android Debug Bridge.",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Holt, Thomas, Adam Bossler and Kathryn Seigfried-Spellar, \"Cybercrime and digital forensics: An introduction\", Routledge, 1st Edition, 2022",
+    "François Delerue, \"Cyber Operations and International Law\", Cambridge University Press, 1st Edition, 2021"
+  ],
+  "references": [
+    "Tschider, Charlotte A , \"International cybersecurity and privacy law in practice\", Kluwer Law International, 1st Edition, 2023",
+    "William Oettinger, \"Learn Computer Forensics\", Packt Publishing, 1st Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Seminar, Group Discussion, Presentation"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "code": "BCLE216L",
+  "title": "Water Resource Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Acquire the basic principles of water resources and its planning and management.",
+    "Enhance the knowledge on recent technologies in assessing the water resources.",
+    "Identify the challenges facing water management in varied climate types around the world."
+  ],
+  "outcomes": [
+    "Understand the planning of water resources and need for water resource management.",
+    "Understand the water resource potential in global, India scenario and explore the water resources using different technologies.",
+    "Acquire a knowledge international and national water law and its policy.",
+    "Explain the concept of water in agricultural and economic aspects.",
+    "Predict the future trends of water demand and its management during crisis."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Water, A Multi-Dimensional Resource",
+      "hours": 5,
+      "topics": "Water resources planning-Multi-dimensional management-Water withdrawal and consumption by sector-Stress, international policy-Climate change, oceans, challenges and need for water resource management."
+    },
+    {
+      "n": 2,
+      "title": "Global and Indian Scenario for Water Resources",
+      "hours": 4,
+      "topics": "Surface Water and Groundwater Global and Indian Scenario-Quality of water resources- Water use and sustainable reuse methods-Usable water resources by continent and country-Water footprint."
+    },
+    {
+      "n": 3,
+      "title": "Water Resources Assessment",
+      "hours": 5,
+      "topics": "Network design-Stream flow gauging-Weir design-Gauges-Current gauging-Salt dilution- Geophysical exploration-Test drilling-Application of remote sensing techniques."
+    },
+    {
+      "n": 4,
+      "title": "Water in Agricultural Systems",
+      "hours": 7,
+      "topics": "Water for food production, virtual water trade for achieving global water security, irrigation efficiencies, irrigation methods and current water pricing, water for livestock and processing, water pollution from agricultural production"
+    },
+    {
+      "n": 5,
+      "title": "Water Economics",
+      "hours": 8,
+      "topics": "Economic characteristics of water good and services-Nonmarket monetary valuation methods-Water economic instruments-Policy options for water conservation and sustainable use, pricing, distinction between values and charges-Private sector involvement in water resources management."
+    },
+    {
+      "n": 6,
+      "title": "Water Legal and Regulatory Settings",
+      "hours": 8,
+      "topics": "National and International Framework for Water Law; Basic structure of water law- An overview of water law in India -Evolution of water law, key features of water law, evolving water law and policy-Water policy for Irrigation, decentralization and participation in irrigation management, and the policy measures proposed to establish water user associations. National level initiatives for regulation of groundwater, State groundwater laws and rainwater harvesting."
+    },
+    {
+      "n": 7,
+      "title": "Demand Management",
+      "hours": 6,
+      "topics": "Balancing supply and demand-Economic theory of supply and demand-management by use of tariffs-Timing, long-term, operational time-frame-Crisis management-Cost of water-Future trends-Economic value of water-Loss control-Water harvesting."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "David Stephenson, Water Resources Management, 2004, A. A. Balkema Publishers, Netherlands."
+  ],
+  "references": [
+    "Louis Theodore, Ryan Dupont R., Water Resource Management Issues, Basic Principles and Applications, 2020, CRC Press, Taylor & Francis Group, New York.",
+    "Philippe Cullet and Sujith Koonan, Water Law in India- An Introduction to Legal Instruments, 2017. Second Edition, Oxford University Press, New Delhi.",
+    "Subramanya. K., Engineering Hydrology, 2020, Fifth Edition, McGraw Hill Education Pvt. Ltd., New Delhi."
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz, FAT."
+  ]
+}

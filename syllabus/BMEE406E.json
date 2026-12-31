@@ -1,0 +1,127 @@
+{
+  "code": "BMEE406E",
+  "title": "Advanced Manufacturing Processes",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BMEE302L, BMEE302P, BMEE304L, BMEE304P",
+  "objectives": [
+    "To impart knowledge on the advancements of metal forming and metal casting processes.",
+    "To give an insight on specialized moulding process, micromachining and finishing processes with potential applications in medical field.",
+    "To facilitate students to understand the advanced machining and hybrid machining processes."
+  ],
+  "outcomes": [
+    "Demonstrate the basics of advanced metal forming and metal casting processes.",
+    "Discuss various advanced metal casting process with industrial applications.",
+    "Select the appropriate machining process based on tool-workpiece interaction and source of energy for the end product.",
+    "Recognize the material removal mechanism and process parameters of ultra-precision machining process and micromanufacturing process.",
+    "Identify and use various hybrid machining process for state of art application."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Advanced Metal forming Process",
+      "hours": 6,
+      "topics": "Unconventional Forming Methods: Classification, Process Principle, Applications, Equipment’s, Process Analysis and Die Design of Explosive Forming, Stretch forming, Contour roll forming Laser Beam Bending and Laser Assisted Deep Drawing. Micro Forming Processes: Classification, Process Principle and Applications of Conventional Micro Forming Processes, Unconventional Micro-Forming Processes."
+    },
+    {
+      "n": 2,
+      "title": "Advanced Metal casting Process",
+      "hours": 5,
+      "topics": "Metal mould casting basics, continuous casting, permanent mould casting, pressure die casting, Vacuum mould casting, Evaporative pattern casting (EPC)- Hybrid and vacuum, Ceramic shell investment casting."
+    },
+    {
+      "n": 3,
+      "title": "Specialized Molding Techniques",
+      "hours": 6,
+      "topics": "Injection moulding using pressurized gas assistance, Injection moulding using reaction gas assistance, Injection Moulding for Thin-Wall Applications, Multi-Material Injection Moulding, Water-Assisted Foaming, Moulding by direct compounding, Injection Compression Moulding. Ultrasonic Molding Technology: Recent Advances and Potential Applications in the Medical Industry, Variable Mold Temperature Technologies, Micro injection molding-Issues in Molding Parts with Microfeatures, Influencing Factors in Microinjection Molding, Applications."
+    },
+    {
+      "n": 4,
+      "title": "Welding-Based Additive Manufacturing (WAM)",
+      "hours": 6,
+      "topics": "Classification of WAM by motion controller, raw material and heat source. Powder-bed AM: Selective laser sintering (SLS), Selective Laser Melting (SLM) and Electron Beam Melting (EBM). Wire-feed based WAM: Wire and Laser Additive Manufacturing (WLAM), Electron Beam Freeform Fabrication (EBF3), Wire and Arc Additive Manufacturing (WAAM)."
+    },
+    {
+      "n": 5,
+      "title": "Ultra-Precision Machining",
+      "hours": 6,
+      "topics": "Diamond turning- mechanism of material removal - process Parameters and Optimization-tool path strategies in surface generation- applications."
+    },
+    {
+      "n": 6,
+      "title": "Micromanufacturing",
+      "hours": 7,
+      "topics": "Focused ion beam (FIB) Micro-/Nano-fabrication, Laser Micro structuring. Hot Embossing, Hot punching, Roller Embossing, Applications-Micro optical devices, Micro fluidic devices. Net Shape Manufacture of Freestanding Ceramic Micro-components through Soft Lithography, micro-fields-activated sintering technology (Micro-FAST). Micromachining- Micro turning, Micro grinding, Ultra Sonic Micromachining, Abrasive Water Jet Micro Machining, Chemical and Electro Chemical Micro Machining – Electric discharge micro machining, Laser Beam Micro Machining. Handling for Micromanufacturing."
+    },
+    {
+      "n": 7,
+      "title": "Hybrid Machining Process (HMPs)",
+      "hours": 7,
+      "topics": "Classification of Hybrid Machining process, Elements of Hybrid Machining Technology (Hybrid Machine Tools, Hybrid Tooling, Hybrid Machining Processes, Metrology System, Work Handling System, Process Monitoring Technique). Vibration assisted grinding, Vibration Assisted EDM, Ultrasonic assisted ECM. Heat Assisted HMPs, Laser assisted turning, laser-assisted ECM(LAECM), Laser-Assisted EDM (LAEDM). Magnetic Field assisted EDM, Magnetic field Assisted electro discharge deposition (EDD) process. Electro chemical discharge machining (ECDM), Electro chemical honing, Electro chemical discharge grinding."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Learn the forming characteristics of sheet metal specimens with Deep Drawing operation."
+    },
+    {
+      "text": "Extrude a cylindrical cup by backward extrusion, determine the load variation with the thickness of the bottom of the cup."
+    },
+    {
+      "text": "Evaluate the machinability of difficult to machine materials by EDM die sinking and EDM milling."
+    },
+    {
+      "text": "Evaluate the process parameters (Wire feed, wire tension, wire material, WWR) for machining the given material by WEDM process."
+    },
+    {
+      "text": "Study on Electric discharge coating process by P/M tool and conventional tool."
+    },
+    {
+      "text": "Study on Micro turning process parameters on the given job."
+    },
+    {
+      "text": "Experimental investigation on metals and alloys by micro drilling process and analyzing the responses and tool wear."
+    },
+    {
+      "text": "Experimental Analysis on drill preparation by micro drilling on natural fiber composites and studying the roundness error."
+    },
+    {
+      "text": "Experimental study on slot preparation by micro milling on metals and alloys."
+    },
+    {
+      "text": "Experimental study on slot preparation by micro milling on natural fiber composites."
+    }
+  ],
+  "textbooks": [
+    "Kalpakjian and Schmid, Manufacturing Processes for Engineering Materials, 2017, 5th edition, Prentice Hall.",
+    "Hassan Abdel-Gawad ElHofy, Fundamentals of Machining Processes (Conventional and Nonconventional Processes), 2018, 3rd Edition, CRC press.",
+    "A. Ghosh, and A.K. Mallik, Manufacturing Science, Affiliated East-West Press Pvt. Ltd. New Delhi.",
+    "V.K.Jain, Micro manufacturing processes, 2013, CRC Press.",
+    "Lab manual prepared by the Faculty member"
+  ],
+  "references": [
+    "Balasubramaniam R, Sarepaka RV, Subbiah S. Diamond turn machining: Theory and practice. 2017, CRC press.",
+    "Heine R. W., Loper C. R., and Rosenthal P. C. Principles of Metal Castings, 1997, 2nd Edition, Tata McGraw Hill, New Delhi.",
+    "Murty, R. L., Precision Engineering in Manufacturing, New Age International (P) Limited, New Delhi.",
+    "Mark J. Jackson, Micro and Nano fabrication, 2010, CRC Press, Taylor & Francis Group",
+    "Yi Qin, Micro-Manufacturing Engineering and Technology, 2010, Elsevier Publisher, ISBN: 978-0-8155-1545-6",
+    "MuammerKoc, TrugelOzel, Micro manufacturing, Design and manufacturing of micro products, 2011, Wiley Publishers"
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT",
+    "Continuous assessment, FAT, Oral examination"
+  ]
+}

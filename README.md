@@ -16,7 +16,11 @@ courses/
       02-operators-and-conversions.md
     02-pointers-structures-and-file-handling-in-c/
       ...
+syllabus/
+  BCSE304L.json                              ← the official syllabus of a course, as data
 index.json                                   ← generated, do not edit by hand
+syllabus-index.json                          ← generated
+syllabus-search.json                         ← generated
 ```
 
 The `NN-` prefix sets the order, so modules and topics appear in syllabus order.
@@ -44,6 +48,12 @@ By hand:
 - Images: put the file next to the note and link it relatively, `![alt](diagram.png)`. Raw HTML is not rendered.
 - AI-written notes are welcome; read and check them before you send them. Don't copy paid or copyrighted material (textbook chapters, faculty slides marked confidential, etc.).
 
+## Fixing a syllabus
+
+`syllabus/<COURSE_CODE>.json` holds a course's syllabus: objectives, outcomes, modules with hours and topics, experiments and books. A script read them from VIT's syllabus PDFs, most of them collected by [ExamCooker](https://examcooker.acmvit.in/syllabus). Files marked `"scanned": true` came from scanned pages, so expect the odd misread word.
+
+Spotted a mistake? Edit the file and open a pull request. If a syllabus here disagrees with VTOP, VTOP is right.
+
 ## Using the data from your own app
 
 Everything is static, no API key needed:
@@ -56,5 +66,7 @@ https://raw.githubusercontent.com/<owner>/cramkit-study-material/main/courses/<C
 `index.json` lists every course, module and topic with titles and order; the topic path is `courses/<code>/<module.id>/<topic.id>.md`.
 
 ## Licence
+
+The syllabi are VIT's own text and aren't covered by the licence below.
 
 Notes and code in this repository are shared under [CC BY-SA 4.0](LICENSE): reuse them, credit CramKit Study Material contributors, and share changes under the same licence. By opening a pull request you agree to this.

@@ -1,0 +1,122 @@
+{
+  "code": "BCSE203E",
+  "title": "Web Programming",
+  "credits": 3,
+  "weekly": {
+    "lecture": 1,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lecture": 15,
+    "lab": 60
+  },
+  "objectives": [
+    "To convey the Internet and Its Application in Real world.",
+    "To introduce the fundamentals of web programming through HTML and CSS.",
+    "To establish the application of Javascript in designing interactive web pages.",
+    "To investigate various elements of ReactJS and design user interfaces to deploy in the real time."
+  ],
+  "outcomes": [
+    "Apply various elements of HTML and CSS.",
+    "Design interactive web pages using JavaScript.",
+    "Create Dynamic Web Applications using ReactJS.",
+    "Deploy and host web applications in Local Servers or Cloud platforms."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 2,
+      "topics": "World wide web and its evolution - E-mail, Telnet, FTP, E–commerce, Cloud Computing, Video conferencing - Internet service providers, IP Address, URL, Domain Name Servers - Web Browsers, Search Engine -Web Server vs Application Server."
+    },
+    {
+      "n": 2,
+      "title": "Hypertext Markup Language",
+      "hours": 2,
+      "topics": "HTML Tags, Structure, HTML Coding Conventions - Block Elements, Text Elements, Code- Related Elements, Character References - Lists, Images, section, article, and aside Elements - nav and a Elements - header and footer Elements."
+    },
+    {
+      "n": 3,
+      "title": "Cascading Style Sheets",
+      "hours": 2,
+      "topics": "CSS Overview - CSS Rules, CSS Syntax and Style - Class Selectors, ID Selectors, span and div Elements - Cascading, style Attribute, style Container, External CSS Files - CSS Properties: Color Properties, Font Properties, line-height Property, Text Properties, Border Properties. Element Box, padding Property, margin Property - Hosting a Website and GIT."
+    },
+    {
+      "n": 4,
+      "title": "JavaScript",
+      "hours": 3,
+      "topics": "Hello World Web Page - Buttons, Functions, Variables, Identifiers - Assignment Statements and Objects - Document Object Model, Forms: form Element, Controls, Text Control Accessing a Form’s Control Values, reset and focus Methods – Event Handler Attributes: onchange, onmouseover, onmouseout."
+    },
+    {
+      "n": 5,
+      "title": "Advanced JavaScript",
+      "hours": 2,
+      "topics": "While Loop, External JavaScript Files, do Loop, Radio Buttons, Checkboxes, for Loop - fieldset and legend Elements- Manipulating CSS with JavaScript- Using z-index to Stack Elements-Textarea Controls - Pull-Down Menus- List Boxes- Canvas and Drawing - Event Handler and Listener."
+    },
+    {
+      "n": 6,
+      "title": "ReactJS",
+      "hours": 2,
+      "topics": "React Environment Setup - ReactJS Basics - React JSX - React Components: React Component API - React Component Life Cycle - React Constructors - React Dev Tools - React Native vs ReactJS."
+    },
+    {
+      "n": 7,
+      "title": "Advanced ReactJS",
+      "hours": 2,
+      "topics": "React Dataflow: React State - React Props - React Props Validation - Styling React - Hooks and Routing - Deploying React - Case Studies for building dynamic web applications."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Explore various terminologies related to Internet (ISP, Email, Telnet, FTP, Web browsers, Search Engines)"
+    },
+    {
+      "text": "Experiment the use of basic HTML elements."
+    },
+    {
+      "text": "Demonstrate the applications of Lists, Tables, Images, Section, article and aside elements."
+    },
+    {
+      "text": "Investigate the various components of CSS."
+    },
+    {
+      "text": "Develop web pages using HTML and various elements of CSS."
+    },
+    {
+      "text": "Designing simple dynamic webpages using Javascript."
+    },
+    {
+      "text": "Build web pages using While Loop, External JavaScript Files, do Loop, Radio Buttons, Checkboxes, for Loop - fieldset and legend Elements."
+    },
+    {
+      "text": "Manipulating CSS with JavaScript- Using z-index to Stack Elements-Textarea Controls - Pull-Down Menus- List Boxes- Canvas and Drawing - Event Handler and Listener."
+    },
+    {
+      "text": "React Environment Setup - ReactJS Basics - React JSX - React Components: React Component API."
+    },
+    {
+      "text": "Understand React Component Life Cycle and apply React Constructors - React Dev Tools - React Native vs ReactJS."
+    },
+    {
+      "text": "Envisage React Dataflow: React State - React Props - React Props Validation - Styling React - Hooks and Routing."
+    },
+    {
+      "text": "Deploying React - Case Studies for building dynamic web applications."
+    }
+  ],
+  "textbooks": [
+    "Dean, J., Web Programming with HTML5, CSS, and JavaScript. Jones & Bartlett Learning, 2018.\nItem 67 4.9 - Annexure - 11",
+    "Minnick, C. Beginning ReactJS foundations building user interfaces with ReactJS: An Approachable Guide, OReillly, 2022.",
+    "Laura Lemay, Rafe Colburn and Jennifer Kyrnin, Mastering HTML, CSS and Javascript Web Publishing, BPB Publication, 1st Edition, 2016."
+  ],
+  "references": [
+    "Harvey M Deitel, Paul J Deitel and Tem R Nieto, Internet and World Wide Web How to Program, Pearson, 6th Edition, 2020.",
+    "Rebah, H.B., Boukthir, H. and Chedebois, A., Website Design and Development with HTML5 and CSS3. John Wiley & Sons, 2022.",
+    "Alex Banks and Eve Porcello, Learning React: Functional Web Development with React and Redux, O’Reilly Publishers, 1st Edition, 2017."
+  ],
+  "evaluation": [
+    "Written Assignment, Quiz.",
+    "Continuous Assessments, FAT"
+  ]
+}

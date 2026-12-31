@@ -1,0 +1,87 @@
+{
+  "code": "BITE410L",
+  "title": "Machine Learning",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce the theoretical foundations, algorithms, methodologies of the Machine Learning.",
+    "To understand the importance and significance of Machine Learning in various applications.",
+    "To learn the advanced machine learning based models and ensemble models for complex problem solving"
+  ],
+  "outcomes": [
+    "Understand the various machine learning approaches and data preprocessing techniques",
+    "Develop the learning models for the problems using supervised and advanced supervised learning-based approaches",
+    "Apply the different clustering approaches to handle unsupervised based learning",
+    "Examine the various ensemble models",
+    "Infer the reinforcement Learning"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 6,
+      "topics": "Types of Learning- Supervised, Unsupervised, Semi Supervised and Reinforcement Learning - A Formal Model-PAC Learning."
+    },
+    {
+      "n": 2,
+      "title": "Data Pre-processing",
+      "hours": 6,
+      "topics": "Feature Selection- Filters and Greedy Selection Approaches- Dimensionality Reduction- Principal Component Analysis (PCA)- Random Projections- Compressed Sensing- Linear Discriminant Analysis (LDA)."
+    },
+    {
+      "n": 3,
+      "title": "Supervised Learning",
+      "hours": 6,
+      "topics": "Linear Predictors: Linear Regression, Logistic Regression, Stochastic Gradient Descent, Learning with SGD, Decision Trees-Pruning, Naive Bayes Classifier"
+    },
+    {
+      "n": 4,
+      "title": "Advanced Supervised Learning",
+      "hours": 7,
+      "topics": "Neural Networks- Feed forward Neural Networks- SGD and Back propagation- Support Vector Machines-Linear and Non-linear-One class Kernel Machine."
+    },
+    {
+      "n": 5,
+      "title": "Unsupervised Learning",
+      "hours": 6,
+      "topics": "Clustering- k-Means and Other Cost Minimization Clustering- Hierarchical Clustering- Spectral Clustering- K-Mode Clustering- k-Nearest Neighbor Estimator."
+    },
+    {
+      "n": 6,
+      "title": "Ensemble Learning",
+      "hours": 6,
+      "topics": "Bias – Variance Tradeoff – Bagging and Boosting (Random forests, Adaboost, XG boost inclusive) – Metrics & Error Correction."
+    },
+    {
+      "n": 7,
+      "title": "Reinforcement Learning",
+      "hours": 6,
+      "topics": "Basics of RL – RL Framework – Markov Decision Process – Exploration Vs Exploitation - Polices, Value Functions and Bellman Equations – Solution Methods — Q-learning."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Ethem Alpaydi, Introduction to Machine Learning, Fourth Edition, The MIT Press, 2020.",
+    "Shai Shalev-Shwartz and Shai Ben-David, Understanding Machine Learning: From Theory to Algorithms, First edition, Cambridge University Press, 2015."
+  ],
+  "references": [
+    "Tom M Mitchell, Machine Learning, Indian Edition, McGraw Hill Education, 2017.",
+    "Andriy Burkov, The Hundred-Page Machine Learning Book, First edition, Notion Press, 2019.",
+    "Miroslav Kubat, An Introduction to Machine Learning, Second Edition, Springer, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ],
+  "scanned": true
+}

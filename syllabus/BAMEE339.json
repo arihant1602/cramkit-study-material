@@ -1,0 +1,78 @@
+{
+  "code": "BAMEE339",
+  "title": "Aircraft Structures",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BAMEE201",
+  "objectives": [
+    "To understand aircraft structural configurations and loading using solid mechanics principles.",
+    "To apply analytical methods to evaluate stress, deformation, and stability of aerospace structures.",
+    "To analyze structural integrity under fatigue, fracture, and aeroelastic effects with advanced materials."
+  ],
+  "outcomes": [
+    "To analyze the structural roles of aircraft components and understand airframe construction and load interactions.",
+    "To apply elasticity and energy methods to study bending, shear, and torsion in thin-walled structures.",
+    "To evaluate buckling and post-buckling behavior of columns and plates under compressive and shear loads.",
+    "To analyze wing and fuselage structures using idealization and flight-load estimation techniques.",
+    "To assess stress concentrations, fatigue, fracture, and the effects of composites and aeroelasticity on structural integrity."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Airframes and Loads",
+      "hours": 9,
+      "topics": "Aircraft-Structural-Components - Fuselage, Wings, Empennage, and Landing-Gear Functions; Construction-Types - Monocoque, Semi-Monocoque, and Truss Structures; Aircraft-Loads - Lift, Weight, Thrust, Drag, V-n Diagram, and Flight Envelope; Solid-Mechanics-and-Elasticity - Stress, Strain, Plane Stress-and-Plane Strain, Equilibrium-and-Compatibility Equations, Hooke's Law, Elastic Constants (E, G, Î½, K), and Thermal Stresses."
+    },
+    {
+      "n": 2,
+      "title": "Structural Response Bending Shear and Torsion",
+      "hours": 8,
+      "topics": "Energy-Methods - Strain Energy, Castigliano's Theorems, and Principle-of-Virtual Work; Beam-Bending - Symmetrical-and-Unsymmetrical Bending, Flexure Formula; Shear-in-Beams - Shear Flow-in-Thin-Walled Sections, Shear Center and its Role in Torsion; Torsion-of-Sections - Bredt-Batho Formula for Closed Sections, Torsion-of- Open Sections and Warping."
+    },
+    {
+      "n": 3,
+      "title": "Structural Instability and Buckling",
+      "hours": 9,
+      "topics": "Column-Buckling - Euler's Critical Load for Various End Conditions, Inelastic Buckling, and Effective Length; Plate-Buckling - Thin Plates under Compressive-and-Shear Loads, Aspect-Ratio-and-Boundary Condition Effects; Post-Buckling Behavior - Tension-Field Beam Concept and Structural Response beyond Initial Buckling."
+    },
+    {
+      "n": 4,
+      "title": "Analysis of Aircraft Components",
+      "hours": 8,
+      "topics": "Structural-Design Load Determination - Flight Envelope and V-n Diagram; Wing-and- Fuselage Analysis - Box-Beam Modeling, Stress Analysis of Ribs, Spars, Skin, and Semi-Monocoque Fuselage under Bending-and-Shear; Structural-Idealization - Simplification Techniques, Stringer-Area Lumping, and Model Abstraction."
+    },
+    {
+      "n": 5,
+      "title": "Structural Integrity and Failure in Aerospace Materials",
+      "hours": 9,
+      "topics": "Stress-Concentration - Effects of Holes, Notches, and Fillets; Stress-Concentration Factor (Kt); Fatigue-Analysis - Cyclic Loading, High-Cycle vs. Low-Cycle Fatigue, S- N Curves, and Endurance Limit; Fracture-Mechanics - Basics of LEFM, Stress- Intensity Factor (K), and Fracture-Toughness (Kc); Composites-and-Aeroelasticity - Composite Materials, Divergence, and Flutter Phenomena."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Megson, T. H. G., \"Aircraft Structures for Engineering Students \", Butterworth Heinemann, 7th Edition, 2021",
+    "Sun, C. T., and Adnan, A. , \"Mechanics of Aircraft Structures \", John Wiley and Sons, 3rd Edition, 2021",
+    "Johnson, E. R., \"Aerospace Structures\", Virginia Tech Publishing, 1st Edition, 2022"
+  ],
+  "references": [
+    "Nair, S., \"Mechanics of Aero-Structures\", Cambridge University Press, 1st Edition, 2015",
+    "Bruhn, E. F. , \"Analysis and Design of Flight Vehicle Structures\", Tri State Offset Company, 1st Edition, 1973",
+    "McCombs, W. F., \"A Supplement to Analysis and Design of Flight Vehicle Structures\", Datatec Dallas TX, 1st Edition, 1998",
+    "Goodno, B. J., and Gere, J. M. , \"Mechanics of Materials\", Cengage Learning, 9th Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Course Project, Case Study"
+  ]
+}

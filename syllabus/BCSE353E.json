@@ -1,0 +1,124 @@
+{
+  "code": "BCSE353E",
+  "title": "Information Security Analysis and Audit",
+  "credits": 2,
+  "weekly": {
+    "lecture": 1,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 15,
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce system security related incidents and insight on potential defences, counter measures against common threat/vulnerabilities",
+    "To provide the knowledge on incident management and response",
+    "To make students familiarize on the tools and common processes in information security audits and analysis of compromised systems"
+  ],
+  "outcomes": [
+    "Understand the fundamental knowledge about information security and system security",
+    "Co-ordinate responses to information security incidents",
+    "Analyse and manage information security components.",
+    "Assess and analyse risks and vulnerabilities",
+    "Support teams to prepare for and undergo information security audits"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Information Security Fundamentals",
+      "hours": 2,
+      "topics": "Definitions & challenges of security, Attacks & services, Access control structures, Deception, Ethical Hacking, Firewalls, Cryptography, security models."
+    },
+    {
+      "n": 2,
+      "title": "System Security",
+      "hours": 2,
+      "topics": "System Vulnerabilities, Network Security Systems, System Security, Web Security, OWASP Top 10 Security issues, Application Security, Intrusion Detection Systems."
+    },
+    {
+      "n": 3,
+      "title": "Information Security Management",
+      "hours": 2,
+      "topics": "Monitor systems and apply controls, backups of security devices, Performance Analysis, Root cause analysis and Resolution, Information Security Policies."
+    },
+    {
+      "n": 4,
+      "title": "Incident Management",
+      "hours": 2,
+      "topics": "Security requirements, Risk Analysis, Risk Management, Risk Assessment, Security incident management, Incident Components, Roles."
+    },
+    {
+      "n": 5,
+      "title": "Incident Response",
+      "hours": 2,
+      "topics": "Incident Response Lifecycle, Record, classify and prioritize information security incidents using standard templates and tools, Vulnerability Assessment, Incident Analysis."
+    },
+    {
+      "n": 6,
+      "title": "Conducting Security Audits",
+      "hours": 2,
+      "topics": "Issues in audit tasks, Different systems and structures that may need information security audits and how they operate, including: servers and storage devices, infrastructure and networks, application hosting and content management, communication routes, Common audit techniques, Record and report audit tasks, Methods and techniques for testing compliance."
+    },
+    {
+      "n": 7,
+      "title": "Information Security Audit Preparation",
+      "hours": 2,
+      "topics": "Establish the nature and scope of information security audits, Roles and responsibilities, Identify the procedures/guidelines/checklists, Identify the requirements of information security, audits and prepare for audits in advance, to gather data/information required for information security audits. Liaise with appropriate people to gather data/information required for information security audits."
+    },
+    {
+      "n": 8,
+      "title": "Self and Work Management",
+      "hours": 1,
+      "topics": "Establish and agree work requirements with appropriate people, Keep the immediate work area clean and tidy, utilize time effectively, use resources correctly and efficiently, Treat confidential information correctly, Work in line with organization's policies and procedures, Work within the limits of their job role."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Vulnerability Identification and Prioritization"
+    },
+    {
+      "text": "Working with Exploits"
+    },
+    {
+      "text": "Password Cracking"
+    },
+    {
+      "text": "Metasploitable2"
+    },
+    {
+      "text": "Penetration Testing"
+    },
+    {
+      "text": "Risk Assessment"
+    },
+    {
+      "text": "Information security incident Management"
+    },
+    {
+      "text": "Exhibit Security Analyst Role"
+    },
+    {
+      "text": "Encryption, decryption, hashing ,digital signatures"
+    }
+  ],
+  "textbooks": [
+    "Nina Godbole,Information Systems Security: Security Management, Metrics, Frameworks and Best Practices, Wiley, 2017.",
+    "Andrew Vladimirov Michajlowski, Konstantin, Andrew A. Vladimirov, Konstantin V. Gavrilenko, Assessing Information Security: Strategies, Tactics, Logic and Framework, IT Governance Ltd, O'Reilly, 2010."
+  ],
+  "references": [
+    "Charles P. Pfleeger, Security in Computing, 4th Edition, Pearson, 2009.",
+    "Christopher J. Alberts, Audrey J. Dorofee , Managing Information Security Risks, Addison-Wesley Professional, 2004.",
+    "Peter Zor, The Art of Computer Virus Research and Defense, Pearson Education Ltd, 2005.",
+    "Lee Allen, Kevin Cardwell, Advanced Penetration Testing for Highly-Secured Environments - Second Edition, PACKT Publishers, 2016.",
+    "Chuck Easttom , System Forensics Investigation and Response, Second Edition, Jones & Bartlett Learning, 2014.",
+    "David Kennedy, Jim O’Gorman, Devon Kearns, and Mati Aharoni, Metasploit The Penetration Tester's Guide, No Starch Press, 2014.",
+    "Practical Malware Analysis by Michael Sikorski and Andrew Honig, No Starch Press, 2015",
+    "Ref Links: https://www.iso.org/isoiec-27001-information-security.html| https://csrc.nist.gov/publications/detail/sp/800-55/rev-1/final https://www.sans.org/reading-room/whitepapers/threats/paper/34180 https://www.sscnasscom.com/qualification-pack/SSC/Q0901/"
+  ],
+  "evaluation": [
+    "CAT, Quiz and FAT",
+    "CAT / FAT"
+  ],
+  "scanned": true
+}

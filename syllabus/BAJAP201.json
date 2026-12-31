@@ -1,0 +1,93 @@
+{
+  "code": "BAJAP201",
+  "title": "Japanese Level II",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "prerequisite": "BAJAP101/BJAP101L",
+  "objectives": [
+    "Improve reading, writing and communication skills in the target language.",
+    "Improve listening and comprehension capability in everyday real life situations.",
+    "Develop better understanding of the usages of the target language and culture."
+  ],
+  "outcomes": [
+    "Understand topics related to day-to-day life, encountered in work, school and leisure.",
+    "Develop listening and speaking ability in real life situations such as, at home, university and workplace.",
+    "Converse on various day-to-day topics by expressing their feelings, opinions and ideas.",
+    "Express their hobbies, daily routine, plan and schedule."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction, Japanese scripts: Hiragana, Katakana and Kanji",
+      "hours": 4,
+      "topics": "Introduction to Japanese language. Reading and writing Hiragana, Katakana and Kanji. Basic vocabulary and counting in Japanese. Basic rule of Japanese phonetics; contracted sounds, vowel, double consonants and devoicing."
+    },
+    {
+      "n": 2,
+      "title": "Japanese Greetings",
+      "hours": 4,
+      "topics": "Daily greetings; basic phrases to greet in Japanese. Konnichiwa, Ohayoogozaimasu, etc. Body language such as bowing, pointing to your face, etc."
+    },
+    {
+      "n": 3,
+      "title": "Self Introduction and Family",
+      "hours": 4,
+      "topics": "How to introduce oneself in Japanese; self-introduction (Jikoshookai). How to express name, age, hobby, occupation, educational institute . Framing simple questions. Introducing family members."
+    },
+    {
+      "n": 4,
+      "title": "Food and Drinks",
+      "hours": 4,
+      "topics": "Describing, favorite food items, dishes and drinks in Japanese. Talk about breakfast, lunch and dinner. Placing order in restaurant. Use of adjectives."
+    },
+    {
+      "n": 5,
+      "title": "Describing house, visiting someone’s house in Japan",
+      "hours": 4,
+      "topics": "Describing the house and the things present in house by using adjectives. Etiquette and manners associated with visiting someone’s house in Japan as a guest. Basic Verbs (います、あります, etc.). How to say today, tomorrow and yesterday."
+    },
+    {
+      "n": 6,
+      "title": "Daily routine",
+      "hours": 4,
+      "topics": "Talk about your daily routine. Vocabulary related to time, dates, weekdays, month, year and birthday in Japanese. Framing questions related to time."
+    },
+    {
+      "n": 7,
+      "title": "Describing and knowing about things, places, persons and directions",
+      "hours": 4,
+      "topics": "Use of demonstrative pronouns; kore, sore, are , kono , sono , ano, dono, etc. Asking questions and giving answers in Japanese."
+    },
+    {
+      "n": 8,
+      "title": "Guest Lecture",
+      "hours": 2,
+      "topics": "Guest Lecture"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Reading, Writing, Listening, Comprehension, Role play",
+      "hours": 15
+    }
+  ],
+  "textbooks": [
+    "The Japan Foundation, \"Marugoto Japanese Language and Culture Starter A1 Coursebook For Communicative Language Activities\", Goyal Publishers , 1st Edition, 2017"
+  ],
+  "references": [
+    "Banno, Eri et al, \"Genki: An Integrated Course in Elementary Japanese I \", Japan: The Japan Times, 3rd Edition, 2020",
+    "The Japan Foundation, \"Marugoto Japanese Language and Culture Starter A1 Coursebook For Communicative Language Competences\", Goyal Publishers , 1st Edition, 2017",
+    "Banno, Eri et al , \"Genki: An Integrated Course in Elementary Japanese I \", The Japan Times, 3rd Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

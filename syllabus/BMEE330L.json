@@ -1,0 +1,86 @@
+{
+  "code": "BMEE330L",
+  "title": "Control Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To expose the students to classical methods of control engineering, physical system modeling and control.",
+    "To enable the students to design control system for various applications.",
+    "To enrich the ability of the students to analyse the performance of dynamic control systems."
+  ],
+  "outcomes": [
+    "Apply the concepts of control systems and modelling techniques.",
+    "Develop various representations of system based on the first principles approach.",
+    "Infer the domain specifications from the time and frequency response.",
+    "Analyse the stability of closed-loop systems using different techniques.",
+    "Demonstrate the state-space representation and modern control theory.",
+    "Design appropriate control systems for different applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 4,
+      "topics": "Concept of control system, Classification of control systems - Open-loop and closed-loop control systems, Examples of control systems- Effects of feedback, Feedback Characteristics."
+    },
+    {
+      "n": 2,
+      "title": "Mathematical Modelling of Physical Systems",
+      "hours": 6,
+      "topics": "Transfer Functions of LTI Systems, Concepts of Poles and Zeros, Block diagram, Determining the Transfer function from Block Diagrams, Signal flow graphs – Reduction using Mason’s gain formula."
+    },
+    {
+      "n": 3,
+      "title": "Control systems and Components",
+      "hours": 8,
+      "topics": "Components of control systems - Development of mathematical models: mechanical, electrical, electromechanical, Thermal, Hydraulic and Pneumatic systems."
+    },
+    {
+      "n": 4,
+      "title": "Time Response Analysis",
+      "hours": 6,
+      "topics": "Standard test signals, Time response of first order systems and second order systems, Transient response of second order systems – Time domain specifications, Steady state errors and error constants, General Controllers – P, PI, PD and PID controllers."
+    },
+    {
+      "n": 5,
+      "title": "Stability Analysis",
+      "hours": 6,
+      "topics": "The concept of stability – Routh-Hurwitz’s stability criterion – qualitative stability and conditional stability – Root Locus Technique: Concept of root locus – Construction of root locus."
+    },
+    {
+      "n": 6,
+      "title": "Frequency Response Analysis",
+      "hours": 7,
+      "topics": "Frequency domain specifications, Bode plot, Phase margin and Gain margin, Polar plots, Nyquist Criteria."
+    },
+    {
+      "n": 7,
+      "title": "State Space Analysis",
+      "hours": 6,
+      "topics": "Concepts of state, state variables and state model, Modelling system in state space, Solving the time invariant state equations, State Transition Matrix, Concepts of Controllability and Observability."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Nagrath I.J, and Gopal M, Control Systems Engineering, 2017, 6th edition, New Age International Publishers.",
+    "Ogata K, Modern Control Engineering, 2015, 5th Edition, Prentice Hall of India Pvt. Ltd.\nItem 67/4.8 - Annexure - 10"
+  ],
+  "references": [
+    "Norman S Nise, Control Systems Engineering, 2018, 7th edition, John Wiley and Sons, Inc.",
+    "Benjamin C. Ku, Farid Golnaraghi, Automatic Control Systems, 2017, 10th edition, McGraw-Hill Education."
+  ],
+  "evaluation": [
+    "CAT / Written assignment / Quiz / FAT / Seminar / Case studies"
+  ]
+}

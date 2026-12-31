@@ -1,0 +1,85 @@
+{
+  "code": "BITE413L",
+  "title": "Cyber Security",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To learn the fundamentals of the cybersecurity domain and related issues",
+    "To acquire practical knowledge of various tools, processes and methods to ensure security of cyber systems",
+    "learn the foundational skills and knowledge of impact of security on legal, business, warfare and social domains"
+  ],
+  "outcomes": [
+    "Analyze the importance of cybersecurity and cybercrime",
+    "Recommend the importance of mobile and wireless device security",
+    "Infer the tools and methods used for cybercrime",
+    "Summarize the importance of computer forensics and legal perspectives of cybercrimes and cybersecurity",
+    "Engage awareness on cybercrime and cyber terrorism in social, political, ethical and psychological Dimensions, forensics analysis using hand-held devices"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Cybercrime and Cyber Terrorism",
+      "hours": 6,
+      "topics": "Cybercrime: Definition – Classification of Cybercrimes – Global Perspective on Cybercrimes – Cyberoffenses: How Criminals Plan the Attacks – Social Engineering - Cybertalking – Botnets – Attack Vector - Intellectual Property in the Cyberspace — Copyright – Patent – Trademarks – Trade Secret - Trade Name – The Ethical Dimension of Cybercrimes – Ethical Hackers – Sociology of Cybercriminals — Information Warfare."
+    },
+    {
+      "n": 2,
+      "title": "Security Challenges: Mobile and Wireless Devices",
+      "hours": 6,
+      "topics": "Trends in Mobility – Credit Card Frauds in Mobile and Wireless Computing Era — Security Challenges Posed by Mobile Devices – Attacks on Mobile/Cell Phones — Mobile Devices: Security Implications for Organizations – Organizational Measures for Handling Mobile Devices Related Security Issues – Organizational Security Policies and Measures in Mobile Computing Era."
+    },
+    {
+      "n": 3,
+      "title": "Tools and Methods used in Cybercrime",
+      "hours": 6,
+      "topics": "Proxy Servers and Anonymizers - Phishing - Password Cracking – Keyloggers and Spywares - Virus and Worms – Trojan Horses and Backdoors – Steganography — DoS and DDoS Attacks – SQL Injection – Buffer Overflow."
+    },
+    {
+      "n": 4,
+      "title": "Cybercrimes and Cybersecurity: The Legal Perspectives",
+      "hours": 6,
+      "topics": "Cybercrime and the Legal Landscape around the World – Cyberlaws: The Indian Context – The Indian IT Act – Challenges to Indian Law and Cybercrime Scenario in India - Consequences of not Addressing the Weakness in Information Technology Act – Amendments to the Indian IT Act – Cybercrime and Punishment."
+    },
+    {
+      "n": 5,
+      "title": "Understanding Computer Forensics",
+      "hours": 6,
+      "topics": "Historical Background of Computer Forensics – Digital Forensics Science – The Need for Computer Forensics – Cyberforensics and Digital Evidence - Forensics analysis of E-Mail – Digital Forensics Life Cycle – Network Forensics – Approaching a Computer Forensics Investigation - Relevance of the OSI 7 Layer Model to Computer Forensics – Challenges in Computer Forensics – Special Tools and Techniques – Forensics Auditing – Antiforensics."
+    },
+    {
+      "n": 6,
+      "title": "Forensics of Hand-Held Devices",
+      "hours": 7,
+      "topics": "Toolkits for Hand-Held Device Forensics – Forensics of iPods and Digital Music Devices - An lllustration on Real Life use of Forensics – Techno Legal Challenges with Evidence from Hand-Held Devices – Organizational Guidelines on Cell Phone Forensics."
+    },
+    {
+      "n": 7,
+      "title": "Cybersecurity: Organizational Implications",
+      "hours": 6,
+      "topics": "Web Threats for Organizations – Security and Privacy Implications for Cloud Computing – Social Media Marketing – Social Computing and the Associated Challenges for Organizations – Protecting People’s Privacy in the Organizations Organizational Guidelines for Internet Usage, Safe Computing Guidelines and Computer usage Policy – Media and Asset Protection – Importance of Endpoint Security in Organizations."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "\"Cybersecurity Essentials” by Charles J. Brooks, Christopher Grow, Philip Craig, Donald Short, Wiley, 2018."
+  ],
+  "references": [
+    "\"Cyber Security: Understanding Cyber Crimes, Computer Forensics and Legal Perspectives” by Nina Godbole, Sunit Belapure, Wiley, 2011.",
+    "Charles P. Pfleeger, Shari Lawrence Pfleeger and Jonathan Margulies, Security in Computing, Fifth Edition, Pearson Publishers, 2015."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ],
+  "scanned": true
+}

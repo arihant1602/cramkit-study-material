@@ -28,12 +28,12 @@ jobs:
         with:
           node-version: 20
       - run: node scripts/build-index.mjs
-      - name: Commit index.json if it changed
+      - name: Commit the generated files if they changed
         run: |
-          if ! git diff --quiet -- index.json; then
+          git add index.json syllabus-index.json syllabus-search.json
+          if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add index.json
-            git commit -m "chore: regenerate index.json [skip ci]"
+            git commit -m "chore: regenerate the index files [skip ci]"
             git push
           fi

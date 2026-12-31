@@ -1,0 +1,77 @@
+{
+  "code": "BAEEE324",
+  "title": "Engineering Optimization",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BAMAT202",
+  "objectives": [
+    "Provide a thorough knowledge of the most common optimization algorithms.",
+    "Formulate dynamic programming and dynamic optimization problems and solve them.",
+    "Formulate and solve real-world optimization problems using nature-inspired algorithms."
+  ],
+  "outcomes": [
+    "Solve single- and multi-variable optimization problems without and with constraints",
+    "Apply gradient and gradient-free optimization techniques for engineering applications",
+    "Utilize dynamic and convex programming tools for optimization problems",
+    "Train neural networks by gradient-based and gradient-free methods",
+    "Apply nature-inspired algorithms for engineering optimization problems"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Classical Optimization Basics",
+      "hours": 10,
+      "topics": "Introduction to engineering optimization, Optimization problem formulation, Design variables, objective function, and constraints, Classification of optimization problems, Single and multi-variable optimization problems, Taylor's series, Lagrange multiplier method, Karush-Kuhn-Tucker conditions; Definiteness of matrices by eigenvalues; Quadratic forms, Sylvester's criterion; Convex programming problem, convex optimisation.\nOne-dimensional optimisation: necessity. Elimination methods - Exhaustive search method, Golden section search, Fibonacci search, Bisection method, Newton's method, Secant method, Inexact line search."
+    },
+    {
+      "n": 2,
+      "title": "Gradient based optimisation",
+      "hours": 10,
+      "topics": "Introduction to multivariable optimisation-Gradient descent method, Method of steepest descent, Newton's Method; Levenberg- Marquardt algorithm; Merits and demerits of these methods; Conjugate directions and conjugate gradient method, Fletcher-Reeves formula; Global and local convergence; Convergence analysis of all algorithms; Convergence constant, rate of convergence."
+    },
+    {
+      "n": 3,
+      "title": "Dynamic Optimization",
+      "hours": 8,
+      "topics": "Dynamic programming, Dynamic optimization; Comparison with static optimization, Sample applications of gradient-based methods in engineering; Applications of dynamic programming, dynamic optimization."
+    },
+    {
+      "n": 4,
+      "title": "Application of optimization methods to neural networks",
+      "hours": 8,
+      "topics": "Neural networks: Capabilities and limitations of single perceptron, multilayer perceptron, Activation functions; Universal function approximation theorem; Training by gradient based and gradient-free methods; Back propagation"
+    },
+    {
+      "n": 5,
+      "title": "Gradient free Optimization",
+      "hours": 7,
+      "topics": "Limitations of gradient-based methods, Direct and indirect methods; Evolutionary Computation; Nature-based optimization methods: Evolutionary algorithms; Swarm intelligence methods; Simulated annealing, Advantages and limitations, Multi-objective optimization."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Industry expert lectures"
+    }
+  ],
+  "textbooks": [
+    "Chong, Lu and Zak, \"Introduction to Optimization\", John Wiley and Sons, 5th Edition, 2024"
+  ],
+  "references": [
+    "Ganguly, \"Engineering Optimization, A Modern Approach\", Universities Press, 1st Edition, 2012",
+    "S S Rao, \"Engineering Optimization, Theory and Practice\", John Wiley and Sons, 5th Edition, 2023",
+    "Fletcher, \"Practical Methods of Optimization\", John Wiley and Sons, 2nd Edition, 2013",
+    "Jasbir Arora, \"Introduction to Optimum Design\", Elsevier, 5th Edition, 2024",
+    "Kalyanmoy Deb, \"Optimization for Engineering Design\", PHI, 2nd Edition, 2012"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Course Project"
+  ]
+}

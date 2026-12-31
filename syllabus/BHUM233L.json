@@ -1,0 +1,55 @@
+{
+  "code": "BHUM233L",
+  "title": "Environmental Psychology",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "modules": [
+    {
+      "n": 1,
+      "title": "Concepts of Environmental Psychology",
+      "hours": 3
+    },
+    {
+      "n": 2,
+      "title": "Natural cognition",
+      "hours": 6
+    },
+    {
+      "n": 3,
+      "title": "Theories of Environment",
+      "hours": 6
+    },
+    {
+      "n": 4,
+      "title": "Noise and Behaviour",
+      "hours": 6
+    },
+    {
+      "n": 5,
+      "title": "Environmental Influence",
+      "hours": 6
+    },
+    {
+      "n": 6,
+      "title": "Design and Behaviour",
+      "hours": 8
+    },
+    {
+      "n": 7,
+      "title": "Weather and Behaviour",
+      "hours": 6
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 4
+    }
+  ]
+}

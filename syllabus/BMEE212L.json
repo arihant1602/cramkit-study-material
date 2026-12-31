@@ -1,0 +1,89 @@
+{
+  "code": "BMEE212L",
+  "title": "Quality Control and Improvement",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMAT202L, BMAT202P",
+  "objectives": [
+    "Develop the understanding of process variability and quality control.",
+    "Present a problem oriented in depth knowledge, underlying concepts, tools, and application of quality control.",
+    "Demonstrate the ability to design and implement acceptance sampling and reliability principles."
+  ],
+  "outcomes": [
+    "Evaluate the basic statistical concepts and quality tools an industrial case.",
+    "Demonstrate the ability to design, use, and interpret control charts for variables and attributes",
+    "Determine the process capability indices for real time processes and demonstrate Six- Sigma",
+    "Design a sampling plan to construct OC curve and evaluate its effectiveness for a given process.",
+    "Implement the philosophy of Taguchi’s DOE and other process improvement methods",
+    "Apply the reliability concepts to solve real time industry problem."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Statistical Quality Control",
+      "hours": 5,
+      "topics": "History of Quality Control - Statistical Quality Control and Statistical Process Control – Need for Statistical Concepts – Important Quality Control Tools - Quality costs and Quality loss – Quality Assurance – Taguchi’s Quality Loss Function - limitation of SQC - Service Quality"
+    },
+    {
+      "n": 2,
+      "title": "Control Charts For Variables",
+      "hours": 7,
+      "topics": "Control Charts for Variables - Control Charts for X¯ and R - process capability – interpretation- Control Charts for X¯ and S - Control Chart for Individual Measurements - Applications of Control Charts for Variables"
+    },
+    {
+      "n": 3,
+      "title": "Control Charts for Attributes",
+      "hours": 6,
+      "topics": "Control Chart for Fraction-Nonconforming (OC curve of the control chart, variable sample size, nonmanufacturing application, the OC function and ARL calculation); Control Charts for Nonconformities or Defects; Choices Between Attribute and Variable Control Charts, Guideline for Implementing Control charts."
+    },
+    {
+      "n": 4,
+      "title": "Process Capability Analysis and six sigma",
+      "hours": 5,
+      "topics": "PCA analysis using a histogram and probability plot, process capability ratios, Performance index calculation, PCA using a control chart, estimating natural tolerance limits of a process. Six sigma - Concept of six sigma, methods of six sigma, DMAIC methodology, DFSS methodology, six sigma control chart, case studies."
+    },
+    {
+      "n": 5,
+      "title": "CUSUM Control Charts",
+      "hours": 6,
+      "topics": "Cumulative-Sum (CUSUM) Control Charts - CUSUM Control Chart basic principles for monitoring the shift in process mean, CUSUM design parameters, CUSUM for large shifts - Exponentially Weighted Moving Average (EWMA) control chart (EWMA control chart for monitoring process mean, design of an EWMA control chart."
+    },
+    {
+      "n": 6,
+      "title": "Acceptance Sampling",
+      "hours": 7,
+      "topics": "The Acceptance-Sampling - Definition of a Single-Sampling - Advantages and Disadvantages of Sampling - Types of Sampling Plan - OC Curve - Designing a Single- Sampling Plan - Double, Multiple, and Sequential - The Dodge–Romig Sampling Plans – Producers risk Consumers risk - AOQL LTPD calculation."
+    },
+    {
+      "n": 7,
+      "title": "Reliability Engineering",
+      "hours": 7,
+      "topics": "Definition of Reliability – Relationship between MTTF and MTBF - Hazard rate, Reliability Distributions, System reliability, Reliability block diagrams: series, parallel and mixed configuration - Achieving Product reliability – Maintainability and availability - Simple problems"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Amitava Mitra - Fundamentals of Quality Control and Improvement, 4th Edition, Wiley",
+    "Eugene L. Grant and Richard S. Leaven Worth, Statistical Quality Control, 2017, 7th edition, TMH.",
+    "Charles Ebeling, An Introduction To Reliability And Maintainability Engineering. 2017, Mc Graw Hill."
+  ],
+  "references": [
+    "Douglus C. Montgomery. Introduction to Statistical Quality Control, 2013, 7th Edition, John Wiley &Sons.",
+    "Statistical Quality Control. M. Mahajan, 2016, Dhanpat Rai & Sons January.",
+    "L.S.Srinath, Reliability Engineering, 2005, Affiliated East west press."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz and FAT."
+  ]
+}

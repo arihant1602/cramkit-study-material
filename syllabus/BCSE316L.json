@@ -1,0 +1,85 @@
+{
+  "code": "BCSE316L",
+  "title": "Design of Smart Cities",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the basic concepts of smart cities and their energy sustainability in urban planning.",
+    "To analyze the security, privacy, and ethics in smart cities planning and development.",
+    "To perform process control and project management in smart cities."
+  ],
+  "outcomes": [
+    "Ascertain and describe the basic concepts of smart and sustainable cities.",
+    "Comprehend the knowledge of urban planning and sustainability in smart cities.",
+    "Analyze the security issues and challenges of smart cities and their advancements.",
+    "Incorporate project management, planning, and stack holders in the design and development of smart cities.",
+    "Investigate the various ICT and data analytics to connect government, urban planners, universities, city developers, and communities."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Smart City",
+      "hours": 6,
+      "topics": "Smart City - Complexities of Smart Cities - Urban Network - Sensor Network - Role of Urban Networks - Trends in Urban Development - Community Resource Sensing."
+    },
+    {
+      "n": 2,
+      "title": "Urban Planning",
+      "hours": 6,
+      "topics": "Urban Planning - Databases - Principles of Urban Planning - Data Organization - Role of Planning in Smart Cities - Case Studies."
+    },
+    {
+      "n": 3,
+      "title": "Energy Sustainability in Smart Cities",
+      "hours": 6,
+      "topics": "Energy - Decision Making - Energy as a catalyst for Sustainable Transformation - Cohesion and efficiency of smart cities."
+    },
+    {
+      "n": 4,
+      "title": "Security, Privacy and Ethics in Smart Cities",
+      "hours": 6,
+      "topics": "Security challenges in smart cities - Security threats in smart cities - IoT related safety measures for a safer smart city."
+    },
+    {
+      "n": 5,
+      "title": "Smart Cities Planning and Development",
+      "hours": 6,
+      "topics": "City Planning - Understanding Smart Cities - Dimensions of Smart Cities - Global standards and performance benchmark of smart cities - Financing smart cities development - Governance of smart cities."
+    },
+    {
+      "n": 6,
+      "title": "Process Control and Stabilization",
+      "hours": 7,
+      "topics": "Structural concept - Specific applications - Structural health monitoring - Process control and stabilization - Internet of Vehicle (IoV) Importance - Applications - Security issues - Perspectives on Intelligent Transport Systems (ITS) - ITS Highway safety perspective - Environmental aspects of ITS."
+    },
+    {
+      "n": 7,
+      "title": "Project Management in Smart Cities",
+      "hours": 6,
+      "topics": "Case studies on project management of smart cities: web application and mobile based implementation."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Carol L. Stimmel, Building Smart Cities Analytics, ICT, Design Thinking, 2016, 1st edition, CRC Press, Taylor and Francis, UK"
+  ],
+  "references": [
+    "Andrea Vesco and Francesco Ferrero, Handbook of research on social, economic, and environmental sustainability in the development of smart cities, 2015, 1st edition, Information Science Reference, IGI Global, USA",
+    "La Scala, Massimo, et al., eds. From smart grids to smart cities: new challenges in optimizing energy grids. 2021, Vol. 2. John Wiley & Sons, USA",
+    "Angelakis, Vangelis, et al., eds. Designing, developing, and facilitating smart cities: urban design to IoT solutions. 2016, Springer, USA"
+  ],
+  "evaluation": [
+    "CAT / Assignment / Quiz / FAT / Project / Seminar"
+  ]
+}

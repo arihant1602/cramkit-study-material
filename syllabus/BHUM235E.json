@@ -1,0 +1,58 @@
+{
+  "code": "BHUM235E",
+  "title": "Psychology of Wellness",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to psychology of wellness",
+      "hours": 2
+    },
+    {
+      "n": 2,
+      "title": "Understanding emotions",
+      "hours": 5
+    },
+    {
+      "n": 3,
+      "title": "Social wellness",
+      "hours": 5
+    },
+    {
+      "n": 4,
+      "title": "Physical wellness",
+      "hours": 4
+    },
+    {
+      "n": 5,
+      "title": "Cognitive well-ness",
+      "hours": 4
+    },
+    {
+      "n": 6,
+      "title": "Yogic way to wellness",
+      "hours": 4
+    },
+    {
+      "n": 7,
+      "title": "Application",
+      "hours": 3
+    },
+    {
+      "n": 8,
+      "title": "Application and Integration",
+      "hours": 2
+    }
+  ],
+  "references": [
+    "Web resources"
+  ]
+}

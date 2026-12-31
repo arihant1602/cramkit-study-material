@@ -1,0 +1,92 @@
+{
+  "code": "BPHY401L",
+  "title": "Solid State Physics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide an introduction to some basic concepts in solid state physics.",
+    "To understand crystal structure; lattice vibrations, electron interactions, Fermi surface and models of electron dynamics.",
+    "To understand electron transport in metals, semiconductors, insulator and superconductors."
+  ],
+  "outcomes": [
+    "Comprehend basic model of electron dynamics in metals.",
+    "Analyze higher and advanced quantum mechanical models of electron dynamics in metals.",
+    "Learn basic concepts of crystal structure and lattice arrangements.",
+    "Recall lattice dynamics electron and lattice interactions.",
+    "Explain basic electron mobility in a crystal structure.",
+    "Apply semi-classical picture of electrons in a crystal structure and its outcomes.",
+    "Analyze electron dynamics in semiconductors.",
+    "Demonstrate electron dynamics in superconductors."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Crystal Structure",
+      "hours": 5,
+      "topics": "Bravais lattice - Symmetry operations - Real and reciprocal lattice - Lattice diffraction - Bragg and Laue (Qualitative) - Indexing crystal planes - Lattice constant and interplanar spacing - Brillouin zone"
+    },
+    {
+      "n": 2,
+      "title": "Free Electron Theory",
+      "hours": 6,
+      "topics": "Wiedemann-Franz law - Drude's model - Electrical conductivity - Thermal conductivity - Specific heat - Hall effect - Lorentz number - Failure of the free electron theory"
+    },
+    {
+      "n": 3,
+      "title": "Sommerfeld Model",
+      "hours": 5,
+      "topics": "Fermi Statistics and Fermi Surface - Quantum mechanical model of lattice - Electronic Heat Capacity (Qualitative) - Thermal conductivity (Qualitative) - Lorentz number - Failures of Sommerfeld model"
+    },
+    {
+      "n": 4,
+      "title": "Lattice Vibration",
+      "hours": 7,
+      "topics": "Lattice as harmonic oscillator - Low temperature specific heat - Einstein and Debye models of specific heat (Qualitative) - Nearest neighbour string vibration model"
+    },
+    {
+      "n": 5,
+      "title": "Electron in a Periodic Potential",
+      "hours": 8,
+      "topics": "Concept of periodic potential - Nearly free electron model - Bloch's theorem - Kronig- Penny model - Band theory - Reduced band structure - Effective mass - Concept of hole - Classification of metal, insulator and semiconductor"
+    },
+    {
+      "n": 6,
+      "title": "Electron Transport in Semiconductor Devices",
+      "hours": 5,
+      "topics": "Energy Bandgap - Intrinsic and extrinsic semiconductors - Mobility and carrier concentration with temperature variation - P-N Junction"
+    },
+    {
+      "n": 7,
+      "title": "Introduction to Dielectrics and Magnetism",
+      "hours": 7,
+      "topics": "Introduction - Polarization mechanisms - Electronic, ionic, orientation - Clausius- Mosotti relation (Qualitative) - Origin of magnetization - Orbital magnetic moment - Spin magnetic moment - Bohr magneton - Properties of dia, para, ferro, antiferro and ferrimagnetic materials - Domain theory of ferromagnetism"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lecture from industry and R & D organisations"
+    }
+  ],
+  "textbooks": [
+    "C. Kittel, Introduction to Solid State Physics, 2005, 8th Edition, John Wiley",
+    "Sons.\nA. J. Dekker, Solid State Physics, 2008, 1st Edition, Prentice Hall of India."
+  ],
+  "references": [
+    "Neil W. Ashcroft and N. David Mermin, Solid State Physics, 2021, Brookes & Cole Publishing.",
+    "J.P. Srivastava, Elements of Solid State Physics, 2011, 3rd Edition, Prentice- Hall of India.",
+    "M. Ali Omar, Elementary Solid State Physics, 2002, 3 Edition, Pearson",
+    "Education.\nM. A. Wahab, Solid State Physics, 2015, 3rd Edition, Narosa Publishing House, India."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz and FAT"
+  ],
+  "scanned": true
+}

@@ -1,0 +1,77 @@
+{
+  "code": "BACLE422",
+  "title": "Critical Thinking, Design Thinking, Leadership and Teamwork",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To understand the principles of critical thinking, design thinking, leadership, and teamwork in professional settings.",
+    "To apply design thinking frameworks and collaborative strategies in engineering and multidisciplinary projects.",
+    "To analyze impact of design thinking against innovative, effective, and sustainable solutions through team-based approaches."
+  ],
+  "outcomes": [
+    "Explain the concepts and processes of critical thinking, design thinking, leadership, and teamwork.",
+    "Apply structured problem-solving and design thinking methods to address real-world engineering challenges.",
+    "Demonstrate effective collaboration and leadership skills in team-based projects.",
+    "Analyze complex problems and identify alternative solutions using critical thinking principles.",
+    "Evaluate team performance and decision-making processes to enhance project outcomes and professional effectiveness.\nLearning Modules"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Design Thinking Fundamentals and Framework",
+      "hours": 5,
+      "topics": "Fundamentals of Design Thinking, Complex Problem Solving, 7-stages of Design Thinking, C-K Theory, Techniques of Empathy building, Integration of Design Thinking and Storyboarding, Design Thinking practicing Case-studies, Design Thinking for Professional, Coding, Co-Curricular and Blog Writing skills, Design Thinking for Capstone and Industrial Projects"
+    },
+    {
+      "n": 2,
+      "title": "Design Thinking in Creativity & Innovation",
+      "hours": 5,
+      "topics": "Unique characteristics of Design Thinking, Difference between Creativity and Innovation, Resilience in problem-solving, Process Models, Agile process integrated with Design Thinking, Design Thinking based Product development - Design Methodology, Prototyping, UX design, Value Proposition."
+    },
+    {
+      "n": 3,
+      "title": "Critical Thinking",
+      "hours": 6,
+      "topics": "Introduction, Benefits, Styles and Challenges of Critical Thinking, Identifying & Clarifying Issues and Arguments, Types of Arguments, Reasoning and its Types, Fallacies and its Types, Critical Thinking Models, Principles of Decision making, De Bono’s Thinking hats"
+    },
+    {
+      "n": 4,
+      "title": "Leadership and Teamwork",
+      "hours": 6,
+      "topics": "Understanding Leadership and Leadership Styles, Integrity and Growth Mindset in Leadership, Understanding Teamwork and Stages of Team Development, Managing Team Dynamics and Conflict Resolution, Giving and Receiving Feedback (Feedback and Feedforward), Building Resilience and Well-being for Effective Teams"
+    },
+    {
+      "n": 5,
+      "title": "Verbal and Non-Verbal Communication",
+      "hours": 6,
+      "topics": "Verbal and Non-Verbal Communication, Active Listening and Assertive Communication, Interpersonal and Cross-Cultural Communication, Emotional Intelligence and Self-Awareness, Personality development, Time management and Goal setting"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Geoff Thwaites and John Butterworth, “Thinking Skills - Critical Thinking and Problem Solving”, Cambridge University Press, Second Edition, 2013",
+    "Gregory Bassham William Irwin, Henry Nardone, James M. Wallace, “Critical Thinking A Student's Introduction”, McGraw-Hill Humanities Social, Fourth Edition, 2010",
+    "Peter G. Northouse, \"Leadership: Theory and Practice\", Sage Publications, Second Edition, 2001",
+    "Peter F. Drucker, \"Innovation and Entrepreneurship\", Taylor & Francis Group, 2007"
+  ],
+  "references": [
+    "Richard Paul and Linda Elder, \"Critical Thinking: Tools for Taking Charge of Your Learning and Your Life”, Bloomsbury Publishing PLC, 2021",
+    "Stephen R. Covey, \"The 7 Habits of Highly Effective People”, Simon & Schuster, 12th Edition, 2019",
+    "Nigel Cross, \"Design Thinking: Understanding How Designers Think and Work”, Bloomsbury Publishing India Private Limited, 2011",
+    "Steven Johnson, “Where Good Ideas Come From: The Seven Patterns\", Penguin UK, 2011"
+  ],
+  "evaluation": [
+    "Quiz, Case Study, CAT and FAT"
+  ]
+}

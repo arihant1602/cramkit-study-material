@@ -1,0 +1,44 @@
+{
+  "code": "BECE204P",
+  "title": "Microprocessors and Microcontrollers Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BECE102L",
+  "objectives": [
+    "To familiarize the students with assembly language programming using microprocessor and microcontroller.",
+    "To familiarize the students with Embedded C language programming using microcontroller.",
+    "To interface peripherals and I/O devices with the microcontroller and microprocessor."
+  ],
+  "outcomes": [
+    "Showcase the skill, knowledge and ability of programming microcontroller and microprocessor using its instruction set.",
+    "Expertise with microcontroller and interfaces including general purpose input/ output, timers, serial communication, LCD, keypad and ADC."
+  ],
+  "experiments": [
+    {
+      "text": "Assembly language programming of Arithmetic/logical operations.",
+      "hours": 6
+    },
+    {
+      "text": "Assembly language programming of memory operations.",
+      "hours": 4
+    },
+    {
+      "text": "Assembly language programming/ Embedded C programming for interfacing the peripherals:\nGeneral purpose input/ output, timers, serial communication, LCD, keypad and ADC.",
+      "hours": 10
+    },
+    {
+      "text": "Hardware implementation of peripheral interfacing: General purpose input/ output, timers, serial communication, LCD, keypad and ADC.",
+      "hours": 10
+    }
+  ],
+  "evaluation": [
+    "Continuous Assessment and Final Assessment Test"
+  ]
+}

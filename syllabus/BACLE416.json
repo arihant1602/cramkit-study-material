@@ -1,0 +1,119 @@
+{
+  "code": "BACLE416",
+  "title": "Building Information Modelling in Construction",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAEEE101 Basic Engineering",
+  "objectives": [
+    "To understand the fundamental principles, processes, and benefits of Building Information Modelling in the construction industry.",
+    "To apply Workflow of BIM 3D Model Creation using Revit and Development of Federated Models",
+    "To analyze Detection of Clashes During Design Coordination Using BIM Tools (e.g., Navisworks)"
+  ],
+  "outcomes": [
+    "Interpret the basic principles of BIM evolution and concept of BIM in lifecycle of project",
+    "Understand the workflows of Design authoring followed in industry during creation of 3D model",
+    "Create the discipline-based model of the building using Revit Software tool",
+    "Evaluate the developed model for Clashes and rectify them using software tool",
+    "Illustrate the various emerging trends of BIM & concept of digital twin"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to BIM",
+      "hours": 8,
+      "topics": "Building Information Modelling - Evolution of Engineering from 2D drawings to BIM Model, Isometric view - Examples and Limitation, Building Information Modelling - Introduction & Process, Application. Design Authoring - Concepts and workflow, Introduction to stages of BIM Modelling process as per ISO 19650. Introduction to Revit, User Interface in Revit - Architecture - Structure - Systems - Insert - Annotate - View - Manage - Modify."
+    },
+    {
+      "n": 2,
+      "title": "Design Authoring in Revit Tool",
+      "hours": 9,
+      "topics": "Revit Architecture - File setup, creating levels and grids, Modelling Architectural elements, Schedules and Annotation, Sheet creation, Parameter creation. Revit Structure - File setup, creating levels and grids, modelling structural elements, Schedules and Annotation, Sheet creation, Parameter creation, Remove warnings. Revit Systems - File setup, creating levels and grids, HVAC, plumbing and piping, Fire line and sprinklers, Electrical lightings, Cable trays and parametric creation. Federated model - Concept, Strategy and benefits, Linking of Revit files and reload of links in Revit, exporting file formats, Rendering and Animation."
+    },
+    {
+      "n": 3,
+      "title": "Visualization Clash check and LOD",
+      "hours": 9,
+      "topics": "Views in BIM Model, Visualization - Walkthrough - Fly through -Layers & Properties, Concept of viewpoints, Sectioning and Visualization through Tablet and Mobile, Concept of BIM Kiosk & BIM Rooms, Visualization through Augment Reality (AR), Virtual Reality (VR) & Mixed Reality (MR) Clash Check - Types, Clash avoidance process, Clash Detection Process, Clash Detection Priority Matrix and Report generation, Clash Detection Rules, Report, Grouping, Clash Detection using software tool. Documentation and CDE (Common Data Environment) - Concept of Cloud Computing, Concept and Application of CDE, Setting up the workflow and process for CDE.\nConcept of LOD (Level of Development), preparation of LOD matrix and Progression matrix, LOD- Chart, Matrix, and Model Progression Matrix"
+    },
+    {
+      "n": 4,
+      "title": "4D Field BIM Its Applications",
+      "hours": 9,
+      "topics": "Introduction to 4D / Field BIM - Concept of 4D, Project scheduling using Gantt Chart and its limitation, Demo - Synchronization of 4D BIM Model with project schedule, reviewing project progress, planned dates and actual dates, Generation of Reports Application of Field BIM/ 4D BIM - Understanding concept and usage of BIM in field for coordination- 3D Coordination and Visual Communication, Site utilization planning and Construction analysis, Application of wearables in coordination. 3D Control and planning\nOther Applications of Field BIM/ 4D BIM - Concept and usages of BIM in field for safety, disaster and risk analysis, digital fabrication and scan to BIM, Existing Condition Modeling, Phase Planning, As-built/ Record Models"
+    },
+    {
+      "n": 5,
+      "title": "5D BIM and Beyond BIM Emerging Trends",
+      "hours": 8,
+      "topics": "5D BIM - Introduction concepts of 5D BIM, BIM Maturity LOD and General Practice of QTO, Cost Breakup structures, 5D BIM and cost control AIM: Introduction to Asset Information Model (AIM), COBie structures and Asset requirement- Discipline wise Infrastructure System, Classification code and Information Exchange, Information Exchange with Facility Management Beyond BIM - Concepts of Industrialisation, IoT, Big Data, Data Analytics and their applications in BIM: Industrialisation of Construction through BIM- DfMA, IoT in BIM, BIM and Big data, Data Analytics using AI & ML Future scope of BIM Applications: Smart Infrastructure and the need for connected infrastructure, Digital twins- Concepts and benefits, National Digital Twin or a City level Digital Twin in a Smart City, Fundamental requirements for the success of a Digital Twin and its uses, Digital Twin applications in diverse industries. Integration of BIM data with AI"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Coordination of project data and collaboration across all design stages.",
+      "hours": 2
+    },
+    {
+      "text": "Creating separate discipline-specific templates and setups.",
+      "hours": 4
+    },
+    {
+      "text": "Setting project coordinates and linking external models.",
+      "hours": 2
+    },
+    {
+      "text": "Defining reference planes and placing building components.",
+      "hours": 2
+    },
+    {
+      "text": "Studying solar movement for lighting and shading design",
+      "hours": 2
+    },
+    {
+      "text": "Developing detailed Architectural, Structural, and MEP models.",
+      "hours": 6
+    },
+    {
+      "text": "Preparing drawing layouts and documentation sheets",
+      "hours": 4
+    },
+    {
+      "text": "Managing project data with Common Data Environment and Levels of Detail.",
+      "hours": 2
+    },
+    {
+      "text": "Extracting quantities, materials, and timelines from the model.",
+      "hours": 2
+    },
+    {
+      "text": "Identifying conflicts and creating reusable parametric components.",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "LMS, \"L&T EduTech\", LMS, 1st Edition, 2026",
+    "Rafael Sacks, Ghang Lee, Luciana Burdi & Marzia Bolpagni,, \" “BIM Handbook: A Guide to Building Information Modeling for Owners, Designers, Engineers, Contractors, and Facility Managersâ€\", John Wiley Sons, 4th Edition, 2025",
+    "Yibin Ao, Yan Wang, Panyu Peng & Jianjun Zhao, \"“Building Information Modeling (BIM) Adoption: Learning, Competition, and Practiceâ€ , \", Springer Nature Singapore, 1st Edition, 2025"
+  ],
+  "references": [
+    "ISO 19650, \"Organization and Digitization of Information about Buildings and Civil Engineering Works — Information Management using BIM\", International Organization for Standardization Geneva, 1 st Edition, 2018",
+    "SP 7:2016, \"National Building Code of India 2016\", Bureau of Indian Standards New Delhi, 1st Edition, 2016",
+    "Daniel John Stine, \" “Design Integration Using Autodesk Revit 2024: Architecture, Structure & MEPâ€, \", SDC Publications, 1st Edition, 2023"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Course Project, Case Study"
+  ]
+}

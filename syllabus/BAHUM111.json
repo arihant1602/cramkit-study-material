@@ -1,0 +1,77 @@
+{
+  "code": "BAHUM111",
+  "title": "Introduction to Psychology",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To describe the nature of human behaviour and mental functions",
+    "To provide knowledge of the concepts of the psychological processes",
+    "To apply the psychological principles for understanding human behavior"
+  ],
+  "outcomes": [
+    "Describe the basic concepts of Psychology.",
+    "Understand the knowledge of the processes of motivation and emotions.",
+    "Acquire an in-depth knowledge Personality and Self-concept.",
+    "Identity the relevance of intelligence and emotional Intelligence.",
+    "Recognize the importance of mental health concerns and prevention strategies."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Psychology",
+      "hours": 8,
+      "topics": "Nature, Scope and evolution of Psychology- subfields of psychology - Neurobiological approach - Behavioural approach - Cognitive approach - Psychoanalytic Approach-Humanistic approach - Indian Psychology approach-The broad province of contemporary psychology - Research methods of psychology-Applications of Psychology-Artificial Intelligence in Psychology."
+    },
+    {
+      "n": 2,
+      "title": "Motivation and Learning",
+      "hours": 9,
+      "topics": "Motivation definition and types-Motivation Cycle-Physiological bases of motivation-Theories of motivation -factors affecting motivation--Psychology of Learning-classical and operant conditioning-social/observational learning-learning by insight-factors affecting learning."
+    },
+    {
+      "n": 3,
+      "title": "Self-Concept and Personality",
+      "hours": 8,
+      "topics": "Self-Concept-Self-esteem Self-regulation- Self Presentation across context-informal and formal set up-appearance during interviews and group discussions- Meaning and Definition of Personality- Common Personality Types and Traits-Factors affecting Personality- Healthy Personality Development."
+    },
+    {
+      "n": 4,
+      "title": "Intelligence and Emotional Intelligence",
+      "hours": 9,
+      "topics": "Intelligence meaning and measurement-Levels of Intelligence-Spearman two factor theory-Guilford's model of intelligence - Gardner's theory of multiple intelligence -Factors Affecting Intelligence- Meaning and types- Emotions-types and Components of Emotions-Expression through Emojis-Neurobiology of Emotions-Emotional Intelligence- Goleman-Theory of Emotional Intelligence -Enhancing Emotional Intelligence."
+    },
+    {
+      "n": 5,
+      "title": "Mental Health",
+      "hours": 9,
+      "topics": "Concept of Mental Health-Poor Mental Health or Mental Illness-Stress meaning and types-Role of stress and reactions to stress-stages of stress-effects of stress-coping and stress management -common symptoms of mental health issues-anxiety, depression, substance use, gender identity and body dysmorphic disorder- Identifying and responding to mental health concerns- Suicide -initial signs and prevention."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest Lectures by Experts"
+    }
+  ],
+  "textbooks": [
+    "Morgan, C.T., King, R.A., Weisz, J.R., & Schopler, J. , \"Introduction to Psychology\", East- West press, 9th Edition, 2024",
+    "Hilgard, E. R., Atkinson, R. C., & Atkinson, R. L., \"Introduction to Psychology\", Oxford and IBH, 16th Edition, 2017"
+  ],
+  "references": [
+    "Feldman, S. R., , \"Understanding Psychology\", McGraw Hill Education, 15th Edition, 2021",
+    "Baron, R.A., & Misra, G., \"Psychology\", Pearson Education India, 5th Edition, 2016",
+    "Plotnik, R., & Kouyoumdjian, H.,, \"Introduction to Psychology\", Wadsworth Publishing Co Inc, 10th Edition, 2018",
+    "Cornelissen, R. M. M., Misra, G., & Varma, S., \"Foundations and applications of Indian psychology\", Pearson Education India, 1st Edition, 2013",
+    "Myers, D.G., & DeWall, C.N., \"Psychology\", Worth Publishers, 12th Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

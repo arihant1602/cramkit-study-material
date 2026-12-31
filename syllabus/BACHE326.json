@@ -1,0 +1,74 @@
+{
+  "code": "BACHE326",
+  "title": "Fuels and Combustion",
+  "credits": 4,
+  "weekly": {
+    "lecture": 4,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "objectives": [
+    "Develop the understanding levels of fuels and combustion fundamentals",
+    "Classify and introduce different types of fuel and fuel analysis techniques that assists the students to choose most convenient fuel for a process involving combustion`",
+    "Engage the students in designing various control techniques for handling various environmental issues resulting from combustion of fuels"
+  ],
+  "outcomes": [
+    "Classify and compare various types of fuels and their properties",
+    "Choose the right type of fuel depends on various factors such as availability, storage, handling, pollution and cost of fuel",
+    "Describe various treatment processes of liquid and gaseous fuels",
+    "Explain various parameters that are utilized to recognize and assess the combustion process.",
+    "Interpret various air pollution con"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Classification and Properties of Fuels",
+      "hours": 10,
+      "topics": "Fuels-Types and characteristics of fuels-Determination of properties of fuels-Fuel analysis-Proximate and ultimate analysis-Calorific value (CV)-Gross and net calorific values (GCV, NCV)-Bomb Calorimetry-empirical equations for CV estimation"
+    },
+    {
+      "n": 2,
+      "title": "Solid Fuels",
+      "hours": 12,
+      "topics": "Origin of coal-Ranking of coal-Washing, cleaning and storage of coal-Renewable Solid Fuels-comparative study of Solid, liquid and gaseous fuels-selection of coal for different industrial applications-carbonization of coal"
+    },
+    {
+      "n": 3,
+      "title": "Liquid and Gaseous Fuels",
+      "hours": 12,
+      "topics": "Origin of crude oil-composition of crude petroleum-classification of crude petroleum- Removal of salt from crude oil-processing of crude petroleum-Fractionation distillation-ADU and VDU- Cracking-Hydrotreatment and Reforming- Rich and lean gas-Wobbe Index-Natural Gas-Dry and wet natural gas-Foul and sweet NG-LPG- LNG-CNG-Methane-Producer Gas-Water gas-Coal Gasification-Gasification Efficiency"
+    },
+    {
+      "n": 4,
+      "title": "Combustion",
+      "hours": 12,
+      "topics": "General principles of combustion-types of combustion processes-Combustion chemistry-Combustion equations-Kinetics of combustion-combustion of solid fuels- Combustioncalculations-air fuel ratio-Excess air calculation- Analysis of flue gases by Orsat apparatus"
+    },
+    {
+      "n": 5,
+      "title": "Air Pollution Associated Due to Combustion",
+      "hours": 12,
+      "topics": "Types of pollution-Combustion-generated air pollution-Effects of air pollution- Pollution of fossil fuels and its control-Pollution from automobiles and its control using various controlling techniques"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lecture from industry and R & D organizations"
+    }
+  ],
+  "textbooks": [
+    "Kenneth K.K., \"Principles of Combustion\", Wiley Publications, 2nd Edition, 2012",
+    "Phillips H.J., \"Fuels-solid, liquid and gases–Their analysis and valuation\", Foster Press, 1st Edition, 2010"
+  ],
+  "references": [
+    "Speight J.G., \"The Chemistry and Technology of Coal\", Taylor and Francis Ltd, 3rd Edition, 2016",
+    "Sarkar S., \"Fuels and combustion\", Universities Press, 3rd Edition, 2009"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar"
+  ]
+}

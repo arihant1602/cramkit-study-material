@@ -1,0 +1,85 @@
+{
+  "code": "BITE203L",
+  "title": "Principles of Communication Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the various techniques used in Analog and Digital Communication.",
+    "To comprehend the impact of interference in signaling devices.",
+    "To learn the various issues in communication systems."
+  ],
+  "outcomes": [
+    "Demonstrate the knowledge of fundamental elements and concepts related to Communication System.",
+    "Study the various modulation techniques used in Analog Communication Systems.",
+    "Address the challenges imposed on different types of Communication Systems.",
+    "Use and apply important methods in communication systems using digital transmission systems and different modulation techniques.",
+    "Understand the concepts of spread spectrum and multiple access techniques."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Amplitude Modulation Systems",
+      "hours": 7,
+      "topics": "Overview of Communication System; Channels and Their Characteristics; Modulation and its Benefits; Generation and Demodulation of AM, DSBSC, SSB and VSB Signals; Comparison of Amplitude Modulation Systems."
+    },
+    {
+      "n": 2,
+      "title": "Angle Modulation Systems",
+      "hours": 6,
+      "topics": "Frequency Translation; Non – Linear Distortion; Phase and Frequency Modulation; Single tone, Narrow Band and Wideband FM; Transmission Bandwidth; Generation and Demodulation of FM Signal."
+    },
+    {
+      "n": 3,
+      "title": "Fundamentals of Noise Theory",
+      "hours": 5,
+      "topics": "Overview of Probability, Random Variables and Random Process; Gaussian Process Shot noise, Thermal noise and white noise; Narrow band noise, Noise margin; Noise temperature; Noise Figure."
+    },
+    {
+      "n": 4,
+      "title": "Performance of Continuous Wave Modulation Systems",
+      "hours": 5,
+      "topics": "Super heterodyne Radio receiver and its characteristic; SNR; Noise in DSBSC systems using coherent detection; Noise in AM system using envelope detection Envelop Detection for FM; FM threshold effect; Pre-emphasis and De-emphasis in FM; Comparison of performances."
+    },
+    {
+      "n": 5,
+      "title": "Digital Transmission",
+      "hours": 7,
+      "topics": "Introduction, Pulse modulation, PCM sampling, sampling rate, signal to quantization noise rate, companding - analog and digital - percentage error, delta modulation, adaptive delta modulation, differential pulse code modulation, pulse transmission types- Intersymbol interference, eye patterns, multiplexing."
+    },
+    {
+      "n": 6,
+      "title": "Digital Communication",
+      "hours": 7,
+      "topics": "Introduction, Shannon limit for information capacity, digital amplitude modulation, frequency shift keying, FSK bit rate and baud, FSK transmitter, BW consideration of FSK, FSK receiver, phase shift keying—binary phase shift keying QPSK, Quadrature Amplitude modulation, bandwidth efficiency, DPSK."
+    },
+    {
+      "n": 7,
+      "title": "Spread Spectrum and Multiple Access",
+      "hours": 6,
+      "topics": "Overview of Spread Spectrum Communication. PN sequences - properties – m-sequence – DSSS - Processing gain, Jamming – FHSS - Synchronisation and tracking – Multiple Access – FDMA, TDMA, CDMA, SDMA."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Taub, H, Schilling, D. L, Saha G, \"Principles of communication systems” McGraw-Hill McGraw-Hill Higher Education, 4th Edition, 2017."
+  ],
+  "references": [
+    "B.P.Lathi, Z. Ding, H. M. Gupta, \"Modern Digital and Analog Communication Systems, 4th Edition, Oxford, 2017.",
+    "J. W. Leis, \"Communication system principles using MATLAB\", John Wiley & Sons, 2018."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ],
+  "scanned": true
+}

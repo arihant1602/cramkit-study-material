@@ -1,0 +1,87 @@
+{
+  "code": "BMEE204L",
+  "title": "Fluid Mechanics and Machines",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To apply hydrostatic law, principle of mass and momentum in fluid flows, concepts in Euler’s and Bernoulli equations.",
+    "To provide fundamental knowledge of fluids, its properties and behaviour under various conditions of internal and external flows.",
+    "To determine the losses in a flow system, flow through pipes, boundary layer concepts.",
+    "To familiarize the student with the various pumps and turbines."
+  ],
+  "outcomes": [
+    "Demonstrate the significance of fluid properties and laws of fluid statics to engineering systems.",
+    "Describe the flow fields using Lagrangian and Eulerian approaches.",
+    "Formulate suitable governing equations to solve fluid flow problems.",
+    "Analyse the viscous flow through pipes and determine various losses.",
+    "Perform dimensional analysis of various flow problems.",
+    "Apply the boundary layer concept and predict the flow separation.",
+    "Analyse the performance of hydraulic pumps and turbines."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fluid Statics and Buoyancy",
+      "hours": 8,
+      "topics": "Definition of fluid, Concept of continuum, Fluid properties, Rheological classification, Pascal’s Law and Hydrostatic pressure and its measurement -Manometry. Hydrostatic forces on Plane, Inclined and Curved surfaces, Buoyancy, Condition of Equilibrium for Submerged and Floating Bodies, Centre of Buoyancy."
+    },
+    {
+      "n": 2,
+      "title": "Fluid Kinematics",
+      "hours": 5,
+      "topics": "Description of fluid motion – Lagrangian and Eulerian approach, Types of flows, Control volume, Material derivative and acceleration, Streamlines, Pathlines and Streaklines, Stream function and velocity potential function, The Reynolds transport theorem."
+    },
+    {
+      "n": 3,
+      "title": "Fluid Dynamics",
+      "hours": 5,
+      "topics": "The continuity equation, The Euler and Bernoulli equations – venturimeter, orificemeter, Pitot tube, Momentum equation and its application – forces on pipe bends, moment of momentum, The Navier–Stokes Equations."
+    },
+    {
+      "n": 4,
+      "title": "Viscous Flow in pipes",
+      "hours": 6,
+      "topics": "General Characteristics of pipe flow, Fully-developed laminar flow, Hagen Poiseuille equation, Turbulent flow, Darcy–Weisbach equation, Moody chart, major and minor losses, Multiple pipe systems."
+    },
+    {
+      "n": 5,
+      "title": "Dimensional Analysis",
+      "hours": 5,
+      "topics": "Dimensional homogeneity, Rayleigh’s method, Buckingham π theorem, Non-dimensional numbers, Model laws and distorted models, Modelling and similitude."
+    },
+    {
+      "n": 6,
+      "title": "Boundary layer flow",
+      "hours": 5,
+      "topics": "Boundary layers, Laminar flow and turbulent flow, Boundary layer thickness, Momentum integral equation, Drag and lift, Separation of boundary layer, Methods of preventing the boundary layer separation."
+    },
+    {
+      "n": 7,
+      "title": "Hydraulic Machines",
+      "hours": 9,
+      "topics": "Introduction - Centrifugal pumps – Work done - Head developed - Pump output and Efficiencies - priming - minimum starting speed - performance of multistage pumps - Cavitation - methods of prevention - Pump characteristics – Classification of hydraulic turbines - Pelton wheel - Francis turbine - Kaplan and Propeller turbines - - Specific speed - Theory of draft tube - Governing - Performance characteristics - Selection of turbines."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Som S K, Gautam Biswas, Chakraborty S, Introduction to Fluid Mechanics and Fluid Machines, 2017, McGraw Hill.",
+    "Fox and McDonald, Introduction to Fluid Mechanics, 2020, 10th Edition, Wiley."
+  ],
+  "references": [
+    "Yunus A. Cengel and John. M. Cimbala, Fluid Mechanics: Fundamentals and Applications, 2019, 4th Edition, McGraw Hill."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

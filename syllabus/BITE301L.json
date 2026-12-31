@@ -1,0 +1,86 @@
+{
+  "code": "BITE301L",
+  "title": "Computer Architecture and Organization",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BITE202L, BITE202P",
+  "objectives": [
+    "To familiarize students with the basic structure of computer systems and impart knowledge on performance measurement, instruction sequencing I/O organization and interfacing techniques.",
+    "To impart knowledge of data representation and implementation of arithmetic operations using algorithms.",
+    "To acquaint the importance of memory systems, their performance metrics and to customize the hardware to improve system performance."
+  ],
+  "outcomes": [
+    "Elucidate the arithmetic operations, addressing modes and the performance of computers.",
+    "Design instruction level parallelism using instruction stages. Understand pipelining concepts and identify the hazards to rectify in typical processer pipeline.",
+    "Analyse the arithmetic algorithms to perform ALU operations.",
+    "Design a memory system on understanding the chip organization and analyse its performance.",
+    "Understand the concepts of Parallel processing, Multiprocessors and Multicomputer."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Basic Structure of Computers",
+      "hours": 5,
+      "topics": "Computer Types - Functional Units - Basic Operational Concepts - Bus Structures - Performance - Processor, Clock, Performance Equation - Pipelining and Superscalar Operation - Clock Rate - Instruction Set: CISC and RISC, Compiler, Performance Measurement, Multiprocessors and Multicomputer - Historical Perspective"
+    },
+    {
+      "n": 2,
+      "title": "Machine Instructions and Programs",
+      "hours": 7,
+      "topics": "Numbers - Arithmetic Operations and Characters - Memory Locations and Addresses - Memory Operations - Instructions and Instruction Sequencing - Addressing Modes - Assembly Language - Basic Input/Output Operations - Stacks and Queues - Subroutines - Encoding of Machine Instructions"
+    },
+    {
+      "n": 3,
+      "title": "Input/Output Organization",
+      "hours": 5,
+      "topics": "Accessing I/O Devices – Interrupts - Processor Examples - Direct Memory Access – Buses - Interface Circuits - Standard I/O Interfaces"
+    },
+    {
+      "n": 4,
+      "title": "Memory System",
+      "hours": 7,
+      "topics": "Semiconductor RAM Memories - Read-Only Memories – Speed - Size and Cost -Cache Memories - Performance Consideration - Virtual Memories - Memory Management Requirements - Secondary Storage."
+    },
+    {
+      "n": 5,
+      "title": "Arithmetic",
+      "hours": 7,
+      "topics": "Addition and Subtraction of Signed Numbers - Multiplication of Positive Numbers - Signed- Operand Multiplication - Integer Division - Floating Point Numbers and Operations"
+    },
+    {
+      "n": 6,
+      "title": "Pipelining",
+      "hours": 7,
+      "topics": "Basic Concepts - Data Hazards - Instruction Hazards - Influence on Instruction Sets - Data Path and Control Considerations - Performance Considerations"
+    },
+    {
+      "n": 7,
+      "title": "Large Computer Systems",
+      "hours": 5,
+      "topics": "Forms of Parallel Processing - Array Processors - Structure of General Purpose Multiprocessors - Interconnection Networks - Memory Organization in Multiprocessors - Program Parallelism and Shared variables – Multicomputer - Performance Considerations"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Carl Hamacher, Zvonko Vranesic and Safwat Zaky, “Computer Organization”, 2017(Reprint of 2011), 5th Edition, Tata Mc-Graw Hill."
+  ],
+  "references": [
+    "Patterson, D. A., and J. L. Hennessy, “Computer Organization and Design: The Hardware/Software Interface”, 2016, 5th Edition, Morgan Kaufman.",
+    "Hayes, J.P., “Computer Architecture and Organization”, 2017, 5th Edition, Tata Mc-Graw Hill.",
+    "William Stallings “Computer Organization and architecture- Designing for Performance”, 2019, 11th Edition, Prentice Hall."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ]
+}

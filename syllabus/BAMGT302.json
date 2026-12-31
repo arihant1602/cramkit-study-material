@@ -1,0 +1,77 @@
+{
+  "code": "BAMGT302",
+  "title": "Marketing Management",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Introduce the fundamental concepts and develop an understanding of the marketing mix and strategic marketing decisions.",
+    "Build competencies in designing and conducting marketing research and familiarize students with the integration of Artificial Intelligence (AI) and Machine Learning (ML) in modern marketing practices.",
+    "Explore business-to-business (B2B) marketing frameworks with an emphasis on automation, analytics, and digital transformation."
+  ],
+  "outcomes": [
+    "Explain key marketing concepts and analyze environmental factors influencing marketing decisions.",
+    "Apply marketing mix strategies using AI-enabled approaches in pricing, promotion, and distribution.",
+    "Design, execute, and interpret marketing research using quantitative and qualitative techniques, including AI/ML tools.",
+    "Evaluate AI/ML applications in customer engagement, personalization, market segmentation, and predictive analytics.",
+    "Analyze B2B marketing strategies and decision-making using AI, real-world industry applications and CRM systems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Marketing Concepts",
+      "hours": 9,
+      "topics": "Fundamentals of Marketing: Introduction to Marketing & Philosophies/Orientations of Marketing, Importance of Marketing in Service & Technology-Driven Sectors, Elements of Marketing Mix - 4Ps & 7Ps, Macro & Micro Environment - Economic, Political, Technical & Social, Market Segmentation: Basis of segmentation, selection of segments, Market Segmentation strategies, Target Marketing, Product Positioning."
+    },
+    {
+      "n": 2,
+      "title": "Product Price Place and Promotion Decisions",
+      "hours": 9,
+      "topics": "Product Management: Product Life cycle, New Product development strategies & stages, Branding and Smart Packaging (QR codes, IoT tags). Pricing Strategy: Pricing Methods, Price Determination Policies, and AI-based Dynamic Pricing Models. Promotion Mix: Advertising, sales promotion, personal selling, direct marketing, PR & Publicity & digital campaigns. Distribution Strategy: Intermediaries, Channel length and Width, Offline and Online channel integration."
+    },
+    {
+      "n": 3,
+      "title": "Marketing Research",
+      "hours": 8,
+      "topics": "Marketing Research: Nature, scope, objectives and limitations of marketing research - Types of marketing research: Exploratory, descriptive, and causal - Research process: Problem identification, hypothesis, research design, sampling - Questionnaire design, survey administration"
+    },
+    {
+      "n": 4,
+      "title": "AI in Marketing",
+      "hours": 9,
+      "topics": "AI in Marketing: Role of AI in Modern Marketing Strategy - Traditional Marketing vs AI-enabled Marketing : Data-Driven Decision-Making - Applications of AI/ML: Chatbots and Virtual Assistants, Recommendation Engines, Predictive Modelling, AI in content curation and E-mail marketing - Augmented Reality and Virtual Reality in Retail - Ethical Considerations and Data Privacy in AI Marketing."
+    },
+    {
+      "n": 5,
+      "title": "B2B Marketing",
+      "hours": 8,
+      "topics": "Fundamentals of business markets: Characteristics, Organizational buying process - Business buyer needs - B2B Segmentation - B2B Marketing Channels- Role of AI in B2B: Predictive lead scoring, customer retention, and sales forecasting"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Contemporary topics in marketing"
+    }
+  ],
+  "textbooks": [
+    "Kotler, P., Keller, K. L., & Chernev, A. , \"Marketing Management \", Pearson, 16th Edition, 2021",
+    "Roetzer, P., Kaput, M. , \"Marketing Artificial Intelligence: AI, Marketing, and the Future of Business\", Matt Holt Books, 1st Edition, 2022",
+    "Nunan, D., Birks, D. F., Malhotra, N. K. , \"Marketing Research: Applied Insight\", Pearson Education, 6th Edition, 2020"
+  ],
+  "references": [
+    "Luca M. Visconti, Lisa Peñaloza, Nil Toulouse, \"Marketing Management: A Cultural Perspective\", Routledge, 2nd Edition, 2020",
+    "Venkatesan, R. , \"Cutting Edge Marketing Analytics\", Pearson, 1st Edition, 2017",
+    "Rajan Saxena , \"MARKETING MANAGEMENT\", McGraw Hill, 6th Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

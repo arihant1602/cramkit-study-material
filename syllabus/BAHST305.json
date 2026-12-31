@@ -1,0 +1,76 @@
+{
+  "code": "BAHST305",
+  "title": "Bio-MEMS and Bio-NEMS",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Introduce the fundamentals of micro- and nano-electromechanical systems (MEMS/NEMS) and their applications in biomedical engineering and life sciences.",
+    "Explain scaling laws, material properties, and fabrication techniques specific to biomedical microsystems and nanosystems.",
+    "Familiarize students with microfabrication and nanofabrication technologies for diagnostics and therapeutics.",
+    "Explore nano-scale sensing, actuation, and manipulation techniques including nanobiosensors, quantum dots, and carbon nanotubes.",
+    "Enable students to design and analyze bio-MEMS/NEMS devices for clinical, point-of-care, and research applications through tutorial exercises and case stud"
+  ],
+  "outcomes": [
+    "Explain the principles of MEMS and NEMS technologies, scaling effects, and their relevance to biological and medical applications.",
+    "Describe and analyze the materials used for microfabrication processes.",
+    "To understand Microfabrication and Nanofabrication technologies including photolithography, etching, deposition, bonding, and LIGA for bio- MEMS/NEMS device manufacturing.",
+    "Apply biosensing principles to develop electrochemical, optical, mechanical, and field-effect nanobiosensors for detection of biomolecules and pathogens.",
+    "Evaluate emerging bio-MEMS/NEMS technologies such as organ-on-a-chip, implantable microsystems, drug delivery devices, and neural interfaces.",
+    "Solve design problems and perform quantitative analysis of bio-MEMS/NEMS devices through tutorials and case-based learning activities."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Bio-MEMS and Bio-NEMS",
+      "hours": 8,
+      "topics": "Overview of MEMS and NEMS: definitions, historical development, market trends; biomedical applications including diagnostics, drug delivery, tissue engineering, implants, and point-of-care devices; scaling laws and surface-to-volume effects in microsystems; comparison of macro-, micro-, and nano-scale phenomena; introduction to BioMEMS device examples (microfluidic chips, biosensors, micropumps, microvalves); design considerations for bio-MEMS/NEMS: biocompatibility, sterilization, packaging, and integration with biological systems."
+    },
+    {
+      "n": 2,
+      "title": "Materials for Fabrication",
+      "hours": 9,
+      "topics": "Substrates and materials for fabrication: silicon, glass, polymers (PDMS, PMMA, SU- 8), biocompatible coatings; fabrication methods for soft materials, emerging carbon, 2D, and metamaterials; Design, Principles and Applications: Cell potential, SHEs cell reaction, Nernst equation, design, construction, measurement and calibration of ion selective electrodes (ISE), gas sensing electrodes, electrokinetic principles and electro-kinetic flows in silicon channels."
+    },
+    {
+      "n": 3,
+      "title": "Microfabrication and Nanofabrication",
+      "hours": 9,
+      "topics": "Photolithography: photoresists, mask design, UV exposure, pattern transfer; etching techniques: wet etching (isotropic and anisotropic), dry etching (RIE, DRIE, plasma etching); thin film deposition: physical vapor deposition (PVD), chemical vapor deposition (CVD), sputtering, spin coating; bonding and packaging: anodic bonding, fusion bonding, adhesive bonding; soft lithography and replica molding for polymer-based devices; LIGA process (lithography, electroplating, molding); introduction to nanofabrication: electron-beam lithography, nanoimprint lithography, focused ion beam (FIB), atomic layer deposition (ALD); surface functionalization and bio-immobilization techniques."
+    },
+    {
+      "n": 4,
+      "title": "Biosensors and Nanobiosensors",
+      "hours": 9,
+      "topics": "Biosensor fundamentals: biorecognition elements (enzymes, antibodies, nucleic acids, cells, aptamers), transduction mechanisms; classification of biosensors: electrochemical, optical, piezoelectric, thermal, magnetic; nanobiosensors: quantum dots, gold nanoparticles, carbon nanotubes, graphene, nanowires; field-effect transistor (FET) based biosensors and ion-sensitive FETs (ISFETs); nanopore technology for DNA sequencing and single-molecule detection; biosensor performance metrics: sensitivity, selectivity, limit of detection, response time, stability; point-of-care diagnostics and wearable biosensors."
+    },
+    {
+      "n": 5,
+      "title": "Emerging Applications and Advanced Topics",
+      "hours": 8,
+      "topics": "Implantable bio-MEMS devices: drug delivery microsystems; tissue engineering scaffolds; cell manipulation and analysis: optical tweezers, dielectrophoresis (DEP), magnetic separation; microarrays and biochips: DNA microarrays, protein arrays, cell-based arrays; micro-total analysis systems (µTAS) for clinical diagnostics; NEMS resonators and nano-cantilevers for ultra-sensitive mass detection and force spectroscopy; nano-actuators and nano-motors for targeted drug delivery; challenges in bio-MEMS/NEMS, regulatory aspects (FDA, ISO standards); integration with electronics and wireless communication for smart biomedical devices."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Madou, M. J. , \"Fundamentals of Microfabrication and Nanofabrication\", CRC Press, 3rd Edition, 2011",
+    "Saliterman, S. S., \"Fundamentals of BioMEMS and Medical Microdevices\", SPIE Press and Wiley, 2nd Edition, 2019"
+  ],
+  "references": [
+    "Li, D., \"Encyclopedia of Microfluidics and Nanofluidics\", Springer, 2nd Edition, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Final Assessment Test, Course Based Design Project, Case Study"
+  ]
+}

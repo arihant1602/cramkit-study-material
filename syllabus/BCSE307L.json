@@ -1,0 +1,86 @@
+{
+  "code": "BCSE307L",
+  "title": "Compiler Design",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide fundamental knowledge of various language translators.",
+    "To make students familiar with lexical analysis and parsing techniques.",
+    "To understand the various actions carried out in semantic analysis.",
+    "To make the students get familiar with how the intermediate code is generated.",
+    "To understand the principles of code optimization techniques and code generation.",
+    "To provide foundation for study of high-performance compiler design."
+  ],
+  "outcomes": [
+    "Apply the skills on devising, selecting, and using tools and techniques towards compiler design",
+    "Develop language specifications using context free grammars (CFG).",
+    "Apply the ideas, the techniques, and the knowledge acquired for the purpose of developing software systems.",
+    "Constructing symbol tables and generating intermediate code.",
+    "Obtain insights on compiler optimization and code generation."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "INTRODUCTION TO COMPILATION AND LEXICAL ANALYSIS",
+      "hours": 7,
+      "topics": "Introduction to LLVM - Structure and Phases of a Compiler-Design Issues-Patterns- Lexemes-Tokens-Attributes-Specification of Tokens-Extended Regular Expression- Regular expression to Deterministic Finite Automata (Direct method) - Lex - A Lexical Analyzer Generator."
+    },
+    {
+      "n": 2,
+      "title": "SYNTAX ANALYSIS",
+      "hours": 8,
+      "topics": "Role of Parser- Parse Tree - Elimination of Ambiguity – Top Down Parsing - Recursive Descent Parsing - LL (1) Grammars – Shift Reduce Parsers- Operator Precedence Parsing - LR Parsers, Construction of SLR Parser Tables and Parsing- CLR Parsing- LALR Parsing."
+    },
+    {
+      "n": 3,
+      "title": "SEMANTICS ANALYSIS",
+      "hours": 5,
+      "topics": "Syntax Directed Definition – Evaluation Order - Applications of Syntax Directed Translation - Syntax Directed Translation Schemes - Implementation of L-attributed Syntax Directed Definition."
+    },
+    {
+      "n": 4,
+      "title": "INTERMEDIATE CODE GENERATION",
+      "hours": 5,
+      "topics": "Variants of Syntax trees - Three Address Code- Types – Declarations - Procedures - Assignment Statements - Translation of Expressions - Control Flow - Back Patching- Switch Case Statements."
+    },
+    {
+      "n": 5,
+      "title": "CODE OPTIMIZATION",
+      "hours": 6,
+      "topics": "Loop optimizations- Principal Sources of Optimization -Introduction to Data Flow Analysis - Basic Blocks - Optimization of Basic Blocks - Peephole Optimization- The DAG Representation of Basic Blocks -Loops in Flow Graphs - Machine Independent Optimization- Implementation of a naïve code generator for a virtual Machine- Security checking of virtual machine code."
+    },
+    {
+      "n": 6,
+      "title": "CODE GENERATION",
+      "hours": 5,
+      "topics": "Issues in the design of a code generator- Target Machine- Next-Use Information - Register Allocation and Assignment- Runtime Organization- Activation Records."
+    },
+    {
+      "n": 7,
+      "title": "PARALLELISM",
+      "hours": 7,
+      "topics": "Parallelization- Automatic Parallelization- Optimizations for Cache Locality and Vectorization- Domain Specific Languages-Compilation- Instruction Scheduling and Software Pipelining- Impact of Language Design and Architecture Evolution on Compilers- Static Single Assignment"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "A. V. Aho, Monica S. Lam, Ravi Sethi and Jeffrey D. Ullman, Compilers: Principles, techniques, & tools, 2007, Second Edition, Pearson Education, Boston."
+  ],
+  "references": [
+    "Watson, Des. A Practical Approach to Compiler Construction. Germany, Springer International Publishing, 2017."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Written assignment and FAT"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "code": "BHUM232L",
+  "title": "Introduction to Sustainable Aging",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "modules": [
+    {
+      "n": 1,
+      "title": "Biogerontology And Transhumanism",
+      "hours": 4
+    },
+    {
+      "n": 2,
+      "title": "Integrating Technology for Aged Wellbeing",
+      "hours": 4
+    },
+    {
+      "n": 3,
+      "title": "Social Justice for The Old",
+      "hours": 4
+    },
+    {
+      "n": 4,
+      "title": "Philosophy Of Ageing",
+      "hours": 4
+    },
+    {
+      "n": 5,
+      "title": "Pain And Suffering",
+      "hours": 4
+    },
+    {
+      "n": 6,
+      "title": "Sexuality And Aging",
+      "hours": 4
+    },
+    {
+      "n": 7,
+      "title": "Ageing In Popular Culture",
+      "hours": 5
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ]
+}

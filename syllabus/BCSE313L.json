@@ -1,0 +1,83 @@
+{
+  "code": "BCSE313L",
+  "title": "Fundamentals of Fog and Edge Computing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce IoT enabling technologies and its opportunities.",
+    "To review underlying technologies, limitations, and challenges along with performance metrics and discuss generic conceptual framework in fog computing.",
+    "To impart the knowledge to log the sensor data and to perform further data analytics."
+  ],
+  "outcomes": [
+    "Explore technologies behind the communication and management of fogs and edge resources.",
+    "Learn the techniques for storage and computation in fogs, edges, 5G and clouds.",
+    "Implement Internet of Everything (IoE) applications through fog computing architecture and use optimization techniques for the same.",
+    "Analyze the performance and issues of the applications developed using fog and edge architecture."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Internet of Things (IoT) and New Computing Paradigms",
+      "hours": 6,
+      "topics": "Introduction - Relevant Technologies - Fog and Edge Computing Completing the Cloud - Hierarchy of Fog and Edge Computing - Business Models – Edge Computing Platforms - Opportunities and Challenges"
+    },
+    {
+      "n": 2,
+      "title": "Challenges in Federating Edge Resources",
+      "hours": 6,
+      "topics": "Introduction - Methodology - Integrated C2F2T Literature by Modeling Technique - Integrated C2F2T Literature by Use - Case Scenarios - Integrated C2F2T Literature by Metrics – Threads - Standards"
+    },
+    {
+      "n": 3,
+      "title": "Orchestration of Network Slices in Fog, Edge, and Clouds",
+      "hours": 6,
+      "topics": "Introduction – Background - Network Slicing - Network Slicing in Software-Defined Clouds- Network Slicing Management in Edge and Fog - Internet of Vehicles (IoV): Architecture, Protocols and Seven-layer security model architecture for Internet of Vehicles - IoV: Network Models, Challenges and future aspects"
+    },
+    {
+      "n": 4,
+      "title": "Optimization Problems in Fog and Edge Computing",
+      "hours": 6,
+      "topics": "Preliminaries - The Case for Optimization in Fog Computing-Formal Modeling Framework for Fog Computing – Metrics - Further Quality Attributes - Optimization Opportunities along the Fog Architecture - Optimization Opportunities along the Service Life Cycle - Toward a Taxonomy of Optimization Problems in Fog Computing"
+    },
+    {
+      "n": 5,
+      "title": "Middleware for Fog and Edge Computing",
+      "hours": 6,
+      "topics": "Need for Fog and Edge Computing Middleware - Design Goals-State-of-the-Art Middleware Infrastructures - System Model - Case Study."
+    },
+    {
+      "n": 6,
+      "title": "Technologies in Fog Computing",
+      "hours": 7,
+      "topics": "Fog Data Management - Smart Building - Predictive Analysis with FogTorch - Machine Learning in Fog Computing - Data Analytics in the Fog - Data Analytics in the Fog Architecture."
+    },
+    {
+      "n": 7,
+      "title": "Applications of Fog and Edge Computing",
+      "hours": 6,
+      "topics": "Exploiting Fog Computing in Health Monitoring-Smart Surveillance Video Stream Processing at the Edge for Real - Time Human Objects Tracking-Fog Computing Model for Evolving Smart Transportation Applications - Testing Perspectives of Fog - Based IoT Applications - Legal Aspects of Operating IoT Applications in the Fog"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Buyya, Rajkumar, and Satish Narayana Srirama, Fog and Edge computing: Principles and Paradigms, 2019, 1st edition, John Wiley & Sons, USA."
+  ],
+  "references": [
+    "Bahga, Arshdeep, and Vijay Madisetti, Cloud computing: A hands-on approach, 2014, 2ndedition, CreateSpace Independent Publishing Platform, USA.",
+    "OvidiuVermesan, Peter Friess, “Internet of Things –From Research and Innovation to Market Deployment”, 2014, 1st edition, River Publishers, India."
+  ],
+  "evaluation": [
+    "CAT / Digital Assignments/ Quiz / FAT"
+  ]
+}

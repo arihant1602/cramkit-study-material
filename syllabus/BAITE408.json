@@ -1,0 +1,77 @@
+{
+  "code": "BAITE408",
+  "title": "Blockchain Technologies",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To impart an in-depth understanding of Blockchain Technologies",
+    "To apply and analyze the concepts and framework for building blockchain decentralized applications",
+    "To articulate the technical aspects of blockchain networks and explore application areas and current practices"
+  ],
+  "outcomes": [
+    "Comprehend the technology components and functionalities of blockchain",
+    "Identify the different approaches to adopting decentralized architecture and consensus mechanisms for Financial Services",
+    "Recognize the cryptographic fundamentals and algorithms",
+    "Describe the consensus algorithms and its challenges",
+    "Analyze the role of smart contracts in decentralized applications and solutions for real time problems",
+    "Above Five"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Blockchain Technology",
+      "hours": 8,
+      "topics": "Structure of Blockchain - Key Technologies of Blockchain - Working of Blockchain - Features of Blockchain - Growth of Blockchain Technology -The Need of Blockchain Technology -Types of Blockchain - Implementation Platforms of Blockchain- Blockchain Revolution from 1.0 to 5.0: Technological Perspective - History of Blockchain"
+    },
+    {
+      "n": 2,
+      "title": "Decentralization and Architecture of Blockchain Technology",
+      "hours": 9,
+      "topics": "Need for Decentralization - Comparative Analysis with Other Approaches - Methods of Decentralization - Correctness of Decentralization - Benefits of Decentralization - Challenges of Decentralized Organizations - Investigating Decentralized Consensus Mechanism - Blockchain Applications - Blockchain for Financial Services"
+    },
+    {
+      "n": 3,
+      "title": "Cryptographic Primitives",
+      "hours": 9,
+      "topics": "Blockchain Technology Hash Primitives - Message Digest in Blockchain - Secure Hash Algorithms (SHA) - RIPEMD - Ethash - SCrypt - Digital Signature - Digital Signature in Blockchain - Elliptic Curve Digital Signature Algorithm (ECDSA) - Encryption Primitives for Blockchain - Symmetric Encryption - Asymmetric Encryption - Key Management and Exchange"
+    },
+    {
+      "n": 4,
+      "title": "Distributed Consensus for Blockchain",
+      "hours": 9,
+      "topics": "Taxonomy of Consensus Algorithms for Permissionless Environment - Various Consensus Algorithms - Taxonomy of Consensus Algorithms for Permissioned Environment - State Machine Replication - Crash Fault Tolerance Based Consensus - Byzantine Fault Tolerance Based Consensus - Proof-Based Consensus Algorithm - Consensus Scalability in Blockchain Network - Building Trust in Blockchain Network Using Collective Signing"
+    },
+    {
+      "n": 5,
+      "title": "Smart Contracts for Building Decentralized Applications",
+      "hours": 8,
+      "topics": "Blockchain Platforms: Ethereum, Hyperledger- Smart Contracts - Development - Deployment of Smart Contracts on a Blockchain - Applications of Smart Contract - Basics of Solidity Programming - Security Threats on Smart Contracts - Stacking AI and Blockchain Technologies, Convergence of Blockchain and Big Data, Blockchain Technologies for IoT"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Sudeep Tanwar, \"Blockchain Technology: From Theory to Practice \", Springer Verlag, Singapore, 1st Edition, 2023",
+    "Sean Stein Smith, \"Blockchain, Artificial Intelligence, and Financial Services\", Springer, 1st Edition, 2020"
+  ],
+  "references": [
+    "William Stallings, \"Cryptography and Network security: Principles and Practice\", Pearson Education; Seventh edition, 7th Edition, 2017",
+    "Shaoliang Peng, \"Blockchain for Big Data: AI, IoT and Cloud Perspective\", CRC Press, 1st Edition, 2023",
+    "Shiho Kim, Ganesh Chandra Deka, \"Advanced Applications of Blockchain Technology\", Springer, 1st Edition, 2019",
+    "Julien Riposo , \"Some Fundamentals of Mathematics of Blockchain\", Springer International Publishing A, 1st Edition, 2023"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Presentation"
+  ]
+}

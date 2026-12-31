@@ -1,0 +1,86 @@
+{
+  "code": "BSTS101P",
+  "title": "Quantitative Skills Practice I",
+  "credits": 1.5,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 3
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To enhance the logical reasoning skills of the students and help them improve problem-solving abilities",
+    "To acquire skills required to solve quantitative aptitude problems",
+    "To boost the verbal ability of the students for academic and professional purposes"
+  ],
+  "outcomes": [
+    "Exhibit sound knowledge to solve problems of Quantitative Aptitude",
+    "Demonstrate ability to solve problems of Logical Reasoning",
+    "Display the ability to tackle questions of Verbal Ability"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Logical Reasoning",
+      "hours": 5,
+      "topics": "Word group categorization questions\nPuzzle type class involving students grouping words into right group orders of logical sense Cryptarithmetic"
+    },
+    {
+      "n": 2,
+      "title": "Data arrangements and Blood relations",
+      "hours": 6,
+      "topics": "Linear Arrangement - Circular Arrangement - Multi-dimensional Arrangement - Blood Relations"
+    },
+    {
+      "n": 3,
+      "title": "Ratio and Proportion",
+      "hours": 6,
+      "topics": "Ratio - Proportion - Variation - Simple equations - Problems on Ages - Mixtures and alligations"
+    },
+    {
+      "n": 4,
+      "title": "Percentages, Simple and Compound Interest",
+      "hours": 6,
+      "topics": "Percentages as Fractions and Decimals - Percentage Increase / Decrease - Simple Interest - Compound Interest - Relation Between Simple and Compound Interest"
+    },
+    {
+      "n": 5,
+      "title": "Number System",
+      "hours": 6,
+      "topics": "Number system- Power cycle - Remainder cycle - Factors, Multiples - HCF and LCM"
+    },
+    {
+      "n": 6,
+      "title": "Essential grammar for Placement",
+      "hours": 7,
+      "topics": "• Prepositions\n• Adjectives and Adverbs\n• Tense\n• Speech and Voice\n• |dioms and Phrasal Verbs\n• Collocations, Gerunds and Infinitives\n• Definite and Indefinite Articles\n• Omission of Articles\n• Prepositions\n• Compound Prepositions and Prepositional Phrases ¢ Interrogatives"
+    },
+    {
+      "n": 7,
+      "title": "Reading Comprehension for Placement",
+      "hours": 3,
+      "topics": "Types of questions - Comprehension strategies - Practice exercises"
+    },
+    {
+      "n": 8,
+      "title": "Vocabulary for Placement",
+      "hours": 6,
+      "topics": "Exposure to questions related to Synonyms – Antonyms – Analogy - Confusing words - Spelling correctness"
+    }
+  ],
+  "textbooks": [
+    "SMART. (2018). Place Mentor (Ed.). Chennai: Oxford University Press.",
+    "Aggarwal R.S. (2017). Quantitative Aptitude for Competitive Examinations 3\" (Ed.). New Delhi: S. Chand Publishing.",
+    "FACE. (2016). Aptipedia Aptitude Encyclopedia 1% (Ed.). New Delhi: Wiley Publications.",
+    "ETHNUS. (2016). Aptimithra,1* (Ed.) Bangalore: McGraw-Hill Education Pvt. Ltd."
+  ],
+  "references": [
+    "Sharma Arun. (2016). Quantitative Aptitude, 7\"(Ed.). Noida: McGraw Hill Education Pvt. Ltd."
+  ],
+  "evaluation": [
+    "CAT, Assessments and FAT (Computer Based Test)"
+  ],
+  "scanned": true
+}

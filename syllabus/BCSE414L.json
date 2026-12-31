@@ -1,0 +1,86 @@
+{
+  "code": "BCSE414L",
+  "title": "High Performance Computing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Understand the modern architecture, data structures and algorithms for high-performance computing.",
+    "Create fast, powerful, energy-efficient programs that scale to tackle big data.",
+    "Engineering and computing to utilize high-performing heterogeneous resources."
+  ],
+  "outcomes": [
+    "Appraise modern high performance architectures.",
+    "Investigate the inherent potential and limitations of programs/applications.",
+    "Design high performance applications for multi-core processors.",
+    "Develop high performance applications for distributed systems.",
+    "Examine tools and resources for Exa-scale performance"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 5,
+      "topics": "High-Performance Computing Disciplines, Impact of Supercomputing on Science, Society, and Security, Anatomy of a Supercomputer, Computer Performance, A Brief History of Supercomputing"
+    },
+    {
+      "n": 2,
+      "title": "HPC Architecture: Systems and Technologies",
+      "hours": 6,
+      "topics": "Key Properties of HPC Architecture, Parallel Architecture Families—Flynn's Taxonomy, Accelerating Technologies: Symmetric Multi-Processor (SMP), Massively Parallel Processor (MPP), Graphical Processor Units (GPU) and Tensor Processing Unit (TPU)"
+    },
+    {
+      "n": 3,
+      "title": "Commodity Clusters and Essential Resource Management",
+      "hours": 7,
+      "topics": "Introduction to Commodity Cluster, Beowulf Cluster Project, Hardware Architecture, Programming Interfaces, Software Environment, Basic Methods of Use, Managing Resources, The Essential SLURM, Summary of Commands, The Essential Portable Batch System, Overview of Grid and Cloud Technologies"
+    },
+    {
+      "n": 4,
+      "title": "HPC Peripherals and Algorithms",
+      "hours": 6,
+      "topics": "Amdahl's Law, Memory Hierarchy, PCI Bus, External I/O Interfaces, Fork-Join, Divide and Conquer, Manager-Worker, Embarrassingly Parallel, Halo Exchange, Permutation: Cannon's Algorithm, Task Dataflow"
+    },
+    {
+      "n": 5,
+      "title": "Operating Systems and Performance Monitoring",
+      "hours": 6,
+      "topics": "Operating System Structures and Services, Process Management, Threads, Memory Management, Time Measurement, Performance Profiling, Monitoring Hardware Events, Integrated Performance Monitoring Toolkits, Profiling in Distributed Environments"
+    },
+    {
+      "n": 6,
+      "title": "Debugging HPC Applications",
+      "hours": 6,
+      "topics": "Tools, Debugging OpenMP Example: Accessing an Unprotected Shared Variable, Debugging MPI Example: Deadlock, Compiler Flags for Debugging, System Monitors to Aid Debugging"
+    },
+    {
+      "n": 7,
+      "title": "Mass Storage and MapReduce",
+      "hours": 7,
+      "topics": "Storage Device Technology, Aggregated Storage, Storage Area Networks, Network Attached Storage, Tertiary Storage, Role and Function of File Systems, Network File System, General Parallel File System, Lustre File System, Map and Reduce Distributed Computation, Overview of Hadoop."
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Thomas Sterling, Matthew Anderson, MaciejBrodowicz,High Performance Computing: Modern Systems and Practices, 2018, 1st Edition, Morgan Kaufmann publication."
+  ],
+  "references": [
+    "Vadim Levchenko, High Performance Computing,2020, 1st Edition, Excelic Press, USA",
+    "Georg Hager, Gerhard Wellein, Introduction to High Performance Computing for Scientists and Engineers, 2019, 1st Edition, CRC Press, USA"
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ],
+  "scanned": true
+}

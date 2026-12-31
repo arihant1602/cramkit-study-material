@@ -1,0 +1,74 @@
+{
+  "code": "BACLE319",
+  "title": "Essentials for Data Science and AI for Civil Engineers",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To understand the fundamentals of data science, artificial intelligence and machine learning concepts relevant to civil engineering",
+    "To apply data handling, manipulation and visualization using Python libraries for construction and infrastructure analysis",
+    "To analyze engineering datasets and generate actionable insights for decision-making and optimization in civil engineering projects"
+  ],
+  "outcomes": [
+    "Understand the fundamentals of Data Science, Artificial Intelligence (AI), Machine Learning (ML) and Python programming in the context of civil engineering applications",
+    "Apply data preprocessing, visualization, and exploratory analysis techniques on civil engineering datasets",
+    "Develop and implement basic machine learning models for prediction, classification, and optimization of engineering problems",
+    "Explore AI and ML concepts and Prompt Engineering for solving civil engineering challenges",
+    "Integrate computational tools and intelligent systems into design, planning, and decision-making processes within civil engineering"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Data Science AI ML and Programming for Civil Engineers",
+      "hours": 5,
+      "topics": "Overview of Need and significance of DS, AI/ML in Civil Engineering, Understanding Data Science, Basics of AI and Machine Learning and its types, Role of Data in ML and Machine Learning Project Life Cycle in Civil Engineering. Python for Civil Engineers, Data Types, Expressions and Variables Conditions, Branching and Loops, Functions, Objects and Classes, Data Structures"
+    },
+    {
+      "n": 2,
+      "title": "Data Handling and Visualization using Python Tools for Civil Engineers",
+      "hours": 5,
+      "topics": "NumPy & Pandas Library, Construction Site Work Analysis with NumPy, Construction Project Cost Analysis with Pandas, Traffic Flow Analysis in a city using NumPy and Pandas. Visualization Concepts, Plot Libraries in Python, Matplotlib and Seaborn, Ploty & Dash."
+    },
+    {
+      "n": 3,
+      "title": "EDA Concepts and ML Algorithms in Civil Engineering Applications",
+      "hours": 6,
+      "topics": "Exploratory Data Analysis (EDA), Statistical Methods, Core Machine Learning Concepts in Civil Engineering, Supervised Learning Techniques, Regression Concepts & it's types (Add Metrics), Classification Concepts - Types of Classifiers, Unsupervised Learning Techniques."
+    },
+    {
+      "n": 4,
+      "title": "Deep Learning and AI Model tools for Civil Engineers",
+      "hours": 6,
+      "topics": "Introduction to Deep Learning, Neural Networks Basics, Artificial Neural Networks (ANNs), Perceptron and Multi-Layer Perceptron (MLP), Traffic signs and Traffic analysis use cases, Google Colab, Teachable Machine (by Google)."
+    },
+    {
+      "n": 5,
+      "title": "AI Techniques and Future Directions in Civil Engineering",
+      "hours": 6,
+      "topics": "Selection Strategies for DS and AI. Data Integration, Predictive-Descriptive- Prescriptive Analytics, Real-time Safety Monitoring, Risk Forecasting and Water Quality Assessment. Prompt Engineering & Future Trends."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "-, \"L&T EduTech LMS\", L and T, 1st Edition, 2025",
+    "Mahalle, Parikshit Narendra, \"Foundations of Data Science for Engineering Problem Solving\", Springer Nature, 22th Edition, 2022",
+    "Stuart Russell and Peter Norvig, \"Artificial Intelligence: A Modern Approach\", Pearson, 4th Edition, 2021"
+  ],
+  "references": [
+    "Joe Reis and Matt Housley, \"Fundamentals of Data Engineering\", O Reilly Media, 1st Edition, 2022",
+    "Rengaswamy, R., and Suresh, S, \"Data Science for Engineers\", Routledge, 1st Edition, 2023"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Course Project, Case Study"
+  ]
+}

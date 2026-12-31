@@ -1,0 +1,76 @@
+{
+  "code": "BAITE309",
+  "title": "Foundations of Large Language Models",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To understand the fundamental concepts of large language models (LLMs)",
+    "To explore the role of neural networks, transformers and attention mechanisms in developing LLMs",
+    "To acquire the knowledge of pretraining, fine-tuning, model alignment, and prompting techniques in LLMs"
+  ],
+  "outcomes": [
+    "Recall the fundamental concepts of LLMs",
+    "Explore the roles of LLMs in natural language processing",
+    "Build the neural language models, transformers, and attention mechanisms for the development of LLMs",
+    "Create the LLM framework using pretraining and fine-tuning techniques",
+    "Construct, refine, and optimize prompts to generate effective outputs from LLMs across diverse applications",
+    "."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Evolution of Language Modelling Technologies",
+      "hours": 8,
+      "topics": "Introduction - Scaling Laws in Language Models - Evolution of LLMs – Emergence and Development – Implications of Encoder and Decoder – Optimizing Scale and Resource Efficiency - Computational Linguistics and Natural Language Processing - Overview of the Natural Language Processing Pipeline - Morphology –Tokenization – Syntactics – Semantics"
+    },
+    {
+      "n": 2,
+      "title": "Word Embedding and Statistical Language Models",
+      "hours": 9,
+      "topics": "Distributional Hypothesis - Vector Semantics - Types of Word Embedding - Bias in Word Embedding - Limitations of Word Embedding Methods - Applications of Word Embeddings – Statistical Language Model - Smoothing - The Unknown Tokens – Back-Off – Interpolation – Good-Turing - Evaluation of Language Model - Extrinsic Evaluation – Intrinsic Evaluation – Human Evaluation – Evaluation Metrics – Benchmark Suits - Limitations of Statistical Language Models."
+    },
+    {
+      "n": 3,
+      "title": "Neural Language Models and Transformers",
+      "hours": 9,
+      "topics": "Convolutional Neural Networks - Kernel – Stride – Pooling – Padding – Hierarchical and Dilated Convolutions – Applications - Recurrent Neural Networks (RNN) - Training and Applications – Challenges in Sequence Modelling – RNN Variants - Sequence-to-Sequence Models – Attention Mechanisms - Introduction to Attention – Variants of Attention – Transformers - Self-Attention – Encoder Block – Decoder Block - Positional Embeddings - Efficient Attention Mechanisms – An Alternate Formulation of Transformers."
+    },
+    {
+      "n": 4,
+      "title": "Language Model Pretraining",
+      "hours": 9,
+      "topics": "Embeddings from Language Model - Architecture and Training – Applications – Limitations - Evaluation Datasets - Encoder-Based Pretraining - Fundamentals of Encoder-Based Models – Training Paradigm – BERT Pretraining – Applications and Limitations - Decoder-Based Pretraining - Architecture – Training Paradigm – GPT Pretraining – Applications and Limitations - Encoder-Decoder Based Pretraining – Architecture – Joint Pretraining Strategy – T5 Pretraining – Applications and Limitations - Emergence of Large Language Models - Limitations - Small Language Models – Architectures – Training Strategies – Realtime Inference – Efficiency and Optimization."
+    },
+    {
+      "n": 5,
+      "title": "Fine Tuning Alignment and Prompt Engineering",
+      "hours": 8,
+      "topics": "Moving from Pretraining to Fine-Tuning - Fine-Tuning on Various Task-Specific Applications - Instruction Tuning - Alignment Methods - Reinforcement Learning from Human Feedback Direct Preference Optimization - Prompt Engineering - Prompt Application - In-Context Learning – Knowledge Probing – Classification-Based Tasks – Information Extraction – Reasoning in Natural Language Processing – Question Answering – Text Generation – Automatic Evaluation of Text Generation - Chain-of-Thoughts - Tree-of-Thoughts – Graph-of-Thoughts."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Tanmoy Chakraborty , \"Introduction to Large Language Models”\", Wiley Publications , 1st Edition, 2024"
+  ],
+  "references": [
+    "John Atkinson-Abutridy , \"Large Language Models Concepts, Techniques and Applications\", Routledge Taylor and Francis , 1st Edition, 2024",
+    "Sebastian Raschka , \"Build a large language model from scratch \", Manning Publications , 1st Edition, 2024",
+    "Uday Kamath , Kevin Keenan, Garrett Somers , Sarah Sorenson , \"Large Language Models: a Deep Dive: Bridging Theory and Practice\", Springer Nature New York Inc, 1st Edition, 2024",
+    "Lewis Tunstall , Leandro Von Werra , Thomas Wolf , \"Natural Language Processing with Transformers\", O Reilly Media, 1st Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar"
+  ]
+}

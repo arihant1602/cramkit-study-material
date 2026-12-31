@@ -1,0 +1,85 @@
+{
+  "code": "BITE405L",
+  "title": "Soft Computing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide a basic understanding soft computing and its associated computational techniques",
+    "To facilitate real-world problem solving using soft computing approach",
+    "To introduce evolutionary computing and its applications"
+  ],
+  "outcomes": [
+    "Analyze various real-time problems and decide an appropriate soft computing technique",
+    "Apply Artificial Neural Networks for the classification/prediction in many real-world applications",
+    "Formulate problem-solving ideas with various soft computing tools (such as fuzzy sets and rough sets)",
+    "Summarize analyse the evolutionary computing tools for real-world problem solving",
+    "Involve in independent study and show your team-spirit in solving a real-world application of your choice and present your proposal as a solution to the application considered."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Artificial Neural networks",
+      "hours": 8,
+      "topics": "Introduction to Soft computing Artificial Neural networks: Introduction, Evolution & Classification, Terminologies - Basic Models - McCulloh Pitts neuron, Hebb network - Supervised Neural networks: Perceptron, Back-propagation network"
+    },
+    {
+      "n": 2,
+      "title": "Memory Models",
+      "hours": 6,
+      "topics": "Associative Memory networks: Introduction, Auto Associative Memory Model - Hetero Associative Memory Models, Bidirectional Associative Memory Model"
+    },
+    {
+      "n": 3,
+      "title": "Unsupervised neural networks",
+      "hours": 6,
+      "topics": "Kohenen Self-organizing Maps - LVQ Network - ART Network"
+    },
+    {
+      "n": 4,
+      "title": "Fuzzy Sets & Relations",
+      "hours": 6,
+      "topics": "Introduction to fuzzy systems - Classical Sets and Fuzzy Sets - Classical Relations & Fuzzy Relations, Membership Function Development – Fuzzification & Defuzzification"
+    },
+    {
+      "n": 5,
+      "title": "Fuzzy Rule-based Systems",
+      "hours": 6,
+      "topics": "Introduction to fuzzy logic - Linguistic Variables and Hedges - Rule-Based System — Fuzzy Propositions – Fuzzy Rules – FIS - Fuzzy Decision Making"
+    },
+    {
+      "n": 6,
+      "title": "Rough Sets",
+      "hours": 5,
+      "topics": "Fundamentals - Rough Approximations and Properties - Measures of Accuracy - Topological Characterization of Imprecision - Rough Membership Functions - Attribute Reduction - Knowledge Representation Systems - Decision Tables - Rule Induction - Indiscernibility"
+    },
+    {
+      "n": 7,
+      "title": "Evolutionary Computing",
+      "hours": 6,
+      "topics": "Genetic algorithm: Introduction - General GA - Operators - Problem Solving - Maximization\nParticle swarm optimization: Introduction – Implementation - Applications of Evolutionary Computing"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "S.N. Sivanandam, S.N. Deepa, Principles of Soft Computing, 2019, 3rd edition, Wiley India.",
+    "Timothy J. Ross, Fuzzy logic with Engineering Applications, 2016, 4th Edition, Wiley India."
+  ],
+  "references": [
+    "B. K. Tripathy & J. Anuradha, Soft Computing: Advances and Applications, 2015, Cengage Learning India Pvt. Ltd., India."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ],
+  "scanned": true
+}

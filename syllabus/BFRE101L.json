@@ -1,0 +1,84 @@
+{
+  "code": "BFRE101L",
+  "title": "French I",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "Develop language competencies for effective communication in French.",
+    "Provide insights into the French culture and make them understand the nuances through communication activities.",
+    "Enable the students to communicate effectively in general and in a professional context."
+  ],
+  "outcomes": [
+    "Acquaint with the basics of the French Language.",
+    "Comprehend the various parts of speech and grammar concepts to frame basic sentences in French.",
+    "Translate and acquire knowledge on a broad range of printed materials for general, specific, and practical information.",
+    "Acquire and explain the culture of French people through the language studied in the class."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Saluer et se presenter",
+      "hours": 6,
+      "topics": "Les Alphabets, Les Salutations, Les nombres (0-100000), L’heure, Les jours de la semaine, Les mois de l’année, Les Pronoms personnels sujets, La conjugaison des verbes réguliers (Les verbes ER) / irréguliers (avoir / étre)\nSavoir-faire et savoir-agir :\nSaluer, Se présenter, Présenter quelqu’un, Donner des informations, Discuter de la classe / l'université."
+    },
+    {
+      "n": 2,
+      "title": "L’activitéinteractive",
+      "hours": 6,
+      "topics": "La Nationalité du Pays, Les articles définis / indéfinis, Les prépositions de lieu et l’article contracté, L’heure en français, La Couleur, La conjugaison des verbes - habiter / venir/Aller etc.\nSavoir-faire et savoir-agir :\nLocaliser des lieux dans une ville, Exprimer l'heure en français et Echanger des informations sur un hébergement."
+    },
+    {
+      "n": 3,
+      "title": "Les activités quotidiennes",
+      "hours": 4,
+      "topics": "Les adjectifs possessifs, L'accord des adjectifs, Les pronoms toniques, La conjugaison du verbe ‘faire’ avec du, de la, de I’, des. L’interrogation avec combien / comment / où etc. L’adjectif démonstratif, L’adjectif interrogatif,La traduction simple (français-anglais/anglais-français)\nSavoir-faire et savoir-agir :\nParler de la famille, Décrire une personne, parler de nos goûts, parler de nos activités."
+    },
+    {
+      "n": 4,
+      "title": "S’exprimer",
+      "hours": 4,
+      "topics": "Les parties du corps. Avoir mal a + les parties du corps\nLa conjugaison des verbes pronominaux, La conjugaison des verbes réguliers (ir) et les autres verbes tels que -lire, écrire, pouvoir, vouloir, devoir, et sortir. Savoir-faire et savoir-agir :\nParler de nos quotidiennes, proposer une sortie, inviter, accepter et refuser une invitation."
+    },
+    {
+      "n": 5,
+      "title": "La culturefrançaise",
+      "hours": 3,
+      "topics": "La gastronomie française. Les endroits. Le présent progressif, L’article partitif, Mettez les phrases au pluriel et faites des phrases avec les mots donnés, Trouvez les questions. Savoir-faire et savoir-agir :\nDécrire une journée extraordinaire, Répondre aux questions générales en français, Faire des phrases."
+    },
+    {
+      "n": 6,
+      "title": "L’activitédialogique",
+      "hours": 2,
+      "topics": "La traduction avancée (français-anglais/anglais-français) Savoir-faire et savoir-agir :\nFaire des achats, Demander la direction, Réserver une chambre dans un hotel, La compréhension écrite et orale."
+    },
+    {
+      "n": 7,
+      "title": "L’activité de loisir",
+      "hours": 3,
+      "topics": "La rédaction / Dialogue:Décrire / parler de: ses goûts et préférences/ une personne / une place/ à la cafeteria / la profession / Puniversité/ les loisirs."
+    },
+    {
+      "n": 8,
+      "title": "Faciliter des échanges académiques",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Nathalie Hirschsprung, Tony Tricot, COSMOPOLITE- 1- Méthode de français, 2017, Hachette Français Langue t rang re, Paris."
+  ],
+  "references": [
+    "Celine Braud, EDITO 1, Méthode de français, 2016, Didier Paris.",
+    "Marie-Noelle Cocton, GENERATION 1, Méthode de français, 2016, Didier, Paris."
+  ],
+  "evaluation": [
+    "CAT , Digital assignment , Quiz , FAT"
+  ],
+  "scanned": true
+}

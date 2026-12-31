@@ -1,0 +1,62 @@
+{
+  "code": "BSSC102N",
+  "title": "Indian Constitution",
+  "credits": 2,
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "This Course is an introduction of Indian Constitution and basic concepts highlighted in this course for understanding the Constitution of India."
+  ],
+  "outcomes": [
+    "A basic understanding of Constitution of India.",
+    "The ability to understand the contemporary challenges and apply the knowledge gained from the course to current social contemporary legal issues.",
+    "The understanding of constitutional remedies."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Indian Constitution",
+      "hours": 5,
+      "topics": "Introduction to the constitution of India and the Preamble - Sources of Indian Constitution - Features of Indian Constitution - Citizenship - Fundamental Rights and Duties - Directive Principles of state policy"
+    },
+    {
+      "n": 2,
+      "title": "Union Government and its Administration Structure of the Indian Union",
+      "hours": 8,
+      "topics": "Federalism, Centre- State relationship - President: Role, Power and Position - Prime Minister and Council of ministers - Cabinet and Central Secretariat - Lok Sabha - Rajya Sabha- The Supreme Court and High Court: Powers and Functions"
+    },
+    {
+      "n": 3,
+      "title": "State Government and its Administration",
+      "hours": 4,
+      "topics": "Governor- Role and Position - Chief Minister and Council of Ministers - State Legislative Assembly - State secretariat: Organization, Structure and Functions"
+    },
+    {
+      "n": 4,
+      "title": "Local Administration",
+      "hours": 7,
+      "topics": "District's Administration Head- Role and Importance - Municipalities: Introduction, Mayor and role of Elected Representative - Panchayati Raj: Composition and Functions Evolution and 73rd and 74th Amendments - Zila Parishad and district administration: Composition and Functions Elected officials and their roles, CEO Zila Panchayat: Position and role- Panchayat Samiti: Composition and Functions - Gram Panchayat: Composition and Functions Importance of grass root democracy"
+    },
+    {
+      "n": 5,
+      "title": "Election Commission",
+      "hours": 6,
+      "topics": "Role of Chief Election Commissioner - State Election Commission - Functions of Commissions for the welfare of SC/ST/OBC and women."
+    }
+  ],
+  "references": [
+    "Durga Das Basu, Introduction to the Constitution of India, Gurgaon; LexisNexis, p",
+    "2018 (23rd edn.)",
+    "2. M.V.Pylee, India's Constitution, New Delhi; S. Chand Pub., 2017 (16th edn.) 3. J.C Johari, Indian Government and Politics, Shoban Lal & Co., 2012 Noorani, A.G , Challenges to Civil Rights Guarantees in India, Oxford University 4 \"",
+    "Press 2012.",
+    "R. Bhargava, (2008) ‘Introduction: Outline of a Political Theory of the Indian 5. Constitution’, in R. Bhargava (ed.) Politics and Ethics of the Indian Constitution, New Delhi: Oxford University Press.",
+    "Bidyut Chakrabarty & Rajendra Kumar Pandey, Indian Government and Politics, 6 \"",
+    "SAGE, New Delhi, 2008",
+    "G. Austin, The Indian Constitution: CornerStone of a Nation, Oxford, Oxford University Press, 1966"
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz and FAT"
+  ],
+  "scanned": true
+}

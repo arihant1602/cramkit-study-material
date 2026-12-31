@@ -1,0 +1,77 @@
+{
+  "code": "BAMEE306",
+  "title": "Kinematics and Dynamics of Machines",
+  "credits": 4,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 1,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 47,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To introduce students to the fundamentals of PLM and PDM, their scope, benefits, strategies, and the role of modern software platforms in managing product data and lifecycle processes.",
+    "To enable students to apply lifecycle-oriented design and development strategies, including Design for X (DFX), concurrent engineering, and collaborative design, for improved product performance and sustainability.",
+    "To equip students with the ability to integrate technology forecasting, innovation tools, and virtual product structures into PLM for effective product planning, development, and market readiness."
+  ],
+  "outcomes": [
+    "Apply PLM and PDM concepts, strategies, and software platforms for effective product data and lifecycle management.",
+    "Analyze product design processes, concurrent engineering practices, and DFX strategies to optimize design performance and sustainability.",
+    "Evaluate new product development frameworks, market readiness strategies, and KPIs to support data-driven product decisions.",
+    "Integrate technology forecasting, innovation methodologies, and Industry 4.0 tools into product lifecycle management for strategic planning.",
+    "Create virtual product models, digital mock-ups, and structured product data frameworks to manage product variants and lifecycle tracking."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to PLM and PDM",
+      "hours": 9,
+      "topics": "Definition – Scope – Need for PLM – Drivers of PLM: Globalization – Shorter product cycles – Sustainability needs – Opportunities and benefits of PLM in engineering enterprises – Views and components of PLM – Phases of PLM – PLM feasibility study – PLM strategies: Elements – Identification – Selection – Implementation – Product Data Management (PDM): Concepts – System implementation – Overview of modern PLM software platforms"
+    },
+    {
+      "n": 2,
+      "title": "Product Design for Lifecycle",
+      "hours": 9,
+      "topics": "Fundamentals of engineering design – Organization of design teams – Product design process: Phases – Decomposition – System thinking – Methodical evolution of product design – Concurrent engineering principles: Advantages – Challenges – Examples – Design for X (DFX): Manufacturing – Assembly – Sustainability – Cost – Ergonomics – Collaborative product design – Central development models – Strategies for recovery, reuse, and recycling at product end-of-life – Role of CAD/CAE – Generative design in PLM"
+    },
+    {
+      "n": 3,
+      "title": "Product Development and Market Readiness",
+      "hours": 9,
+      "topics": "New Product Development (NPD): Definition – Stages – Frameworks – Structuring NPD: Gate models – Agile methods – Lean approaches – Decision support systems for NPD – Data-driven design – Market analysis and forecasting: Demand estimation – Competitor analysis – Product launch strategies: Timing – Positioning – Branding – Market entry decisions: First-mover vs. follower – KPI tracking for product development performance – Product redesign – Re-engineering strategies"
+    },
+    {
+      "n": 4,
+      "title": "Technology Forecasting and Innovation",
+      "hours": 9,
+      "topics": "Technological change – Role in PLM – Technology forecasting methods: Delphi – Relevance trees – Morphological analysis – Technology road mapping – Scenario planning – Integration of technology innovation with PLM and business strategy – Role of R&D – Open innovation – Innovation tools: TRIZ – Brainstorming – QFD – Industry 4.0 – Digital twin – Impact on PLM systems"
+    },
+    {
+      "n": 5,
+      "title": "Product Building and Structures",
+      "hours": 9,
+      "topics": "Virtual product development: Scope – Tools – 3D CAD systems – Collaborative platforms – Digital mock-up – Virtual prototyping methods – Model building and analysis (FEA/CAE basics) – Integration of PLM with process and production planning – Product structure management – Variant management – Configuration – Material master data – Product description data – Data models – Lifecycle tracking of items – Product states"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Stark, John., \" Product Lifecycle Management: 21st Century Paradigm for Product Realisation\", Springer., 4th Edition, 2023",
+    "Praveen, Kestoor, \"Product Life Cycle Management\", Tata McGraw-Hill., 3rd Edition, 2022",
+    "Saaksvuori, Antti and Immonen, Anselmi., \" Product Lifecycle Management\", Springer., 4th Edition, 2022"
+  ],
+  "references": [
+    "Dieter, George E., and Schmidt, Linda C, \"Engineering Design\", McGraw- Hill, 6th Edition, 2021",
+    "Schuh, Günther, , \"Future Trends in Product Lifecycle Management\", Springer., 1st Edition, 2021",
+    "Terzi, Sergio et al, \"Product Lifecycle Management for a Global Market\", Springer., 1st Edition, 2019",
+    "Sudarsan Rachuri et al., \"Product Lifecycle Management: Current Challenges and Future Directions\", NIST Press., 1st Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Presentation, Course Project, Case Study"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "code": "BMEE319E",
+  "title": "Advanced Materials Characterization Methods",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BMEE209L, BMEE209P",
+  "objectives": [
+    "To provide insight into the structural information using various characterization technique.",
+    "To understand theory and practice of diffraction phenomena.",
+    "To understand the various characterization techniques available for metallic materials."
+  ],
+  "outcomes": [
+    "Describe the various specimen preparation methods for microscopic and spectroscopic techniques.",
+    "Explain the diffraction phenomena and indexing of materials.",
+    "Demonstrate different structural information by various microscopy.",
+    "Elucidate the operation of SEM, TEM and EBSD.",
+    "Explain the advanced characterization techniques such as insitu and other combined techniques.",
+    "Apply advanced lighting, thermal, chemical and imaging techniques for materials characterization."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Structural Analysis",
+      "hours": 5,
+      "topics": "Specimen Preparation Techniques – Polishing and Etching, Development of microstructure, Grain Size Measurements, Quantitative Metallography."
+    },
+    {
+      "n": 2,
+      "title": "Diffraction and Imaging",
+      "hours": 7,
+      "topics": "Crystallography, Bragg’s Law, Radiation Interaction and Response Signals, X-Ray Diffraction, XRD Analysis, Phase Analysis, Powdered and Textured Diffraction Fundamentals of Imaging: magnification, resolution, depth of field and depth of focus, aberration and astigmatism; X-Ray reflectivity, Edward sphere, Kikuchi pattern, Indexing, Texture of materials."
+    },
+    {
+      "n": 3,
+      "title": "Microscopy and Spectroscopy",
+      "hours": 7,
+      "topics": "Basic principles of operation (optical, SEM, AFM, TEM), Principles of Optical and Electron Microscopy, Estimation and comparison of grain size, grain boundary area through various microscopes, Volume fraction, Structure revealed through various microscopy and comparison. Basic principles of operation of EDS, WDS, EPMA, and ToF SIMS."
+    },
+    {
+      "n": 4,
+      "title": "Advanced Characterization Techniques",
+      "hours": 7,
+      "topics": "Introduction to Orientation Imaging Microscopy (OIM), 3-Dimensional FIB/EBSD, Insitu testing facilities, Nano indentation, Combined spectroscopy and microscopy techniques, Temperature related measurement (TG+DTA) and DSC, Thermomechanical physical simulator, Gleeble, Neutron diffraction techniques."
+    },
+    {
+      "n": 5,
+      "title": "Surface Properties",
+      "hours": 6,
+      "topics": "Microscopic Methods for Characterizing Surface Properties, Spectroscopic Methods for Characterizing Surface Properties."
+    },
+    {
+      "n": 6,
+      "title": "Electrical Characterization Techniques",
+      "hours": 5,
+      "topics": "Electrical resistivity in bulk and thin films, Hall effect, Magnetoresistance."
+    },
+    {
+      "n": 7,
+      "title": "Magnetic Characterization Techniques",
+      "hours": 6,
+      "topics": "Introduction to Magnetism, Measurement Methods, Measuring Magnetization by Force, Measuring Magnetization by Induction method. Types of measurements using magnetometers: M-H loop, temperature dependent magnetization, time dependent magnetization, Measurements using AC susceptibility, Magneto-optical Kerr effect, Nuclear Magnetic Resonance, Electron Spin Resonance."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Metallographic preparation of metallic specimens"
+    },
+    {
+      "text": "Grain Size determination by linear intercept methods"
+    },
+    {
+      "text": "Observation of structures by optical microscopy and Scanning Electron Microscopy"
+    },
+    {
+      "text": "Demonstration and Indexing of XRD peaks"
+    },
+    {
+      "text": "XRD peak identification by various methods: manual, database and software"
+    },
+    {
+      "text": "Study of fracture surface of materials by Scanning Electron Microscopy"
+    },
+    {
+      "text": "Image formation (bright and dark) and interpretation by Scanning Electron Microscopy"
+    },
+    {
+      "text": "Demonstration of Nano Indentation and X-Ray Diffraction Residual stress"
+    },
+    {
+      "text": "Demonstration of Spectroscopic analysis (ICPMS and XPS)"
+    },
+    {
+      "text": "Demonstration of Transmission Electron Microscopy and Electron Backscattered Diffraction"
+    }
+  ],
+  "textbooks": [
+    "Materials Characterization, 2019, Volume 10, ASM Handbook.",
+    "Dalip Singh Verma, Latif Ullah Khan Shalendra Kumar, Sher Bahadar Khan, Handbook of Materials Characterization, , 2018, Springer International Publishing.",
+    "Lab manual prepared by the Faculty member"
+  ],
+  "references": [
+    "Ranganathan N., Materials Characterization Modern Methods and Applications, 2016, CRC press."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT",
+    "Continuous assessment, FAT, Oral examination"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "code": "BAMGT220",
+  "title": "Virtual Economies and Digital Assets",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Introduce the conceptual foundations and evolution of virtual economies, emphasizing their structure, characteristics, and global relevance.",
+    "Develop an analytical understanding of digital assets, their types, valuation mechanisms, and role in shaping emerging digital and decentralized ecosystems.",
+    "Enable students to critically assess the business, regulatory, ethical, and technological dimensions influencing the growth and sustainability of virtual economies."
+  ],
+  "outcomes": [
+    "Explain the evolution, structure, and key features of virtual economies and their distinction from traditional economic systems.",
+    "Classify the various types of virtual economies and use digital assets function as mediums of exchange, value storage, and governance within them.",
+    "Apply financial and economic principles to evaluate digital asset ecosystems, including cryptocurrencies, NFTs, and tokenized platforms, in supporting new business and investment models.",
+    "Evaluate opportunities, risks, and governance challenges associated with digital assets and decentralized organizations (DAOs) across regulatory and ethical dimensions.",
+    "Assess the transformative impact of technological convergence (AI, blockchain, metaverse, and DeFi) on entrepreneurship, regulation, and the future of global virtual economies."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Virtual Economies",
+      "hours": 8,
+      "topics": "Economy: meaning; scope; and functions - Types of economies: traditional; command; market; and mixed - Key features of traditional economies: production; exchange; value; and institutions - Evolution of economies: from barter to fiat money; from fiat money to digital and crypto systems; and towards virtual worlds - Virtual economies: characteristics of decentralization; digital scarcity; and platform-driven governance - Virtual economies: ecosystem and actors - users; developers; platforms; regulators; investors; communities"
+    },
+    {
+      "n": 2,
+      "title": "Types of Virtual Economies",
+      "hours": 8,
+      "topics": "Categories of virtual economies: gaming economies; metaverse economies; token and crypto economies; NFT marketplaces; and digital gig and work economies - Early virtual marketplaces (Second Life; World of Warcraft). Comparative analysis: value creation in traditional economies and virtual economies."
+    },
+    {
+      "n": 3,
+      "title": "Digital Assets",
+      "hours": 9,
+      "topics": "Digital assets: definition; features and characteristics (scarcity; divisibility; portability; programmability; transparency) - Types of digital assets: cryptocurrencies; NFTs; stablecoins; governance tokens; tokenized physical assets - Application of digital assets in virtual economies: gaming tokens; metaverse NFTs; DAO governance tokens; stablecoin micropayments in gig economies - Valuation and pricing of digital assets - Digital asset trading and exchanges: centralized and decentralized platforms."
+    },
+    {
+      "n": 4,
+      "title": "Business and Entrepreneurship in Virtual Economies",
+      "hours": 9,
+      "topics": "Foundations of digital entrepreneurship: differences from traditional entrepreneurship; role of innovation, technology, and community participation - Entrepreneurial opportunities in digital spaces: gaming platforms; metaverse ventures; NFT marketplaces; DeFi startups; digital gig platforms - Business models in virtual economies: freemium; play-to-earn; subscription-based models; advertising-driven platforms; token-based ecosystems - Startup funding mechanisms: ICOs (Initial Coin Offerings); STOs (Security Token Offerings); crowdfunding; venture capital and private equity in Web3; role of accelerators and incubators - Digital marketing and customer engagement in virtual communities: influencer-led growth; immersive advertising; community building; viral campaigns in metaverse and gaming spaces - Scaling and sustainability challenges."
+    },
+    {
+      "n": 5,
+      "title": "Governance Risk Regulation and Future Directions",
+      "hours": 9,
+      "topics": "Governance structures: DAOs; smart contracts; community-led decision making; decentralized vs. centralized governance models - Digital property rights and ownership frameworks: intellectual property; asset custody; cross-border challenges - Risks in digital finance and virtual economies: market volatility; speculation; fraud; cybersecurity threats; scams; systemic risks in DeFi - Regulatory frameworks: India; United States; European Union; Singapore; role of international coordination - Ethical considerations - Convergence of technologies: AI; AR/VR; IoT with blockchain and digital finance - Metaverse as a financial and social ecosystem - Token economies - Future of work: digital labor; gig economy transformations; AI-human collaboration in virtual economies"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Guest on business opportunities, finance & investment, risks & regulation, technology & innovation, and societal impact by industry experts."
+    }
+  ],
+  "textbooks": [
+    "Lehdonvirta, V., & Castronova, E., \"Virtual economies: Design and analysis.\", MIT Press, 1st Edition, 2014",
+    "Reena Aggarwal, Paolo Tasca , \"Digital assets: Pricing, Allocation and Regulation\", Cambridge University Press, 1st Edition, 2025",
+    "Campbell-Verduyn, M., \"Decentralizing finance: How DeFi, digital assets, and distributed ledger technology are transforming finance\", Wiley, 1st Edition, 2023"
+  ],
+  "references": [
+    "Schär, F., & Berentsen, A., \"Bitcoin, Blockchain, and Cryptoassets: A Comprehensive Introduction\", MIT Press, 1st Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Course Project, Case Study"
+  ]
+}

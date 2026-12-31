@@ -1,0 +1,81 @@
+{
+  "code": "BEEE202L",
+  "title": "Electromagnetic Theory",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Familiarize with various coordinate systems and electromagnetic vector fields.",
+    "Impart knowledge on the concepts of electrostatic, magnetostatic and electrodynamic fields.",
+    "Disseminate concepts related to electromagnetic waves, waveguides and applications of electromagnetic fields."
+  ],
+  "outcomes": [
+    "ldentify and implement an appropriate coordinate system for the given electromagnetic field problem.",
+    "Apply concepts of electrostatics for applications related to electric fields.",
+    "Apply principles of magnetostatics for computing parameters related to magnetic fields.",
+    "Understand the concepts of electrodynamic fields and apply Maxwell’s equations to electromagnetic wave propagation.",
+    "Comprehend and analyze the major applications of electromagnetic waves."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "‘ Vector Analysis ‘",
+      "hours": 5,
+      "topics": "Sources and effects of electromagnetic fields; Review of scalar and vector fields, different coordinate systems: Cartesian, cylindrical and spherical; Coordinate transformation: Differential elements in different coordinate systems, Del-operator, divergence, curl and gradient; Divergence theorem; Stoke’s theorem"
+    },
+    {
+      "n": 2,
+      "title": "‘ Electrostatic Fields ‘",
+      "hours": 7,
+      "topics": "Coulomb’s law, electric field intensity, electric flux, Gauss’s law, potential due to point, line and surface charge distributions; Continuity equation and relaxation time; Boundary conditions, Laplace, Poisson’s equations and solutions; Analytical methods: Variables separable method; Electrostatic energy, capacitance calculations"
+    },
+    {
+      "n": 3,
+      "title": "‘ Magnetostatic Fields ‘",
+      "hours": 7,
+      "topics": "Magnetic fields, magnetic flux, Biot-Savart's law, Ampere’s law; Magnetic torque and moment; Forces due to magnetic fields; Vector potential; Magnetic boundary conditions; Magnetic energy, inductance calculations"
+    },
+    {
+      "n": 4,
+      "title": "Maxwell’s Equations and Time Varying Fields",
+      "hours": 10,
+      "topics": "Faraday’s law, Lenz’s law; Maxwell's equations, displacement current, Maxwell's equations in final forms, time varying fields; Relation between field theory and circuit theory; Applications of electromagnetic conversion; Properties of conductor and dielectrics; Wave equations for free space, wave equations for conductors, skin effect, complex permittivity; Power and Poynting vector and theorem"
+    },
+    {
+      "n": 5,
+      "title": "‘ Uniform Plane Waves ‘",
+      "hours": 10,
+      "topics": "Uniform plane wave propagation: Wave equations, transverse nature of uniform plane waves, perpendicular relation between E and H; Electromagnetic waves in charge free region, current free dielectric; Reflection by ideal conductor: Normal incidence, reflection and transmission with normal incidence at another dielectric, plane wave in lossy dielectric; Wave impedance and propagation constant, depth of penetration, surface impedance and surface resistance"
+    },
+    {
+      "n": 6,
+      "title": "‘ Applications of Electromagnetics ‘",
+      "hours": 4,
+      "topics": "Application of electromagnetic propagation through transmission lines and rectangular waveguides; Wireless power transfer; Electromagnetic interference, electromagnetic compatibility"
+    },
+    {
+      "n": 7,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Matthew N. O. Sadiku and S. V. Kulkarni, Principles of Electromagnetics, 2015, 6th Edition, Oxford University Press, New York"
+  ],
+  "references": [
+    "W H Hayt Jr, J A Buck &M Jaleel Akhtar, Engineering Electromagnetics, 2020, 9th Edition, McGraw Hill Education",
+    "Mahmood Nahvi & Joseph A. Edminister, Schaum's Outline of Electromagnetics, 2018, 5thEdition, McGraw Hill Education",
+    "Karl E. Lonngren, Sava Savov, Randy J. Jost, Fundamental of Electromagnetic with MATLAB, 2007, 2ndEdition, Scitech Publishing Inc.",
+    "J. Edminister and Vishnu Priye, Electromagnetics, 2017, 2ndEdition, Schaum’s Series"
+  ],
+  "evaluation": [
+    "CAT, Digital Assignments, Quiz and FAT"
+  ],
+  "scanned": true
+}

@@ -1,0 +1,102 @@
+{
+  "code": "BAHST311",
+  "title": "Biochemistry and Molecular Pharmacology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To provide a comprehensive understanding of the biochemical basis of drug action and metabolism.",
+    "To explore molecular mechanisms of pharmacodynamics and pharmacokinetics.",
+    "To integrate biochemical and molecular pharmacological principles with disease pathology and therapeutic strategies."
+  ],
+  "outcomes": [
+    "Explain the fundamental biochemical and molecular principles underlying drug actions.",
+    "Analyze enzyme kinetics and drug-receptor interactions.",
+    "Understand molecular mechanisms of drug metabolism and toxicity.",
+    "Demonstrate knowledge of signal transduction pathways and their pharmacological relevance.",
+    "Evaluate pharmacogenomics and personalized medicine approaches and to apply biochemical and pharmacological principles to drug development and disease treatment."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Biochemical Foundations and Metabolic Disorders",
+      "hours": 8,
+      "topics": "Biochemistry of body fluids: Blood, lymph, cerebrospinal fluid, synovial fluid, pleural fluid, peritoneal fluid, amniotic fluid, saliva, sweat, tears, and urine - Enzyme classification and nomenclature, enzyme kinetics, and mechanism of enzyme action - Clinical significance of enzymes (ALT, AST, CK, LDH, ALP, GGT, amylase, lipase) - Overview of metabolic pathways (carbohydrate, lipid, amino acid metabolism) and their disorders - Disorders of carbohydrate metabolism: Diabetes Mellitus, Galactosemia, Glycogen storage diseases, hereditary fructose intolerance - Disorders of protein metabolism: Phenylketonuria, Maple syrup urine disease, Homocystinuria, Tyrosinemia, Alkaptonuria - Disorders of lipid metabolism: Hyperlipidemia, Hypercholesterolemia, Familial hypercholesterolemia, Lipoprotein lipase deficiency - Purine and pyrimidine metabolism disorders: Lesch-Nyhan syndrome, Hyperuricemia, Gout, Orotic aciduria."
+    },
+    {
+      "n": 2,
+      "title": "Organ Specific Biochemistry and Disease Markers",
+      "hours": 8,
+      "topics": "Cardiac function markers: Troponin, CK, Myoglobin, BNP, NT-proBNP - Kidney function markers: Creatinine, urea, electrolyte balance, glomerular filtration rate (GFR) - Liver function markers: ALT, AST, ALP, GGT, Bilirubin - Bone health: ALP, Calcium, Phosphorus, PTH, 25-hydroxyvitamin D - Pancreatic function: Glucagon, insulin, C-peptide, blood glucose - Inflammatory markers: C-reactive protein (CRP), ESR, Interleukin-6, TNF-α"
+    },
+    {
+      "n": 3,
+      "title": "Nutritional Biochemistry and Clinical Applications",
+      "hours": 8,
+      "topics": "Fat-soluble vitamins: General characteristics, dietary sources, deficiency disorders (Vitamins A, D, E, K) - Water-soluble vitamins: B-complex vitamins, Vitamin C, functions, deficiency disorders - Essential trace elements: Iron, Zinc, Iodine, Copper, Selenium, and their role in human health - Nutritional deficiencies and their impact on human metabolism."
+    },
+    {
+      "n": 4,
+      "title": "Fundamentals of Pharmacology and Drug Action",
+      "hours": 8,
+      "topics": "Principles of drug action and receptor interactions - Drug absorption, distribution, metabolism, and excretion (ADME) - Dose-response relationships and therapeutic index - Phase I and Phase II metabolism, role of cytochrome P450 enzymes - Drug toxicity mechanisms and safety assessment - Biochemical basis of drug-receptor interactions - Enzyme kinetics and inhibition in drug action - Role of biomolecules in drug transport and bioavailability - Signal transduction pathways as pharmacological targets - Molecular interactions in drug toxicity and resistance."
+    },
+    {
+      "n": 5,
+      "title": "Advanced Pharmacology and Drug Development",
+      "hours": 8,
+      "topics": "Pharmacokinetic and pharmacodynamic modeling - Drug discovery and high-throughput screening strategies - Role of AI and computational drug design - Personalized medicine and pharmacogenomics applications - Clinical trials and regulatory aspects of drug development - Drug formulations and delivery Systems."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 5,
+      "topics": "Clinician, Industry and Guest Lectures in Contemporary Issues."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Enzyme assays – Measurement of ALT, AST, and Creatinine kinase activity in blood samples.",
+      "hours": 5
+    },
+    {
+      "text": "Blood glucose levels and HbA1c measurement – Analysis using enzymatic and spectrophotometric methods.",
+      "hours": 5
+    },
+    {
+      "text": "Complete lipid profile – Quantification of cholesterol, triglycerides, LDL and HDL.",
+      "hours": 5
+    },
+    {
+      "text": "Renal Function Tests (RFT) and Liver Function Tests (LFT) – Assessment of creatinine, urea, bilirubin, and liver enzymes",
+      "hours": 5
+    },
+    {
+      "text": "Simulation-Routes of Drug Administration",
+      "hours": 5
+    },
+    {
+      "text": "Simulation-Dose Responses Curves",
+      "hours": 5
+    }
+  ],
+  "textbooks": [
+    "John W. Baynes and Marek H. Dominiczak, \"Medical Biochemistry\", Elsevier ISBN Hardcover 9780702073171 eBook ISBN 9780702073188 , 7 th Edition, 2020",
+    "Michael W. King, \"Biochemistry for Medical Professionals \", Jones and Bartlett Publishers ISBN Hardcover 9781284104993 eBook ISBN 9781284104993 , 2 nd Edition, 2017",
+    "Rang HP, Dale MM, Ritter JM, Flower RJ, Henderson G. , \"Rang & Dale's pharmacology\", Elsevier Health Sciences, 9th Edition, 2011"
+  ],
+  "references": [
+    "Katzung BG, Vanderah TW., \" Basic & Clinical Pharmacology\", McGraw Hill, 15th Edition, 2021",
+    "Lehninger, A. L., Nelson, D. L., & Cox, M. M. , \"Lehninger Principles of Biochemistry\", W H Freeman, 8th Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar"
+  ]
+}

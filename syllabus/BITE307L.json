@@ -1,0 +1,83 @@
+{
+  "code": "BITE307L",
+  "title": "Software Engineering",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce software engineering methodologies and process models",
+    "To provide sound understanding of software development phases",
+    "To present software project management and related process activities"
+  ],
+  "outcomes": [
+    "Use appropriate software process models for given software project scenarios",
+    "Analyse software requirements and develop software requirements specification",
+    "Develop abstract models and architectural design for software development",
+    "Choose appropriate software testing and evolution strategies",
+    "Create an outline of software project management plan including risk, configuration and quality aspects"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Elementary concepts",
+      "hours": 6,
+      "topics": "Professional software development – Software engineering ethics – Process activities – Software specification, Software design and implementation, Software validation, Software evolution - Software process models."
+    },
+    {
+      "n": 2,
+      "title": "Requirements Engineering",
+      "hours": 5,
+      "topics": "Functional requirements – Non-Functional requirements – Requirements engineering processes – Requirements elicitation – Requirements elicitation techniques: Interviewing, Ethnography – Requirements Specification – Requirements validation – Requirements change."
+    },
+    {
+      "n": 3,
+      "title": "Software Design",
+      "hours": 7,
+      "topics": "Context models – Interaction models, Structural models, Behavioural models, Model-drive engineering, Architectural Design- Architectural Views-Architectural Patterns: Layered, Repository, Client-Server, Pipe and Filter, Overview of Design and Implementation."
+    },
+    {
+      "n": 4,
+      "title": "Software Testing",
+      "hours": 5,
+      "topics": "Testing Fundamentals – Test Plan creation – Test case generation – Testing techniques: Black Box and White Box, Levels of Testing, Types of Testing, Validation and Verification – Object Oriented Testing – Test-Driven development."
+    },
+    {
+      "n": 5,
+      "title": "Software Maintenance and Evolution",
+      "hours": 6,
+      "topics": "Evolution processes – Software Maintenance – Software Reengineering – Software reuse: Reuse landscape, Application frameworks, Application system reuse – Component-based software engineering."
+    },
+    {
+      "n": 6,
+      "title": "Software Project Management",
+      "hours": 8,
+      "topics": "Risk Management: risk identification, risk analysis, risk planning, risk monitoring – Managing People – Project Planning – Process, Scheduling, Estimation techniques, Software configuration management, Software Quality, Software standards- the ISO 9001 standards framework."
+    },
+    {
+      "n": 7,
+      "title": "Safety and Resilience Engineering",
+      "hours": 6,
+      "topics": "Overview of dependable systems, Safety-critical systems- Safety requirements – Safety Engineering processes – Security and organizations – Cyber security – Sociotechnical resilience."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Ian Sommerville, Software Engineering, 10th Edition, Pearson Publisher, 2016."
+  ],
+  "references": [
+    "Roger Pressman, Software Engineering – A Practitioner’s Approach, Ninth Edition, McGraw Hill Higher Education, 2019."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ]
+}

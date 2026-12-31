@@ -1,0 +1,60 @@
+{
+  "code": "BENG102P",
+  "title": "Technical Report Writing",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "Technical English Communication",
+  "objectives": [
+    "To augment specific writing skills for preparing technical reports",
+    "To think critically, evaluate, analyse general and complex technical information",
+    "To acquire proficiency in writing and presenting reports"
+  ],
+  "outcomes": [
+    "Write error free sentences using appropriate grammar, vocabulary and style",
+    "Synthesize information and concepts in preparing reports",
+    "Demonstrate the ability to write and present reports on diverse topics"
+  ],
+  "experiments": [
+    {
+      "text": "Advanced Grammar, Vocabulary and Editing\nUsage of Tenses - Adjectives and Adverbs - Jargon vs Technical Vocabulary — Abbreviations - Mechanics of Editing: Punctuation and Proof Reading Activity: Worksheets"
+    },
+    {
+      "text": "Research and Analyses\nSynchronise Technical Details from Newspapers - Magazines - Articles and e-content Activity: Writing introduction and literature review"
+    },
+    {
+      "text": "Systematisation of Information\nTechniques to Converge Objective-Oriented data in Diverse Technical Reports Activity: Preparing Questionnaire"
+    },
+    {
+      "text": "Data Visualisation\nInterpreting Data - Graphs - Tables – Charts - Imagery - Infographics Activity: Transcoding"
+    },
+    {
+      "text": "Introduction to Reports\nMeaning - Definition - Purpose - Characteristics and Types of Reports Activity: Worksheets on Types of reports"
+    },
+    {
+      "text": "Structure of Reports\nTitle – Preface – Acknowledgement - Abstract/Summary – Introduction - Materials and Methods – Results – Discussion - Conclusion - Suggestions/Recommendations Activity: Identifying the structure of report"
+    },
+    {
+      "text": "Report Writing\nData Collection - Draft an Outline and Organize Information Activity: Drafting reports"
+    },
+    {
+      "text": "Supplementary Texts\nAppendix – Index – Glossary – References – Bibliography - Notes Activity: Organizing supplementary texts"
+    },
+    {
+      "text": "Review of Final Reports\nStructure – Content – Style - Layout and Referencing Activity: Examining clarity and coherence in final reports"
+    },
+    {
+      "text": "Presentation\nPresenting Technical Reports\nActivity: Planning, creating and digital presentation of reports"
+    }
+  ],
+  "evaluation": [
+    "Continuous Assessment / FAT / Assignments / Quiz / Presentations / Oral examination"
+  ],
+  "scanned": true
+}

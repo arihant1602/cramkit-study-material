@@ -1,0 +1,73 @@
+{
+  "code": "BEEE102P",
+  "title": "Basic Electrical and Electronics Engineering Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "Design and solve the fundamental electrical and electronics circuits"
+  ],
+  "outcomes": [
+    "Identify appropriate method of solving the fundamental electrical and electronics circuits",
+    "Design and conduct experiments on electrical and electronics circuits"
+  ],
+  "experiments": [
+    {
+      "text": "Verification of Kirchoff’s law"
+    },
+    {
+      "text": "Verification of Maximum Power Transfer Theorem"
+    },
+    {
+      "text": "Staircase wiring circuit layout for multi storage building"
+    },
+    {
+      "text": "Lamp dimmer circuit (Darlington pair circuit using transistors) used in cars."
+    },
+    {
+      "text": "Measurement of Earth resistance using Megger"
+    },
+    {
+      "text": "Sinusoidal steady state response of RLC circuits"
+    },
+    {
+      "text": "Three phase power measurement for ac loads"
+    },
+    {
+      "text": "Design of half-adder and full-adder digital circuits"
+    },
+    {
+      "text": "Synthesis of 8x1 multiplexer and 1x8 de-multiplexers"
+    },
+    {
+      "text": "Characteristics of PN diode and acts as switch"
+    },
+    {
+      "text": "Realization of single-phase rectifier"
+    },
+    {
+      "text": "Design of regulated power supply using Zener diode."
+    },
+    {
+      "text": "Characteristics of MOSFET"
+    },
+    {
+      "text": "Characteristics of BJT"
+    },
+    {
+      "text": "Measurement of energy using single-phase energy meter"
+    },
+    {
+      "text": "Measurement of power in a 1-phase circuit by using CTs and PTs"
+    }
+  ],
+  "evaluation": [
+    "Continuous assessment, FAT"
+  ]
+}

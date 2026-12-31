@@ -1,0 +1,88 @@
+{
+  "code": "BPHY404L",
+  "title": "Statistical Mechanics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Study the basic assumptions of kinetic theory of gases and to derive various needed physical parameters of gases.",
+    "Understand the basic laws of thermodynamics.",
+    "Express thermodynamic functions for classical and quantum systems in terms of partition function.",
+    "Apply Maxwell-Boltzmann, Fermi-Dirac and Bose-Einstein statistics to various particle systems."
+  ],
+  "outcomes": [
+    "Get exposure to thermodynamic variables that determine the properties of the state of the system.",
+    "Understand and derive measurable physical parameters of gases.",
+    "Understand phase space, microstates, macrostates, entropy and their connections with statistical mechanics.",
+    "Be familiarized in-depth about statistical distribution and have basic ideas about Maxwell-Boltzmann, Bose-Einstein and Fermi Dirac Statistics and their applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Thermodynamics",
+      "hours": 4,
+      "topics": "Concepts of thermal equilibrium - Temperature, energy, work and other functions of state - Ideal gas - Reversible and Irreversible process - Exact differential"
+    },
+    {
+      "n": 2,
+      "title": "Kinetic theory of Gases",
+      "hours": 6,
+      "topics": "Introduction - Basic assumptions of kinetic theory - Pressure exerted by gas - Kinetic interpretation of temperature - Classical theory of heat capacities - Distribution of molecular velocities in a perfect gas"
+    },
+    {
+      "n": 3,
+      "title": "Laws of Thermodynamics",
+      "hours": 9,
+      "topics": "Introduction - Zeroth law and concept of temperature - Origin of the first law - Internal energy - Various interactions - The first law - Applications of first law - The second law - Entropy - Enthalpy - Gibb's free energy - Kelvin and Planck statement - Heat engines - Carnot cycle - Carnot theorem - Thermodynamic temperature - Irreversibility and unavailable energy"
+    },
+    {
+      "n": 4,
+      "title": "Classical Statistical Mechanics",
+      "hours": 8,
+      "topics": "Macrostate and Microstate - Elementary Concept of Ensemble, Phase Space, Entropy and Thermodynamic probability - Maxwell-Boltzmann Distribution Law — Canonical ensemble and Partition function - Thermodynamic functions of an ideal gas - Classical entropy expression - Gibbs paradox - Law of equipartition of energy"
+    },
+    {
+      "n": 5,
+      "title": "Theory of Radiation",
+      "hours": 6,
+      "topics": "Introduction to Black body radiation - Kirchhoff's law - Stefan-Boltzmann law - Wien’s Displacement law - Rayleigh-Jean's Law - Planck’s quantum hypothesis - Average energy of oscillator and its classical limit"
+    },
+    {
+      "n": 6,
+      "title": "Bose-Einstein Statistics",
+      "hours": 5,
+      "topics": "B-E distribution law - Thermodynamic functions of a strongly degenerate Bose gas Bose Einstein condensation - Properties of liquid He (qualitative description) - Classical limit of BE statistics"
+    },
+    {
+      "n": 7,
+      "title": "Fermi Dirac Statistics",
+      "hours": 5,
+      "topics": "Fermi-Dirac Distribution Law - Thermodynamic functions of a strongly degenerate Fermi Gas - Fermi Energy - Electron gas in a metal - Specific heat of metals - Classical limit of FD statistics"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lecture from industry and R & D organisations"
+    }
+  ],
+  "textbooks": [
+    "F. Reif, Fundamentals of Statistical and Thermal Physics, 2010, Tata McGraw Hill.",
+    "Enrico Fermi, Thermodynamics, 2012, Dover."
+  ],
+  "references": [
+    "Robert Floyd Sekerka, Thermal Physics: Thermodynamics and Statistical Mechanics for Scientists and Engineers, 2015, 15t Edition, Elsevier, Holland.",
+    "R.H. Swendsen, An Introduction to Statistical Mechanics & Thermodynamics, 2012, Oxford Univ. Press",
+    "F.W. Sears and G.L. Salinger, Thermodynamics, Kinetic theory & Statistical thermodynamics, 2013 Reprint, Narosa Publishers, India."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz and FAT"
+  ],
+  "scanned": true
+}

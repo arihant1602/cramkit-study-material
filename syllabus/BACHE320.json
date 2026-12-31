@@ -1,0 +1,73 @@
+{
+  "code": "BACHE320",
+  "title": "Chemical Product Design",
+  "credits": 4,
+  "weekly": {
+    "lecture": 4,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "objectives": [
+    "To train the students in identifying the needs and converting needs to product specifications",
+    "To facilitate generation of innovative ideas for chemical products and select among the ideas",
+    "To familiarize the student with intellectual property issues and manufacture and design of speciality products"
+  ],
+  "outcomes": [
+    "Analyze the needs of the customer",
+    "Apply engineering knowledge to convert needs to product specifications",
+    "Create and generate innovative ideas for products",
+    "Evaluate and select among ideas",
+    "Analyze the manufacture of products"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction and Needs of Chemical Product",
+      "hours": 12,
+      "topics": "Introduction to chemical product design – Classification of Products - Customer needs - lead users - interviews and alternatives to interviews - consumer products – examples of needs"
+    },
+    {
+      "n": 2,
+      "title": "Needs to specifications",
+      "hours": 12,
+      "topics": "Consumer assessments - simple comparison test - relative grading test - test for assessing ratios -Converting needs to specifications - revising product specifications – examples"
+    },
+    {
+      "n": 3,
+      "title": "Ideas and Selection of Ideas",
+      "hours": 12,
+      "topics": "Human sources of ideas - brainstorming - problem solving styles - chemical sources of ideas - natural product screening - random molecular assembly - combinatorial chemistry - sorting the ideas - screening the ideas – examples - Selection using thermodynamics - ingredient substitutions - substitutions in consumer products - ingredient improvements - selection using kinetics - less objective criteria - risk in product selection – examples"
+    },
+    {
+      "n": 4,
+      "title": "Product manufacture",
+      "hours": 12,
+      "topics": "Intellectual property - patents and trade secrets - requirements for patents - supplying missing information - final specifications - micro structured products - device manufacture – examples"
+    },
+    {
+      "n": 5,
+      "title": "Specialty chemical manufacture and Economic Concerns",
+      "hours": 10,
+      "topics": "First steps towards production - extending laboratory results - reaction engineering - separations - heuristics for separations - specialty scale up - Product versus process economics - Gantt chart - cash flow - time value of money – examples"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Industry Expert Lecture"
+    }
+  ],
+  "textbooks": [
+    "Cussler E.L., and Moggridge G. D., \"Chemical Product Design\", Cambridge University Press, UK, 2nd Edition, 2011"
+  ],
+  "references": [
+    "Seider W.D., Seader J D., and Lewin D.R., \"Product and Process Design Principles\", Wiley, USA, 4th Edition, 2016",
+    "Wei J., \"Product Engineering: Molecular Structure and Properties\", Oxford University Press, UK, 1st Edition, 2007"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

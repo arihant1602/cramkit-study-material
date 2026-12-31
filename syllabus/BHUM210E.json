@@ -1,0 +1,124 @@
+{
+  "code": "BHUM210E",
+  "title": "Econometrics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce the basic concepts of econometrics",
+    "To familiarize the students with econometrics methodology",
+    "To use appropriate econometrics tools based on data sets"
+  ],
+  "outcomes": [
+    "Analyse economic data based on a broad knowledge of the linear regression model.",
+    "Apply the multiple regression model and test hypothesis.",
+    "Examine the use of dummy variables in regression model.",
+    "Explain the violations of OLS assumptions, such as multicollinearity, heteroscedasticity, and auto correlation.",
+    "Analyse and assess empirical results and econometric findings.",
+    "Design, develop and execute various time series models."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Inferential Statistics",
+      "hours": 3,
+      "topics": "Normal distribution, chi-square, t - and F- distributions - Estimation of parameters - Testing of hypotheses - Defining statistical hypotheses - Distributions of test statistics - Testing hypotheses related to population parameters - Type-I and Type- II errors; Power of a test - Tests for comparing parameters from two samples."
+    },
+    {
+      "n": 2,
+      "title": "The Nature and Scope of Econometrics",
+      "hours": 3,
+      "topics": "Introduction to Econometrics – Methodology of Econometrics – Types of Data: Parametric and Non-Parametric test and Sources of Data – Population Regression Function and Sample Regression Function – Significance of error term."
+    },
+    {
+      "n": 3,
+      "title": "Simple Linear Regression Model: Two Variable Case",
+      "hours": 3,
+      "topics": "Estimation of model by method of ordinary least squares - Properties of estimators – Gauss Markov Theorem (BLUE) - Goodness of Fit - Testing of Hypothesis - Scaling and units of measurement - Confidence Intervals - Forecasting."
+    },
+    {
+      "n": 4,
+      "title": "Multiple Regression Analysis",
+      "hours": 5,
+      "topics": "Estimation of parameters - Properties of OLS estimators - Goodness of fit- R2 and Adjusted R2 – Partial regression coefficients - Testing Hypotheses: Individual and Joint - Functional Forms of Regression Models."
+    },
+    {
+      "n": 5,
+      "title": "Dummy Variables in Regression Models",
+      "hours": 4,
+      "topics": "Exogenous Dummy Variable - Formulating and interpreting coefficients on dummy explanatory variables, interactions involving dummy variables and the use of dummy variables in seasonal analysis, piece wise regression analysis, the dummy variable alternative to chow test."
+    },
+    {
+      "n": 6,
+      "title": "Violation of Classical Assumptions",
+      "hours": 4,
+      "topics": "Multicollinearity – autocorrelation – heteroscedasticity – problems – causes – consequences remedial measures – model specification and diagnostic testing."
+    },
+    {
+      "n": 7,
+      "title": "Time Series Analysis and Forecasting Models",
+      "hours": 6,
+      "topics": "Stationarity Vs. Non - Stationarity – Unit root Stochastic Process – Tests of Stationarity - The Unit Root Test - Transforming Non-stationary Time Series – Cointegration and Error Correction Mechanism (ECM) - ARIMA model – The Box Jenkins Methodology – Vector Auto regression (VAR) Estimation."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Statistical Inferences",
+      "hours": 2
+    },
+    {
+      "text": "The Classical Linear Regression Model",
+      "hours": 4
+    },
+    {
+      "text": "Multiple Regression Analysis",
+      "hours": 4
+    },
+    {
+      "text": "Functional Forms of Regression Models",
+      "hours": 4
+    },
+    {
+      "text": "Dummy (Binary) Variables",
+      "hours": 4
+    },
+    {
+      "text": "Testing for Violation of Classical Assumptions",
+      "hours": 4
+    },
+    {
+      "text": "Tests of specification errors (Ramsay Test)",
+      "hours": 2
+    },
+    {
+      "text": "Time Series Modelling",
+      "hours": 6
+    }
+  ],
+  "textbooks": [
+    "Damodar. N. Gujarati and Sangeetha (2021), Basic Econometrics. 6th",
+    "Edition, Tata McGraw-Hill.",
+    "Christopher Dougherty (2016), Introduction to Econometrics. 5 Edition, th Oxford University Press."
+  ],
+  "references": [
+    "Jeffrey M.Wooldridge (2019), Introductory Econometrics: A Modern Approach, 7 Edition, Cengage Learning. th",
+    "G.S. Maddala and Kajal Lahiri (2012), Introduction to Econometrics, 3 Edition, rd Pearson.",
+    "Greene, W. (2018), Econometric Analysis, 8th Edition, Pearson. Chris Brooks (2014), Introductory Econometrics for Finance. 3rd Edition,",
+    "Cambridge University Press."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT."
+  ]
+}

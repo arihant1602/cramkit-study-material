@@ -1,0 +1,119 @@
+{
+  "code": "BAMEE208",
+  "title": "Additive Manufacturing: Processes and Design",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To provide students with an understanding of the fundamentals, classifications, and process principles of additive manufacturing, including comparison with conventional manufacturing processes",
+    "To enable students to analyze process parameters, materials, and design guidelines influencing the quality, performance, and functionality of additively manufactured components",
+    "To develop the ability to evaluate and create enhancement strategies for advanced applications through topology optimization, generative design, and digital manufacturing tools"
+  ],
+  "outcomes": [
+    "Apply the fundamental principles and process classifications of additive manufacturing to compare with conventional manufacturing systems",
+    "Analyze the influence of key process parameters on build quality, precision, and performance across various AM technologies",
+    "Evaluate material compatibility, microstructure, and mechanical behavior of polymers, metals, ceramics, and composites used in AM",
+    "Integrate AM design guidelines to develop optimized geometries, minimize post-processing needs, and improve structural efficiency",
+    "Create innovative design strategies using topology optimization, generative design, and digital tools for advanced additive manufacturing applications"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Additive Manufacturing",
+      "hours": 9,
+      "topics": "History and evolution of Additive Manufacturing (AM), Classification of AM processes - Vat Photopolymerization (VPP), Powder Bed Fusion (PBF), Material Extrusion (MEX), Binder Jetting (BJT), Material Jetting (MJT), Directed Energy Deposition (DED) and Sheet Lamination (SHL). Current industry and manufacturing trends driving AM. Direct and Indirect Type Additive Manufacturing. Comparison with conventional manufacturing processes. Quality assurance and AM standards (ISO/ASTM 52900).AM value chain and application sectors."
+    },
+    {
+      "n": 2,
+      "title": "Process Parameters in Additive Manufacturing",
+      "hours": 8,
+      "topics": "Key process parameters for each AM process (VPP, PBF, MEX, BJT, MJT, DED, SHL). Influence of process parameters on dimensional accuracy, mechanical properties, and build quality. Machine ecosystem: recoaters, lasers, extruders, optics, motion control. Build strategies and their impact on part quality. Common failure modes and mitigation strategies. Industry case studies."
+    },
+    {
+      "n": 3,
+      "title": "Materials for Additive Manufacturing",
+      "hours": 9,
+      "topics": "Mechanical, thermal, and rheological characteristics of AM materials. Polymers: thermoplastics, resins, elastomers. Metals and alloys: powder-based, wire-based. Ceramics and composites. Process-material compatibility. Microstructure-property relationships. Defects and post-processing (HIP, heat treatment, machining)."
+    },
+    {
+      "n": 4,
+      "title": "Design for Additive Manufacturing",
+      "hours": 9,
+      "topics": "DfAM guidelines: orientation, support structures, overhangs, wall thickness, lattice infill. Part consolidation and anisotropy mitigation. Reducing print time and post-processing. Design to mitigate thermal effects, residual stresses, and distortion. Surface finishing and dimensional accuracy considerations. Standards and best practices for industrial DfAM."
+    },
+    {
+      "n": 5,
+      "title": "Enhancement strategies and Industry trends",
+      "hours": 8,
+      "topics": "Topology optimization and generative design. Conformal cooling and heat exchangers. Design of hierarchical structures, metamaterials, and functionally graded components. AI and ML in AM process optimization. Digital twins and simulation for AM. Additive-subtractive hybrid manufacturing. Sustainability considerations and circular manufacturing."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Procedure for Identification of AM Potential",
+      "hours": 3
+    },
+    {
+      "text": "AM Process Classification and Standards",
+      "hours": 3
+    },
+    {
+      "text": "Design and Printing using MEX (FDM)",
+      "hours": 3
+    },
+    {
+      "text": "Design and Printing using VPP",
+      "hours": 3
+    },
+    {
+      "text": "Design and Printing using PBF (SLM)",
+      "hours": 3
+    },
+    {
+      "text": "Post-Processing of AM Parts",
+      "hours": 3
+    },
+    {
+      "text": "Topology Optimization for Lightweight Design",
+      "hours": 3
+    },
+    {
+      "text": "Lattice Structure Design",
+      "hours": 3
+    },
+    {
+      "text": "AM Feasibility Evaluation",
+      "hours": 3
+    },
+    {
+      "text": "Design for Additive Manufacturing Worksheet Activity",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Youssef, H., El-Hofy, H., & Ahmed, M, \"Fundamentals of additive manufacturing: Principles, technologies, and applications \", CRC Press, 1st Edition, 2024",
+    "Gibson, Ian, David W. Rosen, Brent Stucker, and Mahyar Khorasani, , \"Additive Manufacturing Technologies,\", Springer, 3rd Edition, 2021"
+  ],
+  "references": [
+    "Laroux K, Gillespie, \"Design for Advanced Manufacturing: Technologies and Process\", McGrawHill, 1st Edition, 2017",
+    "urell, David L. et al.,, \"Bo Additive Manufacturing of Metals\", Springer, 1st Edition, 2022",
+    "L.Lu, J. Y. H. Fuh and Y.S. Wong, \"Laser-Induced Materials and Processes for Rapid Prototyping.\", Springer, 1st Edition, 2001",
+    "Michael E.Mortenson, \"Geometric Modeling\", Tata McGrawHill, 3rd Edition, 2013",
+    "Redwood, Ben, Filemon Schoffer, and Brian Garret,, \"The 3D Printing Handbook: Technologies, Design and Applications\", 3D Hubs, 1st Edition, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentation"
+  ]
+}

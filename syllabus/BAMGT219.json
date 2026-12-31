@@ -1,0 +1,73 @@
+{
+  "code": "BAMGT219",
+  "title": "Sustainable Finance",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 44
+  },
+  "objectives": [
+    "Introduce students to the macroeconomic, policy, and environmental foundations of sustainable finance and its role in supporting the transition to a low-carbon economy.",
+    "Develop analytical and technical competence in assessing sustainable investments, including green finance, climate finance, ESG integration, and project appraisal methodologies.",
+    "Encourage critical evaluation of India’s sustainable finance landscape in comparison with global practices to design innovative, environmentally responsible financial solutions."
+  ],
+  "outcomes": [
+    "Explain the macroeconomic foundations, Sustainable Development Goals (SDGs), and global policy relevance of sustainable finance.",
+    "Apply the principles and mechanisms of green finance, ESG frameworks, and climate finance.",
+    "Apply financial appraisal tools such as NPV, IRR, and LCOE to assess the feasibility and impact of sustainability-oriented projects.",
+    "Analyze India’s policy initiatives, institutional frameworks, and progress in sustainable finance in comparison with global best practices.",
+    "Assess sustainability disclosures, reporting standards, and the implications of ESG-driven finance for responsible investing and policy development."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Macro Foundations",
+      "hours": 7,
+      "topics": "Sustainable Development Goals (SDGs), macroeconomic linkages of climate risks, policy frameworks for low-carbon transition, and the role of fiscal/monetary policies in resilience building."
+    },
+    {
+      "n": 2,
+      "title": "Green and Climate Finance",
+      "hours": 9,
+      "topics": "Principles and mechanisms of green finance, climate finance flows, ESG-linked loans, blended finance, carbon markets, and the role of international funds and development banks."
+    },
+    {
+      "n": 3,
+      "title": "Sustainable Corporate and Project Finance",
+      "hours": 9,
+      "topics": "Project appraisal using NPV, IRR, and LCOE; integration of carbon pricing, externalities, and social benefits; stranded assets and green capital allocation - LEED certification - Sustainability indices."
+    },
+    {
+      "n": 4,
+      "title": "ESG and Impact Investing",
+      "hours": 8,
+      "topics": "ESG metrics, reporting frameworks (TCFD, GRI, SASB), greenwashing risks, portfolio construction approaches, and methods of impact measurement."
+    },
+    {
+      "n": 5,
+      "title": "Sustainable Finance in India",
+      "hours": 9,
+      "topics": "Sustainability reporting - SEBI Green Bond framework, RBI guidelines, renewable financing, achievements in solar and EV financing, policy gaps, and lessons from global leaders like Germany and Denmark"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Guest Lecture on Sustainability reporting/ Sustainable finance"
+    }
+  ],
+  "textbooks": [
+    "Dirk Schoenmaker & Willem Schramade, \"Principles of Sustainable Finance\", Oxford University Press, 1st Edition, 2018"
+  ],
+  "references": [
+    "Anil Markandya & Ibon Galarraga, \"Climate Finance: Theory And Practice\", World Scientific, 1st Edition, 2017",
+    "Cary Krosinsky & Nick Robins, \"Sustainable Investing: The Art of Long-Term Performance\", Routledge, 1st Edition, 2008"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Course Project, Case Study"
+  ]
+}

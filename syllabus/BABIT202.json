@@ -1,0 +1,118 @@
+{
+  "code": "BABIT202",
+  "title": "Fundamentals of Bioinformatics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 1,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "tutorial": 15,
+    "lab": 30
+  },
+  "prerequisite": "BABIT101 - Biochemistry",
+  "objectives": [
+    "Understanding the fundamentals of biological databases, sequence comparison and molecular phylogenetics",
+    "Exploring protein structure visualization, classification and computational prediction of secondary and tertiary structures",
+    "Developing skills to use machine learning and computational techniques for drug design"
+  ],
+  "outcomes": [
+    "Gain proficiency in using biological databases and sequence comparison for data analysis",
+    "Perform sequence alignments and similarity search for any biological data",
+    "Construct phylogenetic trees and analyze evolutionary relationships among organisms using sequence data",
+    "Predict protein secondary and tertiary structures and analyze using visualization tools",
+    "Utilize ML algorithms and computational tools for drug design and drug repurposing"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Biological databases",
+      "hours": 4,
+      "topics": "Bioinformatics-Goal, Scope, Applications and limitations; Biological Databases- Types of Databases, Pitfalls of Biological Databases, File formats (GenBank, uniport, PDB)."
+    },
+    {
+      "n": 2,
+      "title": "Sequence Alignment and Database Similarity Search",
+      "hours": 6,
+      "topics": "Biological Sequence comparison - Dot plot; Pairwise Sequence Alignment - Smith and Waterman; Needleman and Wunsch algorithms; Statistical Significance of Sequence Alignment; Scoring Matrices Heuristic Database Searching BLAST and its types, PSI-BLAST, PHI-BLAST, FASTA and its applications, Comparison of BLAST & FASTA."
+    },
+    {
+      "n": 3,
+      "title": "Molecular Phylogenetics",
+      "hours": 6,
+      "topics": "Multiple Sequence Alignment Algorithms; Phylogenetics basics; Phylogenetic tree construction methods - Distance-based methods, Character-based methods, Phylogenetic tree evaluation."
+    },
+    {
+      "n": 4,
+      "title": "Structural Bioinformatics",
+      "hours": 6,
+      "topics": "Protein Structure Basics; Protein Structure Visualization, Comparison, and Classification; Protein Secondary Structure Prediction; Protein Tertiary Structure Prediction."
+    },
+    {
+      "n": 5,
+      "title": "Drug discovery and Machine learning",
+      "hours": 6,
+      "topics": "Structure-Based Rational Drug Design and discovery – Drug repurposing; Chemoinformatics; Overview of Machine Learning Algorithms in drug discovery process."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Biological Databases and Data Retrieval",
+      "hours": 3
+    },
+    {
+      "text": "Pairwise Sequence Alignment",
+      "hours": 3
+    },
+    {
+      "text": "Multiple Sequence Alignment and Phylogenetic Tree Construction",
+      "hours": 3
+    },
+    {
+      "text": "BLAST - Basic Local Alignment Search Tool",
+      "hours": 3
+    },
+    {
+      "text": "Database search using FASTA",
+      "hours": 3
+    },
+    {
+      "text": "Homology Modeling of Protein Structures",
+      "hours": 3
+    },
+    {
+      "text": "Protein Structure Visualization",
+      "hours": 3
+    },
+    {
+      "text": "Pharmacokinetic and dynamic analysis",
+      "hours": 3
+    },
+    {
+      "text": "Protein-Ligand and Protein-Protein interaction analysis",
+      "hours": 3
+    },
+    {
+      "text": "Gene prediction analysis",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "S.C. Rastogi, Namita Mendiratta, and Parag Rastogi, \"Bioinformatics: Methods and Applications – Genomics, Proteomics, and Drug Discovery\", PHI Learning, 5th Edition, 2022",
+    "Jin Xiong, \"Essential Bioinformatics\", Cambridge University Press NY, 1st Edition, 2015"
+  ],
+  "references": [
+    "Vinay Sharma, Ashok Munjal, Ashish Shanker,, \"A Textbook of Bioinformatics\", Rastogi Publications, 2nd Edition, 2018",
+    "J Howard Parish, Richard M Twyman, Charlie Hodgman, Andrew French and David Westhead, \"Instant Notes in Bioinformatics\", Taylor and Francis London, 2nd Edition, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar"
+  ]
+}

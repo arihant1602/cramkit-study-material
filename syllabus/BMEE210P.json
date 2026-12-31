@@ -1,0 +1,74 @@
+{
+  "code": "BMEE210P",
+  "title": "Mechatronics and Measurement Systems Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To integrate the mechanical systems with electrical, electronics and computer systems for providing multidisciplinary approach.",
+    "To familiarize the use of transducers, sensors and actuators.",
+    "To use of software tools for measurement, perception and signal conditioning."
+  ],
+  "outcomes": [
+    "Practice the various fluid power systems.",
+    "Implement different sensors for various industrial applications.",
+    "Caliberate measuring instruments and measure various geometrical features."
+  ],
+  "experiments": [
+    {
+      "text": "Design and analysis of hydraulic, pneumatic and electro-pneumatic circuits using automation software and hardware."
+    },
+    {
+      "text": "Stepper motor, Traffic light, HMI Programming interface using a PLC."
+    },
+    {
+      "text": "Force and Torque measurement using strain gauge."
+    },
+    {
+      "text": "Measurement of speed and displacement using linear and rotary sensors."
+    },
+    {
+      "text": "Pressure measurement systems using sensors."
+    },
+    {
+      "text": "Temperature measurement using RTD and thermocouple."
+    },
+    {
+      "text": "Vibration and acceleration measurements using Piezo electric sensor."
+    },
+    {
+      "text": "Development of data logging using virtual instrument software."
+    },
+    {
+      "text": "Calibration and dimensional measurement using Micrometer, Mechanical Comparator, Vernier Caliper and Dial Gauge."
+    },
+    {
+      "text": "Measurement of flatness of the object using dial gauge and taper angle using Bevel Protractor, Dial Gauge and Sine-Bar. Measurement of bores by using Micrometer and Dial bore indicator."
+    },
+    {
+      "text": "Measurement of Gear tooth thickness by using Gear tooth Vernier."
+    },
+    {
+      "text": "Surface roughness measurement of machined component."
+    }
+  ],
+  "textbooks": [
+    "Autor: Anthony Esposito (2014). Fluid power with applications. Editorial: Harlow: Pearson Education Limited.",
+    "Rabiee, M. (2018). Programmable logic controllers : hardware and programming. Tinley Park, Il: The Goodheart-Willcox Company, Inc.",
+    "National Instruments (Firm (2003). LabVIEW : measurements manual. Austin, Tex.: National Instruments.",
+    "Lab Manual of prepared by course faculty members."
+  ],
+  "references": [
+    "Fluid Power: Hydraulics and Pneumatics, 3rd Edition, Lab Manual.",
+    "LabVIEW TM User Manual LabVIEW User Manual. (2003)."
+  ],
+  "evaluation": [
+    "Viva-voce examination, Lab performance & FAT"
+  ]
+}

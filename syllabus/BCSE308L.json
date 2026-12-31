@@ -1,0 +1,84 @@
+{
+  "code": "BCSE308L",
+  "title": "Computer Networks",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To build an understanding among students about the fundamental concepts of computer networking, protocols, architectures, and applications.",
+    "To help students to acquire knowledge in design, implement and analyze performance of OSI and TCP-IP based Architectures.",
+    "To identify the suitable application layer protocols for specific applications and its respective security mechanisms."
+  ],
+  "outcomes": [
+    "Interpret the different building blocks of Communication network and its architecture.",
+    "Contrast different types of switching networks and analyze the performance of network",
+    "Identify and analyze error and flow control mechanisms in data link layer.",
+    "Design sub-netting and analyze the performance of network layer with various routing protocols.",
+    "Compare various congestion control mechanisms and identify appropriate transport layer protocol for real time applications with appropriate security mechanism."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Networking Principles and Layered Architecture",
+      "hours": 6,
+      "topics": "Data Communications and Networking: A Communications Model – Data Communications - Evolution of network, Requirements , Applications, Network Topology (Line configuration, Data Flow), Protocols and Standards, Network Models (OSI, TCP/IP)"
+    },
+    {
+      "n": 2,
+      "title": "Circuit and Packet Switching",
+      "hours": 7,
+      "topics": "Switched Communications Networks – Circuit Switching – Packet Switching – Comparison of Circuit Switching and Packet Switching – Implementing Network Software, Networking Parameters(Transmission Impairment, Data Rate and Performance)"
+    },
+    {
+      "n": 3,
+      "title": "Data Link Layer",
+      "hours": 8,
+      "topics": "Error Detection and Correction – Hamming Code , CRC, Checksum- Flow control mechanism – Sliding Window Protocol - GoBack - N - Selective Repeat - Multiple access Aloha - Slotted Aloha - CSMA, CSMA/CD – IEEE Standards(IEEE802.3 (Ethernet), IEEE802.11(WLAN))- RFID- Bluetooth Standards"
+    },
+    {
+      "n": 4,
+      "title": "Network Layer",
+      "hours": 8,
+      "topics": "IPV4 Address Space – Notations – Classful Addressing – Classless Addressing – Network Address Translation – IPv6 Address Structure – IPv4 and IPv6 header format"
+    },
+    {
+      "n": 5,
+      "title": "Routing Protocols",
+      "hours": 6,
+      "topics": "Routing-Link State and Distance Vector Routing Protocols- Implementation-Performance Analysis- Packet Tracer"
+    },
+    {
+      "n": 6,
+      "title": "Transport Layer",
+      "hours": 5,
+      "topics": "TCP and UDP-Congestion Control-Effects of Congestion-Traffic Management-TCP Congestion Control-Congestion Avoidance Mechanisms-Queuing Mechanisms-QoS Parameters"
+    },
+    {
+      "n": 7,
+      "title": "Application layer",
+      "hours": 3,
+      "topics": "Application layer-Domain Name System-Case Study : FTP-HTTP-SMTP-SNMP"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Behrouz A. Forouzan, Data communication and Networking, 5th Edition, 2017, McGraw Hill Education."
+  ],
+  "references": [
+    "James F. Kurose and Keith W.Ross, Computer Networking: A Top-Down Approach, 6th Edition, 2017, Pearson Education.",
+    "William Stallings, “Data and Computer Communication”, 10th Edition, 2017, Pearson, United Kingdom."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz, FAT"
+  ]
+}

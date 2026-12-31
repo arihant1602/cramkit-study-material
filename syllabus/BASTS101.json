@@ -1,0 +1,69 @@
+{
+  "code": "BASTS101",
+  "title": "Qualitative and Quantitative Skills Practice I",
+  "credits": 1,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To enhance students’ quantitative, reasoning, verbal, and life skills through problem-solving and critical thinking."
+  ],
+  "outcomes": [
+    "Apply quantitative and logical reasoning techniques such as speed math, data arrangement, and analytical problem-solving to solve aptitude and reasoning-based problems efficiently.",
+    "Demonstrate effective life skills, including profile building, decision making, critical thinking, and communication skills for personal and professional growth in placement and career contexts."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Speed Math",
+      "hours": 8,
+      "topics": "Addition and Subtraction of Bigger Numbers - Square and square roots-Cubes and cube roots-Vedic Math - Multiplication Shortcuts -Multiplication of 3 and higher digit numbers-Simplifications - Comparing fractions – Calculation Shortcuts - Divisibility rules"
+    },
+    {
+      "n": 2,
+      "title": "Percentages, Simple and Compound Interest",
+      "hours": 6,
+      "topics": "Percentage -Increase and Decrease – Dealing with Fractions and Decimals - Simple Interest -Compound Interest - Relation between Simple and Compound Interest"
+    },
+    {
+      "n": 3,
+      "title": "Profit and Loss, Partnership, Time, Speed and Distance",
+      "hours": 10,
+      "topics": "Profit and Loss – Partnership- Averages and Weighted Averages- Mixtures and Allegations-Basics- Relative Speed- Average Speed- Problems on Trains -Problems on Boats and Streams- Problem on Races"
+    },
+    {
+      "n": 4,
+      "title": "Data Arrangements, Blood relations, Cryptarithmetic and Attention to detail",
+      "hours": 10,
+      "topics": "Linear Arrangement -Circular Arrangement-Multi-dimensional Arrangement- Blood relations - Crypt Arithmetic Type: Addition, Multiplication - Attention to detail"
+    },
+    {
+      "n": 5,
+      "title": "Reading Comprehension and Vocabulary",
+      "hours": 6,
+      "topics": "Types of questions - Comprehension Strategies - Synonyms – Antonyms – Analogy - Confusing words"
+    },
+    {
+      "n": 6,
+      "title": "Profile Building, Professional Networking and Resume writing",
+      "hours": 5,
+      "topics": "Profile building-Learn how to create a strong personal and professional profile - Identify elements of a resume, portfolio, and LinkedIn profile, Importance of professional networking"
+    }
+  ],
+  "textbooks": [
+    "Dr R. S. Aggarwal,” Quantitative Aptitude for Competitive Examinations”, Chand & Company Ltd, ISBN 978-9358705010, Revised Edition, 2024-25",
+    "M. Tyra, “Magical Book on Quicker Maths”, BSC Publishing Co. Private. Ltd, ISBN 978-8190458924,5th Edition, 2024"
+  ],
+  "references": [
+    "Stephen R. Covey,” The 7 Habits of Highly Effective People”, Simon & Schuster, ISBN 978-1982137274, 30th Anniversary Edition, 2020",
+    "Stella Cottrell, “Critical Thinking Skills: Effective Analysis, Argument and Reflection,” Bloomsbury Academic (Palgrave Macmillan), ISBN 978-1350322585, 4th Edition, 2023"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test"
+  ]
+}

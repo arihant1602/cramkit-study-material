@@ -1,0 +1,87 @@
+{
+  "code": "BECE302L",
+  "title": "Control Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To study the use of transfer function model for the analysis of physical systems and to introduce the components of control system.",
+    "To provide adequate knowledge in the time response of systems and steady state error analysis along with the understanding of closed-loop and open-loop system analysis in frequency domain.",
+    "To introduce the design of controllers and compensators for the stability analysis.",
+    "To introduce state variable representation of physical systems and study the stability analysis in state space approach."
+  ],
+  "outcomes": [
+    "Differentiate between open-loop and closed-loop control systems and obtain the transfer function from the mathematical modeling of physical systems.",
+    "Determine transient and steady state responses of the system with first and second order and also to analyze its error coefficients.",
+    "Characterize the system stability using R-H criteria and root locus techniques.",
+    "Analyze the frequency domain response of the control systems.",
+    "Design the controllers and compensators to estimate the system stability.",
+    "Analyze the system in state space model through the concept of controllability and observability."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Control Systems",
+      "hours": 3,
+      "topics": "Basic components of a control system, Applications, Open-loop control system and closed-loop control system, Examples of control system (air conditioner, cruise control, phase-locked loop, etc.), Effects of feedback on overall gain, Types of feedback control system, Linear and non-linear control systems."
+    },
+    {
+      "n": 2,
+      "title": "Mathematical Modeling of Physical Systems",
+      "hours": 8,
+      "topics": "Difference and differential equations for LTI SISO and MIMO systems, Mathematical modeling of electrical and mechanical systems, Equivalence between the elements of different types of systems, Transfer function of linear systems, Open-loop transfer function and closed-loop transfer function, Block diagram representation, Block diagram reduction techniques, Signal flow graph using Mason’s gain formula."
+    },
+    {
+      "n": 3,
+      "title": "Time Domain Response",
+      "hours": 6,
+      "topics": "Transient response and steady state responses, Time domain specifications, Types of test inputs, Response of first order and second order systems, Steady state error, Static error coefficients, Generalized error coefficients."
+    },
+    {
+      "n": 4,
+      "title": "Characterization of Systems",
+      "hours": 5,
+      "topics": "Stability – concept and definition, Poles, Zeros, Order and Type of systems; R-H criteria, Root locus analysis."
+    },
+    {
+      "n": 5,
+      "title": "Frequency Domain Response",
+      "hours": 7,
+      "topics": "Frequency response – Performance specifications in the frequency domain, Phase margin and gain margin, Bode plot, Polar plot and Nyquist plot, Stability analysis in frequency domain."
+    },
+    {
+      "n": 6,
+      "title": "Controllers and Compensators Design",
+      "hours": 7,
+      "topics": "Controllers – P, PI, PID, Realization of basic compensators, Cascade compensation in time domain and frequency domain, Feedback compensation, Design of lag, lead, lag-lead series compensators."
+    },
+    {
+      "n": 7,
+      "title": "State Space Analysis",
+      "hours": 7,
+      "topics": "Dynamic system modeling in state space representation: Diagonal canonical form, Jordan canonical form, Solutions of state equations of LTI system, Conversion from state space model to transfer function model and vice versa, Stability analysis in state spaces: Concept of eigenvalues and eigenvectors, State transition matrix using Cayley-Hamilton theorem, Controllability and observability."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Norman S. Nise, Control Systems Engineering, 2019, 8th Edition, John Wiley & Sons, New Jersey, USA"
+  ],
+  "references": [
+    "Farid Golnaraghi and Benjamin C. Kuo, Automatic Control Systems, 2017, 10th Edition, McGraw-Hill Education, India.",
+    "I.J. Nagarth and M. Gopal, Control Systems Engineering, 2018, 6th Edition, New Age International Pvt. Ltd., New Delhi, India.",
+    "Gene Franklin, J. Powell and Abbas Emami-Naeini, Feedback Control of Dynamic Systems, 2019, 8th Edition, Pearson Education, New Delhi, India."
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz and Final Assessment Test"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "code": "BMGT108L",
+  "title": "Entrepreneurship",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "The course aims to enable students to explore the concepts of entrepreneurship and understand the role of entrepreneurship in driving economic growth and development",
+    "This course shall aim to develop an entrepreneurial mind-set among students",
+    "The students will understand opportunity identification through design thinking, learn to analyse market estimation, build compelling, value based solution and validate MVP to test their solutions",
+    "The student shall create sustainable business model, construct effective business plans and prepare an investible pitch deck to attract stakeholders",
+    "Overall, the course provides students with an opportunity to appreciate the start-up journey by engaging in building a practice venture."
+  ],
+  "outcomes": [
+    "Understand the concepts of entrepreneurship and the characteristics of successful entrepreneurs.",
+    "Comprehend the process of opportunity identification through design thinking, analyse market trends and customer needs to develop a compelling value proposition for an MVP.",
+    "Analyse and refine business models to ensure sustainability and profitability",
+    "Create business plan, conduct financial analysis and feasibility analysis to assess the financial viability of a venture, build a pitch and deliver it with confidence to potential stakeholders."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Entrepreneurship",
+      "hours": 7,
+      "topics": "Entrepreneur and Entrepreneurship, Evolution of the concept & Emerging Trends in Entrepreneurship, Myths about Entrepreneurship, Role of Entrepreneurial Teams, Entrepreneur vs Intrepreneur, Creativity, Innovation and Inventions, Diffusion of innovation. Technology and innovation, Types of technological innovation, Disruption, How technology is changing business models and the society. Activity – General Enterprising Tendency test and formation of venture teams Masterclass"
+    },
+    {
+      "n": 2,
+      "title": "Evaluating Entrepreneurial Opportunities",
+      "hours": 6,
+      "topics": "Understanding the Problem and opportunity, Define problem using Design thinking principles and validate Problem, Recognizing the market opportunity, Environment scanning, Market types, Identifying customer and estimating the market size Activity – Problem statement canvas, Crafting the customer persona and market estimation. Case study – Desi Hangover and Verloop Master Class"
+    },
+    {
+      "n": 3,
+      "title": "Problem-solution fit",
+      "hours": 6,
+      "topics": "Importance of Value Proposition, Knowing Customer Job, Pains, and Gains using Value Proposition Canvas, Developing Problem-solution fit, Differentiating features and benefits of the product/service. Competition analysis, Competitive positioning and understanding unique selling points. Activity – Build your VPC Canvas, conduct competition analysis and create your MVP. Case study – HoneyTwigs and Inzpiria Master Class"
+    },
+    {
+      "n": 4,
+      "title": "Understanding Business model and Build Your MVP",
+      "hours": 6,
+      "topics": "Introduction to Business model and types, Lean approach 9 block lean canvas model. Building a Minimum viable product, MVP Validation,Importance of Build - Measure – Learn approach. Activity – Build lean canvas, MVP and Conduct MVP Validation. Case Study- NUOS and Knorish Master Class"
+    },
+    {
+      "n": 5,
+      "title": "Business Planning",
+      "hours": 6,
+      "topics": "Business planning: components of Business plan- Sales plan, People plan and financial plan, Preparing a business plan. Financial Planning: Types of costs, COGS, Break-even, preparing the financial plan using financial template and learning to interpret it. Activity – Business planning templates Case Study- Bodh Gems Master Class"
+    },
+    {
+      "n": 6,
+      "title": "Overview on Go to Market strategies",
+      "hours": 6,
+      "topics": "Introduction to Go to market strategies, start-up branding and its elements, Selecting the Right Channel, creating digital presence, building customer acquisition strategy. Activity- Craft your Brand positioning statement. Case Study- Data Sutram. Master Class"
+    },
+    {
+      "n": 7,
+      "title": "Managing Growth and Funding",
+      "hours": 6,
+      "topics": "Understanding basics of Unit economics, Operating profits, CAC, CLV, ARPU, Churn rate and Burn rate. Exploring Growth strategies and the financial performance. Introduction to Funding strategy, identifying sources of funds: Debt & Equity, Map the Start-up Lifecycle to Funding Options, Build an Investor ready pitch deck. Activity- Developing 3-5yr financial projection & examine unit economics. Craft your Brand positioning statement and build your pitch Deck. Case Study- Torch-1t &100Xvc Master Class"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "• Innovation and Entrepreneurship: Practice and Principles by Peter F Drucker",
+    "• Entrepreneurship: A South-Asian Perspective by D. F. Kuratko and T. V. Rao, CENGAGE, 2016",
+    "• Entrepreneurship by Robert D. Hisrich, Michael P. Peters, Dean A. Shepherd, Sabyasachi Sinha, McGrawHill, 11th Edition, 2020",
+    "• Ries, E. (2011). The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses. Crown Business.",
+    "• Blank, S. G., & Dorf, B. (2012). The Startup Owner's Manual: The Step-by-Step Guide for Building a Great Company. K&S Ranch. ¢ Roy, R. (2017). Indian Entrepreneurship: Theory and Practice. New Delhi: Oxford University Press.",
+    "• Osterwalder, A., & Pigneur, Y. (2010). Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers. John Wiley & Sons."
+  ],
+  "references": [
+    "• Ignite program, wadhwani platform\n• Zero to One: Notes on Startups, or How the Build the Future by Peter Thiel\n• The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses by Eric Ries\n• Entrepreneurship, NPTEL online course By Prof. C Bhaktavatsala Rao NT Madras\n2. Mode of Evaluation:\nFinal Assessment Test— 40 Marks (End-term written examination) Continuous Assessment Test – 60 Marks (100% Ignite Program Assessment- Milestone Deck)\nSI.no Continuous Assessment Component * Weightage Marks",
+    "Idea pitch presentation (Milestone 1) 25% 15",
+    "Lean Canvas submission & MVP presentation 25% 15 (Milestone 2)",
+    "Business plan Submission (Milestone 3) 25% 15",
+    "Pitch Deck Presentation & Viva Voce 25% 15 (Milestone 4)\nTotal 100% 60 *Internal evaluation:\nAssessments take place through Ignite program's Learning Management System (LMS). Students collaborate in venture teams, working on their unique venture ideas across four program milestones. Templates for each milestone are available in the LMS. Weekly classes, blending theoretical learning with hands-on activities, lead to the creation of these milestones. The course concludes with students submitting a final pitch deck for a viva voce presentation."
+  ],
+  "scanned": true
+}

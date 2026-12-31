@@ -1,0 +1,47 @@
+{
+  "code": "BITE201P",
+  "title": "Data Structures and Algorithms Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To develop programming skills to solve problems using fundamental data structures.",
+    "To apply appropriate data structures and algorithms in solving the real-world problems."
+  ],
+  "outcomes": [
+    "Identify the linear data structures for solving real world problems.",
+    "Illustrate and analyse various searching, sorting and hashing techniques.",
+    "Write modular programs on nonlinear data structures and algorithms for solving engineering problems efficiently."
+  ],
+  "experiments": [
+    {
+      "text": "STACK ADT\nImplement Stack and use it to convert Infix to Postfix expression Evaluate Postfix expression\nImplement Towers of Hanoi problem",
+      "hours": 6
+    },
+    {
+      "text": "QUEUE ADT\nImplement Queue and Circular Queue",
+      "hours": 6
+    },
+    {
+      "text": "LIST ADT\nImplement Singly and Doubly Linked Lists\nImplement Circular Singly Linked list\nRepresent a Polynomial as a Linked List and write functions for Polynomial Addition",
+      "hours": 6
+    },
+    {
+      "text": "SORTING AND SEARCHING\nImplement Insertion, Bubble, and Selection sorts Implement Heap, Merge, and Radix sorts Implement Binary and Linear search Construct Hash Table and resolve collisions",
+      "hours": 6
+    },
+    {
+      "text": "TREES AND GRAPHS\nImplement a Binary tree and traverse it in Pre-order, In-order and Post-order\nImplement Binary Search Tree insertion and deletion operations Perform Graph Traversal\nImplement Dijkstra's algorithm",
+      "hours": 6
+    }
+  ],
+  "evaluation": [
+    "Continuous Assessments, Final Assessment Test"
+  ]
+}

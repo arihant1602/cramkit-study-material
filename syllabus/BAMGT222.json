@@ -1,0 +1,116 @@
+{
+  "code": "BAMGT222",
+  "title": "Predictive Analytics for Business Strategy",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "objectives": [
+    "Introduce students to the key concepts, methodologies, and strategic relevance of predictive analytics in business decision-making.",
+    "Equip learners with the capability to design, construct, and validate predictive models using regression, decision trees, clustering, and ensemble methods.",
+    "Facilitate the interpretation and application of predictive insights to address business challenges in areas such as segmentation, forecasting, and risk management."
+  ],
+  "outcomes": [
+    "Explain the fundamental concepts, processes, and business relevance of predictive analytics.",
+    "Prepare and preprocess business datasets by handling missing values, outliers, and feature transformations to ensure model reliability.",
+    "Analyze predictive models using regression, decision trees, and clustering techniques to solve structured and unstructured business problems.",
+    "Analyze descriptive models for business problems",
+    "Evaluate advanced predictive models for strategic decisions."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Predictive Analytics",
+      "hours": 3,
+      "topics": "Overview of predictive analytics and its applications. Understanding the role of data in predictive analytics. Key concepts: supervised vs. unsupervised learning, parametric vs. non-parametric models. Business understanding and defining the problem."
+    },
+    {
+      "n": 2,
+      "title": "Data Understanding and Preparation",
+      "hours": 4,
+      "topics": "Data visualization and summary statistics, Data cleaning and preprocessing, Handling missing values and outliers, Feature creation and variable transformations, Data quality and reliability"
+    },
+    {
+      "n": 3,
+      "title": "Predictive Modeling",
+      "hours": 7,
+      "topics": "Introduction to predictive modeling techniques. Regression, Decision trees, logistic regression, and neural networks. Model assessment and evaluation metrics. Overfitting and regularization techniques. Ensemble methods: bagging, boosting, and random forests."
+    },
+    {
+      "n": 4,
+      "title": "Descriptive Modeling and Segmentation",
+      "hours": 7,
+      "topics": "Clustering algorithms: K-means and Kohonen SOM, Principal component analysis (PCA) and dimensionality reduction, Association rules and itemsets. Interpreting descriptive models and identifying key variables"
+    },
+    {
+      "n": 5,
+      "title": "Advanced Predictive Modeling Techniques",
+      "hours": 7,
+      "topics": "Advanced regression techniques: generalized linear models, generalized additive models. Support vector machines (SVMs) and kernel methods. Random forests and gradient boosting machines. Model selection and hyperparameter tuning."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Explainable AI, Realtime Analytics, Quantum computing, Guest Lecture"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Data Understanding and Preparation",
+      "hours": 3
+    },
+    {
+      "text": "Regression Analysis",
+      "hours": 3
+    },
+    {
+      "text": "Logistic Regression Analysis",
+      "hours": 3
+    },
+    {
+      "text": "Decision Trees",
+      "hours": 3
+    },
+    {
+      "text": "Clustering- K-means",
+      "hours": 3
+    },
+    {
+      "text": "PCA",
+      "hours": 3
+    },
+    {
+      "text": "Association Rule",
+      "hours": 3
+    },
+    {
+      "text": "SVM",
+      "hours": 3
+    },
+    {
+      "text": "Random Forest",
+      "hours": 3
+    },
+    {
+      "text": "Anomaly Detection",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Sebastian Raschka and Vahid Mirjalili, \"Python Machine Learning\", Packt, 2nd Edition, 2017",
+    "Daniel T. Larose and O.P. Wali, \"Data mining and Predictive Analytics\", Wiley, 2nd Edition, 2023"
+  ],
+  "references": [
+    "Binit Patel, \"Machine Learning Using Python - A Practical Guide\", Bluerose Publishers Pvt Ltd, 1st Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar, Course Project"
+  ]
+}

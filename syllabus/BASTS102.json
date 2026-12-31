@@ -1,0 +1,69 @@
+{
+  "code": "BASTS102",
+  "title": "Qualitative and Quantitative Skills Practice II",
+  "credits": 1,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Equip learners with key life skills and problem-solving, while preparing them for career opportunities through training in quantitative aptitude, logical reasoning, verbal ability and resume building."
+  ],
+  "outcomes": [
+    "Apply time management techniques, write professional emails, and prepare well-structured reports to enhance productivity and communication.",
+    "Solve quantitative problems involving time and work, probability, and logical reasoning with accuracy and confidence."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Permutation and Combinations, Probability",
+      "hours": 6,
+      "topics": "Fundamentals of Counting Principle, Computation of Permutations – Computation of Combinations – Circular Permutation and Probability"
+    },
+    {
+      "n": 2,
+      "title": "Time and Work, Logarithms, Progression",
+      "hours": 8,
+      "topics": "Work with different efficiencies - Pipes and Cisterns - Work equivalence - Division of wages - Advanced application problems with complexity in calculation - Logarithms, Arithmetic Progression - Geometric Progression and Harmonic Progression"
+    },
+    {
+      "n": 3,
+      "title": "Logical Reasoning",
+      "hours": 9,
+      "topics": "Coding and decoding - Visual Reasoning – Clocks – Calendars - Direction Sense - Cubes"
+    },
+    {
+      "n": 4,
+      "title": "Number System and Algorithmic Thinking",
+      "hours": 10,
+      "topics": "Power Cycle - Reminder Cycle - Applications of number system- Introduction to Algorithmic Thinking and Problem-solving, thinking with numbers, thinking with visuals and finding the shortest path, Branching and repetitive problems"
+    },
+    {
+      "n": 5,
+      "title": "Verbal Ability",
+      "hours": 7,
+      "topics": "Sentence Correction - Subject Verb agreement – Modifiers – Parallelism - Pronoun Antecedent Agreement - Verb Time sequence – Comparisons – Prepositions - Determiners"
+    },
+    {
+      "n": 6,
+      "title": "Grooming, Impression Management and Personal Interview",
+      "hours": 5,
+      "topics": "Grooming- Dressing Etiquette-Impression Management - Building a Positive Personal Brand - Body Language & Non-Verbal Cues -Types of Interviews – HR Interview, Telephonic Interview, Panel Interview"
+    }
+  ],
+  "textbooks": [
+    "R.S. Aggarwal, \" Quantitative Aptitude for Competitive Examinations\", S. Chand Publishing, ISBN 978-8121924624, Revised Edition, 2024-25",
+    "John Sonmez, \" Soft Skills: The Software Developer’s Life Manual \", Manning Publications, ISBN 978-1617292392, 1st Edition, 2014"
+  ],
+  "references": [
+    "R.S. Aggarwal., \" A Modern Approach to Logical Reasoning \", S. Chand Publishing, ISBN 978-9352833227, 1st Edition, 2018",
+    "Richard Paul & Linda Elder, \" Critical Thinking: Tools for Taking Charge of Your Professional and Personal Life \", Pearson ISBN 978-0132180915, 2nd Edition, 2014"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "code": "BCSE208L",
+  "title": "Data Mining",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To introduce the fundamental processes data warehousing and major issues in data mining.",
+    "To impart the knowledge on various data mining concepts and techniques that can be applied to text mining, web mining etc.",
+    "To develop the knowledge for application of data mining and social impacts of data mining."
+  ],
+  "outcomes": [
+    "Interpret the contribution of data warehousing and data mining to the decision-support systems.",
+    "Construct the data needed for data mining using preprocessing techniques.",
+    "Discover interesting patterns from large amounts of data using Association Rule Mining.",
+    "Extract useful information from the labeled data using various classifiers and Compile unlabeled data into clusters applying various clustering algorithms.",
+    "Demonstrate capacity to perform a self-directed piece of practical work that requires the application of data mining techniques."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Data Warehousing",
+      "hours": 4,
+      "topics": "Introduction to Data warehouse - Data Warehouse models- Data warehouse architecture: Three-tier data warehouse architecture - Data warehouse modeling: Data cube and OLAP – Star and Snowflake Schema."
+    },
+    {
+      "n": 2,
+      "title": "Introduction to Data Mining",
+      "hours": 3,
+      "topics": "Introduction to data mining - Data mining functionalities - Steps in data mining process- Classification of data mining systems - Major issues in data mining."
+    },
+    {
+      "n": 3,
+      "title": "Data Preprocessing",
+      "hours": 3,
+      "topics": "Data Preprocessing: An overview - Data cleaning - Data integration -Data reduction - Data transformation."
+    },
+    {
+      "n": 4,
+      "title": "Frequent Pattern Mining",
+      "hours": 4,
+      "topics": "Frequent Pattern Mining: Basic Concepts and a Road Map - Efficient and scalable frequent item set mining methods: Apriori algorithm, FP-Growth algorithm - Mining frequent item sets using vertical data format."
+    },
+    {
+      "n": 5,
+      "title": "Classification Techniques",
+      "hours": 5,
+      "topics": "General approach to classification - - Bayes classification methods - Model evaluation and selection - Techniques to improve classification accuracy - advanced classification methods: Bayesian belief networks- Lazy learners."
+    },
+    {
+      "n": 6,
+      "title": "Cluster Analysis",
+      "hours": 5,
+      "topics": "Types of data in cluster analysis - Partitioning methods - K Medoid Clustering - Density based methods - Grid based methods - Outlier analysis."
+    },
+    {
+      "n": 7,
+      "title": "Data Mining Trends and Research Frontiers",
+      "hours": 4,
+      "topics": "Overview of Web mining-Temporal and Spatial mining-Other methodologies of data mining: Statistical data mining- Data mining applications."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Jiawei Han and Micheline Kamber, Data Mining: Concepts and Techniques, Morgan Kaufmann Publishers, third edition, 2013."
+  ],
+  "references": [
+    "Parteek Bhatia, Data Mining and Data Warehousing: Principles and Practical Techniques, Cambridge University Press, 2019.",
+    "Pang-Ning Tan, Michael Steinbach, Anuj Karpatne, Vipin Kumar, Introduction to Data Mining, Pearson, 2nd Edition, 2019."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Quizzes, Assignment, Final Assessment Test"
+  ]
+}

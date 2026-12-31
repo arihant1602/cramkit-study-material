@@ -1,0 +1,76 @@
+{
+  "code": "BAHUM114",
+  "title": "Literature Through Films",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To examine the theoretical, cultural, and aesthetic relationships between literary texts and their film adaptations across global and Indian contexts",
+    "To develop critical and analytical skills in interpreting adaptations through frameworks such as fidelity, intertextuality, narratology, and auteur theory",
+    "To explore how film adaptations reinterpret themes of identity, gender, power, and socio-political concerns through visual storytelling"
+  ],
+  "outcomes": [
+    "Analyse major literary works and their cinematic adaptations using key concepts in adaptation studies",
+    "Evaluate how cultural, historical, and ideological contexts shape the transformation of texts into films",
+    "Compare and interpret adaptation strategies across genres—including Shakespearean drama, epics, Indian classics, Gothic, crime, and science fiction films",
+    "Demonstrate informed perspectives on the role of filmmakers (including women directors) in reimagining literature through visual and narrative techniques"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Background",
+      "hours": 7,
+      "topics": "Concepts in adaptation studies: adaptation, appropriation, auteur, infidelity, intertextuality, and novelization - narratology and its relevance to the study of film adaptations - early debates on adaptation in the Western tradition - George Bluestone's seminal contributions and perspectives on literary adaptation - historical and contemporary practices of adaptation in both Western and Indian contexts - contemporary scholarship and evolving theoretical developments in adaptation studies."
+    },
+    {
+      "n": 2,
+      "title": "Adapting Shakespeare in West and East",
+      "hours": 9,
+      "topics": "Laurence Olivier, Orson Welles, Kenneth Branagh's Shakespearean films; experimental interpretations such as Peter Brook's King Lear (1962), Grigori Kozintsev's King Lear (1970); Indian adaptations such as Jayaraaj's Kaliyattam (1997), Vishal Bhardwaj's Maqbool (2004), Dileesh Pothan's Joji (2021)"
+    },
+    {
+      "n": 3,
+      "title": "Adapting the Epic in West and East",
+      "hours": 9,
+      "topics": "Wolfgang Petersen's Troy (2004), based on Homer's Iliad, Robert Zemeckis's Beowulf (2007), based on the epic Beowulf; cinematic adaptations of the Ramayana across Indian languages, including Sampoorna Ramayanam (1958) by K. Somu, Kanchana Sita (1977) by G. Aravindan, Raavan (2010) by Mani Ratnam; cinematic adaptations of the Mahabharata in Indian languages, including Thalapathi (1991) by Mani Ratnam"
+    },
+    {
+      "n": 4,
+      "title": "Film Adaptations of in the Modern Era",
+      "hours": 9,
+      "topics": "Sanjay Leela Bhansali's Devdas (2002), Anurag Kashyap's Dev.D (2009) which are adaptations of Sarat Chandra Chattopadhyay's novel; Mani Ratnam's Ponniyin Selvan I (2022) and II (2023),); Mira Nair's The Namesake (2006), adapted from Jhumpa Lahiri's novel, Deepa Mehta's Midnight's Children (2012), Gnana Rajasekaran's Mogamul (1995), based on Thi Janakiraman's novel"
+    },
+    {
+      "n": 5,
+      "title": "Adapting the Genre",
+      "hours": 9,
+      "topics": "Gothic narratives such as Francis Ford Coppola's (1992) adaptation of Bram Stoker's Dracula; detective such as Sherlock Holmes (2009) by Guy Ritchie, adaptations of Arthur Conan Doyle's Sherlock Holmes stories; science fiction such as Denis Villeneuve's adaptation (2021) of Frank Herbert's Dune"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest Lecture"
+    }
+  ],
+  "textbooks": [
+    "Burnett, Mark Thornton, \"Shakespeare and World Cinema\", Cambridge University Press, 1st Edition, 2013",
+    "Leitch, Thomas, \"Oxford Handbook of Adaptation Studies\", Oxford University Press, 1st Edition, 2017",
+    "Majumdar, Neepa and Ranjani Majumdar, \"A Companion to Indian Cinema\", Wiley Blackwell, 1st Edition, 2022",
+    "Elliott, Kamilla, \"Theorizing Adaption\", Oxford UP, 1st Edition, 2020",
+    "Stam, Robert, \"Literature through film: Realism, magic, and the art of adaptation\", Blackwell, 1st Edition, 2005",
+    "Cartmell, Deborah. (Ed). , \"A Companion to Literature, Film, and Adaptation\", Wiley Blackwell, 1st Edition, 2012"
+  ],
+  "references": [
+    "Pauwels, Heidi R. M., \"Indian Literature and Popular Cinema: Recasting Classics\", Routledge, 1st Edition, 2007",
+    "Grant, Barry Keith. (Ed)., \"Film Genre Reader IV\", Austin University of Texas Press, 1st Edition, 2012",
+    "Kuhn, Annette, \"A Dictionary of Film Studies\", Oxford UP, 1st Edition, 2020",
+    "Hutcheon, Linda, \"A Theory of Adaptation\", Routledge, 1st Edition, 2012"
+  ]
+}

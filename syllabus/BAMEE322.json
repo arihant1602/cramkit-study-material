@@ -1,0 +1,75 @@
+{
+  "code": "BAMEE322",
+  "title": "Industrial Engineering",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To enable students to understand the concepts of productivity, competitiveness, and demand forecasting for effective operational decision-making.",
+    "To provide knowledge on cost estimation, work design, and facility planning for improving efficiency in manufacturing and service systems.",
+    "To develop the ability to analyse and apply project scheduling and cost analysis techniques for optimal resource utilization and profitability."
+  ],
+  "outcomes": [
+    "Explain the principles of competitiveness, productivity, and demand analysis in business operations.",
+    "Apply forecasting techniques and aggregate planning strategies for demand estimation and production planning.",
+    "Analyse cost structures and perform break-even and CVP analysis to support managerial decisions.",
+    "Evaluate work design, measurement, and ergonomic factors to improve efficiency and workplace safety.",
+    "Develop project schedules and perform cost analysis for effective planning and control of industrial projects."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Competitiveness and demand analysis",
+      "hours": 8,
+      "topics": "Competitiveness - Operations strategy - Productivity - Factors affecting productivity - Increasing productivity of resources - Types of productivity measures - Case study. Demand and supply - Elasticity of demand - Demand forecasting - Forecasting techniques - Time series models - Aggregate planning strategies - Mixed strategy - Causal regression - Forecast error."
+    },
+    {
+      "n": 2,
+      "title": "Cost of Production",
+      "hours": 9,
+      "topics": "Cost concepts - Classification of costs - Materials, labour, and overheads - Prime cost - Unit selling price. Production cost - Fixed and variable cost - Break-even analysis - Margin of safety - Angle of incidence - CVP analysis and its applications."
+    },
+    {
+      "n": 3,
+      "title": "Work Design Measurement and Ergonomics",
+      "hours": 8,
+      "topics": "Introduction - Work study - Method study - Recording techniques - Method analysis - Motion study - Work measurement - Predetermined motion time system - Principles of motion economy - Work sampling - Job design - Job rating - Merit rating - Introduction to ergonomics and its industrial applications."
+    },
+    {
+      "n": 4,
+      "title": "Facilities Design",
+      "hours": 9,
+      "topics": "Plant location - Factors influencing location decisions - Evaluation of location alternatives - Facilities layout - Types of layouts - Computer-aided layout design techniques - CRAFT - ALDEP - CORELAP."
+    },
+    {
+      "n": 5,
+      "title": "Project Scheduling and cost analysis",
+      "hours": 9,
+      "topics": "Project life cycle - Work breakdown structure - Planning and scheduling with Gantt charts - Time-cost trade-off - Time value of money - Present and future worth - Cash flow analysis - Economic evaluation of alternatives - Capital budgeting methods - Payback period - Net present value - Rate of return - Profitability index."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Baudin, M., & Netland, T, \"Introduction to manufacturing: An industrial engineering and management perspective\", Routledge, 1st Edition, 2022",
+    "Martand T Telsang, \"Industrial Engineering and Production Management\", S Chand and Company Ltd, 3rd Edition, 2018"
+  ],
+  "references": [
+    "Lee, H. L., Zhang, H., Van Wassenhove, L. N., Sodhi, M. S., Tang, C. S., Kalkanci, B., & Chang, J. A, \"Production and operations management. Production and Operations Management\", Wiley, 7th Edition, 2019",
+    "Brajesh Kumar, Zahid A.Khan, Arshad N. Siddiquee,, \"Principles of Engineering Economics with Applications\", Cambridge University Press, India., 2nd Edition, 2018",
+    "Dan Reid R and Nada R. Sanders, \"Operations Management\", John, Wiley and Sons, 5th Edition, 2012"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Presentation, Course Project, Case Study"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "code": "BMEE405L",
+  "title": "Industrial Automation",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE210L, BMEE210P",
+  "objectives": [
+    "To gain knowledge on the industrial automation process and understand the construction, operation and installation of PLCs.",
+    "To provide the knowledge on interfacing the PLCs and field devices with communication protocols.",
+    "To understand the concepts of DCS and SCADA systems.",
+    "To acquire skills on wireless sensor networks and the industrial networking."
+  ],
+  "outcomes": [
+    "Comprehend the need for industrial process automation.",
+    "Differentiate various types of automation systems and components of automation.",
+    "Illustrate the programmable logic controller and distributed control systems.",
+    "Formulate various types of industrial networking.",
+    "Perform supervisory control and data acquisition.",
+    "Develop simple automation programs for application specific automation."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Industrial Process Automation",
+      "hours": 5,
+      "topics": "Introduction to Industrial Process Automation-Definition of Process-Meaning of Automation and Control-Necessity and Evolution of Automation-Role of Automation in Process Industry- Architecture of Industrial Automation Network-Types of Automation Systems-Role of Information Technology in Process Automation-Process Automation with Smart and Intelligent Instruments-Challenges of Process Automation-Industry 1.0 to Industry 4.0."
+    },
+    {
+      "n": 2,
+      "title": "Programmable Logic Controller (PLC)",
+      "hours": 7,
+      "topics": "Basics of PLC- I/O Devices of PLC-PLC Programming Devices-PLC Selection Criteria- Design and Operation of PLC-Architecture of PLC-Central Control Unit of PLC-Functional Modes of PLC."
+    },
+    {
+      "n": 3,
+      "title": "PLC Programming",
+      "hours": 6,
+      "topics": "PLC Program Structure and Execution-Programming Devices for PLC-PLC Programming Tools-Timer-Counters-Registers-Advanced PLC Functions-PLC Communication-PLC Protocols-Selection and Commissioning of PLC."
+    },
+    {
+      "n": 4,
+      "title": "Distributed Control System (DCS)",
+      "hours": 6,
+      "topics": "Computers in Process Automation-Architecture of Computer-Based Industrial Automation System-Hardware and Software Configuration-Process Automation Network-PC-Based Control Loop-Sampling of Process Data- Distributed Control System-Hardware Units of DCS-Communications in DCS Architecture-Software Packages of DCS-Operation, Monitoring, Control, and Data Acquisition in DCS-Integration of DCS with PLC and SCADA- DCS based Process Control Simulations."
+    },
+    {
+      "n": 5,
+      "title": "Supervisory Control and Data Acquisition (SCADA)",
+      "hours": 6,
+      "topics": "Introduction-SCADA Basics-Different SCADA System Topologies-Evolution of SCADA- SCADA Architecture-Functions of SCADA-Elements of SCADA-SCADA, DCS, and PLC: A Comparison-SCADA Security: Threats, Vulnerabilities, and Consequences-SCADA Standards Organizations-Application Areas of SCADA-SCADA and IIoT SCADA Implementations for Automation Industries."
+    },
+    {
+      "n": 6,
+      "title": "Industrial Networking",
+      "hours": 7,
+      "topics": "Introduction to industrial Networking-Network Devices- Fieldbus-Types- Topology-Benefits- Foundation Fieldbus-Comparison with OSI Model-Medium Access Control (MAC)- PROFIBUS-Communication via PROFIBUS,PROFINET,DP Bus Access-HART: Highway Addressable Remote Transducer-Wireless field bus-WHART-Wireless Sensor Network(WSN) -Introduction-Types-ISM Band-Wireless Standards-Structure of a Node-A Sensor Network Arrangement-Characteristic Features of a WSN-Challenges and Constraints-Integrating WSN in Internet-Topology in Wireless Sensor Networks- Advantages/Disadvantages."
+    },
+    {
+      "n": 7,
+      "title": "Applied Automation",
+      "hours": 6,
+      "topics": "Building Automation, Home Automation, Systems Design & Operation, Automated HVAC systems,Production Automation,Business Automation,Waste Management Automation,Highway System Automation."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Dey, Chanchal, and Sunit Kumar Sen, Industrial automation technologies. CRC Press,",
+    "2020.\nGilchrist, Alasdair. Industrial Internet use-cases. Industry 4.0., Apress, Berkeley, CA, 2016."
+  ],
+  "references": [
+    "Johnson, David. Programmable Controllers for Factory Automation. N.p.: 2020, CRC",
+    "Press.",
+    "Sharma, K. L. S. Overview of industrial process automation, 2016, Elsevier. Mikell P Groover., Automation,Production Systems and Computer- Integrated",
+    "Manufacturing, 2016, Pearson.\nFrank D. Petruzella.,Programmable Logic Controllers, 2019, McGrawHill."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz , FAT"
+  ]
+}

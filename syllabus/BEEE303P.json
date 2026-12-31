@@ -1,0 +1,79 @@
+{
+  "code": "BEEE303P",
+  "title": "Control Systems Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BEEE101L, BEEE101P, BMAT102L",
+  "objectives": [
+    "Develop transfer function and state space models of physical systems.",
+    "Design and implement a PID controller/State feedback controller/ Lag/Lead/Lag-lead compensators."
+  ],
+  "outcomes": [
+    "Design feedback control for meeting system specifications.",
+    "Analyze the stability and response of linear time invariant systems.",
+    "Perform the time and frequency domain analyses of first and second order systems."
+  ],
+  "experiments": [
+    {
+      "text": "Simulation study of block diagram reduction technique"
+    },
+    {
+      "text": "Determination of time domain specifications"
+    },
+    {
+      "text": "Study of first and second order electrical networks"
+    },
+    {
+      "text": "Stability analysis of linear systems"
+    },
+    {
+      "text": "PID controller design using Bode plot"
+    },
+    {
+      "text": "PID controller design using root locus"
+    },
+    {
+      "text": "Compensator design in frequency and time domains"
+    },
+    {
+      "text": "Analysis of controllability and observability properties of a system"
+    },
+    {
+      "text": "Lag compensator design for linear servo motor for speed control application"
+    },
+    {
+      "text": "Pole placement controller design for inverted pendulum"
+    },
+    {
+      "text": "PD controller design for position control of servo plant"
+    },
+    {
+      "text": "Cascade control design for ball and beam system"
+    },
+    {
+      "text": "PID controller design for magnetic levitation system"
+    },
+    {
+      "text": "Determination of transfer function of separately excited DC generator"
+    },
+    {
+      "text": "Identification of transfer function of field-controlled separately excited DC Motor"
+    },
+    {
+      "text": "Controller realization from MATLAB / SIMULINK using Embedded Coder"
+    }
+  ],
+  "textbooks": [
+    "Norman S. Nise, Control System Engineering, 2019, 8th Edition, John Wiley & Sons"
+  ],
+  "evaluation": [
+    "Continuous assessment, FAT"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "code": "BAHUM127",
+  "title": "Reading, Writing, and Cognition",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 43
+  },
+  "objectives": [
+    "To develop an understanding of the cognitive processes involved in reading and writing and their role in comprehension, thinking, and learning",
+    "To cultivate deep, critical, and creative reading practices that enhance higher-order thinking skills such as analysis, interpretation, and problem-solving",
+    "To use writing as a cognitive tool for strengthening metacognition, creativity, and intellectual engagement with texts"
+  ],
+  "outcomes": [
+    "Differentiate between extensive, intensive, and deep reading strategies and apply them appropriately for various academic and real world purposes",
+    "Analyse texts critically and creatively by employing cognitive and metacognitive reading strategies",
+    "Demonstrate improved creative and problem-solving abilities through reading-based cognitive activities and tasks",
+    "Produce reflective, analytical, and creative written texts that show enhanced clarity of thought, organization, and cognitive depth"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of reading and cognitive processes",
+      "hours": 7,
+      "topics": "Reading as a Cognitive act-perception,, attention, memory, and comprehension- Extensive vs. Intensive reading- purposes, strategies, and outcomes- Bottom-Up and Top-Down Processing in Reading- Metacognition in Reading-monitoring understanding and self- regulation-Schema Theory and Background Knowledge- Reading Fluency and Cognitive Load"
+    },
+    {
+      "n": 2,
+      "title": "Deep reading and Deep thinking",
+      "hours": 9,
+      "topics": "What is Deep reading?-slow reading, close reading , and sustained attention- Deep reading as Deep thinking-analysis, inference, and abstraction- Critical Reading Skills-questioning, evaluating, and synthesizing texts- Digital Reading vs. Print reading- cognitive differences and implications-Annotation, Marginalia, and Reflective Reading Practices-reading for meaning vs. Reading for Information"
+    },
+    {
+      "n": 3,
+      "title": "Reading for Creative Thinking",
+      "hours": 9,
+      "topics": "Cognitive Basis of Creativity-divergent and convergent thinking-Reading as Input for Creative Output- Intertextuality and Idea Remixing- Reading Literature, Poetry, and Narratives for Creativity- Perspective-Taking and Empathy Through Reading- Creative Reading activities-retelling, re-imagining alternative endings"
+    },
+    {
+      "n": 4,
+      "title": "Reading for Problem Solving and Higher-Order Thinking",
+      "hours": 9,
+      "topics": "Reading as Problem Representation-identifying issues and constraints-Analytical Reading for Logical Reasoning-Reading Case Studies and Real-World Texts- Inference, Hypothesis Formation, and Evaluation-Reading Across Disciplines for Transfer of Learning-Cognitive strategies for Problem-Solving Texts-mapping, summarising, questioning"
+    },
+    {
+      "n": 5,
+      "title": "Writing for Strengthening Cognition",
+      "hours": 9,
+      "topics": "The Reading-Writing Connection-reciprocal cognitive processes- Writing to Learn vs. Learning to Write-Writing as Thinking-clarification, organization, and meaning-making-Reflective and Metacognitive Writing-journals, learning logs- Creative writing and Cognitive Flexibility-Revisions, Feedback, and Cognitive Growth"
+    }
+  ],
+  "textbooks": [
+    "Wolf, Maryanne, \"Proust and the Squid: The Story and Science of the Reading Brain\", Harper Collins, 1st Edition, 2007",
+    "Flower, Linda, \"Problem-solving strategies for writing\", Harcourt, 3rd Edition, 1989",
+    "Kellogg, Ronald T, \"The Psychology of Writing\", Oxford University Press, 1st Edition, 1994",
+    "Baron, Naomi S, \"How We Read Now: Strategic Choices for Print, Screen, and Audio\", Oxford University Press, 1st Edition, 2015",
+    "Zinsser, William, \"Writing to Learn\", Harper Perennial, 1st Edition, 1988"
+  ],
+  "references": [
+    "Vygotsky, Lev S, \"Thought and Language\", The MIT Press, 2nd Edition, 1986",
+    "Sawyer, R. Keith, \"Explaining Creativity: The Science of Human Innovation\", Oxford University Press, 2nd Edition, 2012",
+    "Emig, Janet, \"The Composing Processes of Twelfth Graders\", Bloomsbury, 1st Edition, 1971",
+    "Paul, Richard & Elder, Linda, \"Critical Thinking: Tools for Taking Charge of Your Learning and Your Life \", Bloomsbury, 2nd Edition, 2006",
+    "Perfetti, Charles A, \"Reading Ability: Lexical Quality to Comprehension\", Routledge, 3rd Edition, 2007",
+    "Birkerts, Sven, \"The Gutenberg Elegies: The Fate of Reading in an Electronic Age\", Faber and Faber, 3rd Edition, 1994",
+    "Graham, Steve and Perin, Dolores, \"Writing Next\", Alliance for Excellent Education, 1st Edition, 2007",
+    "Snow, Catherine, \"Reading for Understanding: Toward an R&D Program in Reading Comprehension\", RAND Corporation, 1st Edition, 2002"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Course Project"
+  ]
+}

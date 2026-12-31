@@ -1,0 +1,130 @@
+{
+  "code": "BMEE205E",
+  "title": "Renewable Energy Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "objectives": [
+    "To help students gain essential knowledge on the importance of various renewable energy sources.",
+    "To familiarize the students with principles of energy conversion for various renewable energy sources.",
+    "To understand the method for assessment of various input energy resources for meeting specific requirements.",
+    "To know limitations in renewable energy conversion techniques.",
+    "To do practical experiments for energy resource performance under different operating conditions."
+  ],
+  "outcomes": [
+    "Outline the current energy scenario and its needs towards the renewable energy sector.",
+    "Demonstrate the various components of solar thermal energy systems.",
+    "Analyse the nuances of solar PV systems to assess their performance.",
+    "Analyse the wind, hydel, ocean and geothermal energy systems to assess their performance.",
+    "Perform the design and analysis of various bio-energy systems.",
+    "Summarize various hybrid energy systems to solve real world problems.",
+    "Conduct experiments, interpret the data, and analyse the performance of various renewable energy systems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Energy Source and its Scenario",
+      "hours": 3,
+      "topics": "Energy chain and common forms of usable energy - Present energy scenario - World and Indian energy status - Introduction to renewable energy resources – Need for Renewable energy sources – Renewable energy potentials – Indian and global renewable energy scenario. Energy Trilemma index of the World Energy Council."
+    },
+    {
+      "n": 2,
+      "title": "Solar Thermal Energy Systems",
+      "hours": 5,
+      "topics": "Introduction to thermal systems and applications - Solar thermal collectors - Flat plate collectors - Evacuated tube collectors - Compound parabolic collectors - Solar air heaters - Solar dryers -solar cookers - solar stills - Solar ponds - Concentrating collectors – Thermal energy storage – Phase change materials."
+    },
+    {
+      "n": 3,
+      "title": "Solar Photovoltaic Systems",
+      "hours": 5,
+      "topics": "Introduction to Solar Energy - Spectral distribution of Solar radiation – Resource assessments -Instruments for measurement of solar radiation - Solar radiation data analysis - Physics of solar cells - Cell and module – third generation solar cells - Manufacturing and fabrication Process– Characteristics of cells and module - Performance parameters – Balance of systems- PV System applications - Stand-alone - Grid connected systems – integrated PV systems – High performance solar cells – Energy storage systems – Battery Analysis."
+    },
+    {
+      "n": 4,
+      "title": "Wind Energy Systems",
+      "hours": 4,
+      "topics": "Fundamentals of wind energy – Resource assessment - measurement of wind energy parameters – types of wind turbines - selection of components - blade materials - power regulation - various methods of control - wind farms - site selection - offshore wind farms - Solar Wind Hybrid energy systems."
+    },
+    {
+      "n": 5,
+      "title": "Hydel, Ocean, Geothermal Energy Systems",
+      "hours": 4,
+      "topics": "Small hydro systems – Introduction – Resource Assessment – Estimation of Power potential – Types – Components – Performance.\nOcean Energy Systems - Introduction - Resource Assessment - Power generation through OTEC systems - Energy through waves and tides – Geothermal energy systems."
+    },
+    {
+      "n": 6,
+      "title": "Bio Energy Systems",
+      "hours": 4,
+      "topics": "Need of Bio Energy - Resource Assessment - Fermentation - Gasification - Pyrolysis – Power generation technique - Biofuels Production."
+    },
+    {
+      "n": 7,
+      "title": "Hybrid Energy Systems",
+      "hours": 3,
+      "topics": "Energy systems for processes and power applications – solar – wind – Biomass hybrid technologies, Solar – Fuel cell hybrid systems – Hydrogen generation technologies."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Solar Radiation measurement by Pyranometer, Pyrheliometer, Albedo meter"
+    },
+    {
+      "text": "I-V curves of a solar PV module for different operating conditions using PV training Kit."
+    },
+    {
+      "text": "Performance characteristics of a Solar liquid flat plate collector"
+    },
+    {
+      "text": "Determination of power curve using Wind Energy Experimental Set up"
+    },
+    {
+      "text": "Performance Variation of Tip speed ratio v/s Cp of Wind Energy Generator using Wind Energy Generator Experimental Set up."
+    },
+    {
+      "text": "Performance of Proton Exchange Fuel Cell by Experimental simulation"
+    },
+    {
+      "text": "Performance estimation of a household Biomass stove using briquette"
+    },
+    {
+      "text": "Evaluation of Property measurements of different biofuels."
+    },
+    {
+      "text": "Simulation of hybrid energy systems using software tools"
+    },
+    {
+      "text": "Performance characteristics of a Solar Air heating systems"
+    },
+    {
+      "text": "Performance characteristics of a Solar stills"
+    },
+    {
+      "text": "Study experiment based on renewable energy sources."
+    }
+  ],
+  "textbooks": [
+    "Fang Lin You, Hong ye, Renewable Energy Systems, 2017, 3rd Edition, Advanced conversion technologies and applications, CRC Press, ISBN: 978-1138077584.",
+    "BH Khan, Non-conventional Energy Sources, 2017, 3rd Edition, Tata- Mc. Graw Hill Publications. ISBN-13:978-0070142763.",
+    "Lab Manual prepared by the Faculty member"
+  ],
+  "references": [
+    "John Andrews, Nick Jelley Energy Science: Principles, technologies and impacts, 2017, Oxford Universities press. ISBN: 978-0198755814.",
+    "Ziyad Salameh, Renewable Energy Systems Design, 2014, 1st Edition, Academic Press, ISBN: 978-0123749918."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT.",
+    "Continuous assessment, FAT, Oral Examination"
+  ]
+}

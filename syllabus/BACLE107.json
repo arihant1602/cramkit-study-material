@@ -1,0 +1,74 @@
+{
+  "code": "BACLE107",
+  "title": "Sustainable Infrastructure Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To familiarize the students with the fundamentals of sustainability and sustainable development goals",
+    "To impart knowledge on the Construction Materials and Techniques used for sustainable construction and to learn the basic concepts of sustainable planning and design",
+    "To provide adequate knowledge about assessment, rating systems and policies for sustainable infrastructure"
+  ],
+  "outcomes": [
+    "Discuss the sustainable development goals and their relevance to Infrastructure",
+    "Identify suitable materials and techniques for sustainable construction",
+    "Prepare suitable sustainable building plan for urban infrastructure",
+    "Apply the assessment methods and analyse the sustainable building rating systems",
+    "Discuss the policies, governance and future directions in sustainable infrastructure"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Sustainable Infrastructure",
+      "hours": 8,
+      "topics": "Introduction to sustainability in infrastructure; Principles of sustainable development; Environmental, social, and economic aspects of sustainability; Sustainable Development Goals (SDGs) and their relevance to infrastructure; Life cycle thinking and sustainability in construction"
+    },
+    {
+      "n": 2,
+      "title": "Sustainable Construction Materials and Techniques",
+      "hours": 9,
+      "topics": "Eco-friendly and recycled construction materials; Low-carbon and energy-efficient building materials; Green building technologies; Waste minimization and management in construction; Case studies on sustainable construction projects"
+    },
+    {
+      "n": 3,
+      "title": "Sustainable Infrastructure Planning and Management",
+      "hours": 9,
+      "topics": "Sustainable design and planning for infrastructure: Smart cities and sustainable urban planning, Building shape and orientation, Heat insulation and building density, Solar protection, Glare protection, Daylight utilization, Noise protection; Façade construction management"
+    },
+    {
+      "n": 4,
+      "title": "Assessment and Rating of Sustainable Infrastructure",
+      "hours": 9,
+      "topics": "Environmental Impact Assessment (EIA) and Social Impact Assessment (SIA); Infrastructure sustainability rating systems: LEED, BREEAM, IGBC, GRIHA, Envision- Carbon Footprint and Energy Performance Assessment; Life Cycle Cost Analysis (LCCA) for sustainable infrastructure; Case studies on sustainable infrastructure rating and assessment"
+    },
+    {
+      "n": 5,
+      "title": "Policy, Governance, and Future Trends in Sustainable Infrastructure",
+      "hours": 8,
+      "topics": "National and international policies for sustainable infrastructure; Role of government, private sector and NGOs in sustainability; Financial aspects: Green financing, Carbon credits, and PPP Models, Net-Zero Infrastructure; AI in sustainability; Future directions in sustainable infrastructure"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Fenner, Richard A., Sykes, Judith, Ainger, Charles, \"Sustainable Infrastructure: Principles into Practice\", Thomas Telford Ltd, 2nd Edition, 2022",
+    "Fenner, Richard A., Sykes, Judith, Ainger, Charles. T London, , \"Sustainable Infrastructure: Principles into Practice\", homas Telford Ltd, 5th Edition, 2022"
+  ],
+  "references": [
+    "Bry Sarte, S, \"Sustainable Infrastructure - The Guide to Green Engineering and Design\", John Wiley and Sons Inc, 1st Edition, 2015",
+    "Pollalis, S. N., Georgoulias, A., Ramos, S., Schodek, D. , \"Infrastructure Sustainability and Design\", Routledge, 1st Edition, 2015",
+    "Kubba, S, \"Handbook of Green Building Design and Construction: LEED, BREEAM, and Green Globes\", Butterworth Heinemann, 2nd Edition, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Group Discussion, Presentaion"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "code": "BITE305L",
+  "title": "Computer Networks",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BITE203L",
+  "objectives": [
+    "To develop an understanding the principles of computer networks.",
+    "To familiarize with OSI model and the functions of layered structure.",
+    "To explain networking protocols, algorithms and design perspectives."
+  ],
+  "outcomes": [
+    "Demonstrate the knowledge of fundamental concepts related to data communication and networks.",
+    "Describe computer transmission media and signaling mechanisms.",
+    "Identify and analyze data link layer error, flow control and MAC issues.",
+    "Develop multiple options for host to network addressing, managing sub networks and internetworking.",
+    "Evaluate communication services and transport protocols."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Networking Principle and Layered Architecture",
+      "hours": 6,
+      "topics": "Data Communications and Networking: A Communications Model – Data Communications – Evolution of network, Requirements, Applications, Network Topology (Line configuration, Data Flow), Protocols and Standards, Network Models (OSI, TCP/IP)"
+    },
+    {
+      "n": 2,
+      "title": "Circuit and Packet Switching",
+      "hours": 7,
+      "topics": "Switched Communications Networks – Circuit Switching – Packet Switching – Comparison of Circuit Switching and Packet Switching – Implementing Network Software, Networking Parameters (Transmission Impairment, Data Rate and Performance)"
+    },
+    {
+      "n": 3,
+      "title": "Data Link Layer",
+      "hours": 8,
+      "topics": "Error Detection and Correction – Hamming Code, CRC, Checksum- Flow control mechanism- Sliding Window Protocol – GoBack – N – Selective Repeat – Multiple access Aloha – Slotted Aloha – CSMA, CSMA/CD – IEEE Standards (IEEE802.3 (Ethernet), IEEE802.11(WLAN)- RFID- Bluetooth Standards"
+    },
+    {
+      "n": 4,
+      "title": "Network Layer",
+      "hours": 8,
+      "topics": "IPV4 Address Space – Notations – Classful Addressing – Classless Addressing – Network Address Translation – IPv6 Address Structure –Ipv4 and IPv6 header format"
+    },
+    {
+      "n": 5,
+      "title": "Routing Protocols",
+      "hours": 6,
+      "topics": "Routing – Link State and Distance Vector Routing Protocols - Implementation- Performance Analysis- Packet Tracer"
+    },
+    {
+      "n": 6,
+      "title": "Transport Layer",
+      "hours": 5,
+      "topics": "TCP and UDP – Congestion Control – Effects of Congestion – Traffic Management – TCP Congestion Control – Congestion Avoidance Mechanisms – Queuing Mechanisms – QoS Parameters"
+    },
+    {
+      "n": 7,
+      "title": "Application Layer",
+      "hours": 3,
+      "topics": "Application layer – Domain Name System – Case Study : FTP - HTTP – SMTP - SNMP"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Behrouz A Forouzan, “Data communication and Networking”, 2017, 5th Edition, McGraw-Hill, 5th Edition."
+  ],
+  "references": [
+    "Andrew S Tanenbaum and David J. Wetherall, “Computer Networks”, 2021, 6th Edition, Pearson Publisher, 2021.",
+    "William Stallings, “Data and Computer Communication”, 10th Edition, 2017, Pearson, United Kingdom."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ]
+}

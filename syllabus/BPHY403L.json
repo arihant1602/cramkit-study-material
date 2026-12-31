@@ -1,0 +1,93 @@
+{
+  "code": "BPHY403L",
+  "title": "Atomic and Nuclear Physics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the foundations of atomic and nuclear structure.",
+    "To gain knowledge about origins of various atomic spectra.",
+    "To know the science of X-rays and their practical applications.",
+    "Gain insight into radioactive nature of materials and energy production through nuclear processes."
+  ],
+  "outcomes": [
+    "Obtain knowledge about the origins of understanding the atoms.",
+    "Gain insights into various models that explained the atomic and nuclear structure.",
+    "Realize the importance of various experiments which led to proper knowledge of atoms and nucleus.",
+    "Employ the knowledge of X-rays in various practical domains.",
+    "Understand the properties of nucleus.",
+    "Realize the fundamentals and applications of radioactivity and nuclear energy."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Atomic Structure",
+      "hours": 7,
+      "topics": "Cathode rays and positive rays (Review) - Determination of electron charge - Structure of atom - Rutherford alpha particle scattering - Atomic spectra of Hydrogen atom - Rydberg constant - Bohr atom model - Atomic excitation - Frank Hertz"
+    },
+    {
+      "n": 2,
+      "title": "Atom Models and Many electron systems",
+      "hours": 6,
+      "topics": "Sommerfeld model - Vector atom model - Quantum numbers – Pauli's exclusion principle - LS and JJ Coupling schemes - Lande g factor - Bohr magneton"
+    },
+    {
+      "n": 3,
+      "title": "Atoms in Electric and Magnetic Fields",
+      "hours": 7,
+      "topics": "Fine structure of spectral lines - Sodium D, Alkali and Helium - Zeeman and Anomalous Zeeman effect - Larmour theorem - Paschen Bach effect - Stark effect - Stern Gerlach experiment"
+    },
+    {
+      "n": 4,
+      "title": "X-Ray Spectroscopy",
+      "hours": 6,
+      "topics": "Nature of X-rays - Discrete and continuous X-ray spectra - Duane and Hunt's Rule - X-Ray Diffraction - Bragg's law - Simple crystal structure determination - X-ray emission spectra - Mosley's law and its applications - Uses of X-rays - Applications: Health and Materials"
+    },
+    {
+      "n": 5,
+      "title": "Properties of Nuclei",
+      "hours": 6,
+      "topics": "Nuclear Structure and composition - Isotopes, Isobars, Isotones - Nuclear Properties - size, mass, charge, spin, magnetic moment - Binding energy"
+    },
+    {
+      "n": 6,
+      "title": "Nuclear Models",
+      "hours": 5,
+      "topics": "Nuclear forces - Nuclear models - Liquid drop Model - Nuclear stability - Absence of electrons inside nucleus - Shell model - Magic Numbers"
+    },
+    {
+      "n": 7,
+      "title": "Radioactivity",
+      "hours": 6,
+      "topics": "Radioactivity - Half life - Qualitative understanding of alpha, beta and gamma decay - Radioactive dating – Applications - Nuclear Medicine - Radiation Dosage - Nuclear Energy Production (Fission and Fusion)"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lecture from industry and R & D organisations"
+    }
+  ],
+  "textbooks": [
+    "Arthur Beiser, Shobit Mahajan, S. Rai Choudhary, Concepts of Modern Physics, 2017, 7th Edition, Tata McGraw Hill, India.",
+    "|. Kaplan, Nuclear Physics, 2012, Narosa Publishing Company, India."
+  ],
+  "references": [
+    "R. Murugeshan and Kiruthiga Sivaprasath, Modern Physics, 2019, 18th Edition, S. Chand Publishing, India.",
+    "S. N. Ghoshal, Nuclear Physics, 2019, S. Chand Publishing, India.",
+    "Raymond A. Serway, Clement J. Mosses, Curt A. Moyer Modern Physics, 2008, 3rd Edition, Brooks Cole.",
+    "K. Gopalakrishnan, Atomic and Nuclear Physics, 2012, 4th Edition, MacMillan,",
+    "India.",
+    "J. B. Rajam, Atomic Physics, 2010, S. Chand Publishing, India. Henry Semat and John Albright, Introduction to Atomic and Nuclear Physics, 1972, 5th Edition, Chapman & Hall."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz and FAT"
+  ],
+  "scanned": true
+}

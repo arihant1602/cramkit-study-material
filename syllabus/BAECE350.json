@@ -1,0 +1,83 @@
+{
+  "code": "BAECE350",
+  "title": "Artificial Intelligence and Data Science",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "Provide foundational knowledge of Artificial Intelligence (AI), Machine Learning (ML), Deep Learning (DL), and Data Science concepts relevant to engineering applications.",
+    "Develop analytical and practical skills to design, implement, evaluate, and optimize machine learning and deep learning models using modern tools.",
+    "Enable students to understand model deployment strategies, ethical considerations, and emerging AI technologies for real-world engineering solutions."
+  ],
+  "outcomes": [
+    "Explain the fundamental concepts of Artificial Intelligence, Machine Learning, Deep Learning, and the Data Science lifecycle in engineering applications.",
+    "Apply machine learning techniques such as classification, regression, and clustering using appropriate evaluation metrics and Python-based tools.",
+    "Analyze deep learning models including ANN, CNN, and RNN for solving image and sequential data problems.",
+    "Assess model validation techniques, optimization strategies, and deployment workflows for implementing AI solutions in real-world scenarios.",
+    "Design and implement an end-to-end AI solution from data preprocessing to deployment while considering ethical, privacy, and emerging AI paradigms."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Artificial Intelligence and Data Science",
+      "hours": 9,
+      "topics": "Significance of AI in engineering applications - Subsets of AI : Machine Learning (ML) and Deep Learning (DL) - Supervised, Unsupervised, and Reinforcement Learning - Data Science : Data lifecycle Data acquisition, Preprocessing, Modeling. Data collection, cleaning, handling missing data, and Exploratory Analysis"
+    },
+    {
+      "n": 2,
+      "title": "Machine Learning Techniques",
+      "hours": 9,
+      "topics": "Classification, regression, and clustering - Model evaluation metrics : Accuracy, Precision, Recall, F1-score, MSE, ROC and AUC. Linear and Polynomial Regression - Classification models : K-Nearest Neighbors (KNN), Decision Tree, and Support Vector Machine (SVM) -K-Means Clustering - Model validation : train-test split and cross-validation - Overfitting issues - Practical approaches in regularization and model Optimization, Hyper parameter tuning. Python programming for ML: NumPy, Pandas, Matplotlib, etc."
+    },
+    {
+      "n": 3,
+      "title": "Deep Learning Algorithms",
+      "hours": 9,
+      "topics": "Artificial Neural Networks (ANN) architecture and working principle - Activation function : ReLU, Sigmoid, and Softmax - Loss functions and optimization techniques - Convolutional Neural Networks (CNN) - Model training, hyperparameter tuning, performance improvement - Recurrent Neural Networks (RNN) for sequential data - Deep CNN concepts and implementation using TensorFlow and Keras ( image classification tasks )"
+    },
+    {
+      "n": 4,
+      "title": "AI Model Deployment",
+      "hours": 9,
+      "topics": "Advanced Learning Paradigms: Random Forest, Ensemble Learning and Transfer Learning Methods, Dimension reduction methods (PCA) - AI model deployment : Model file formats, Flask and Streamlit frameworks - Saving, loading, and versioning of trained machine learning and deep learning models - Introduction to cloud-based AI platforms and basic deployment workflow -Edge AI concepts for on-device intelligence and low-latency processing end-to-end implementation from model building to deployment (Case Study- ECE applications) - Data science: ethics, bias, and fairness - Data privacy principles and regulatory considerations"
+    },
+    {
+      "n": 5,
+      "title": "Emerging Trends in AI",
+      "hours": 7,
+      "topics": "Generative AI : Generative Adversarial Networks (GANs) - generative models, Large Language Models, diffusion models. Explainable AI (XAI): model interpretability, transparency, fairness, bias detection, feature importance methods, SHAP and LIME techniques, ethical AI principles and Responsible AI - Need for Federated Learning - Agentic AI and applications"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary issues",
+      "hours": 2,
+      "topics": "Guest lecture by Industry experts"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "1. Installation and setup of Python ML environment Data preprocessing using Pandas Linear regression on engineering dataset Logistic regression SVM classification and regression Classification using KNN Decision Tree model for signal classification K-Means clustering on communication signals Implementation of ANN using Keras Performance evaluation for binary and multiclass problem using confusion matrix CNN for image classification (custom dataset) Activation function comparison experiment Deployment of ML model using Flask/Streamlit Transfer learning using pre-trained model Speech signal classification using ML IoT sensor data prediction Mini Project - AI solution for real life and engineering problem",
+      "hours": 30
+    }
+  ],
+  "textbooks": [
+    "Stuart Russell and Peter Norvig, \"Artificial Intelligence: A Modern Approach\", Pearson Education, 4th Edition, 2025",
+    "Sebastian Raschka and Vahid Mirjalili, \"Python Machine Learning\", Packt Publishing, 3rd Edition, 2019"
+  ],
+  "references": [
+    "Aurélien Géron, \"Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow\", OReilly Media, 2nd Edition, 2019",
+    "David Foster, \"Generative Deep Learning\", OReilly Media, 2nd Edition, 2023",
+    "François Chollet, \"Deep Learning with Python\", Manning Publications, 2nd Edition, 2021",
+    "Chip Huyen, \"Designing Machine Learning Systems\", OReilly Media, 1st Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Seminar, Course Based Design Project, Course Project, Case Study"
+  ]
+}

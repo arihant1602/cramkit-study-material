@@ -1,0 +1,138 @@
+{
+  "code": "BACHE302",
+  "title": "Computational Methods in Chemical Engineering",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAMAT101",
+  "objectives": [
+    "Develop models for single and simultaneous equations, interpolation, regression, optimization, integration, ordinary differential equations (ODE) and partial differential equations (PDE).",
+    "Solve single and simultaneous equations, optimization, integration, ODE and PDE",
+    "Develop MATLAB® code/use commercial tools to solve single and simultaneous equations, interpolation and regression analysis, optimization problems, integration, ODE and PDE"
+  ],
+  "outcomes": [
+    "Estimate the roots/solution of single/simultaneous equations.",
+    "Apply suitable interpolation, regression method for analyzing data.",
+    "Select suitable optimization method for optimizing a chemical processes.",
+    "Solve integration and ordinary differential equations using suitable computational method.",
+    "Compute partial differential equations using suitable computational method."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Solution for Single and Simultaneous Equations",
+      "hours": 9,
+      "topics": "Mathematical models for solving engineering problems, programming and software; Finding roots of a single equation- Direct methods (bisection, Regula falsi) - Indirect methods (Newton-Raphson, Secant method). Types of matrices and matrix operation rules; Solution for linear system of simultaneous equations Direct methods (Gauss Elimination, Gauss Jordan), Iterative methods (Gauss-Jacobi and Gauss-Seidel); Overview of non-linear system of equations; Solving single and simultaneous equations using commercial software such as MATLAB®, MS-Excel®, Aspen Plus®."
+    },
+    {
+      "n": 2,
+      "title": "Interpolation and Regression Analysis",
+      "hours": 6,
+      "topics": "Newton's divided-difference interpolating polynomial Linear - polynomial - quadratic rules; Lagrange interpolating polynomial - Linear - polynomial Regression. Usage of curve fitting and regression tools in MATLAB®, MS-Excel®."
+    },
+    {
+      "n": 3,
+      "title": "Unconstrained and Constrained Optimization",
+      "hours": 8,
+      "topics": "One-Dimensional unconstrained optimization-Golden section search and Newton's method; Overview on multidimensional unconstrained optimization gradient and non-gradient methods; Constrained optimization Simplex method; Optimization of Chemical Processes using commercial software such as MATLAB®, MS-Excel®, Aspen Plus®."
+    },
+    {
+      "n": 4,
+      "title": "Integration and Ordinary Differential Equations",
+      "hours": 10,
+      "topics": "Newton cotes Integration- Trapezoid method - Simpson's 1/3rd rule and 3/8th rule; Initial Value Problems Euler - Predictor-corrector - Runge-Kutta methods; Boundary Value Problems Shooting method - Central difference method. Solving ordinary differential equations using commercial software such as MATLAB®, MS-Excel®."
+    },
+    {
+      "n": 5,
+      "title": "Partial Differential Equations",
+      "hours": 10,
+      "topics": "Finite difference solutions of elliptic equations method - Liebmann's method - finite difference solutions of parabolic equations Crank-Nicolson and implicit methods - Overview of hyperbolic equations; Case study on solving PDE using MATLAB®, MS-Excel®."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Expert lectures from industry or R&D institutions / Industrial Visits"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Develop the code/apply commercial tools for single equations - closed Methods",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for single equations - Open Methods",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for simultaneous equations-Direct Methods",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for simultaneous equations-Indirect Methods",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for Lagrange interpolation",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for Newton's interpolation",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for regression analysis",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for unconstraint optimization",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for constraint optimization",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for Integration",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for ODE initial value problems - Euler Method",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for ODE initial value problems - Runge-Kutta Method",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for ODE boundary value problems",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for PDE - elliptic equations",
+      "hours": 2
+    },
+    {
+      "text": "Develop the code/apply commercial tools for PDE - parabolic equations",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Chapra S.C and Canale R.P, \"Numerical Methods for Engineers\", McGraw Hill Publications, USA, , 8th Edition, 2021",
+    "Al-Malah, K.I.M., \"MATLAB-based computations of chemical engineering principles\", John Wiley & Sons Inc., USA, 1st Edition, 2025"
+  ],
+  "references": [
+    "Dorfman K.D. and Daoutidis P, \"Numerical Methods with Chemical Engineering Applications\", Cambridge University Press, USA, 1st Edition, 2017",
+    "Jana A.K., \"Chemical Process Modelling and Computer Simulation\", Prentice Hall of India, India, 3rd Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Final Assessment"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "code": "BITE303L",
+  "title": "Operating Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BITE201L, BITE201P",
+  "objectives": [
+    "To understand the Computer System Structure and Operating Systems Structure",
+    "To learn manage multiple tasks that execute at the same time and share resources.",
+    "To have a basic understanding on memory management, I/O devices and operations on files extensively."
+  ],
+  "outcomes": [
+    "Knowledge on Operating systems and its different subsystems in controlling computer hardware.",
+    "Apply principles of process management, CPU scheduling and deadlocks.",
+    "Design the process synchronization and Inter Process Communication.",
+    "Develop memory management schemes.",
+    "Design and manipulate file system."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Elementary concepts",
+      "hours": 6,
+      "topics": "Introduction to Operating Systems - Operating System Operations - Operating System Services- User and Operating System Interface - System Calls- System Services- Operating System Design and Implementation- Operating System Structure- Building and Booting an Operating System"
+    },
+    {
+      "n": 2,
+      "title": "Processes and Threads Management",
+      "hours": 6,
+      "topics": "Process Concept – Process Scheduling – Operations on Processes – Inter-process Communication – IPC in Shared - Memory Systems – IPC in Message - Passing Systems – Threads - Multicore Programming - Multithreading Models -Thread Libraries - Implicit Threading - Threading Issues - Case Study: IPC System in Windows, Linux & Mac OS"
+    },
+    {
+      "n": 3,
+      "title": "CPU Scheduling and Deadlocks",
+      "hours": 7,
+      "topics": "Scheduling Criteria - Scheduling Algorithms – Multiple Processor Scheduling – Real Time CPU Scheduling – Deadlocks - Deadlock Characterization - Methods for Handling Deadlocks - Deadlock Prevention - Deadlock Avoidance - Deadlock Detection - Recovery from Deadlock"
+    },
+    {
+      "n": 4,
+      "title": "Process Synchronization",
+      "hours": 6,
+      "topics": "The Critical Section Problem - Peterson’s Solution – Hardware Support for Synchronization – Mutex Locks – Semaphores – Monitors – Classic Problems of Synchronization - Synchronization within the Kernel - POSIX Synchronization"
+    },
+    {
+      "n": 5,
+      "title": "Memory Management",
+      "hours": 6,
+      "topics": "Contiguous Memory Allocation – Paging – Structure of the Page Table – Segmentation – Paging with segmentation - Demand Paging – Page Replacement – Allocation of Frames – Thrashing - Memory Compression - Allocating Kernel Memory - Case Study: VM implementation in Windows & Solaris"
+    },
+    {
+      "n": 6,
+      "title": "Storage Management",
+      "hours": 6,
+      "topics": "Mass Storage Structure - Disk Scheduling - Error Detection and Correction – Storage Device Management – Swap Space Management - I/O Systems - I/O Hardware - Application I/O Interface - Kernel I/O Subsystem"
+    },
+    {
+      "n": 7,
+      "title": "File System",
+      "hours": 6,
+      "topics": "File Concept – Access Methods – Directory Structure – Protection – Memory Mapped Files – File System Structure - File System Operations - Directory Implementation – Allocation Methods – Free Space Management - Efficiency and Performance - Recovery - Case Study: NTFS, EXT4 & APFS"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Abraham Silberschatz, Greg Gagne and Peter B. Galvin, “Operating System Concepts”,2018, 10th Edition, Wiley."
+  ],
+  "references": [
+    "William Stallings, “Operating Systems – Internals and Design Principles”, 2018, 9th Edition, Pearson Education .",
+    "D. M. Dhamdhere, “Operating Systems: A Concept-Based Approach”, 2017, 3rd Edition, Tata McGraw-Hill.",
+    "Maurice J. Bach, “The Design of the Unix Operating System”, 2015, Pearson Education India."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "code": "BACHY105",
+  "title": "Applied Chemistry",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To enable students to learn fundamental concepts in different branches of chemistry To be well-versed in analytical and computational skills in chemistry To teach practical skills in chemistry and apply knowledge for societal applications"
+  ],
+  "outcomes": [
+    "Apply the concepts of thermodynamics and kinetics",
+    "Use chemical concepts for the advancement of materials in electrical, magnetic, and energy domains",
+    "Demonstrate UV Visible spectroscopic and X- ray diffraction techniques Discuss molecular orbitals and its energies through computational chemistry Apply instrumental, wet-chemical, and computational methods to analyze materials, molecules, and ions"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Chemical thermodynamics and kinetics",
+      "hours": 9,
+      "topics": "Introduction-Terminologies- Zeroth law- First law of thermodynamics – Enthalpy and heat capacity – Applications of first law of thermodynamics – Second law of thermodynamics – Carnot cycle- Third law of thermodynamics – Gibbs Helmholtz equation. Chemical Kinetics – Rate equation – Order of the reaction – Integral rate equations – Half life time of reactions- Molecularity – Collison theory of reaction rate – Effect of temperature and catalysts on reaction rate -Numericals"
+    },
+    {
+      "n": 2,
+      "title": "Energy devices",
+      "hours": 8,
+      "topics": "Electrochemical and electrolytic cells – electrode materials with examples (semi-conductors), classifications of batteries - chemistry of Li ion secondary batteries, Fuel cells: H2-O2 and solid oxide fuel cell (SOFC); Solar cells - photovoltaic cell (silicon based), photoelectrochemical cells and dye-sensitized cells"
+    },
+    {
+      "n": 3,
+      "title": "Functional materials",
+      "hours": 10,
+      "topics": "Electrical materials: Ohm’s law, resistivity, classification - metals, semiconductors (intrinsic & extrinsic - Si), insulators, superconductors. Magnetic materials: para, dia, ferro & anti-ferro magnetism, applications in storage devices. Liquid cooling – types of coolants, thermal conductivity, and applications. Nanomaterials: introduction, top-down and bottom-up approaches for synthesis - bulk vs nano (gold), quantum dots"
+    },
+    {
+      "n": 4,
+      "title": "Spectroscopic and diffraction techniques",
+      "hours": 6,
+      "topics": "Fundamental concepts in spectroscopic and diffraction techniques - Principle, instrumentation and applications of UV-Visible and powder XRD (determination of crystallite size, numericals)"
+    },
+    {
+      "n": 5,
+      "title": "Computational Chemistry Basics to applications",
+      "hours": 10,
+      "topics": "Introduction-Quantum mechanical calculations. Molecular orbital theory: atomic orbitals, molecular orbitals. Orbital interactions- chemical bonding. Potential energy curve/surface, electrostatic potentials, geometry optimization, frequency, reaction mechanism, Application of AI to screen semiconductors"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Thermodynamic functions from EMF measurements: Zn – Cu system. Evaluation of properties enthalpy, entropy and free energy",
+      "hours": 2
+    },
+    {
+      "text": "Determination of reaction rate, order and molecularity - ester hydrolysis (ethylacetate)",
+      "hours": 2
+    },
+    {
+      "text": "Colorimetric estimation of Ni2+ using conventional and smartphone digital-imaging method",
+      "hours": 2
+    },
+    {
+      "text": "Analysis of iron in carbon steel by potentiometry",
+      "hours": 2
+    },
+    {
+      "text": "Preparation of ZnO semiconductor and its characterization",
+      "hours": 2
+    },
+    {
+      "text": "Estimation of sulfate ion in drinking water by the conductivity method",
+      "hours": 2
+    },
+    {
+      "text": "Build atoms and molecules, visualization of atomic orbitals and hybridized orbitals - calculating the orbital contributions",
+      "hours": 2
+    },
+    {
+      "text": "Conformational analysis of cyclohexane and ethane molecules and plotting the potential energy profile",
+      "hours": 2
+    },
+    {
+      "text": "Application of AI to screen semiconductors, materials, drugs - case study",
+      "hours": 2
+    },
+    {
+      "text": "Size-dependent colour variation of Cu2O nanoparticles by spectrophotometer",
+      "hours": 2
+    },
+    {
+      "text": "Laboratory synthesis of hydroxyl apatite and its use for the removal of heavy metals",
+      "hours": 2
+    },
+    {
+      "text": "Challenging experiment related to evaluation of the state of charge of batteries (SOC)",
+      "hours": 2
+    },
+    {
+      "text": "Construction of DSSC and its working",
+      "hours": 2
+    },
+    {
+      "text": "Preparation of Ag metal nanoparticles and their characterization",
+      "hours": 2
+    },
+    {
+      "text": "Colorimetric estimation of Fe2+ using conventional and smartphone digital-imaging method",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Theodore E. Brown, H Eugene, LeMay Bruce E. Bursten, Catherine Murphy, Patrick Woodward, Matthew E. Stoltzfus, \"Chemistry: The Central Science\", Pearson Publishers, 14th Edition, 2017",
+    "Frank Jensen, \"Introduction to computational chemistry \", Wiley, 3rd Edition, 2017",
+    "Arthur Vogel and John Mendham, \"Vogel's Textbook of Quantitative Chemical Analysis\", Pearson Education, 6th Edition, 2009"
+  ],
+  "references": [
+    "A.R West , \"Solid State Chemistry and its Applications\", Wiley, 2nd Edition, 2014 Lawrence S. Brown and Thomas Holme , \"Chemistry for engineering students\", Brooks Cole, 4th Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

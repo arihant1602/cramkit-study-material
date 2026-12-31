@@ -1,0 +1,90 @@
+{
+  "code": "BHUM111L",
+  "title": "Happiness and Well-being",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To describe the meaning and components of happiness and well-being",
+    "To identify positive constructs in happiness and well-being",
+    "To apply positive health model for enhancing individual and global happiness and well-being."
+  ],
+  "outcomes": [
+    "Describe the meaning of happiness, well-being and positive emotions",
+    "Appraise the importance of optimism and hope in healthy functioning",
+    "Acquire an in-depth understanding of flow and meaningfulness in life",
+    "Analyse the importance of character strengths and relationships",
+    "Apply the knowledge to enhance well-being through positive psychology constructs and models",
+    "Improvise Happiness and Well-being at individual and global level"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Well-being",
+      "hours": 7,
+      "topics": "Nature and meaning of Well-being-Theories-Well-being-Desire-Satisfaction- Objective List view-Elements of Well-being –PERMA model of well-being-Well-being across life span -Positive emotions- Structure of emotions and their utility- Broaden and Build Theory of emotions- Applications of Emotional Intelligence"
+    },
+    {
+      "n": 2,
+      "title": "Science of Happiness",
+      "hours": 6,
+      "topics": "Meaning and nature of happiness-Types of happiness-Determinants of happiness- Importance of happiness- Hedonia and Eudaimonia-Authentic Happiness- Neurobiology of happiness-Myths about happiness"
+    },
+    {
+      "n": 3,
+      "title": "Character Strength and Relationships",
+      "hours": 6,
+      "topics": "Character Strength and Virtues- Relationships and their impact on wellbeing- Improving and strengthening relationships-Cultivating meaningful relationships- Role of gratitude-Making gratitude part of life"
+    },
+    {
+      "n": 4,
+      "title": "Flourishing, Flow and Meaning of life",
+      "hours": 6,
+      "topics": "Concept and types of flourishing- Meaning of flow-Achieving Flow-Experiencing Flow-Examining meaning of life-Identifying meaningfulness in life -Benefits of meaning in life-Measuring meaningfulness in life-Search for meaning in life"
+    },
+    {
+      "n": 5,
+      "title": "Optimism, Hope and Healthy functioning",
+      "hours": 6,
+      "topics": "Optimism and hope-Models of optimism- Concept of hope-Enhancing optimism and hope-Differentiating wellbeing and healthy functioning-False optimism versus hope"
+    },
+    {
+      "n": 6,
+      "title": "Well-being through Health Model",
+      "hours": 6,
+      "topics": "Disease Model-Positive Psychology Health Model-Stress, coping, adjustment- PTSD to posttraumatic growth- Concept of resilience- Promoting resilience-Digital wellbeing"
+    },
+    {
+      "n": 7,
+      "title": "Happiness and Subjective Wellbeing across Nations",
+      "hours": 6,
+      "topics": "Happiness Index- Gross national happiness-Global happiness and Well-being policy - Global Action Plan- Sustainable Development Goals -National Policy and programmes- Debunking happiness and wellbeing myths"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest Lectures by Experts"
+    }
+  ],
+  "textbooks": [
+    "Hart Rona (2020). Positive Psychology: The Basics 1st Edition, Routledge C. R. Snyder, Shane J. Lopez, Jennifer Teramoto Pedrotti. (2021) Positive",
+    "Psychology: The Scientific and Practical Explorations of Human Strengths, SAGE Publications India Pvt Ltd"
+  ],
+  "references": [
+    "Gary Wood (2020). The Psychology of Wellbeing, Edition 1. Routledge Huppert & Cooper (2014). Wellbeing: A Complete Reference Guide,",
+    "Interventions and Policies to Enhance Wellbeing, Wiley Kate Hefferon & Ilona Boniwell (2011). Positive Psychology, theory,",
+    "Research and Applications\nMartin E. P. Seligman (2009) Authentic Happiness: Using the New Positive",
+    "Psychology to Realise your Potential for Lasting Fulfilment. Nicholas Brealey Publishing\nGlobal Happiness and Well-being Policy Report https://www.happinesscouncil.org/",
+    "Global Action Plan for Healthy Lives and Well-being for All (WHO) https://www.who.int/initiatives/sdg3-global-action-plan"
+  ],
+  "evaluation": [
+    "CAT, Quiz, Digital Assignments and FAT"
+  ]
+}

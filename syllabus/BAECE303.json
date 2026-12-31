@@ -1,0 +1,112 @@
+{
+  "code": "BAECE303",
+  "title": "Data Communications and Networking",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAECE207",
+  "objectives": [
+    "Impart a basic understanding of network architectures and inter networking devices.",
+    "Enable the application of data transmission techniques and protocols for reliable communication.",
+    "Impart the skills required to configure and optimize network communication using networking tools and protocols."
+  ],
+  "outcomes": [
+    "Illustrate the architecture of network reference models and the functionalities of inter networking devices in data communication systems.",
+    "Interpret error detection techniques, framing methods, data link layer protocols and MAC protocols for reliable data transmission",
+    "Apply IP addressing techniques and routing protocols to configure a network.",
+    "Employ transport and application layer protocols for efficient end-to-end communication.",
+    "Analyze the performance metrics of network topologies and protocols using simulation tools",
+    "Analyze the performance metrics of network topologies and protocols using simulation tools"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Network architecture and inter networking",
+      "hours": 8,
+      "topics": "Data Communication Basics - Components (Sender/Receiver, Medium, Message, Protocol); Network Topologies; Network Types & Architecture- LAN vs. WAN, Network Edge (Access Networks; Layered Models - OSI Model, TCP/IP Model, ARP – Address Resolution Protocol; Internetworking Devices - Repeaters, Hubs, Bridges, Layer 2 Switching - MAC Forwarding Table, Learning Process, Spanning Tree Algorithm, Routers: IP Routing Table."
+    },
+    {
+      "n": 2,
+      "title": "Data Link Layer LLC",
+      "hours": 9,
+      "topics": "Error Detection Techniques: CRC and Checksum – ARQ protocols: stop and wait, Go back N and Selective Repeat – Framing – HDLC."
+    },
+    {
+      "n": 3,
+      "title": "Data Link Layer MAC",
+      "hours": 8,
+      "topics": "Medium Access Control – Random access Protocols – Ethernet (IEEE802.3)- Controlled Access Protocols- Virtual LAN – Wireless LAN (IEEE 802.11)."
+    },
+    {
+      "n": 4,
+      "title": "Network Layer",
+      "hours": 10,
+      "topics": "Internetworking – IPV4- Addressing – Subnetting- VLSM and IPv6 – Routing Protocols- Distance Vector, Link State Routing, AI/ML for Data Networks: Challenges."
+    },
+    {
+      "n": 5,
+      "title": "Transport Layer and Application Layer",
+      "hours": 8,
+      "topics": "Connection oriented and Connectionless Service – User Datagram Protocol – Transmission Control Protocol – Congestion Control. Application Layer Protocols: DNS, SMTP and HTTP."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Industry Expert Guest Lectures"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Simulation and performance analysis (in terms of PDR, delay) of different network topologies, Internetworking Devices, and mechanisms.",
+      "hours": 4
+    },
+    {
+      "text": "Analyze the spanning tree algorithm by varying the priority, cost among the switches and LAN.",
+      "hours": 4
+    },
+    {
+      "text": "Study and analyze the Router Configuration, IP Packet Routing process using Static Routing table.",
+      "hours": 4
+    },
+    {
+      "text": "Design and implement Subnetting (VLSM) using Network Simulator.",
+      "hours": 4
+    },
+    {
+      "text": "Implementation of various routing algorithms to compute the shortest path.",
+      "hours": 2
+    },
+    {
+      "text": "Analyzing the impact on Link Failures on performance metrics and How Dynamic Routing: Distance Vector (RIP) and Link State Routing (OSPF) improves the Network performance",
+      "hours": 4
+    },
+    {
+      "text": "Any programming language to use Socket APIs to build basic Client / Server Application",
+      "hours": 4
+    },
+    {
+      "text": "Analyze TCP Congestion Control Mechanism and Plot the Congestion Window",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Alberto Leon-Garcia , \"Communication Networks\", Tata McGraw Hill USA, 2nd Edition, 2019",
+    "Behrouz A. Forouzan , \"Data Communications and Networking \", Tata McGraw Hill USA, 5th Edition, 2022"
+  ],
+  "references": [
+    "Dimitri P. Bertsekas & Robert Gallager , \"Data Networks\", Prentice Hall USA, 2nd Edition, 2013",
+    "W. Stallings , \"Data and Computer Communications\", Pearson Prentice Hall USA, 10th Edition, 2017",
+    "Behrouz A. Forouzan , \", Data Communications and Networking\", Tata McGraw Hill USA, 5th Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar"
+  ]
+}

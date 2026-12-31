@@ -1,0 +1,90 @@
+{
+  "code": "BMAT205L",
+  "title": "Discrete Mathematics and Graph Theory",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To address the challenges of the relevance of lattice theoryand algebraic structures to computer science and engineering problems.",
+    "To use Counting techniques, in particular recurrence relations to computer science problems.",
+    "To understand the concepts of graph theory and related algorithm concepts."
+  ],
+  "outcomes": [
+    "Learn proof techniques and concepts of inference theory",
+    "Use algebraic structures in applications",
+    "Counting techniques in engineering problems.",
+    "Use lattice and Boolean algebra properties in Digital circuits.",
+    "Solve Science and Engineering problems using Graph theory."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Mathematical Logic",
+      "hours": 7,
+      "topics": "Statements and Notation-Connectives–Tautologies-Equivalence - Implications–Normal forms - The Theory of Inference for the Statement Calculus - Predicate Calculus - Inference Theory of the Predicate Calculus"
+    },
+    {
+      "n": 2,
+      "title": "Algebraic Structures",
+      "hours": 6,
+      "topics": "Semigroups and Monoids - Groups – Subgroups – Lagrange’s Theorem Homomorphism – Properties-Group Codes."
+    },
+    {
+      "n": 3,
+      "title": "Counting Techniques",
+      "hours": 6,
+      "topics": "Basics of counting - Pigeonhole principle - Permutations and combinations - Inclusion-exclusion principle - Recurrence relations - Solving recurrence relations - Generating functions-Solution to recurrence relations."
+    },
+    {
+      "n": 4,
+      "title": "Lattices and Boolean algebra",
+      "hours": 6,
+      "topics": "Partially Ordered Relations -Lattices as Posets – Hasse Digram – Properties of Lattices – Boolean algebra-Properties of Boolean Algebra-Boolean functions."
+    },
+    {
+      "n": 5,
+      "title": "Fundamentals of Graphs",
+      "hours": 6,
+      "topics": "Basic Concepts of Graph Theory – Planar and Complete graph - Matrix representation of Graphs – Graph Isomorphism – Connectivity–Cut sets-Euler and Hamilton Paths–Shortest Path algorithms"
+    },
+    {
+      "n": 6,
+      "title": "Trees, Fundamental circuits, Cut sets",
+      "hours": 6,
+      "topics": "Trees – properties of trees – distance and centres in tree – Spanning trees – Spanning tree algorithms- Tree traversals- Fundamental circuits and cut-sets"
+    },
+    {
+      "n": 7,
+      "title": "Graph colouring, covering, Partitioning",
+      "hours": 6,
+      "topics": "Bipartite graphs - Chromatic number – Chromatic partitioning – Chromatic polynomial - matching – Covering– Four Colour problem."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Discrete Mathematical Structures with Applications to Computer Science, J .P. Trembley and R. Manohar, Tata McGraw Hill-35th reprint, 2017.",
+    "Graph theory with application to Engineering and Computer Science, NarasingDeo, Prentice Hall India 2016."
+  ],
+  "references": [
+    "Discrete Mathematics and its applications, Kenneth H. Rosen, 8th Edition, Tata McGraw Hill, 2019.",
+    "Discrete Mathematical Structures, Kolman, R.C.Busby and S.C.Ross, 6th Edition, PHI, 2018.",
+    "Discrete Mathematics, Richard Johnsonbaugh, 8th Edition, Prentice Hall, 2017.",
+    "Discrete Mathematics, S. Lipschutz and M. Lipson, McGraw Hill Education (India) 2017.",
+    "Elements of Discrete Mathematics–A Computer Oriented Approach, C.L.Liu, Tata McGraw\nHill, Special Indian Edition, 2017.",
+    "Introduction to Graph Theory, D. B. West, 3rd Edition, Prentice-Hall, Englewood Cliffs, NJ, 2015."
+  ],
+  "evaluation": [
+    "CAT, Quizzes, Digital Assignments, FAT"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "code": "BCSE206L",
+  "title": "Foundations of Data Science",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide fundamental knowledge on data science with querying and analytics required for the field of data science.",
+    "To understand the process of handling heterogeneous data, pre-process and visualize them for better understanding.",
+    "To gain the fundamental knowledge on data science tools and gain basic skill set to solve real-time data science problems."
+  ],
+  "outcomes": [
+    "Ability to obtain fundamental knowledge on data science.",
+    "Demonstrate proficiency in data analytics.",
+    "Apply advanced tools to work on dimensionality reduction and mathematical operations.",
+    "Handle various types of data and visualize them using through programming for knowledge representation.",
+    "Demonstrate numerous open source data science tools to solve real-world problems through industrial case studies."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Data Science Context",
+      "hours": 5,
+      "topics": "Need for Data Science – What is Data Science - Data Science Process – Business Intelligence and Data Science – Prerequisites for a Data Scientist – Tools and Skills required."
+    },
+    {
+      "n": 2,
+      "title": "Databases for Data Science",
+      "hours": 7,
+      "topics": "Structured Query Language (SQL): Basic Statistics, Data Munging, Filtering, Joins, Aggregation, Window Functions, Ordered Data, preparing No-SQL: Document Databases, Wide-column Databases and Graphical Databases."
+    },
+    {
+      "n": 3,
+      "title": "Data Science Methodology",
+      "hours": 8,
+      "topics": "Analytics for Data Science – Examples of Data Analytics – Data Analytics Lifecycle: Data Discovery, Data Preparation, Model Planning, Model Building, Communicate Results."
+    },
+    {
+      "n": 4,
+      "title": "Data Analytics on Text",
+      "hours": 7,
+      "topics": "Major Text Mining Areas – Information Retrieval – Data Mining – Natural Language Processing NLP) – Text analytics tasks: Cleaning and Parsing, Searching, Retrieval, Text Mining, Part-of-Speech Tagging, Stemming, Text Analytics Pipeline. NLP: Major components of NLP, stages of NLP, and NLP applications."
+    },
+    {
+      "n": 5,
+      "title": "Platform for Data Science",
+      "hours": 6,
+      "topics": "Python for Data Science –Python Libraries – Data Frame Manipulation with numpy and pandas – Exploration Data Analysis – Time Series Dataset – Clustering with Python – Dimensionality Reduction. Python integrated Development Environments (IDE) for Data Science."
+    },
+    {
+      "n": 6,
+      "title": "GNU Octave for Mathematical Operations",
+      "hours": 6,
+      "topics": "Handling Vectors and Matrices: Multiplication, Transpose, Random Matrix creation, Eigen Vectors and Eigen Values, Determinants. Arithmetic Operations – Set Operations – Plotting Data."
+    },
+    {
+      "n": 7,
+      "title": "Tableau",
+      "hours": 4,
+      "topics": "Tableau Introduction – Dimensions, Measures, Descriptive Statistics, Basic Charts, Dashboard Design Principles, Special Chart Types, Integrate Tableau with Google Sheets."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Sanjeev Wagh, Manisha Bhende, Anuradha Thakare, ‘Fundamentals of Data Science, CRC Press, 1st Edition, 2022."
+  ],
+  "references": [
+    "Avrim Blum, John Hopcroft, Ravindran Kannan, “Foundations of Data Science”, Cambridge University Press, First Edition, 2020.",
+    "Joel Grus, “Data Science from Scratch: First Principles with Python”, O’Reilly Media, 1st Edition, 2015.",
+    "Ani Adhikari and John DeNero, ‘Computational and Inferential Thinking: The Foundations of Data Science’, GitBook, 2019."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Quizzes, Assignment, Final Assessment Test"
+  ]
+}

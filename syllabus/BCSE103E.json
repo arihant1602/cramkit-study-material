@@ -1,0 +1,104 @@
+{
+  "code": "BCSE103E",
+  "title": "Computer Programming : Java",
+  "credits": 3,
+  "weekly": {
+    "lecture": 1,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lecture": 15,
+    "lab": 60
+  },
+  "objectives": [
+    "To introduce the core language features of Java and understand the fundamentals of Object -Oriented programming in Java.",
+    "To develop the ability of using Java to solve real world problems."
+  ],
+  "outcomes": [
+    "Understand basic programming constructs; realize the fundamentals of Object Orientated Programming in Java; apply inheritance and interface concepts for enhancing code reusability.",
+    "Realize the exception handling mechanism; process data within files and use the data structures in the collection framework for solving real world problems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Java Basics",
+      "hours": 2,
+      "topics": "OOP Paradigm - Features of Java Language - JVM - Bytecode - Java program structure — Basic programming constructs - data types - variables – Java naming conventions — operators."
+    },
+    {
+      "n": 2,
+      "title": "Looping Constructs and Arrays",
+      "hours": 2,
+      "topics": "Control and looping constructs - Arrays – one dimensional and multi-dimensional — enhanced for loop – Strings - Wrapper classes."
+    },
+    {
+      "n": 3,
+      "title": "Classes and Objects",
+      "hours": 2,
+      "topics": "Class Fundamentals – Access and non-access specifiers - Declaring objects and assigning object reference variables – array of objects – constructors and destructors – usage of “this” and “static” keywords."
+    },
+    {
+      "n": 4,
+      "title": "Inheritance and Polymorphism",
+      "hours": 3,
+      "topics": "Inheritance – types – use of “super” – final keyword - Polymorphism – Overloading and Overriding - abstract class – Interfaces."
+    },
+    {
+      "n": 5,
+      "title": "Packages and Exception Handling",
+      "hours": 2,
+      "topics": "Packages: Creating and Accessing - Sub packages.\nException Handling - Types of Exception - Control Flow in Exceptions - Use of try, catch, finally, throw, throws in Exception Handling - User defined exceptions."
+    },
+    {
+      "n": 6,
+      "title": "I/O Streams and Files",
+      "hours": 2,
+      "topics": "Java I/O streams – FileInputStream & FileOutputStream – FileReader & FileWriter- DataInputStream & DataOutputStream – BufferedinputStream & BufferedOutputStream — PrintOutputStream - Serialization and Deserialization."
+    },
+    {
+      "n": 7,
+      "title": "Collection Framework",
+      "hours": 2,
+      "topics": "Generic classes and methods - Collection framework: List and Map."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Programs using sequential and branching structures."
+    },
+    {
+      "text": "Experiment the use of looping, arrays and strings."
+    },
+    {
+      "text": "Demonstrate basic Object-Oriented programming elements."
+    },
+    {
+      "text": "Experiment the use of inheritance, polymorphism and abstract classes."
+    },
+    {
+      "text": "Designing packages and demonstrate exception handling."
+    },
+    {
+      "text": "Demonstrate the use of I/O streams, file handling and serialization."
+    },
+    {
+      "text": "Program to discover application of collections."
+    }
+  ],
+  "textbooks": [
+    "Y. Daniel Liang, “Introduction to Java programming” - comprehensive version-11th Edition, Pearson publisher, 2017.",
+    "Marc Loy, Patrick Niemeyer and Daniel Leuck, Learning Java, O'Reilly Media, Inc., 5th Edition, 2020."
+  ],
+  "references": [
+    "Herbert Schildt The Complete Reference -Java, Tata McGraw-Hill publisher, 10th , Edition, 2017.",
+    "Cay Horstmann,’Big Java”, 4th edition, John Wiley & Sons publisher, 5th edition, 2015",
+    "E.Balagurusamy, “Programming with Java”, Tata McGraw-Hill publishers, 6th edition, 2019",
+    "Dhruti Shah, 100+ Solutions in Java: A Hands-On Introduction to Programming in Java, BPB Publications, 1st Edition, 2020."
+  ],
+  "evaluation": [
+    "No separate evaluation for theory component.",
+    "Continuous assessments and FAT"
+  ],
+  "scanned": true
+}

@@ -1,0 +1,87 @@
+{
+  "code": "BCSE408L",
+  "title": "Cloud Computing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the fundamental of cloud computing and the virtual machine",
+    "To gain knowledge of the various cloud service and deployment models",
+    "To understand cloud management and cloud security concept"
+  ],
+  "outcomes": [
+    "Design and develop cloud application and deploy it.",
+    "Evaluate the various cloud services and deployment models in the infrastructure",
+    "Apply the various cloud security concepts for application development",
+    "Design and manage cloud services with cloud simulation and various cloud platforms.",
+    "Design and develop Al and loT applications in the cloud environment"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 5,
+      "topics": "Cloud Computing definition - Evolution of Cloud Computing - Benefits and challenges of cloud computing – Cloud services – Cloud deployment – Cloud architecture —NIST architecture - Business models."
+    },
+    {
+      "n": 2,
+      "title": "Virtualization",
+      "hours": 6,
+      "topics": "Introduction to Virtual Machine (VM) - basics of Virtualization - Types of Virtualizations - Desktop Virtualization – Application Virtualization - Server Virtualization - Storage Virtualization- OS level Virtualization —Virtualization for cloud computing – Software-defined data Center (SDDC)."
+    },
+    {
+      "n": 3,
+      "title": "Public Cloud",
+      "hours": 7,
+      "topics": "Public cloud benefits – Challenges – public cloud services – AWS – compute — storage —network services —Google cloud service (GCP) - compute – storage - network – Cloud Al services – Multitenant - case study."
+    },
+    {
+      "n": 4,
+      "title": "Private Cloud",
+      "hours": 7,
+      "topics": "Private cloud benefits – challenges – private cloud services – VM migration – cloud provisioning – managing private cloud - OpenStack architecture – components — OpenStack installation —Google private cloud services - case study."
+    },
+    {
+      "n": 5,
+      "title": "Cloud Management & Security",
+      "hours": 6,
+      "topics": "Data center —cloud management – resource management - automation —benefits of automation - Infrastructure security – network security – host level security."
+    },
+    {
+      "n": 6,
+      "title": "Security Principles",
+      "hours": 6,
+      "topics": "Cloud security overview – CIA triads - Threats – risk management - computer security incident response team (CSIRT)-cloud security design principles - cloud security standards: privacy, confidentiality, and integrity —cloud security policy — service level agreement (SLA)"
+    },
+    {
+      "n": 7,
+      "title": "Cloud Application development",
+      "hours": 6,
+      "topics": "Tools for cloud development – simulators – cloudsim - develop an application and deploy in public cloud services – deploy Al application in the cloud – loT cloud services – cloud security services."
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Hemanand D, Chembian W T, VallemRanadheer Reddy, Cloud Computing: Cloud Concepts; Methodology, Network Architecture, 2021."
+  ],
+  "references": [
+    "Stephen Baron, AWS: The Complete Beginner's Guide to Mastering Amazon Web Services, 2020.",
+    "Shaun Hummel, Cloud Computing: Architecture Fundamentals for Cloud Systems, 2017.",
+    "Chris Dotson, Practical Cloud Security: A Guide for Secure Design and Deployment, 2019"
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ],
+  "scanned": true
+}

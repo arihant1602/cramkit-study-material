@@ -1,0 +1,128 @@
+{
+  "code": "BMEE408E",
+  "title": "Additive Manufacturing",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BMEE306L, BMEE306P",
+  "objectives": [
+    "To impart the knowledge on additive manufacturing fundamentals and various 3D printing technologies.",
+    "To familiarize the concept of preprocessing and post processing methods for the additive manufacturing.",
+    "To explore the various 3D printing tools for components."
+  ],
+  "outcomes": [
+    "Demonstrate the concepts, capabilities and limitations of additive technologies.",
+    "Develop 3D components using various software and 3D printing tools.",
+    "Construct customized extrusion-based 3D printers for specific choice of applications.",
+    "Explore the capabilities and design freedom provided by 3D printing technologies.",
+    "Recognize the post processing concept for additive Manufacturing."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Additive Manufacturing",
+      "hours": 6,
+      "topics": "Additive Manufacturing Terminologies – Concepts of Layer Manufacturing – Additive Manufacturing Vs Subtractive Manufacturing – Custom, Batch and Mass Production Scenarios – Role of AM in Product Development – Applications of AM in Automotive, Aerospace and Bio-medical."
+    },
+    {
+      "n": 2,
+      "title": "Planning for Additive Manufacturing",
+      "hours": 6,
+      "topics": "3D Model Data Creation, Concept of Reverse Engineering, Data collection, Modeling for printing – File Formats: STL, OBJ, AMF, 3MF, CLI – STL file Errors, Correction and Printability Analysis – Optimization of Part Orientation and Support Structure Generation - Types of Supports – Slicing Parameters – Tool Path Generation."
+    },
+    {
+      "n": 3,
+      "title": "Additive Manufacturing Technologies",
+      "hours": 6,
+      "topics": "Extrusion Based Technologies – FDM, Stereolithography and other Photo polymerization based Technologies – SLA & DLP, Laser Sintering – SLS & DMLS, Laser and Electron Beam Powder Bed Fusion Technologies – SLM&EBM, Wire and Powder based Direct Energy Deposition Technologies – Material Jetting – Binder Jetting – Hybrid AM Processes."
+    },
+    {
+      "n": 4,
+      "title": "Post-Processing for Additive Manufacturing",
+      "hours": 6,
+      "topics": "Support Structure Removal – Surface Texture Improvement – Surface Treatments – Polymer & Metal ,Heat Treatment – HIP & Residual Stress Relieving, UV Curing – Cleaning & de-powdering – Machining – Surface Coating & Infiltration."
+    },
+    {
+      "n": 5,
+      "title": "Design for Additive Manufacturing",
+      "hours": 6,
+      "topics": "General Guidelines – Exploring Unique Capabilities and Design Freedom – Complex Geometries – Customized Geometries – Part Consolidation – Tooling Design – Design Guidelines for Printing Polymer parts, Metal parts, Ceramic and Sand mould – Functionality based DFAM – Case Studies."
+    },
+    {
+      "n": 6,
+      "title": "AM Simulation and Characterization Techniques",
+      "hours": 7,
+      "topics": "Traditional analysis – Microstructural Analysis – Parameter Optimization – Failure Detection – Wetting Behaviour – Balling Effect – Stress Analysis – Melt Pool Life – Heat transfer phenomena – Defects analysis."
+    },
+    {
+      "n": 7,
+      "title": "Materials for AM",
+      "hours": 6,
+      "topics": "Selection of candidate materials for Additive Manufacturing, Nature of Polymers for AM environment , Am thermoplastics and thermosetting polymers, Types of Polymerizations at 3D printing environment, Properties of Polymers based on FDM, SLA/DLP, and SLS, Degradation of Polymers after printing, Metal and Ceramic Powders for AM, Composites, Functionally Graded Materials (FGM’s) for 3D printing."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "3D CAD model creation by Reverse Engineering."
+    },
+    {
+      "text": "Printing and dimensional evaluation of simple part with one material / one colour – FDM."
+    },
+    {
+      "text": "Printing and dimensional evaluation of simple part with two material / two colour – FDM."
+    },
+    {
+      "text": "Printing and dimensional evaluation of simple part by SLS."
+    },
+    {
+      "text": "Printing and evaluation of simple part by SLA/DLP."
+    },
+    {
+      "text": "Evaluation of print orientation (x, y, z) effects on ASTM standard Tensile Test specimen using FDM"
+    },
+    {
+      "text": "Evaluation of print orientation (x, y, z) effects on ASTM standard Tensile Test specimen using SLS"
+    },
+    {
+      "text": "Evaluation of print orientation (x, y, z) effects on ASTM standard Tensile Test specimen using SLA"
+    },
+    {
+      "text": "Comparing the surface quality of the parts printed at different print orientation using FDM."
+    },
+    {
+      "text": "Finding optimum depth to diameter ratio to print holes using FDM."
+    },
+    {
+      "text": "Finding optimum width to length ratio to print square beams using FDM."
+    },
+    {
+      "text": "Demo on SLM."
+    }
+  ],
+  "textbooks": [
+    "Andreas Gebhardt, Jan-Steffen Hötter, Additive Manufacturing: 3D Printing for Prototyping and Manufacturing, 2016, Hanser Publishers, Munich.",
+    "Olaf Diegel, Axel Nordin, Damien Motte, A Practical Guide to Design for Additive Manufacturing, 2020, Springer Nature Singapore Pte Ltd.",
+    "C P Paul , A N Jinoop, Additive Manufacturing – Pricniples, technologies and Applications, 2021, Mc Graw Hill Publication.",
+    "Lab Manual prepared by course faculty members"
+  ],
+  "references": [
+    "Ben Redwood, Filemon Schöffer, Brian Garret, The 3D Printing Handbook, 2017, 3D Hubs.",
+    "Srivatsan, T. S., Sudarshan, T. S, Additive manufacturing: innovations, advances, and applications, 2016, CRC Press."
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz, FAT, Lab",
+    "Continuous assessment, FAT, Oral examination and others"
+  ]
+}

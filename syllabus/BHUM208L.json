@@ -1,0 +1,85 @@
+{
+  "code": "BHUM208L",
+  "title": "Economics of Strategy",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To create awareness about the importance of strategic thinking among students",
+    "To understand the need for being competitive in all aspects of business",
+    "To familiarize the students with modern industrial organization with business strategyperspective"
+  ],
+  "outcomes": [
+    "Describe and apply elasticity of demand.",
+    "Apply the Economies of scale and scope concepts.",
+    "Interpret and apply the vertical integration concepts.",
+    "Explain and apply diversification.",
+    "Analyze and explain the market structures.",
+    "Critically evaluate entry and exit decisions."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Economic Concepts For Strategy",
+      "hours": 7,
+      "topics": "Demand, Elasticity and Revenue, Total Revenue and Marginal Revenue, Costs and Cost Functions - Fixed and Variable Costs, Theory of the firm, Game Theory - Normal and Extensive Games, Economic Costs and Profitability."
+    },
+    {
+      "n": 2,
+      "title": "Production and Cost Behavior",
+      "hours": 6,
+      "topics": "Economies and Diseconomies of Scale and Economies of Scope – Sources, Indivisibilities, and the Spreading of Fixed Costs, The Learning Curve, Learning and Organization"
+    },
+    {
+      "n": 3,
+      "title": "The Economics of Transaction Costs",
+      "hours": 6,
+      "topics": "The Vertical Boundaries of Firm, Make Vs Buy Decisions, Contracts, Transactions Cost, Asset Specificity, Rents and Quasi-Rents, The Holdup Problem."
+    },
+    {
+      "n": 4,
+      "title": "Diversification",
+      "hours": 6,
+      "topics": "Diversification - Reasons for Diversification, Costs of Diversification, Performance of Diversified Firms, Mergers and Acquisition- Benefits."
+    },
+    {
+      "n": 5,
+      "title": "Market Structure",
+      "hours": 6,
+      "topics": "Market Structure and Competition, Measuring Market Structure, Monopoly, Monopolistic and Oligopoly Market Structures - Cournot and Bertrand Models, Market Structure and Performance"
+    },
+    {
+      "n": 6,
+      "title": "Industry Analysis",
+      "hours": 6,
+      "topics": "Five - Forces Analysis - Application of Five - Forces, Entry and Exit Decisions, Barriers to Entry, Entry - Deterring Strategies, Exit- Promoting Strategies."
+    },
+    {
+      "n": 7,
+      "title": "Strategic Positioning",
+      "hours": 6,
+      "topics": "Competitive Advantage and Value Creation - Value Creation Vs Value Redistribution, Cost and Benefit Advantage, Broad Coverage versus Focus Strategy."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "David Dranove, David Besanko, Mark Shanley and Scott Schaeffer (2017), Economics of Strategy. Wiley, 7th Edition."
+  ],
+  "references": [
+    "Paul Belleflamme and Martin Peitz (2015), Industrial Organization: Markets and Strategies. Cambridge University Press, 2nd Edition.",
+    "Don E Waldman and Elizabeth J Jensen (2019) Industrial Organization: Theory and Practice. Routledge, 5th Edition."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT"
+  ]
+}

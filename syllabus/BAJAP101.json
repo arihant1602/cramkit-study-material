@@ -1,0 +1,86 @@
+{
+  "code": "BAJAP101",
+  "title": "Japanese Level I",
+  "credits": 2,
+  "weekly": {
+    "lecture": 1,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 15,
+    "lab": 15
+  },
+  "objectives": [
+    "To build foundational proficiency in Japanese with direct alignment to JLPT N5 standards.",
+    "To develop the four core language skills—reading, writing, listening and speaking.",
+    "To enable learners to understand and use essential everyday expressions, basic grammar patterns and kanji required for JLPT N5 as well as to understand Japanese culture, etiquette and real-life situational usage."
+  ],
+  "outcomes": [
+    "Read and write Hiragana, Katakana, and 100 essential JLPT N5 Kanji.",
+    "Recognize and use minimum 300 JLPT N5 target vocabulary words.",
+    "Introduce themselves, ask/answer simple questions, describe routines and speak about familiar topics as well as understand and apply basic Japanese grammar structures (JLPT N5).",
+    "Understand Japanese culture and etiquette."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Japanese Writing Systems, Pronunciation & Basic Expressions",
+      "hours": 3,
+      "topics": "Introduction to Hiragana, Katakana, Kanji and basic rules of Japanese phonetics. Reading and writing Hiragana, Katakana and Kanji. 60 related vocabularies and 25 Kanjis. Introduction to Japanese numerals."
+    },
+    {
+      "n": 2,
+      "title": "Self-Introduction, Personal Details and Basic Grammar Pattern aligned with JLPT N5",
+      "hours": 3,
+      "topics": "Daily greetings. Talking about name, nationality, age, occupation, language abilities. Asking simple questions. Basic grammar pattern focusing on noun sentences, question formation and particles. 60 related vocabularies and 25 Kanjis. Reading short passages with vocabulary support."
+    },
+    {
+      "n": 3,
+      "title": "Family, Food, Counting, Everyday Actions and Grammar Pattern aligned with JLPT N5",
+      "hours": 3,
+      "topics": "Talk about family and family members. Giving compliments to people. Counting of persons as well as non-living things. 60 related vocabularies and 20 Kanjis. Reading short passages with vocabulary support."
+    },
+    {
+      "n": 4,
+      "title": "Favorite food, hobby and use of adjectives. Basic Grammar Pattern aligned with JLPT N5",
+      "hours": 3,
+      "topics": "Talk about favourite foods and dishes. Talk about breakfast, lunch, dinner. Placing order in restaurant. Reading the menu. Talk about hobbies, things you do on your day off, say whether or not you can go out with your friend. 60 related vocabularies and 20 Kanjis. Reading short passages with vocabulary and Kanji support."
+    },
+    {
+      "n": 5,
+      "title": "Time, week days, month, year and daily routine. Home, Location Words, Invitations. Grammar Pattern",
+      "hours": 3,
+      "topics": "aligned with JLPT N5\nTalk about daily routine, plans in the week, month or year, your schedule. Talk about home/rooms, furniture, appliances. Inviting friends, accepting/declining invitations. To read signboards. 60 related vocabularies and 10 Kanjis. Reading short passages with vocabulary and Kanji support."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Reading (paragraph writing)"
+    },
+    {
+      "text": "Writing (sentence writing)"
+    },
+    {
+      "text": "Listening (slow & natural speed conversations)"
+    },
+    {
+      "text": "Comprehension (Q&A based on paragraph)"
+    },
+    {
+      "text": "Role play (dialogues, monologues)"
+    }
+  ],
+  "textbooks": [
+    "The Japan Foundation (2017), Marugoto Japanese Language and Culture Starter A1 Coursebook For Communicative Language Activities, New Delhi: Goyal Publishers (9788183078054)"
+  ],
+  "references": [
+    "The Japan Foundation (2017), Marugoto Japanese Language and Culture Starter A1 Coursebook For Communicative Language Competences, New Delhi: Goyal Publishers (9788183078047)",
+    "Kanazawa, Yuto, et al (1 August 2020), Learn Japanese Book for Begginers: Learn Practical & Conversational Japanese, Hiragana & Katakana; 2 (Japanese Learning, Travel, and Culture) [Second edition], India: Jpinsiders Yuto Kanazawa. ISBN-10: 1735412546",
+    "Ameya, Patki (2 April 2020), Japanese Kana Script Practice Book Volume 1 Hiragana [First edition], India: Daiichi Japanese Language Solutions. ISBN-10: 8194562902"
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT / Project / Seminar / group discussion / field work (include only those that are relevant to the course. Use ‘,’ to separate the evaluations. Eg. CAT, Quiz and FAT",
+    "Continuous assessment / FAT / Oral examination and others"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "code": "BITE401L",
+  "title": "Network and Information Security",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BITE305L, BITE305P",
+  "objectives": [
+    "To introduce principles of network and information security",
+    "To develop workable knowledge on various cryptographic algorithms",
+    "To analyse Web and Internet security protocols."
+  ],
+  "outcomes": [
+    "Understand the security principles and mechanisms.",
+    "Analyze and evaluate cryptographic primitives",
+    "Evaluate security issues in web applications",
+    "Design and develop security solutions.",
+    "Understand Web security concepts and information security mechanisms."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Network Security Concepts",
+      "hours": 7,
+      "topics": "Challenges of Network Security - OSI Security Architecture - Security Attacks - Security Services - Model for Network Security – Security Standards – Cryptography - Classical Encryption Techniques - Substitution Techniques - Transposition Techniques – Block Ciphers - Traditional Block Cipher Structure – DES – AES – Triple DES - Stream Ciphers."
+    },
+    {
+      "n": 2,
+      "title": "Public Key Cryptography",
+      "hours": 6,
+      "topics": "Need and Principles of Public Key Cryptosystems - RSA Algorithm - El Gamal Cryptographic System - Elliptic Curve Cryptography - Public Key Distribution and Management - Diffie-Hellman Key Exchange."
+    },
+    {
+      "n": 3,
+      "title": "Cryptographic Hash Functions",
+      "hours": 6,
+      "topics": "Applications of Cryptographic Hash Functions - Security Requirements for Cryptographic Hash Functions - Hash Functions Based on Cipher Block Chaining - Secure Hash Algorithm (SHA) – SHA3."
+    },
+    {
+      "n": 4,
+      "title": "MAC & Digital Signatures",
+      "hours": 6,
+      "topics": "Message Authentication Requirements - Security of MACs - MACs Based on Hash Functions: HMAC - MACs Based on Block Ciphers: DAA and CMAC - Authenticated Encryption: Key Wrapping - Pseudorandom Number Generation using Hash Functions and MACs - Digital Signatures"
+    },
+    {
+      "n": 5,
+      "title": "User Authentication",
+      "hours": 6,
+      "topics": "Remote user authentication - symmetric and asymmetric encryptions for user authentications - Kerberos, identity management & verification."
+    },
+    {
+      "n": 6,
+      "title": "Wireless Network Security",
+      "hours": 6,
+      "topics": "Wireless Network Threats - Wireless Security Measures - IEEE 802.11i Wireless LAN Security - Wireless Intrusion Detection and Prevention - Wireless Network Positioning and Secure Gateways."
+    },
+    {
+      "n": 7,
+      "title": "Web Security",
+      "hours": 6,
+      "topics": "Web Security Considerations - Web Security Threats - Web Traffic Security Approaches - Transport Layer Security – HTTPS - Secure Shell (SSH) - Email Threats - Electronic Mail Security - IP Security - Internet Key Exchange"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "William Stallings, “Cryptography and Network Security- Principles and Practice”, 2020, 8th Edition, Pearson Publishers.",
+    "Michael E Whitman and Herbert J Mattord, “Principles of Information Security”, 2017, 6th Edition, Course Technology Inc."
+  ],
+  "references": [
+    "Jason Andress, “Foundations of Information Security: A Straightforward Introduction”,2019, 1st Edition, No Starch Press.",
+    "Charles P. Pfleeger, Shari Lawrence Pfleeger and Jonathan Margulies, “Security in Computing”, 2015, 5th Edition, Pearson Publishers."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ]
+}

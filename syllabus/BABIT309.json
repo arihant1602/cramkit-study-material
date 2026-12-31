@@ -1,0 +1,114 @@
+{
+  "code": "BABIT309",
+  "title": "Pharmacoinformatics and Pharmacovigilance",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Outline the drug discovery and development process",
+    "Understand emerging strategies and tools of computer-aided drug design",
+    "Illustrate the principles of chemo informatics in drug discovery and understand drug safetyrelated to drug development and use"
+  ],
+  "outcomes": [
+    "Provide deeper understanding of drug discovery process",
+    "Understand the workflow in structure-based drug design",
+    "Understand the fundamental issues and challenges of machine learning",
+    "Identify opportunities for healthcare informatics interventions",
+    "Identify drug safety and regulation"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Drug Discovery",
+      "hours": 9,
+      "topics": "Drug discovery process; Target identification, Target validation, Hit identification and lead discovery; Lead optimization; Precise medicine; Clinical testing and beyond"
+    },
+    {
+      "n": 2,
+      "title": "Data Types and Resources",
+      "hours": 9,
+      "topics": "Chemical compounds - SDF format, InChI and InChI key format, SMILES and SMART formats, Fingerprint format; Other descriptors; Similarity measures; Data resources – Toxicity related database, Drug safety database."
+    },
+    {
+      "n": 3,
+      "title": "Target Identification and Validation",
+      "hours": 8,
+      "topics": "Target identification predictions; Gene prioritization methods; Machine learning and knowledge graphs indrug discovery; Data, Data mining and natural language processing for information extraction."
+    },
+    {
+      "n": 4,
+      "title": "Hit Discovery and Lean Optimization",
+      "hours": 9,
+      "topics": "Chemical space; Screening methods, High-throughput screening, Computer aided drug discovery, Virtual screening; Candidate learning algorithms – Naï ve Bayes, k-nearest neighbors, Support vector machine; Lead optimization, Applications of machine learning in lead optimization; Assessing ADMET and biological activities properties; Matched molecular pairs."
+    },
+    {
+      "n": 5,
+      "title": "Evaluating safety and Toxicity",
+      "hours": 8,
+      "topics": "In silico nonclinical drug safety; Machine learning approaches to toxicity prediction, k- nearest neighbors, Logistic regression; Pharmacovigilance and drug safety; Data sources; Disproportionality analysis."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Contemporary Topics"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Introduction to databases, webservers, tools used in chemo-informatics.",
+      "hours": 3
+    },
+    {
+      "text": "Introduction to data file types, formatting, retrieval, and processing",
+      "hours": 3
+    },
+    {
+      "text": "Drug target identification using public databases and tools like DrugBank, DisGeNET, and STRING",
+      "hours": 3
+    },
+    {
+      "text": "Molecular fingerprint generation, similarity search, and identification of compounds.",
+      "hours": 3
+    },
+    {
+      "text": "Virtual screening of compounds against a drug target of target disease.",
+      "hours": 3
+    },
+    {
+      "text": "Evaluation of Drug likeness and ADMET properties, and other toxicity analysis",
+      "hours": 3
+    },
+    {
+      "text": "Introduction of AI/ML in pharmacoinformatics and pharmacovigilance",
+      "hours": 3
+    },
+    {
+      "text": "Machine Learning for Drug Activity Classification",
+      "hours": 3
+    },
+    {
+      "text": "QSAR model development using WEKA or Python ML libraries.",
+      "hours": 3
+    },
+    {
+      "text": "Pharmacovigilance signal detection: Conduct a disproportionality analysis\n(e.g., reporting odds ratio, PRR) using simulated or public datasets to detect adverse drug reactions using vigibase data.\n30",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Ashenden SK,, \"The Era of Artificial Intelligence, Machine Learning, and Data Science in the Pharmaceutical Industry \", Academic Press, An imprint of Elsevier, London, UK., 1st Edition, 2021"
+  ],
+  "references": [
+    "Wager K A, Lee, F W, & Glaser J P, \"Health care information systems: A practical approach for health care management\", Wiley Brand, San Francisco, California, USA., 4th Edition, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

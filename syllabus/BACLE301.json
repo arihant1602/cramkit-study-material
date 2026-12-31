@@ -1,0 +1,76 @@
+{
+  "code": "BACLE301",
+  "title": "Construction Materials and Techniques",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To understand the composition, properties, classification, and testing of conventional construction materials used in civil engineering.",
+    "To inculcate knowledge of modern and advanced construction materials and their applications in sustainable construction.",
+    "To enable learners to apply construction techniques and equipment effectively for different construction types and special engineering works."
+  ],
+  "outcomes": [
+    "Explain the properties of common construction materials. (BL-2)",
+    "Compare and evaluate the characteristics, uses, and testing procedures of metals and timber for structural and architectural applications. (BL-3)",
+    "Select suitable materials and methods for sustainable and modern construction practices. (BL-3)",
+    "Apply appropriate construction methods, materials, and equipment for various building components and structural systems. (BL-3)",
+    "Demonstrate the use of advanced construction for modern infrastructure development. (BL-4)"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Basic Construction Materials",
+      "hours": 9,
+      "topics": "Stones: Sources, properties, and tests; Cement: Manufacturing process, chemical composition, physical properties, types, and tests; Aggregates: Classification, properties, and tests; Bricks: Manufacturing process, properties, classification, and tests; Water: pH value and limitations for construction purposes."
+    },
+    {
+      "n": 2,
+      "title": "Metals and Timber",
+      "hours": 9,
+      "topics": "Ferrous Metals - Classification; Iron and steel – manufacturing process and applications, Tests - Various forms of steel sections; Non-Ferrous Metals- Aluminium and copper – properties and applications; Timber- Structure and classification, Defects, Seasoning, Properties and tests, Timber products and their applications."
+    },
+    {
+      "n": 3,
+      "title": "Modern Construction Materials",
+      "hours": 9,
+      "topics": "Glass, Rubber and Neoprene, Ceramics, Fibre Reinforced Materials, Polymers, Bituminous Materials, Composite Materials, Mineral and Chemical Admixtures - Types, properties, testing methods, and applications."
+    },
+    {
+      "n": 4,
+      "title": "Building Components and Equipment",
+      "hours": 8,
+      "topics": "Foundations, Masonry Construction, Concrete construction, Floors and Roofs, Lintels, Arches and Staircases, Waterproofing, Formwork and Scaffolding, Plastering and Pointing- Construction equipment’s."
+    },
+    {
+      "n": 5,
+      "title": "Advanced Construction Techniques",
+      "hours": 8,
+      "topics": "Tunnelling, Piling Techniques, Diaphragm Wall Construction, Steel construction, Precast Concrete Systems, Modular Construction, Pavements- Techniques and Equipment’s."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Edward Allen, Joseph Iano., \"Fundamental Building Materials\", John Wiley and Sons Inc USA, 6th Edition, 2014",
+    "Irvine, J. , \"Advanced Construction Techniques\", California Rocketry USA, 1st Edition, 2023",
+    "Varghese, P. C. , \"Building Construction\", Prentice Hall India, 2nd Edition, 2016"
+  ],
+  "references": [
+    "Varghese, P. C., \"Building Materials\", PHI Learning Pvt Ltd New Delhi, 2nd Edition, 2015",
+    "Duggal, S. K., \"Building Materials\", Taylor and Francis UK, 1st Edition, 2017",
+    "Mehta, M. L., Scarborough, W., Armpriest, D., \"Building Construction: Principles, Materials, and Systems \", Pearson London, 3rd Edition, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Course Project, Case Study"
+  ]
+}

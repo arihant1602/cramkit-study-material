@@ -1,0 +1,72 @@
+{
+  "code": "BAMGT211",
+  "title": "Negotiation and Selling: Tactics and Practice",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Introduce students to the foundational concepts, types, and stages of negotiation.",
+    "Equip students with advanced strategies and practical skills for successful negotiation and selling in varied contexts.",
+    "Foster professional and ethical negotiation practices, emphasizing relationship-building and long-term value creation."
+  ],
+  "outcomes": [
+    "Explain the definition, types, and elements of negotiation.",
+    "Apply negotiation strategies to manage emotions, conflicts, and resolve deadlocks.",
+    "Analyze negotiation practices in business, considering ethics, legal boundaries, and relationship dynamics.",
+    "Analyze core selling processes, techniques, and digital tools.",
+    "Evaluate persuasive selling strategies, and adapt to contemporary professional selling environments."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Negotiation",
+      "hours": 9,
+      "topics": "Definition and scope of negotiation - Types of negotiation: distributive vs. integrative - Key elements of negotiation - Stages of Negotiation Process - Common Negotiation Styles - BATNA (Best Alternative to a Negotiated Agreement) - Zone of Possible Agreement (ZOPA)"
+    },
+    {
+      "n": 2,
+      "title": "Advanced Negotiation Strategies and Tactics",
+      "hours": 7,
+      "topics": "Planning and Preparation for Negotiation - Distributive vs Integrative Negotiations - Emotions and Conflicts Management during negotiations - Negotiations Deadlocks and Impasses"
+    },
+    {
+      "n": 3,
+      "title": "Applied Negotiation and Professional Development",
+      "hours": 9,
+      "topics": "Negotiations in Professional Context (Business and Commercial negotiations) - Ethics in negotiation - Power dynamics and long-term relationship building - Legal boundaries in practice - Change management via negotiation - Post negotiation evaluation and learning."
+    },
+    {
+      "n": 4,
+      "title": "Fundamentals of Selling",
+      "hours": 9,
+      "topics": "Introduction to selling and its importance in business and society - Types of Selling - Essential qualities of Sales Person - Sales Process - Relationship building and trust creation through core communication skills - Basics of social selling (LinkedIn, digital tools)"
+    },
+    {
+      "n": 5,
+      "title": "Advanced Selling Strategies and Techniques",
+      "hours": 9,
+      "topics": "Persuasion Techniques and Influential Strategies - Handling objections and turning them into opportunities - SPIN methodology - Managing longer selling cycles and multiple decision makers (DMU concept) - Sales forecasting and planning - Territory, time, and route management for efficient selling"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Guest Lecture, Recent Trends"
+    }
+  ],
+  "textbooks": [
+    "Roy J. Lewicki, \"Negotiation\", McGraw Hill, 9th Edition, 2023"
+  ],
+  "references": [
+    "Tim Castle, \"Art of Negotiation\", Atlantic Publishers and Distributors, 1st Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Group Discussion"
+  ]
+}

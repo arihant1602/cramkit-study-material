@@ -1,0 +1,125 @@
+{
+  "code": "BACSE202",
+  "title": "Database Systems",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To familiarize with database concepts and entity relationship modeling.",
+    "To impart knowledge on relational database design, normalization, physical database design, query optimization and distributed databases.",
+    "To equip with the strategies for handling transactions, concurrency control and database recovery."
+  ],
+  "outcomes": [
+    "Understand the role of database management systems in organizations and design relational data models and their operations.",
+    "Analyze and apply indexing structures for efficient data access and query optimization.",
+    "Gain insight into transaction management, concurrency control, and recovery mechanisms in databases.",
+    "Demonstrate the knowledge on distributed databases and NoSQL databases.",
+    "Apply database design principles to create scalable and maintainable data models for real-world systems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Database Systems and Data Models",
+      "hours": 7,
+      "topics": "Introduction to database systems - Characteristics of database approach - Advantages of using DBMS approach - Actors on the scene - Classification of DBMS - Data Models - Schemas and Instances - Three-Schema Architecture - Database System Environment - Introduction to relational, semi structured, graph, vector, time series, distributed and unstructured databases - Relational model concepts: characteristics of relations - Relational model constraints and relational database schemas: domain constraints - key constraints and constraints on null values - entity integrity, referential integrity, and foreign Keys - dealing with constraint violations."
+    },
+    {
+      "n": 2,
+      "title": "ER Modeling and Relational Database Design",
+      "hours": 10,
+      "topics": "Entity Relationship Model: Types of attributes, relationship types and sets, roles, structural constraints, weak entity -Mapping ER model to a relational schema - Extended ER Model: generalization - specialization – aggregations Guidelines for relational schema - Functional dependencies: inference rules, equivalence, and minimal cover - axioms on functional dependencies - Normalization: first, second and third normal forms - boyce codd normal form, multi-valued dependency and fourth normal form - join dependency and fifth normal form."
+    },
+    {
+      "n": 3,
+      "title": "Physical Database Design and Query Processing",
+      "hours": 9,
+      "topics": "File structures: operations on files - files of unordered and ordered records - hashing techniques: static and dynamic - indexing: single level indexing, multi-level indexing, dynamic multilevel indexing - B+ tree indexing – LSM trees and its variants - Relational Algebra: operators - translating SQL queries into relational algebra - Tuple Relational Calculus - Query Optimization: query trees and heuristic optimization of query trees."
+    },
+    {
+      "n": 4,
+      "title": "Transaction Processing, Concurrency Control and Database Recovery",
+      "hours": 10,
+      "topics": "Introduction to transaction processing and concepts: ACID properties of transactions, transaction states - serial and serializable schedules - schedules based on recoverability - schedules based on serializability - conflict serializabilty - concurrent transactions – need of concurrency control - Concurrency control techniques: two phase locking techniques – guaranteeing serializability by two-phase locking – dealing with deadlock and starvation – concurrency control based on timestamp ordering: timestamp ordering algorithm – granularity of data items and multiple granularity locking - Recovery Concepts: categorization of recovery algorithms - recovery based on deferred update and immediate update."
+    },
+    {
+      "n": 5,
+      "title": "Distributed and NOSQL Databases",
+      "hours": 7,
+      "topics": "Distributed Database: introduction - architectures - data fragmentation, replication, and allocation techniques - transaction management, concurrency control and recovery - query processing and optimization - NoSQL Databases: introduction - characteristics of NoSQL Systems, CAP theorem, ACID vs BASE properties, NoSQL modeling techniques - aggregate data models, distribution models, map reduce, types of NoSQL databases: key-value databases, document based databases, column based databases and graph databases."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Design an ER / EER diagram for any real-world data requirements (E.g.: Bank Database) using any suitable drawing tool.",
+      "hours": 2
+    },
+    {
+      "text": "Translate the ER diagram into the corresponding relational databases.",
+      "hours": 2
+    },
+    {
+      "text": "Apply the Normalization concept and normalize the given table into 1NF, 2NF and 3NF.",
+      "hours": 2
+    },
+    {
+      "text": "Populate the relational database with real world Customer and Transaction data (refer to Kaggle or any open data sources for real world datasets) using Data Manipulation Languages. Use Data Control Language and Transaction Control Language commands.",
+      "hours": 2
+    },
+    {
+      "text": "Apply retrieval of data using operators, functions like arithmetic, comparison, logical and like Operators.",
+      "hours": 2
+    },
+    {
+      "text": "Apply the single row functions and group functions on the normalized tables.",
+      "hours": 2
+    },
+    {
+      "text": "Retrieve the data from the relational database using sub queries, Joins and Views.",
+      "hours": 4
+    },
+    {
+      "text": "Use features of PL/SQL like control structures, conditional statements, user defined functions and procedures, cursors and triggers to retrieve or modify data.",
+      "hours": 6
+    },
+    {
+      "text": "Interface the database with Front Ends using ODBC and JDBC. Perform the retrieval and DML operations from the Front End.",
+      "hours": 2
+    },
+    {
+      "text": "Implementation of database creation, deletion, insertion, updation, view and retrieval of documents in a NoSQL database environment. Implement a scale in / scale out operation on NoSQL database.",
+      "hours": 2
+    },
+    {
+      "text": "Implementation of database replication, backup and restore of files in a NoSQL database environment. Demonstrate how data is shared in NoSQL environment.",
+      "hours": 2
+    },
+    {
+      "text": "Create and configure cloud resources, then perform CRUD operations. Integrate the database with a sample application to demonstrate real-world usage.",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "R. Elmasri and S. B. Navathe, \"Fundamentals of Database Systems\", Pearson India Education, 7th Edition, 2021"
+  ],
+  "references": [
+    "A. Silberschatz, H. F. Korth and S. Sudarshan, \"Database System Concepts\", McGraw Hill India, 7th Edition, 2021",
+    "Mark L. Gillenson and Pradeep Singh, \"Fundamentals of Database Management Systems - An Indian Adaptation\", Wiley, India, 3rd Edition, 2025",
+    "M. Tamer Özsu , Patrick Valduriez, \"Principles of Distributed Database Systems\", Springer Nature, 4th Edition, 2020",
+    "Gerardus Blokdyk, \"NoSQL Databases A Complete Guide\", 5STARCooks, 1st Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

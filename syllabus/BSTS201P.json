@@ -1,0 +1,86 @@
+{
+  "code": "BSTS201P",
+  "title": "Qualitative Skills Practice I",
+  "credits": 1.5,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 3
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To enhance the logical reasoning skills of students and improve problem-solving abilities",
+    "To strengthen the ability of solving quantitative aptitude problems",
+    "To enrich the verbal ability of the students for academic purposes"
+  ],
+  "outcomes": [
+    "Become experts in solving problems of quantitative Aptitude",
+    "Learn to defend and critique concepts of logical reasoning",
+    "Integrate and display verbal ability effectively"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Lessons on excellence",
+      "hours": 2,
+      "topics": "Skill introspection - Skill acquisition - consistent practice"
+    },
+    {
+      "n": 2,
+      "title": "Thinking Skill",
+      "hours": 6,
+      "topics": "• Problem Solving\n• Critical Thinking\n• Lateral Thinking\nRebus puzzles, and word-link builder questions"
+    },
+    {
+      "n": 3,
+      "title": "Logical Reasoning",
+      "hours": 6,
+      "topics": "¢ Coding and Decoding\n• Series ¢ Analogy\n• Odd Man Out ¢ Visual Reasoning"
+    },
+    {
+      "n": 4,
+      "title": "Sudoku puzzles",
+      "hours": 3,
+      "topics": "Solving introductory to moderate level sudoku puzzles to boost logical thinking and comfort with numbers"
+    },
+    {
+      "n": 5,
+      "title": "Attention to detail",
+      "hours": 3,
+      "topics": "Picture and word driven Qs to develop attention to detail as a skill"
+    },
+    {
+      "n": 6,
+      "title": "Quantitative Aptitude",
+      "hours": 14,
+      "topics": "Speed Maths ¢ Addition and Subtraction of bigger numbers\n• Square and square roots\n• Cubes and cube roots ¢ Vedic maths techniques\n• Multiplication Shortcuts\n• Multiplication of 3 and higher digit numbers\n• Simplifications\n• Comparing fractions\n• Shortcuts to find HCF and LCM\n• Divisibility tests shortcuts\nAlgebra and functions"
+    },
+    {
+      "n": 7,
+      "title": "Verbal Ability",
+      "hours": 6,
+      "topics": "Grammar challenge\nA practice paper with sentence based and passage-based questions on grammar discussed - Nouns and Pronouns, Verbs, Subject-Verb Agreement, Pronoun- Antecedent Agreement, Punctuations\nVerbal reasoning"
+    },
+    {
+      "n": 8,
+      "title": "Recruitment Essentials",
+      "hours": 5,
+      "topics": "Looking at an engineering career through the prism of an effective resume ¢ Importance of a resume - the footprint of a person's career achievements ¢ Designing an effective resume\n• An effective resume vs. a poor resume\n• Skills you must build starting today the requisite?\n• How does one build skills\nImpression Management\nGetting it right for the interview:\n• Grooming, dressing ¢ Body Language and other non-verbal signs ¢ Displaying the right behaviour"
+    }
+  ],
+  "textbooks": [
+    "SMART. (2018). Place Mentor 1% (Ed.). Chennai: Oxford University Press.",
+    "Aggarwal R.S. (2017). Quantitative Aptitude for Competitive Examinations 3 (Ed.). New Delhi: S. Chand Publishing.",
+    "FACE. (2016). Aptipedia Aptitude Encyclopedia 1% (Ed.). New Delhi: Wiley Publications.",
+    "ETHNUS. (2016). Aptimithra, 1t (Ed.) Bangalore: McGraw-Hill Education Pwvt.Ltd."
+  ],
+  "references": [
+    "Sharma Arun. (2016). Quantitative Aptitude, 7\"(Ed.). Noida: McGraw Hill Education Pvt. Ltd."
+  ],
+  "evaluation": [
+    "CAT, Assessments and FAT (Computer Based Test)"
+  ],
+  "scanned": true
+}

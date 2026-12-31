@@ -1,0 +1,73 @@
+{
+  "code": "BACHE309",
+  "title": "Electrochemical Engineering",
+  "credits": 4,
+  "weekly": {
+    "lecture": 4,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "objectives": [
+    "Outline the concepts of electrochemical potential and electrode & electrochemical cells",
+    "Develop a fundamental understanding of the electrical double layers and the electrokinetic model",
+    "Solve problems related to electrochemical processes and devices."
+  ],
+  "outcomes": [
+    "Study the concepts of electrostatics, electrodynamics, electrical circuit theory, and Faraday's Law",
+    "Evaluate the potential of electrochemical systems based on thermodynamic data",
+    "Formulate an electrochemical theory to characterize the half-cells",
+    "Apply knowledge of electrokinetic phenomena to design a fuel cell and an electrolyzer",
+    "Perform data analytics to measure the properties of different components of electrochemical cells"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to electrochemical engineering",
+      "hours": 10,
+      "topics": "Fundamentals of potential, voltage, current, Faraday's law, redox reaction, limiting current density, supporting electrolyte, transport processes within electrolytes, and potential -pH diagram, Problems in electrochemical cells and electrode potentials"
+    },
+    {
+      "n": 2,
+      "title": "Electrochemical double layer",
+      "hours": 12,
+      "topics": "Electrolytic polarization, Dissolution and decomposition potential, over voltage, diffusion layer, charge density, double layer capacitance by electro capillary, Helmholtz, Gouy-Chapman, and Stern models of the double layer, and Problems in the double layer"
+    },
+    {
+      "n": 3,
+      "title": "Electrode kinetics",
+      "hours": 12,
+      "topics": "Equilibrium potential, Nernst equation, Butler Volmer Equation, Problems in exchange current density, charge transfer measurement, concepts of rate-determining step, Polarization curve and Tafel method"
+    },
+    {
+      "n": 4,
+      "title": "Electrocatalysis and electrochemical properties",
+      "hours": 12,
+      "topics": "Volcano plot, comparison of electrocatalysts, mechanism of hydrogen evolution, and oxygen reduction reaction, determination of leak current using linear sweep voltammetry, measuring electrochemical area using cyclic voltammetry, derivation of Randles-Sevcik's equation, effect of sweep rate-analysis of cyclic voltammogram, Chrono-potentiometry, Impedance spectroscopy"
+    },
+    {
+      "n": 5,
+      "title": "Electrochemical cells",
+      "hours": 12,
+      "topics": "Design of the electrolytic cells, fuel cells, lead acid batteries, lithium ion batteries, and half-cells for electrode characterizations"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lectures of the experts from Industry and R &D organizations"
+    }
+  ],
+  "textbooks": [
+    "J.O.M Bockris & A.K.N. Reddy, \"Modern Electrochemistry\", Plenum Press, 2nd Edition, 1996",
+    "A.J.Bard & L.R. Faulkner, \"Electrochemical Methods Fundamentals and Applications \", John Wiley Sons, 3rd Edition, 2001"
+  ],
+  "references": [
+    "James A. Plam Beck , \"Electro-analytical Chemistry – Basic Principles and Applications \", John Wiley Sons, 2nd Edition, 1982"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

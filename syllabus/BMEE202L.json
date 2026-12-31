@@ -1,0 +1,91 @@
+{
+  "code": "BMEE202L",
+  "title": "Mechanics of Solids",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE201L",
+  "objectives": [
+    "To understand the fundamental concepts of mechanics of deformable solids; including static equilibrium, geometry of deformation, and material constitutive behaviour.",
+    "To provide students with exposure on systematic methods for solving engineering problems in solid mechanics.",
+    "To discuss the basic mechanical principles underlying modern approaches for design of various structural members subjected to axial load, torsion, bending, buckling, transverse shear, and combined loading.",
+    "To build the necessary theoretical background for structural analysis and design courses."
+  ],
+  "outcomes": [
+    "Analyse stresses and strains in simple and compound bars, the importance of principal stresses, principal planes and failure theories",
+    "Illustrate the relationship among load, shear force and bending moment for various beams",
+    "Evaluate the bending and shear stresses for beams with varying cross sections",
+    "Calculate the slope and deflection of various beams",
+    "Apply torsion equation for shafts and helical springs",
+    "Analyse the failure of columns, thin and thick shells"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Simple stresses and strains",
+      "hours": 9,
+      "topics": "Definition/derivation of normal stress, shear stress, and normal strain and shear strain – Stress-strain diagram for brittle and ductile materials - Poisson’s ratio & volumetric strain – Elastic constants – relationship between elastic constants and Poisson’s ratio – Generalised Hook’s law – Deformation of simple and compound bars – Creep – Strain energy – Resilience – Gradual, sudden, impact and shock loadings – thermal stresses."
+    },
+    {
+      "n": 2,
+      "title": "Bi-axial stress system",
+      "hours": 6,
+      "topics": "Introduction – Stresses on an inclined section of a bar under axial loading – compound stresses – Normal and tangential stresses on an inclined plane for biaxial stresses – Two perpendicular normal stresses accompanied by a state of simple shear – Mohr’s circle of stresses and strain, Strain rosette – Principal stresses and strains – Analytical and graphical solutions. Theories of failures."
+    },
+    {
+      "n": 3,
+      "title": "Shear Force and Bending Moment",
+      "hours": 6,
+      "topics": "Definition of beam – Types of beams – Concept of shear force and bending moment – S.F and B.M diagrams for cantilever, simply supported and overhanging beams subjected to point loads, uniformly distributed loads, uniformly varying loads and combination of these loads – Point of contra flexure – Relation between S.F., B.M and rate of loading at a section of a beam."
+    },
+    {
+      "n": 4,
+      "title": "Stresses in beams",
+      "hours": 6,
+      "topics": "Theory of simple bending – Assumptions – Derivation of bending equation - Neutral axis – Determination of bending stresses – section modulus of rectangular and circular sections (Solid and Hollow), I, T, Angle and Channel sections – Design of simple beam sections, Shear Stresses: Derivation of formula – Shear stress distribution across various beams sections like rectangular, circular, triangular, I, T sections."
+    },
+    {
+      "n": 5,
+      "title": "Deflection of beams",
+      "hours": 5,
+      "topics": "Deflection of beams by Double integration method – Macaulay’s method – Area moment theorems for computation of slopes and deflections in beams – Conjugate beam method."
+    },
+    {
+      "n": 6,
+      "title": "Torsion",
+      "hours": 5,
+      "topics": "Introduction to Torsion – derivation of shear strain – Torsion formula – stresses and deformations in circular and hollow shafts – Stepped shafts – shafts fixed at the both ends, stresses in helical springs."
+    },
+    {
+      "n": 7,
+      "title": "Thin and Thick Cylinders, Columns",
+      "hours": 6,
+      "topics": "Thin cylinders and shells – deformation of thin cylinders and shells; Thick Cylinders, Shrink fits, Compounding.\nTheory of columns – Long column and short column - Euler’s formula – Rankine’s formula."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Ferdinand P. Beer, E. Russell Johnston, John T. DeWolf, David F. Mazurek, Sanjeev Sangh, Mechanics of Materials, 2020, 8th Edition, McGraw Hill Education, India.",
+    "Russell C. Hibbeler, Mechanics of Materials in SI Units, 9th Edition; 2018, Pearson Education, India."
+  ],
+  "references": [
+    "James M. Gere, Barry J. Goodno, Mechanics of Materials, 2019, 9th Edition, Cengage Learning India Pvt. Ltd.",
+    "Rattan S. S., Strength of Materials, 2017, 3rd edition, McGraw Hill Education, India.",
+    "Ramamrutham S, Narayanan R, Strength of Materials, 2020, 20th Edition, Dhanpat Rai Publishing Company, India.",
+    "Popov E. P, Nagarajan S, Lu Z. A; Mechanics of materials, SI version, 2015, Prentice- Hall of India.",
+    "James M. Gere, and Stephen Timoshenko, Mechanics of Materials; 2004, 2nd edition, CBS publishers and distributors."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz , FAT"
+  ]
+}

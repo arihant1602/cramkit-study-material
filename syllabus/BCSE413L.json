@@ -1,0 +1,87 @@
+{
+  "code": "BCSE413L",
+  "title": "Soft Computing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce the concepts of neural networks and advanced neural networks.",
+    "To understand the fundamentals of fuzzy sets, fuzzy logic and rough sets.",
+    "To establish basic knowledge about optimization techniques and hybrid models in soft computing."
+  ],
+  "outcomes": [
+    "Have a general understanding of soft computing methodologies, to deal with imprecise and uncertain data",
+    "ldentify and describe soft computing techniques and build supervised learning and unsupervised learning networks.",
+    "Apply fuzzy logic, rough sets and reasoning methods to handle uncertainty and solve various engineering problems.",
+    "Apply optimization methods to solve real world problems.",
+    "Evaluate and compare solutions by various soft computing approaches for a given problem."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Neural Network",
+      "hours": 6,
+      "topics": "Evolution of Neural Network, Mathematical model of neuron, Terminologies of ANN, Characteristics of neural networks, Learning Methods, Early neural network architectures, Application domains, Introduction to Pattern Recognition"
+    },
+    {
+      "n": 2,
+      "title": "Memory Models",
+      "hours": 7,
+      "topics": "Pattern Association, Auto Associative Memory Networks, Hetero Associative Memory Networks, Bidirectional Associative Memory, Hopfield networks"
+    },
+    {
+      "n": 3,
+      "title": "Unsupervised Learning Algorithms",
+      "hours": 7,
+      "topics": "Self-Organizing Maps, Kohonen Network, Adaptive Resonance Theory (ART), algorithms and lllustration of ART1 and ART2 model, Related Applications"
+    },
+    {
+      "n": 4,
+      "title": "Fuzzy Sets and Fuzzy Relations",
+      "hours": 7,
+      "topics": "Crisp Sets, Fuzzy sets, Membership functions, fuzzy set operations, properties of Fuzzy sets, Crisp Relations, Fuzzy relations, Operations of Fuzzy Relations- Fuzzy Logic, Fuzzy Inference systems, Fuzzy knowledge based systems, Fuzzy Decision making"
+    },
+    {
+      "n": 5,
+      "title": "Fuzzy and Neuro Fuzzy Modeling",
+      "hours": 6,
+      "topics": "Fuzzy clustering, Fuzzy C-Means Clustering, Fuzzy Classification Algorithms - Fuzzy Decision Trees – Fuzzy SVM - Neuro Fuzzy Modeling – Adaptive Neuro- Fuzzy Inference Systems - Coactive Neuro-Fuzzy Modeling - Fuzzy Rule based Structure Identification – Neuro-Fuzzy Control."
+    },
+    {
+      "n": 6,
+      "title": "Rough sets",
+      "hours": 5,
+      "topics": "Fundamentals of Rough sets, Rough Approximations and their properties, Measures of Accuracy, Rough Membership function and properties, Attribute reduction using Rough sets, Knowledge representation systems using Rough sets, Decision tables, Rule induction, Discernibility matrix, Class - Classification using neuro Fuzzy rough sets."
+    },
+    {
+      "n": 7,
+      "title": "Optimization Techniques",
+      "hours": 5,
+      "topics": "Introduction, Genetic Algorithms, Memetic Algorithms, Particle Swarm Optimization, Ant Colony Optimization, Grey wolf optimization - Hybrid Models, Neuro genetic algorithms - Applications"
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Principles of Soft Computing, 3rd Edition by Sivanandam & Deepa, Wiley India, 2018"
+  ],
+  "references": [
+    "S. Rajasekaran and G.A.V. Pai, \"Neural Networks, Fuzzy Logic and Genetic Algorithms: Synthesis and Applications”, PHI, 2nd Edition 2017.",
+    "B.K.Tripathy, J.Anuradha,” Soft Computing – Advances and Applications”, Cengage Learning, 2015.",
+    "Jyh-Shing Roger Jang, Chuen-Tsai Sun, EijiMizutani, —Neuro-Fuzzy and Soft Computingll, Prentice-Hall of India, 2009."
+  ],
+  "evaluation": [
+    "CAT / Written Assignment / Quiz / FAT"
+  ],
+  "scanned": true
+}

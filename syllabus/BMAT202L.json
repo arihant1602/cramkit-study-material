@@ -1,0 +1,89 @@
+{
+  "code": "BMAT202L",
+  "title": "Probability and Statistics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMAT101L, BMAT101P",
+  "objectives": [
+    "To provide students with a framework that will help them choose the appropriate descriptive methods in various data analysis situations.",
+    "To analyze distributions and relationship of real-time data.",
+    "To apply estimation and testing methods to make inference and modelling techniques for decision making."
+  ],
+  "outcomes": [
+    "Compute and interpret descriptive statistics using numerical and graphical techniques.",
+    "Understand the basic concepts of random variables and find an appropriate distribution for analyzing data specific to an experiment.",
+    "Apply statistical methods like correlation, regression analysis in analyzing, interpreting experimental data.",
+    "Make appropriate decisions using statistical inference that is the central to experimental research.",
+    "Use statistical methodology and tools in reliability engineering problems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Statistics",
+      "hours": 6,
+      "topics": "Statistics and data analysis; Measures of central tendency; Measure of Dispersion, Moments-Skewness-Kurtosis (Concepts only)."
+    },
+    {
+      "n": 2,
+      "title": "Random variables",
+      "hours": 8,
+      "topics": "Random variables- Probability mass function, distribution and density functions-Joint probability distribution and Joint density functions; Marginal, Conditional distribution and Density functions- Mathematical expectation and its properties- Covariance, Moment generating function."
+    },
+    {
+      "n": 3,
+      "title": "Correlation and Regression",
+      "hours": 4,
+      "topics": "Correlation and Regression – Rank Correlation; Partial and Multiple correlation; Multiple regression."
+    },
+    {
+      "n": 4,
+      "title": "Probability Distributions",
+      "hours": 7,
+      "topics": "Binomial distribution; Poisson distributions; Normal distribution; Gamma distribution; Exponential distribution; Weibull distribution."
+    },
+    {
+      "n": 5,
+      "title": "Hypothesis Testing",
+      "hours": 4,
+      "topics": "Testing of hypothesis —Types of errors - Critical region, Procedure for testing of hypothesis- Large sample tests- Z test for Single Proportion- Difference of Proportion- Mean and difference of means."
+    },
+    {
+      "n": 6,
+      "title": "Hypothesis Testing-Il",
+      "hours": 9,
+      "topics": "Small sample tests- Student’s t-test, F-test- chi-square test- goodness of fit - independence of attributes- Design of Experiments - Analysis of variance – One way-Two way-Three way classifications - CRD-RBD- LSD."
+    },
+    {
+      "n": 7,
+      "title": "Reliability",
+      "hours": 5,
+      "topics": "Basic concepts- Hazard function-Reliabilities of series and parallel systems- System Reliability - Maintainability-Preventive and repair maintenance- Availability."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "R. E. Walpole, R. H. Myers, S. L. Mayers, K. Ye, Probability and Statistics for engineers and scientists, 2012, 9th Edition, Pearson Education."
+  ],
+  "references": [
+    "Douglas C. Montgomery, George C. Runger, Applied Statistics and Probability for Engineers, 2016, 6th Edition, John Wiley & Sons.",
+    "E. Balagurusamy, Reliability Engineering, 2017, Tata McGraw Hill, Tenth reprint.",
+    "J. L. Devore, Probability and Statistics, 2012, 8th Edition, Brooks/Cole, Cengage Learning.",
+    "R. A. Johnson, Miller Freund’s, Probability and Statistics for Engineers, 2011, 8th edition, Prentice Hall India.",
+    "Bilal M. Ayyub, Richard H. McCuen, Probability, Statistics and Reliability for Engineers and Scientists, 2011, 3rd edition, CRC press."
+  ],
+  "evaluation": [
+    "Digital Assignments, Continuous Assessment Tests, Quiz, Final Assessment Test."
+  ],
+  "scanned": true
+}

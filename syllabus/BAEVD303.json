@@ -1,0 +1,104 @@
+{
+  "code": "BAEVD303",
+  "title": "ASIC Design",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAEVD102 Digital System Design",
+  "objectives": [
+    "Understand the fundamentals of ASIC design flow with respect to different cost functions",
+    "Recognize the importance of design for testability and static timing analysis in ASIC design",
+    "Comprehend the guidelines at each abstraction level in physical design and verification"
+  ],
+  "outcomes": [
+    "Demonstrate ASIC design flow and the issues related to synthesis including technology choice, design environment and constraints",
+    "Apply testability techniques for test pattern generation and fault simulation tools to assess circuit reliability",
+    "Interpret the timing behavior of digital circuits using Static Timing Analysis techniques",
+    "Apply design rules, methods, and timing concepts to create efficient physical designs and resolve issues like congestion, IR drop, and electromigration",
+    "Utilize industry-standard EDA tools to implement, test and verify physical design stages"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "RTL Synthesis",
+      "hours": 9,
+      "topics": "Types of ASICs - Traditional and Physical Compiler based ASIC Flow - RTL synthesis Flow – Synthesis Design Environment & Constraints - Technology Library Basics– Components of Technology Library – Synthesis Optimization - Technology dependent synthesis - Formal Verification."
+    },
+    {
+      "n": 2,
+      "title": "Design for Testability",
+      "hours": 8,
+      "topics": "Fault Models - Fault Simulation: Serial and parallel – Combinational ATPG : D- Algorithm - Design for Testability: Ad-Hoc Approach - Structured Approach - Scan Cell Designs - Scan Design Rules - Scan Design Flow – Logic BIST – Boundary scan architecture"
+    },
+    {
+      "n": 3,
+      "title": "Static Timing Analysis",
+      "hours": 10,
+      "topics": "Timing Parameter Definition – Setup Timing Check- Hold Timing Check - Setup and Hold Violation Fixing - Multicycle Paths - Half Cycle Paths - False Paths – Clock skew optimization – On-Chip Variations (OCV) – Advanced OCV - Time Borrowing"
+    },
+    {
+      "n": 4,
+      "title": "Physical Design",
+      "hours": 9,
+      "topics": "Physical Design Flow- Guidelines for Floor plan, Placement, CTS and routing – ECO flow – Signal Integrity Issues."
+    },
+    {
+      "n": 5,
+      "title": "Physical Design Verification",
+      "hours": 7,
+      "topics": "Timing Sign-off, Physical Signoff - DRC and LVS, ERC, IR Drop Analysis, and Antenna Checks"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Industry Expert Guest Lectures"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Design of Digital Architecture for the given specification - Design of SPI / Design of a simple CPU",
+      "hours": 4
+    },
+    {
+      "text": "Logical Synthesis of Digital Architecture",
+      "hours": 4
+    },
+    {
+      "text": "DFT synthesis and ATPG",
+      "hours": 4
+    },
+    {
+      "text": "Netlist Optimization, GLS and Formal Verification",
+      "hours": 4
+    },
+    {
+      "text": "Physical Design of Digital Architecture",
+      "hours": 10
+    },
+    {
+      "text": "Physical Verification of Digital Architecture – DRC and LVS",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Vaibbhav Taraate, \" ASIC Design and Synthesis\", Springer, 1st Edition, 2021",
+    "Sneh Saurabh, \"Introduction to VLSI Design Flow\", Cambridge University Press, 1st Edition, 2023"
+  ],
+  "references": [
+    "Khosrow Golshan, \"PHYSICAL DESIGN ESSENTIALS: An ASIC Design Implementation Perspective\", Springer, 1st Edition, 2010",
+    "Andrew B. Kahng, \"VLSI Physical Design: From Graph Partitioning to Timing Closure\", Springer, 1st Edition, 2022",
+    "J. Bhasker and Rakesh Chadha, \"Static Timing Analysis for Nanometer Designs\", Springer, 1st Edition, 2010",
+    "Laung-Terng Wang, Cheng-Wen Wu, and Xiaoqing Wen, \" VLSI Test Principles and Architectures\", The Morgan Kaufmann, 1st Edition, 2013"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Presentaion"
+  ]
+}

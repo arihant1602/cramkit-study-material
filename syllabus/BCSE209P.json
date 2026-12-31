@@ -1,0 +1,68 @@
+{
+  "code": "BCSE209P",
+  "title": "Machine Learning Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To teach the theoretical foundations of various learning algorithms.",
+    "To train the students better understand the context of supervised and unsupervised learning through real-life examples.",
+    "To understand the need for Reinforcement learning in real – time problems.",
+    "Apply all learning algorithms over appropriate real-time dataset.",
+    "Evaluate the algorithms based on corresponding metrics identified."
+  ],
+  "outcomes": [
+    "At the end of this course, student will be able to:",
+    "Understand, visualize, analyze and preprocess the data from a real-time source.",
+    "Apply appropriate algorithm to the data.",
+    "Analyze the results of algorithm and convert to appropriate information required for the real – time application.",
+    "Evaluate the performance of various algorithms that could be applied to the data and to suggest most relevant algorithm according to the environment."
+  ],
+  "experiments": [
+    {
+      "text": "Linear & Multiple Linear Regression"
+    },
+    {
+      "text": "Naïve Bayes classifier"
+    },
+    {
+      "text": "Decision trees – ID3 & CART"
+    },
+    {
+      "text": "Logistic regression"
+    },
+    {
+      "text": "Support Vector Machines – Linear & Non-linear"
+    },
+    {
+      "text": "Single & Multilayer Perceptron"
+    },
+    {
+      "text": "K-NN, K-Means & K-mode clustering"
+    },
+    {
+      "text": "Random – forest"
+    },
+    {
+      "text": "Adaboost, XGboost"
+    },
+    {
+      "text": "Principal component analysis"
+    },
+    {
+      "text": "Self – Organizing maps"
+    },
+    {
+      "text": "Q-Learning"
+    }
+  ],
+  "evaluation": [
+    "CAT / Mid-Term Lab/ FAT"
+  ]
+}

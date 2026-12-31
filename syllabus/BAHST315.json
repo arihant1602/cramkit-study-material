@@ -1,0 +1,77 @@
+{
+  "code": "BAHST315",
+  "title": "Precision/Personalized Medicine",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BABIT100",
+  "objectives": [
+    "To impart basic understanding and knowledge of strategies for personalized medicine",
+    "Describe the advanced molecular diagnostic methods and their clinical application",
+    "Understand how genetic variability influences interaction with drugs and affects the metabolism"
+  ],
+  "outcomes": [
+    "Ability to comprehend that individual genetic variations alter drug response and treatment",
+    "Understand the impact of advanced cellular and molecular techniques",
+    "Analyze and evaluate the role of genetic variation in shaping personalized therapies",
+    "Explain the benefits of personalized medicine in healthcare",
+    "Apply pharmacogenomic and molecular diagnostic principles to interpret patient-specific treatment strategies",
+    "Evaluate emerging technologies such as genomics, proteomics, and bioinformatics in advancing precision and personalized healthcare"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 5,
+      "topics": "Definition of Personalized Medicine, Personalized Medicine as 10P Medicine, Molecular Basis of diseases (cancer, diabetes and hypertension), Genetic Variations in the Human Genome, and Basic Technologies for Developing Personalized Medicine, Distinction between conventional and personalized approaches"
+    },
+    {
+      "n": 2,
+      "title": "Molecular Diagnostics in Personalized Medicine",
+      "hours": 10,
+      "topics": "DNA Sequencing, Biochip and Microarrays, SNP genotyping, Detection of copy number variation, Gene expression profiling, Whole Genome and exosome sequencing, Molecular Imaging"
+    },
+    {
+      "n": 3,
+      "title": "Pharmacogenetics Pharmacogenomics and Pharmacoproteomics",
+      "hours": 12,
+      "topics": "Role of Pharmacogenetics in pharmaceutical Industry, Clinical implications and limitations. Preclinical Prediction of Drug Efficacy, Role of Pharmacogenomics in Drug Discovery and Drug Delivery, Next Generation Sequencing and Pharmacogenomics, Impact of Genetic Profiling on Clinical Studies. Proteomic Approaches to the Study of Pathophysiology of Diseases, single cell proteomics, Therapies for protein misfolding, Toxicoproteomics, Protein chips and nanoproteomics"
+    },
+    {
+      "n": 4,
+      "title": "Personalized Biological Therapies",
+      "hours": 9,
+      "topics": "Recombinant Human Proteins, Therapeutic Monoclonal Antibodies, Cell Therapy, Autologous Tissue and Cell Transplants, Cloning and Personalized Cell and Gene Therapy, Personalized Vaccines for Viral Diseases and Cancer"
+    },
+    {
+      "n": 5,
+      "title": "Non genomic Aspects of Personalized Medicine",
+      "hours": 7,
+      "topics": "Non-genomic Factors in Response to Drugs, Medicine Based on Circadian Rhythms, Cytomics, Intestinal microflora and Nanobiotechnology as basis for Personalized Medicine, Role of Drug delivery"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Expert Lectures"
+    }
+  ],
+  "textbooks": [
+    "Kewal K. Jain, \"Textbook of Personalized Medicine \", Springer Cham, 3rd Edition, 2021",
+    "Kenneth S Ramos, \"Comprehensive Precision Medicine\", Elsevier, 1st Edition, 2024"
+  ],
+  "references": [
+    "Francis S. Collins, \"The Language of Life: DNA and the Revolution in Personalized Medicine\", Harper Perennial, 1st Edition, 2010",
+    "Geoffrey Ginsburg and Huntington Willard, \"Genomic and Precision Medicine\", Academic Press, 3rd Edition, 2016"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Presentation, Course Project, Case Study"
+  ]
+}

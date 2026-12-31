@@ -1,0 +1,87 @@
+{
+  "code": "BMAT100N",
+  "title": "Mathematics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Necessary and relevant background to understand the other important engineering mathematics courses.",
+    "Basic knowledge for the non-mathematics students to learn further topics and apply it in solving real-world engineering problems."
+  ],
+  "outcomes": [
+    "Solve a system of linear equations by matrix method.",
+    "Apply the techniques of differentiation to find maxima and minima, and techniques of integration to evaluate areas and volumes of revolution.",
+    "Understand the concept of ordinary differential equations, and first and second order linear differential equations.",
+    "Have a clear understanding of analytic geometry and vector algebra.",
+    "Apply concepts of mathematical logic and elementary probability to real life problems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Matrices",
+      "hours": 5,
+      "topics": "Matrices - types of matrices - operations on matrices - determinants - adjoint matrix — inverse of a matrix - solution of a system of linear equations by inversion method — elementary transformations – rank of a matrix - consistency and inconsistency of system of equations."
+    },
+    {
+      "n": 2,
+      "title": "Differential Calculus",
+      "hours": 6,
+      "topics": "Differentiation of functions of single variable – differentiation techniques physical interpretations - differentiation of implicit functions – higher order derivatives – Taylor’s, Maclaurin’s series - maxima and minima of functions of a single variable."
+    },
+    {
+      "n": 3,
+      "title": "Integral Calculus",
+      "hours": 6,
+      "topics": "Techniques of integration - integration by parts- Partial fractions - definite integrals — properties- evaluation of area and volume by integration."
+    },
+    {
+      "n": 4,
+      "title": "Linear Ordinary Differential Equations",
+      "hours": 6,
+      "topics": "Differential equations-definition and examples- formation of differential equation- solving differential equations of first order - solving second order homogenous differential equations with constant coefficients."
+    },
+    {
+      "n": 5,
+      "title": "Analytic geometry",
+      "hours": 5,
+      "topics": "Analytic geometry of three dimensions - direction cosines and direction ratios - plane, straight line and sphere, distance between points, distance to a plane."
+    },
+    {
+      "n": 6,
+      "title": "Vector Algebra",
+      "hours": 7,
+      "topics": "Vectors—operations on vectors-angle between two vectors-projection of one vector on another vector —equations of plane, straight line and sphere in vector forms-shortest distance between two skew lines - equation of a tangent plane to a sphere"
+    },
+    {
+      "n": 7,
+      "title": "Logic and Probability",
+      "hours": 8,
+      "topics": "Mathematical logic – propositions – truth table – connectives— tautology – contradiction. Permutations and combinations – probability – classical approach – addition law - conditional probability - multiplicative law - Bayes' theorem and applications"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Industry Expert Lecture and R& D lecture"
+    }
+  ],
+  "textbooks": [
+    "Engineering Mathematics, K. A. Stroud and Dexter J. Booth, 7th Edition, Palgrave Macmillan (2013)."
+  ],
+  "references": [
+    "B.S. Grewal, Higher Engineering Mathematics, 2020, 44th Edition, Khanna Publishers",
+    "S. Lipschutz and M. Lipson, Discrete Mathematics, 6th Edition, Tata McGraw -Hill (2017).",
+    "S. Lipschutz and J. Schiller Introduction to Probability and Statistics, 3rd Indian Edition, , Tata McGraw -Hill (2017)."
+  ],
+  "evaluation": [
+    "Digital Assignments (Solutions by using soft skill), Quiz, Continuous Assessments, Final Assessment Test"
+  ],
+  "scanned": true
+}

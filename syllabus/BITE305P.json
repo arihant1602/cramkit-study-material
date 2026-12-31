@@ -1,0 +1,52 @@
+{
+  "code": "BITE305P",
+  "title": "Computer Networks Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BITE203L",
+  "objectives": [
+    "To develop an understanding of data communication and computer networks related tools.",
+    "To familiarize with computer network simulation analysis and programming."
+  ],
+  "outcomes": [
+    "Identify and use functionality of network commands and simulation.",
+    "Establish basic network connectivity using Socket Programming.",
+    "Analyze a given network using prescribed tools."
+  ],
+  "experiments": [
+    {
+      "text": "Network commands to test the network functionality",
+      "hours": 4
+    },
+    {
+      "text": "Network Topologies and Device Configurations",
+      "hours": 4
+    },
+    {
+      "text": "Access Control Lists and Firewall Configurations",
+      "hours": 4
+    },
+    {
+      "text": "TCP Socket Programming",
+      "hours": 7
+    },
+    {
+      "text": "UDP Socket Programming",
+      "hours": 7
+    },
+    {
+      "text": "Network Traffic Analysis",
+      "hours": 4
+    }
+  ],
+  "evaluation": [
+    "Continuous Assessments, Final Assessment Test"
+  ]
+}

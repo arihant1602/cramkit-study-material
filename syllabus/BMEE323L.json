@@ -1,0 +1,91 @@
+{
+  "code": "BMEE323L",
+  "title": "Gas Dynamics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE203L, BMEE204L, BMEE204P",
+  "objectives": [
+    "To introduce students to the basics of compressible flow, with a particular emphasis on a wide range of one-dimensional steady-flow problems.",
+    "To provide a thorough knowledge of supersonic flow characteristics such as shock waves and expansion fans, as well as their applications in practical systems.",
+    "To impart the knowledge of compressible flow through a constant area duct with friction.",
+    "To impart the knowledge of compressible flow through a constant area duct with heat transfer.",
+    "To familiarize the student with the numerical techniques suited for the design of supersonic nozzles."
+  ],
+  "outcomes": [
+    "Explain the features of compressible flows.",
+    "Design C-D nozzles by applying the concepts of isentropic compressible flow through variable area duct.",
+    "Analyse normal shock, oblique shock and their interactions in high-speed flows.",
+    "Apply the knowledge of Prandtl-Meyer expansion fan and shock-expansion theory.",
+    "Apply the concepts of Fanno flow and Rayleigh flow towards the design of combustion sections and jet pipes.",
+    "Apply the concept of Method of Characteristics for the design of jet engine nozzle."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to compressible fluid flow and control volume analysis",
+      "hours": 4,
+      "topics": "Introduction to compressible flow; Coefficient of Compressibility; Speed of sound; Mach number; Stagnation state; Critical state; Classification of flows based on Mach number- Physical significance of Mach number - Effect of Mach number on compressibility- Mach cone - Differences between Incompressible and Compressible flows. Properties of atmosphere - Conservation laws for mass, momentum and energy."
+    },
+    {
+      "n": 2,
+      "title": "Isentropic Variable area flows",
+      "hours": 6,
+      "topics": "Isentropic flow through a variable area duct; Mach number variation; Area ratio as a function of Mach number; Impulse function; Mass flow rate through nozzles and diffusers; Phenomenon of choking; subsonic and supersonic designs; Effect of back pressure; Over-expanded and under-expanded Convergent-Divergent nozzles; T-S and H-S diagrams showing Nozzle and Diffuser process, Supersonic wind tunnels."
+    },
+    {
+      "n": 3,
+      "title": "Normal shock waves",
+      "hours": 6,
+      "topics": "Flow with normal shock waves; Governing equations; Prandtl relation; Impossibility of rarefaction shock; Mach number downstream of the shock; Property variations across the shock; Strength of shock wave; Entropy change and stagnation pressure drop; Rankine- Hugoniot equation; Normal shock waves in Convergent-Divergent nozzles, Moving normal shock waves; Physical features of wave propagation; Shock tube and property relations."
+    },
+    {
+      "n": 4,
+      "title": "Oblique Shock Waves",
+      "hours": 7,
+      "topics": "Oblique shock wave and its governing equations, θ-β-M relations, The Hodograph and Shock Polar, Supersonic flow over wedges and cones, Mach line, Attached and Detached shock, Reflections and interaction of oblique shock waves, Oblique shock wave applications."
+    },
+    {
+      "n": 5,
+      "title": "Prandtl-Meyer Flows and Shock-Expansion Theory",
+      "hours": 6,
+      "topics": "Expansion waves, Prandtl-Meyer flow and its governing equations, Supersonic flow over convex and concave corners, Approximation of continuous expansion waves by discrete waves; Expansion fan interactions and reflections, Shock-Expansion Theory, Lift and drag calculation for Diamond airfoil."
+    },
+    {
+      "n": 6,
+      "title": "Fanno and Rayleigh Flows",
+      "hours": 7,
+      "topics": "Fanno flow governing equations and their closed-form solutions; Fanno curves; Variation of flow properties with duct length; Frictional choking; Applications; Normal shocks in Fanno flow.\nRayleigh flow equations; Rayleigh line; Variation of flow properties; Maximum heat transfer, thermal choking; Applications; Normal shocks in Rayleigh flow."
+    },
+    {
+      "n": 7,
+      "title": "Method of Characteristics",
+      "hours": 7,
+      "topics": "Philosophy of the method of characteristics, MoC for Planar flow, determination of the characteristic lines; compatibility equations, unit processes; Initial value line; Zones of influence and Dependence; Properties of characteristic regions; Centered expansions; Compression turns; Supersonic nozzle design"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Hodge B.K, Koenig C, Compressible Fluid Dynamics with personal computer applications, 2015, 1st edition, Pearson Education India."
+  ],
+  "references": [
+    "Anderson J.D, Modern Compressible Flow: With Historical Perspective, 2021, 4th Edition. McGrawHill.",
+    "Robert D. Zucker, Oscar Biblarz, Fundamentals of Gas Dynamics, 2019, 3rd Edition. John Wiley & Sons Inc.",
+    "Oosthuizen, Patrick H, William E. Carscallen, Introduction to compressible fluid flow, 2013, CRC press.",
+    "Saad M.A, Compressible Fluid Flow, 1993, 2nd ed. Upper Saddle River, NJ: Prentice- Hall.",
+    "Rathakrishnan E, Gas Dynamics, 2017, 6th Edition. Prentice-Hall of India Pvt. Ltd."
+  ],
+  "evaluation": [
+    "CAT, written assignment, Quiz, FAT."
+  ]
+}

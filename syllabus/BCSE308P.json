@@ -1,0 +1,60 @@
+{
+  "code": "BCSE308P",
+  "title": "Computer Networks Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To build an understanding among students about the fundamental concepts of computer networking, protocols, architectures, and applications.",
+    "To help students to acquire knowledge in design, implement and analyze performance of OSI and TCP-IP based Architectures.",
+    "To identify the suitable application layer protocols for specific applications and its respective security mechanisms"
+  ],
+  "outcomes": [
+    "Interpret the different building blocks of Communication network and its architecture.",
+    "Contrast different types of switching networks and analyze the performance of network",
+    "Identify and analyze error and flow control mechanisms in data link layer.",
+    "Design sub-netting and analyze the performance of network layer with various routing protocols.",
+    "Compare various congestion control mechanisms and identify appropriate transport layer protocol for real time applications with appropriate security mechanism."
+  ],
+  "experiments": [
+    {
+      "text": "Study of Basic Network Commands, Demo session of all networking hardware and Functionalities"
+    },
+    {
+      "text": "Error detection and correction mechanisms"
+    },
+    {
+      "text": "Flow control mechanisms"
+    },
+    {
+      "text": "IP addressing Classless addressing"
+    },
+    {
+      "text": "Observing Packets across the network and Performance Analysis of Routing protocols"
+    },
+    {
+      "text": "Socket programming(TCP and UDP) - Some challenging experiments can be given on Socket programming"
+    },
+    {
+      "text": "Simulation of unicast routing protocols"
+    },
+    {
+      "text": "Simulation of Transport layer Protocols and analysis of congestion control techniques in network"
+    },
+    {
+      "text": "Develop a DNS client server to resolve the given host name or IP address"
+    }
+  ],
+  "textbooks": [
+    "W.Richard Stevens, Uix Network Programming, 2ndEdition, Pearson Education, 2015."
+  ],
+  "evaluation": [
+    "Continuous assessment, FAT"
+  ]
+}

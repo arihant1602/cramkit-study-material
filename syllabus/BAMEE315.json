@@ -1,0 +1,76 @@
+{
+  "code": "BAMEE315",
+  "title": "Energy Policy and Economics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To enable students to understand the role of energy in economic systems and policy frameworks, and guide them in analyzing energy-economic models, demand, and forecasting techniques.",
+    "To facilitate students’ evaluation of energy markets and policy frameworks to support informed energy planning and decision-making.",
+    "To Instruct students to assess global energy challenges and develop practical solutions for sustainable energy management."
+  ],
+  "outcomes": [
+    "Explain energy and environmental policy decisions within global economic, social, and governance frameworks.",
+    "Apply knowledge of global energy challenges and communicate responses effectively in written and verbal formats.",
+    "Analyze energy-economic models and scenarios, and apply insights to policy, business, and investment contexts.",
+    "Develop quantitative and qualitative skills to assess sectoral trends, energy demand, and investment decisions.",
+    "Formulate practical solutions to real-world global energy and policy issues."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Energy Economics and Accounting",
+      "hours": 8,
+      "topics": "The economic role of energy and system problems - Market failures - Role of energy and climate policies - Sustainable development - Energy basics and accounting framework - Units, traditional energies, and balance analysis."
+    },
+    {
+      "n": 2,
+      "title": "Energy Demand Theory and Empirical Analysis",
+      "hours": 7,
+      "topics": "Evolution of demand analysis - Overview of energy demand decisions - Consumer demand for energy: Utility maximization problem - Cost minimization problem of producers - Household production theory and energy demand - Descriptive analysis - Analysis using physical indicators -Analysis of changes in energy intensity."
+    },
+    {
+      "n": 3,
+      "title": "Economic Analysis of Energy Investments",
+      "hours": 10,
+      "topics": "Energy demand analysis using the econometric approach - Disaggregation of demand - Sectoral energy accounting - Sectoral demand analysis - Simple approaches and end-use methods - Economic analysis of energy investments: fundamentals - Investment criteria and uncertainty - Economics of renewable and non-renewable resource supply."
+    },
+    {
+      "n": 4,
+      "title": "Energy Markets",
+      "hours": 10,
+      "topics": "Market models, failures, and policy - Energy pricing and taxation - Market instruments and pricing - International oil market - Natural gas and coal markets - Integrated analysis of energy systems - Overview of alternative modelling approaches-bottom-up, top-down, hybrid models - Energy - economy interactions."
+    },
+    {
+      "n": 5,
+      "title": "Policy Evaluation and Global Issues",
+      "hours": 8,
+      "topics": "Policy evaluation criteria - Distributional issues and acceptance of policy instruments - Policy evaluation methods - National and international energy policy reports - Case studies on sectoral demand, investment decisions, or market failures - Issues in developing countries, Global South, and BRICS nations."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "S. Babu, Karthik, \"Energy audit approach for beginners\", Green Energy academy of India, 1st Edition, 2021",
+    "L. Ashok Kumar, Gokul Ganesan, \"Energy Audit and Management: Concept, Methodologies, Procedures, and Case Studies\", CRC Press , 1st Edition, 2023",
+    "Filippini, M., & Srinivasan, S, \"An Introduction to Energy Economics and Policy\", Cambridge University Press, 1st Edition, 2024",
+    "Bhattacharyya, S. C, \"Energy economics: Concepts, issues, markets and governance\", Springer , 1st Edition, 2011"
+  ],
+  "references": [
+    "Bureau of Energy Efficiency, Govt. of India., \"BEE Energy Auditor Guide Books \", Bureau of Energy Efficiency Government of India, 1st Edition, 2015",
+    "Y.P. Abbi and Shashank Jain, \"Handbook on Energy Audit and Environment Management \", TERI Press, 1st Edition, 2024"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Presentation, Course Project, Case Study"
+  ]
+}

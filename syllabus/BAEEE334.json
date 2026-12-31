@@ -1,0 +1,76 @@
+{
+  "code": "BAEEE334",
+  "title": "Special Electrical Machines and Control",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BAEEE206",
+  "objectives": [
+    "To understand the construction, operating principles, and characteristics of various special electrical machines.",
+    "To analyze torque production, performance characteristics, and mathematical modeling of special electrical machines.",
+    "To study the power electronic converters and control techniques used for the operation of modern electrical drive"
+  ],
+  "outcomes": [
+    "Explain the construction, operating principle, and control of stepping motors and their drive circuits",
+    "Analyze the operation, torque production, and control techniques of switched reluctance motors (SRM)",
+    "Describe the construction, operating principles, and performance characteristics of synchronous reluctance motors.",
+    "Evaluate the performance and control of permanent magnet brushless motors with square and wave and sinusoidal back EMF.",
+    "Understand the construction, working, and characteristics of linear motors and permanent magnet axial flux motors"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "STEPPING MOTORS",
+      "hours": 10,
+      "topics": "constructional features -principle of operation - variable reluctance motor -hybrid motor - single and multi-stack configurations - torque equations- modes of excitations - characteristics -drive circuits - microprocessor control of stepping motors - closed loop control."
+    },
+    {
+      "n": 2,
+      "title": "SWITCHED RELUCTANCE MOTORS",
+      "hours": 10,
+      "topics": "constructional features- rotary and linear SRMs - principle of operation- torque production- steady state performance prediction- analytical method- power converters and their controllers - methods of rotor position sensing - sensor less operation - closed loop control of SRM - characteristics"
+    },
+    {
+      "n": 3,
+      "title": "SYNCHRONOUS RELUCTANCE MOTORS",
+      "hours": 8,
+      "topics": "Constructional features - types - axial and radial flux motors - operating principles - variable reluctance and hybrid motors - voltage and torque equations - phasor diagram - characteristics."
+    },
+    {
+      "n": 4,
+      "title": "PERMANENT MAGNET BRUSH LESS MOTORS",
+      "hours": 10,
+      "topics": "Square Wave / Trapezoidal Back EMF Motors: principle of operation -magnetic circuit analysis - EMF and torque equations - commutation power controllers -motor characteristics and control\nSine Wave Back EMF Motors: principle of operation- EMF and torque equations - armature reaction MMF - synchronous reactance - practical windings - phasor diagram - torque/speed characteristics - power controllers and converter Volt- Ampere requirements."
+    },
+    {
+      "n": 5,
+      "title": "LINEAR AND PERMANENT MAGNET AXIAL FLUX MOTORS",
+      "hours": 5,
+      "topics": "Linear motor: construction - stator - rotor - principle of operation - EMF - torque equation - torque/speed characteristics - power controllers - converter Volt-Ampere requirements\nAxial flux motor: construction - stator - rotor - principle of operation - EMF - torque equation - torque/speed characteristics - power controllers - converter Volt-Ampere requirements"
+    },
+    {
+      "n": 6,
+      "title": "CONTEMPORARY ISSUES",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "T. J. E. Miller, \"Brushless Permanent Magnet and Reluctance Motor Drives Oxford , \", Clarendon Press, 1st Edition, 1989",
+    "T. Kenjo, \" Stepping Motors and Their Microprocessor Controls\", Clarendon Press, 1st Edition, 1984"
+  ],
+  "references": [
+    "R. Krishnan, \" Switched Reluctance Motor Drives - Modelling, Simulation, Analysis, Design and application\", CRC Press, 1st Edition, 2001",
+    "Asko Parviainen, \"DESIGN OF AXIAL-FLUX PERMANENT-MAGNET LOW- SPEED MACHINES AND PERFORMANCE COMPARISON BETWEEN\nRADIAL-FLUX AND AXIAL-FLUX MACHINES\", Acta Universitatis Lappeenrantaensis, 3rd Edition, 2004",
+    "E. G. Janardanan, \"Special Electrical Machines\", PHI, 1st Edition, 2014"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Course Based Design Project, Course Project, Case Study"
+  ]
+}

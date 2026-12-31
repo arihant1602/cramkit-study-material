@@ -1,0 +1,133 @@
+{
+  "code": "BAEIE303",
+  "title": "VLSI Design",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAEEE201/BAECE104",
+  "objectives": [
+    "To introduce the fundamental digital VLSI concepts, circuit design and principles.",
+    "To enable students analyze MOS device characteristics, CMOS logic circuits, and performance parameters for efficient circuit design.",
+    "To impart knowledge on the methodologies and design related to digital integrated circuits."
+  ],
+  "outcomes": [
+    "Identify the stages of the VLSI design process, MOSFET characteristics, and the operation of CMOS inverters.",
+    "Describe the DC transfer characteristics and power dissipation.",
+    "Discuss CMOS logic families, sequential logic and timing analysis.",
+    "Develop basic subsystem and memories.",
+    "Design CMOS digital circuits, inverters, logic gates, memory cells, and arithmetic circuits."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "VLSI Design Methodology",
+      "hours": 8,
+      "topics": "VLSI design process: Architectural design, logical design, physical design; Design Hierarchy, Concepts of Regularity, Modularity and Locality, Design styles: Full-custom, Semi-custom approaches; ASIC Design Flow"
+    },
+    {
+      "n": 2,
+      "title": "MOS Devices",
+      "hours": 9,
+      "topics": "MOS Transistor Theory: nMOS, pMOS Enhancement Transistor; MOS Device Design Equations; Capacitance- Voltage Characteristics; Second order effects; MOSFET as a Switch, CMOS Inverter and complex logic gates CMOS Process Technologies: N-well, P-well, Latch-up in CMOS, Stick Diagram using Euler’s Theorem, Layout Design Rules."
+    },
+    {
+      "n": 3,
+      "title": "CMOS Performance analysis",
+      "hours": 8,
+      "topics": "MOS Inverter: DC Transfer Characteristics, Static and Dynamic Behaviour, Delay Estimation, Static and Dynamic Power Dissipation."
+    },
+    {
+      "n": 4,
+      "title": "CMOS Combinational and Sequential Logic circuits",
+      "hours": 9,
+      "topics": "CMOS Logic Families: Pass Transistor Logic, Transmission Gates, Pseudo NMOS and dynamic logic. CMOS Sequential Logic circuits: Latches and Flip Flops, Setup Time, Hold Time calculation, Pipelined Sequential Circuits."
+    },
+    {
+      "n": 5,
+      "title": "Subsystem Design & Testablity",
+      "hours": 9,
+      "topics": "Single bit Adder, Ripple carry adder, Array-based Multiplier, Tree based Multiplier, Speed-area trade-off, Pipelined MAC, Barrel Shifter, Static RAM (SRAM) Circuits, Dynamic RAM (DRAM) Circuits. Design for Testability: Fault models, ATPG basics, BIST, scan design, yield enhancement."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Introduction to Verilog – HA & FA using different abstract level (Verilog experiment)",
+      "hours": 2
+    },
+    {
+      "text": "4 bit Adder/Subtractor design and simulation (Verilog experiment)",
+      "hours": 2
+    },
+    {
+      "text": "4-bit Array Multiplier (unsigned & signed) design and simulation (Verilog experiment)",
+      "hours": 2
+    },
+    {
+      "text": "4-bit Wallace-Tree Multiplier design and simulation (Verilog experiment)",
+      "hours": 2
+    },
+    {
+      "text": "4-bit Dadda-Tree Multiplier design and simulation (Verilog experiment)",
+      "hours": 2
+    },
+    {
+      "text": "Implementation of Pipelined MAC and simulation (Verilog experiment)",
+      "hours": 2
+    },
+    {
+      "text": "DC characteristics of NMOS and PMOS transistors (SPICE experiment)",
+      "hours": 2
+    },
+    {
+      "text": "CMOS inverter – DC transfer characteristics, noise margins, transient analysis (SPICE experiment)",
+      "hours": 2
+    },
+    {
+      "text": "CMOS logic gates (NAND, NOR, XOR) using transistors (SPICE experiment)",
+      "hours": 2
+    },
+    {
+      "text": "Transmission gate design and verification (SPICE experiment)",
+      "hours": 2
+    },
+    {
+      "text": "Latch and D Flip-Flop transistor-level design (SPICE experiment)",
+      "hours": 2
+    },
+    {
+      "text": "Design, Layout of CMOS inverter and perform post-layout simulation (SPICE experiment)",
+      "hours": 2
+    },
+    {
+      "text": "Design and Analysis of CMOS inverter for arbitrary sizing\na) Estimation of Power, Delay, Noise Margin.\nb) Impact of load on performance metrics.",
+      "hours": 4
+    },
+    {
+      "text": "Design a CMOS Memory cell (SRAM, DRAM) and verify its operation. (SPICE experiment)",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Neil H. Weste, Harris, A. Banerjee, \"CMOS VLSI Design, A circuits and System Perspective, \", Pearson Education, 4th Edition, 2015"
+  ],
+  "references": [
+    "Jan M. Rabaey, Anantha Chadrakasan, Borivoje Nikolic, \"Digital Integrated Circuits: A Design Perspective Paperback\", Pearson Education, 2nd Edition, 2016",
+    "Yu, Shimeng, \"Semiconductor Memory Devices and Circuits\", CRC Press, 1st Edition, 2022",
+    "Sung-Mo Kang, Yusuf Liblebici, Chulwoo Kim, \"CMOS Digital Integrated Circuits: Analysis and Design\", Tata McGraw-Hill , 4th Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Presentation"
+  ]
+}

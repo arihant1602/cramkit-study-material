@@ -1,0 +1,103 @@
+{
+  "code": "BCSE101E",
+  "title": "Computer Programming: Python",
+  "credits": 3,
+  "weekly": {
+    "lecture": 1,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lecture": 15,
+    "lab": 60
+  },
+  "objectives": [
+    "To provide exposure to basic problem-solving techniques using computers.",
+    "To inculcate the art of logical thinking abilities and propose novel solutions for real world problems through programming language constructs."
+  ],
+  "outcomes": [
+    "Classify various algorithmic approaches, categorize the appropriate data representation, and demonstrate various control constructs.",
+    "Choose appropriate programming paradigms, interpret and handle data using files to propose solution through reusable modules; idealize the importance of modules and packages."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Problem Solving",
+      "hours": 1,
+      "topics": "Problem Solving: Definition and Steps, Problem Analysis Chart, Developing an Algorithm, Flowchart and Pseudocode."
+    },
+    {
+      "n": 2,
+      "title": "Python Programming Fundamentals",
+      "hours": 2,
+      "topics": "Introduction to python – Interactive and Script Mode – Indentation – Comments – Variables — Reserved Words – Data Types – Operators and their precedence – Expressions – Built-in Functions – Importing from Packages."
+    },
+    {
+      "n": 3,
+      "title": "Control Structures",
+      "hours": 2,
+      "topics": "Decision Making and Branching: if, if-else, nested if, multi-way if-elif statements – Looping: while loop, for loop – else clauses in loops, nested loops – break, continue and pass statements."
+    },
+    {
+      "n": 4,
+      "title": "Collections",
+      "hours": 3,
+      "topics": "Lists: Create, Access, Slicing, Negative indices, List methods, List comprehensions — Tuples: Create, Indexing and slicing, Operations on tuples – Dictionary: Create, add, and replace values, Operations on dictionaries – Sets: Creation and operations."
+    },
+    {
+      "n": 5,
+      "title": "Strings and Regular Expressions",
+      "hours": 2,
+      "topics": "Strings: Comparison, Formatting, Slicing, Splitting, Stripping – Regular Expressions: Matching, Search and replace, Patterns."
+    },
+    {
+      "n": 6,
+      "title": "Functions and Files",
+      "hours": 3,
+      "topics": "Functions – Parameters and Arguments: Positional arguments, Keyword arguments, Parameters with default values – Local and Global scope of variables – Functions with Arbitrary arguments – Recursive Functions – Lambda Function. Files: Create, Open, Read, Write, Append and Close – tell and seek methods."
+    },
+    {
+      "n": 7,
+      "title": "Modules and Packages",
+      "hours": 2,
+      "topics": "Built-in modules – User-Defined modules – Overview of Numpy and Pandas packages."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Problem Analysis Chart, Flowchart and Pseudocode Practices."
+    },
+    {
+      "text": "Sequential Constructs using Python Operators, Expressions."
+    },
+    {
+      "text": "Branching (if, if-else, nested if, multi-way if-elif statements) and Looping (for, while, nested looping, break, continue, else in loops)."
+    },
+    {
+      "text": "List, Tuples, Dictionaries & Sets."
+    },
+    {
+      "text": "Strings, Regular Expressions."
+    },
+    {
+      "text": "Functions, Lambda, Recursive Functions and Files."
+    },
+    {
+      "text": "Modules and Packages (NumPy and Pandas)"
+    }
+  ],
+  "textbooks": [
+    "Eric Matthes, Python Crash Course: A Hands-On, Project-Based Introduction to Programming, 2nd Edition, No starch Press, 2019",
+    "Mariano Anaya, Clean Code in Python: Develop maintainable and efficient code, 2nd Edition, Packt Publishing Limited, 2021."
+  ],
+  "references": [
+    "Martic C Brown, Python: The Complete Reference, 4th Edition, McGraw Hill Publishers, 2018.",
+    "John V. Guttag, Introduction to computation and programming using python: with applications to understanding data. 2nd Edition, MIT Press, 2016.",
+    "Harsh Bhasin, Python for beginners, 1st Edition, New Age International (P) Ltd., 2019,"
+  ],
+  "evaluation": [
+    "No separate evaluation for theory component.",
+    "Continuous assessments and FAT"
+  ],
+  "scanned": true
+}

@@ -1,0 +1,92 @@
+{
+  "code": "BMEE315L",
+  "title": "Micro-Electromechanical Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE201L, BMEE209L, BMEE209P",
+  "objectives": [
+    "To introduce the elements of MEMS and develop understanding on importance of scaling laws effect in phenomenon.",
+    "To introduce different materials, fabrication process and micro manufacturing techniques used in MEMs.",
+    "To outline the basic principles and operation of micro sensors and micro actuators, and introduce essential components of microfluidic components.",
+    "To highlight the application of MEMS devices in addressing social needs and integration with emerging technology areas."
+  ],
+  "outcomes": [
+    "Comprehend the MEMS importance and diverse application, and related engineering concepts.",
+    "Understand the importance of scaling laws in MEMS, and predict the scaling effect in related phenomenon.",
+    "Evaluate and select appropriate material for MEMS devices and fabrication process.",
+    "Select appropriate fabrication and micro manufacturing process, and develop process sequence for building MEMS devices.",
+    "Grasp the functions of micro-sensors and actuators used in diverse applications.",
+    "Perceive the application of physical, chemical, biological and engineering principles in the design and operation of micro devices and roles of MEMS devices for addressing societal needs and emerging technology areas."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to MEMS",
+      "hours": 5,
+      "topics": "History of MEMS development; Components of MEMS; Intrinsic characteristics of MEMS; Interdisciplinary nature of MEMS; Overview of typical MEMS Products; Applications of MEMS in industries – Automotive, Healthcare, Aerospace, Telecommunications, Industrial products, Consumer Products; Review of essential concepts – Electrical and Mechanical; Trends in MEMS – Technology, application and market."
+    },
+    {
+      "n": 2,
+      "title": "Scaling laws in miniaturization",
+      "hours": 3,
+      "topics": "Introduction to Scaling – Need for scaling laws, Types of scaling laws; Motivation for miniaturization; Scaling in-geometry, rigid body dynamics-Trimmers force scaling vector, electrostatic forces, electromagnetic forces, electricity, fluid mechanics, heat conduction, heat convection, etc., Overview of MEMS design process."
+    },
+    {
+      "n": 3,
+      "title": "Materials for MEMS",
+      "hours": 5,
+      "topics": "Single crystal silicon – crystal structure and atomic arrangements, extraction process; Silicon compounds – Silicon Carbide, Silicon Nitride, polycrystalline silicon; Silicon piezo-resistors; Gallium Arsenide; Germanium; Metals-Gold, Silver, Copper, Aluminium; Polymer materials- SU-8, PDMS, Liquid crystal polymers, PMMA, Polyaimide, Parylene, conductive polymers; Other materials-Quartz; Ceramics. Glass."
+    },
+    {
+      "n": 4,
+      "title": "MEMS fabrication process and micro manufacturing",
+      "hours": 10,
+      "topics": "Microfabrication processes-Photolithography, Ion implantation, Diffusion, Oxidation, Physical Vapour Deposition (PVD), Chemical Vapour Deposition (CVD), Deposition by epitaxy; Bulk micro manufacturing- Etching, Isotropic and Anisotropic etching, Wet etching, Etchants, Etch stop, Dry etching, Plasma etching, Deep reactive Ion Etching, Process steps with case studies; Surface micromachining- Process steps with examples, Mechanical issues, , LIGA: Advantages and limitation, Process steps with case studies, Materials, SLIGA; Soft lithography and its application; Wafer bonding; Microsystems packaging."
+    },
+    {
+      "n": 5,
+      "title": "Micro sensors and Micro-actuators",
+      "hours": 6,
+      "topics": ". Micro sensors: Elements and characteristics; Basic principles and operation of different types of micro sensors - surface acoustic wave micro sensors, bio-medical sensors, bio sensors, chemical sensors, optical Sensors, pressure sensors, thermal sensors, acceleration sensors. Micro actuators: Elements and characteristics; Basic principles and working of different types micro actuator-Electrostatic actuators, Piezoelectric actuators, Parallel plate capacitor actuator, Thermal actuators, Magnetic actuators. SMA actuators,"
+    },
+    {
+      "n": 6,
+      "title": "Microfluidics",
+      "hours": 6,
+      "topics": "Introduction; Motivation for microfluidics; Overview of fluid mechanics – Viscosity, surface tension, capillary rise, flow types, Reynolds number; Components of a micro fluidic system – Channels, Mixers, Sensors, reservoir; Methods of fluid movement in channels; Fabrication process of microfluidics components with examples"
+    },
+    {
+      "n": 7,
+      "title": "Case studies",
+      "hours": 8,
+      "topics": "Application of MEMS devices for – Smart home, visually impaired, surgery, Brain sensors, Self-driving car, Wearable sensors, pollution monitoring and other emerging areas/products; Modelling and analysis of MEMs devices."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Tai-Ran-Hsui, MEMS & Microsystems: Design and Manufacture, Wiley,Online,edition",
+    ",2020\nChang Liu, Foundations of MEMS,Pearson,2012"
+  ],
+  "references": [
+    "Nadim Maluf and Kirt Williams (2004), An Introduction to Micro electro mechanical Systems Engineering, Second Edition, Artech House",
+    "Stephen R.Santuria (2001), Microsystem Design, Springer Science-Business Media Inc.",
+    "Minhang Bao (2005), Analysis and Design Principles of MEMS devices, Elsevier",
+    "Marc J. Madou (2002), Fundamentals of Micro Fabrication: The Science of Miniaturization, Second Edition, CRC",
+    "Gad-EL-Hak The MEMS Handbook CRC Press 2002-modified 2019",
+    "V.K.Atre, Ananthasuresh, K.J.Vinoy. S.Gopalakrishnan,K.V.Bhat, Micro and Smart Systems,(WIND), 2010"
+  ],
+  "evaluation": [
+    "CAT / Written assignment / Quiz / FAT / Seminar / Case studies"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "code": "BAHST309",
+  "title": "Microbiology, Immunology, and Pathology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To impart basic understanding and knowledge of clinically important microbes and describe the molecular and pathological mechanisms underlying diseases.",
+    "Demonstrate the mechanisms of Immunity and host responses",
+    "Techniques for diagnosis and resolution of the pathologies"
+  ],
+  "outcomes": [
+    "Understanding and knowledge of clinically important microbes",
+    "Describe the main molecular and cellular mechanisms that represent pathologic etiologies",
+    "Discuss differences between the innate and the adaptive immune systems and their interaction",
+    "Implement their skill for development of devices for diagnostics/research",
+    "Understand immune concepts and microbiology concepts"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Bacteriology",
+      "hours": 10,
+      "topics": "General structure of bacteria, Mechanism of bacterial pathogenesis, Common Bacterial infections, diseases of various anatomic location of the human body, Laboratory Diagnosis, Treatment (antibacterials) therapy and prevention, Identification of Bacteria by biochemical tests and automated systems - Advantages and methods - Bac T Alert and BACTEC systems - VITEK and Phoenix systems -RT-PCR - MALDI-TOF. Quality Control"
+    },
+    {
+      "n": 2,
+      "title": "Virology",
+      "hours": 10,
+      "topics": "Viruses: structure, genomes and replication, Viral transmission and pathogenesis: acute, chronic, persistent and latent infection, Common Viral diseases pathology of various organ systems, Emerging Viral Infections, Laboratory Diagnosis of Viral Infections, Antivirals, Viral Vaccines"
+    },
+    {
+      "n": 3,
+      "title": "Mycology and Parasitology",
+      "hours": 10,
+      "topics": "The morphology and reproduction of fungi, Classification of fungi, Contaminant and opportunistic fungi, Fungi causing superficial, subcutaneous, and systemic mycoses, Laboratory diagnosis and antimycotic agents.\nClassification of parasites, parasitic pathogenesis, and the host response to parasitic infections. Protozoan parasites and associate diseases – Leishmania, Plasmodium, Toxoplasma gondii, Trichomonas vaginalis, Trypanosomes, Entamobea histolytica. Laboratory Diagnosis of Parasitic infections, Treatment and Prevention"
+    },
+    {
+      "n": 4,
+      "title": "Immunology",
+      "hours": 8,
+      "topics": "Introduction to Immunology, structure and function of Immune system, Innate immune responses, Inflammatory (Acute and Chronic) response and innate immunity, Acquired Immunity, Cell mediated immunity, Immunopathology (Hypersensitivity reactions), Complement System, Immunological tolerance and autoimmune diseases, Immunotherapy, Vaccines, Transplantation Immunology"
+    },
+    {
+      "n": 5,
+      "title": "Methods in Pathology",
+      "hours": 5,
+      "topics": "Hematology (red blood cells, white blood cells, platelets, anemias, leukemias, coagulation disorders), Cytology (Pap smears, fine-needle aspiration, bronchial and urinary cytology), Histology, Immunohistochemistry, biopsy, autopsy. Molecular Pathology"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary issues",
+      "hours": 2,
+      "topics": "Clinician industry guest lectures in contemporary issues"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Isolation and detection of bacteria from clinical specimens",
+      "hours": 5
+    },
+    {
+      "text": "Isolation of identification of fungi from clinical specimens",
+      "hours": 5
+    },
+    {
+      "text": "Serological Detection of viruses (ELISA)",
+      "hours": 5
+    },
+    {
+      "text": "Immunohistochemistry on Formalin Fixed Paraffin Embedded Tissues",
+      "hours": 5
+    },
+    {
+      "text": "Histology: Preparation of tissue specimens for microscopic examin",
+      "hours": 4
+    },
+    {
+      "text": "PCR for molecular pathology",
+      "hours": 5
+    }
+  ],
+  "textbooks": [
+    "Jawetz, Melnick & Adelbergs , \"Medical Microbiology \", McGraw Hill Medical, 29th Edition, 2025",
+    "R Ananthanarayan, Jayaram Paniker, Dr Sonal Saxena, \"Textbook of Microbiology\", Universities Press India Pvt Ltd, 13th Edition, 2024",
+    "Kanai L. Mukherjee, Anuradha Chakravarthy, \"Medical Laboratory Technology Procedure Manual for Routine Diagnostic Tests, VOLUME 3\", CBS Publisher and Distributers, 4th Edition, 2022"
+  ],
+  "references": [
+    "Topley and Wilson, \"Microbiology and Microbial infections \", Wiley Blackwell, 10th Edition, 2007",
+    "Rubin and Strayer DS, \"Clinicopathologic Foundations of Medicine\", Lippincott Williams and Wilkins 7th edition 4 August 2014, 7 th Edition, 2014",
+    "Seamus J Martin Dennis R Burton, Ivan M. Roitt, Peter J. Delves, \"Roitt's Essential Immunology \", Wiley Blackwell, 13th Edition, 2016"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Seminar, Group Discussion, Presentaion"
+  ]
+}

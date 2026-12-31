@@ -1,0 +1,83 @@
+{
+  "code": "BCSE325L",
+  "title": "Introduction to Bitcoin",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To Identify the process of Cryptocurrency.",
+    "To understand the functionality of Bitcoin.",
+    "To explore the recent developments on Bitcoin."
+  ],
+  "outcomes": [
+    "Understand the fundamentals of Cryptography.",
+    "Gain knowledge about various operations associated with Cryptocurrency.",
+    "Develop the methods for verification and validation of Bitcoin transactions.",
+    "Apply the principles, practices and policies associated with Bitcoin business."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Cryptography",
+      "hours": 5,
+      "topics": "Cryptographic Hash Functions - Hash Pointers and Data Structures - Digital Signatures - Public Keys as Identities - A Simple Cryptocurrency."
+    },
+    {
+      "n": 2,
+      "title": "Features of Bitcoin",
+      "hours": 6,
+      "topics": "Bitcoin Transactions - Bitcoin Scripts - Applications of Bitcoin Scripts - Bitcoin Blocks - Bitcoin Network and Limitations."
+    },
+    {
+      "n": 3,
+      "title": "Bitcoin Techniques",
+      "hours": 7,
+      "topics": "Techniques to Store and Use Bitcoins - Hot and Cold Storage - Splitting and Sharing Keys - Online Wallets and Exchanges - Payment Services - Transaction Fees - Bitcoin Trading."
+    },
+    {
+      "n": 4,
+      "title": "Bitcoin Mining",
+      "hours": 8,
+      "topics": "Task of Bitcoin Miners - Mining Hardware - Energy Consumption and Ecology - Mining Pools - Mining Incentives - Merkley Tree - hardness of mining - transaction verifiability."
+    },
+    {
+      "n": 5,
+      "title": "Bitcoin and Anonymity",
+      "hours": 5,
+      "topics": "Anonymity – Re-identification of Bitcoin - Mixing and Decentralisation of Bitcoin - Zero coin and Zero cash."
+    },
+    {
+      "n": 6,
+      "title": "Mining Strategies",
+      "hours": 5,
+      "topics": "Essential Puzzle Requirements – Application Specific Integrated Circuit Resistant(ASIC) Puzzles - Proof of Volunteer computing - Non externalization of Puzzles - Proof of Stake Virtual Mining."
+    },
+    {
+      "n": 7,
+      "title": "Bitcoin as a Platform",
+      "hours": 7,
+      "topics": "Bitcoin as an Append-Only Log - Bitcoin as Smart Property - Secure Multi-Party Lotteries in Bitcoin - Bitcoin as Randomness Source - Prediction Markets and Real-World Data Feeds."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Goldfeder, S., Bonneau, J., Miller, A., Felten, E., Narayanan, A. Bitcoin and Cryptocurrency Technologies, 2016, 1st edition, Princeton University Press, New Jersey."
+  ],
+  "references": [
+    "Antonopoulos, A. M. Mastering Bitcoin: unlocking digital cryptocurrencies, 2017, 2nd edition, OReilly Media, Inc, United States.",
+    "Lewis, Antony, The Basics Of Bitcoins and Blockchains: An Introduction To Cryptocurrencies and The Technology That Powers Them., 2018, 1st edition, Mango Media Inc., United States."
+  ],
+  "evaluation": [
+    "CAT / Assignment / Quiz / FAT"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "code": "BMEE310L",
+  "title": "Supply Chain Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Provide an overview and conceptual understanding of Supply Chain Management.",
+    "Introduce theoretical models and applications in the area of Supply Chain Management.",
+    "Equip the students with tools and concepts to manage and improve Supply Chain for operational excellence."
+  ],
+  "outcomes": [
+    "Understand supply chain need, and analyze the strategies, and drivers of performance of the supply chain.",
+    "Evaluate different distribution and network design options.",
+    "Analyze the impact of information in achieving coordination.",
+    "Optimize inventory level in a Supply Chain.",
+    "Evaluate different transportation modes and pricing strategies.",
+    "Analyze the challenges in the global Supply Chain network as well as in maintaining sustainability of the Supply Chain."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Supply Chain Management",
+      "hours": 5,
+      "topics": "Definition – Stages – Objective - Importance of SC Decisions - Decision Phases - Process views of a SC"
+    },
+    {
+      "n": 2,
+      "title": "Strategic Fit and Drivers of Performance",
+      "hours": 6,
+      "topics": "SC Strategies - Achieving strategic fit - Uncertainty and Capabilities of SC - Steps and Challenges in achieving the fit – Scope - Measures of performance - Drivers of SC performance - roles and impact on financial performance"
+    },
+    {
+      "n": 3,
+      "title": "Distribution Systems and Networks",
+      "hours": 6,
+      "topics": "Role of distribution – Influence of drivers on distribution systems - Distribution Network Options – Impact of online sales on distribution\nFactors influencing network design decisions – phases in design decisions - models – facility location – capacity allocation"
+    },
+    {
+      "n": 4,
+      "title": "Coordination and Technology in Supply Chain",
+      "hours": 6,
+      "topics": "Lack of coordination and Bullwhip Effect – Vendor Managed Inventory and Collaborative Planning, Forecasting and Replenishment - Role of IT in the supply chain – Macro processes - Customer Relationship Management –Internal supply chain management – Supplier Relationship Management - Supply chain IT in practice – Future of IT in supply chain."
+    },
+    {
+      "n": 5,
+      "title": "Planning & Managing Inventories in a Supply Chain",
+      "hours": 7,
+      "topics": "The role of cycle inventory in a supply chain –Managing multi echelon cycle inventory – Estimating cycle inventory – related costs in practice – the role of safety inventory in a supply chain – managing safety inventory in a multi echelon supply chain – estimating and managing safety inventory in practice."
+    },
+    {
+      "n": 6,
+      "title": "Sourcing, Transporting and Pricing of Products",
+      "hours": 7,
+      "topics": "Sourcing decisions in supply chain – transportation in the supply chain – transportation infrastructure – suppliers of transport services – transportation modes and trade-offs – pricing and revenue management in the supply chain."
+    },
+    {
+      "n": 7,
+      "title": "Global and Sustainable Supply Chains",
+      "hours": 6,
+      "topics": "Trend towards globalization - Challenges – Off shoring Decisions – Risk and Uncertainty in Global SCM – Sources – Sustainability in Supply Chain – Role and importance – sustainability pillars and drivers – best practices."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Chopra, S. and Meindl, P., Supply Chain Management: Strategy, Planning & Operations, 2018, 7th edition, Pearson India Education Services Pvt. Ltd., India."
+  ],
+  "references": [
+    "Simchi-Levi, D. Simchi-Levi, E. Ravi Shankar, and Kaminsky, P., Designing & Managing the Supply Chain: Concepts, Strategies & Case Studies, 2019, 3rd Edition, McGraw-Hill, New York.",
+    "Janat Shah, Supply Chain Management, Text and Cases, 2016, 2nd edition, Pearson India Education Services Pvt. Ltd., India.",
+    "Martin Christopher, Logistics and Supply Chain Management, 2016, 5th edition, Pearson Education Limited, UK."
+  ],
+  "evaluation": [
+    "CAT, Digital Assignment, Quiz, FAT"
+  ]
+}

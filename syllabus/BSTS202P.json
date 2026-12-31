@@ -1,0 +1,85 @@
+{
+  "code": "BSTS202P",
+  "title": "Qualitative Skills Practice II",
+  "credits": 1.5,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 3
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To apply critical thinking skills to related to their subject matter",
+    "To demonstrate competency in verbal, quantitative and reasoning aptitude",
+    "To produce good written skills for effective communication"
+  ],
+  "outcomes": [
+    "Apply critical thinking skills to problems solving related to their subject matter",
+    "Demonstrate competency in verbal, quantitative and reasoning aptitude",
+    "Display good written skills for use in academic and professional scenarios"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Logical Reasoning",
+      "hours": 5,
+      "topics": "• Clocks\n• (Calendars\n• Direction Sense\n• Cubes\nPractice on advanced problems"
+    },
+    {
+      "n": 2,
+      "title": "Data interpretation and Data sufficiency - Advanced",
+      "hours": 5,
+      "topics": "• Advanced Data Interpretation and Data Sufficiency questions of CAT level\n• Multiple chart problems\n• (Caselet problems"
+    },
+    {
+      "n": 3,
+      "title": "Time and work— Advanced",
+      "hours": 5,
+      "topics": "• Work with different efficiencies ¢ Pipes and cisterns: Multiple pipe problems\n• Work equivalence\n• Division of wages\n• Advanced application problems with complexity in calculating total work"
+    },
+    {
+      "n": 4,
+      "title": "Time, Speed and Distance - Advanced",
+      "hours": 5,
+      "topics": "• Relative speed\n• Advanced Problems based on trains\n• Advanced Problems based on boats and streams\n• Advanced Problems based on races"
+    },
+    {
+      "n": 5,
+      "title": "Profit and loss, Partnerships and averages - Advanced",
+      "hours": 5,
+      "topics": "• Partnership\n• Averages ¢ \\Weighted average\n• Advanced problems discussed"
+    },
+    {
+      "n": 6,
+      "title": "Number system - Advanced",
+      "hours": 4,
+      "topics": "Advanced application problems on Numbers involving HCF, LCM, divisibility tests, remainder and power cycles."
+    },
+    {
+      "n": 7,
+      "title": "Verbal Ability",
+      "hours": 13,
+      "topics": "Sentence Correction - Advanced\n• Subject-Verb Agreement\n• Modifiers\n• Parallelism\n• Pronoun-Antecedent Agreement\n• Verb Time Sequences\n• Comparisons\n• Prepositions\n• Determiners\nQuick introduction to 8 types of errors followed by exposure to GMAT level questions Sentence Completion and Para-jumbles - Advanced\n• Pro-active thinking ¢ Reactive thinking (signpost words, root words, prefix suffix, sentence structure clues)\n• Fixed jumbles\n• Anchored jumbles\nPractice on advanced GRE/ GMAT level questions\nReading Comprehension – Advanced\nExposure to RCs of the level of GRE/ GMAT relating to a wide variety of subjects"
+    },
+    {
+      "n": 8,
+      "title": "Writing skills for Placement",
+      "hours": 3,
+      "topics": "Essay writing\n• Idea generation for topics\n• Best practices\n• Practice and feedback"
+    }
+  ],
+  "textbooks": [
+    "SMART. (2018). Place Mentor 1% (Ed.). Chennai: Oxford University Press.",
+    "Aggarwal R.S. (2017). Quantitative Aptitude for Competitive Examinations 3rd (Ed.). New Delhi: S. Chand Publishing.",
+    "FACE. (2016). Aptipedia Aptitude Encyclopedia 1% (Ed.). New Delhi: Wiley Publications.\n4, ETHNUS. (2016). Aptimithra,1*t (Ed.) Bangalore: McGraw-Hill Education Pvt. Ltd."
+  ],
+  "references": [
+    "Sharma Arun. (2016). Quantitative Aptitude, 7\"(Ed.). Noida: McGraw Hill Education Pvt. Ltd."
+  ],
+  "evaluation": [
+    "CAT, Assessments and FAT (Computer Based Test)"
+  ],
+  "scanned": true
+}

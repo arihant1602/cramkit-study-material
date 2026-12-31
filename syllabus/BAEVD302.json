@@ -1,0 +1,108 @@
+{
+  "code": "BAEVD302",
+  "title": "CMOS Analog IC Design",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAEVD201 Electronic Circuits",
+  "objectives": [
+    "Develop the ability to design and analyze analog basic building blocks using MOSFET’s.",
+    "Acquire the skills to design and analyze CMOS Analog Amplifiers.",
+    "Understand the architectures of Oscillators and PLL."
+  ],
+  "outcomes": [
+    "Illustrate the basic building blocks such as current sources, current mirror, reference circuits, single-stage amplifier with respect to frequency and noise.",
+    "Apply differential amplifier principles and feedback techniques in amplifier design.",
+    "Illustrate multistage amplifier with stability analysis",
+    "Demonstrate the fundamentals of oscillators and phase locked loop",
+    "Implement MOS amplifiers, according to design specifications in industry standard EDA tool."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "MOSFET Current Mirrors and Reference Circuits",
+      "hours": 9,
+      "topics": "Overview of Analog Blocks in SoC Design, Review of MOS Device Physics- MOS Device models, MOS Current Sources and Sinks, Current Mirror- Basic Current Mirrors, Wilson Current Mirror, Cascode Current Mirrors, Threshold Reference Circuits."
+    },
+    {
+      "n": 2,
+      "title": "Basic CMOS amplifiers",
+      "hours": 9,
+      "topics": "Common Source stage, Common Gate stage, Common Drain stage, Cascode stage, Miller effect, Frequency response of Common Source stage, Common Gate stage, Common Drain stage, Cascode stage, Noise in single stage amplifiers."
+    },
+    {
+      "n": 3,
+      "title": "CMOS Differential Amplifiers and Feedback Amplifiers",
+      "hours": 9,
+      "topics": "Differential stage- Single-ended and Fully Differential operation, Basic Differential Pair- Frequency response of differential amplifier, Noise in differential amplifiers, Performance Parameters of Differential Amplifiers.\nFeedback Amplifiers-Types of Feedback Amplifiers, Feedback configurations-voltage-voltage, current-voltage, current-current, voltage-current feedback."
+    },
+    {
+      "n": 4,
+      "title": "CMOS Operational Amplifiers",
+      "hours": 8,
+      "topics": "General Considerations- Single, Multistage amplifiers- Frequency Response Analysis of Two Stage, Cascode, Gain Boosting, Common mode Feedback, Performance Parameters of Operational Amplifiers-CMRR, ICMR, OCMR, PSRR, Slew Rate, Noise, Stability and Frequency Compensation of two stage Op-amp."
+    },
+    {
+      "n": 5,
+      "title": "Oscillators and PLL",
+      "hours": 8,
+      "topics": "Oscillators- General Considerations, Ring Oscillators, LC Oscillators, Voltage Controlled Oscillators.\nPhase Locked Loop- Basic PLL and its dynamics, Charge-pump PLL, Non-ideal Effects in PLL, PLL applications- Frequency Multiplier."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Plotting of C-V and I-V characteristics, gm vs. Vgs, Transit Frequency (fT)",
+      "hours": 2
+    },
+    {
+      "text": "Analysis and Design of Simple Current Mirror and Cascode Current Mirror.",
+      "hours": 2
+    },
+    {
+      "text": "Design of Single Stage Amplifiers- Common Source, Common Gate and Common Drain.",
+      "hours": 6
+    },
+    {
+      "text": "Analysis and Design of Differential Amplifier with resistive load.",
+      "hours": 2
+    },
+    {
+      "text": "Analysis and Design of Differential Amplifier with Active load and Current Source Load.",
+      "hours": 4
+    },
+    {
+      "text": "Layout of differential amplifier and post-layout simulation",
+      "hours": 6
+    },
+    {
+      "text": "Analysis and Design of Two-Stage op-amp with Frequency Compensation.",
+      "hours": 6
+    },
+    {
+      "text": "Noise analysis of single stage amplifier.",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Behzad Razavi, \" Design of Analog CMOS Integrated Circuits\", McGraw-Hil, 2nd Edition, 2017",
+    "David Johns and Ken Martin, \"Analog Integrated Circuit Design\", John Wiley & Sons, Inc., 2nd Edition, 2012"
+  ],
+  "references": [
+    "Phillip E. Allen and Douglas R. Holberg, \"CMOS Analog Circuit Design\", Oxford University Press, 2nd Edition, 2016"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Final Assessment"
+  ]
+}

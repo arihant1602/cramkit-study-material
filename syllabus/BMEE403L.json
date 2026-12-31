@@ -1,0 +1,88 @@
+{
+  "code": "BMEE403L",
+  "title": "Design of Jigs Fixtures and Press Tools",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE301L",
+  "objectives": [
+    "To impart knowledge on the principles of jigs and fixtures design, locating principles, locating elements and clamping Devices.",
+    "To design and analyze Jigs, Fixtures and dies for press working.",
+    "To select appropriate work holding devices for various applications."
+  ],
+  "outcomes": [
+    "Justify the requirements of jigs and fixtures for manufacturing, testing and assembly.",
+    "Design and develop locating and clamping systems for the given component based on geometrical and dimensional features.",
+    "Design and develop jigs fixtures, press tools and forming dies for various manufacturing processes.",
+    "Design of smart work holding for industrial applications.",
+    "Suggest and design appropriate tools for various manufacturing processes."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Tool Design",
+      "hours": 4,
+      "topics": "Tool engineering – tool classifications– tool design objectives – tool design in manufacturing-challenges and requirements- standards in tool design-tool drawings -surface finish – fits and tolerances - tooling Materials."
+    },
+    {
+      "n": 2,
+      "title": "Locating elements",
+      "hours": 4,
+      "topics": "Jigs and Fixtures- basic elements – degrees of freedom- principles of location – locating methods and devices – function and advantages of jigs and fixtures -redundant location."
+    },
+    {
+      "n": 3,
+      "title": "Clamping elements",
+      "hours": 4,
+      "topics": "Principles of clamping – mechanical actuation – pneumatic and hydraulic actuation standard parts – types of clamps-clamping force calculation-design of clamps-smart work holding devices."
+    },
+    {
+      "n": 4,
+      "title": "Design of Jigs",
+      "hours": 7,
+      "topics": "Types of jigs; plate, latch, channel, box, post, angle plate, angular post, turnover, pot jigs- jig bushes- types of bushes- automatic drill jigs-rack and pinion operated - air operated jigs - design and development of jigs for specified components."
+    },
+    {
+      "n": 5,
+      "title": "Design of Fixtures",
+      "hours": 8,
+      "topics": "General principles of boring, lathe, milling and broaching fixtures - grinding, planning and shaping fixtures, assembly, inspection and welding fixtures- modular fixtures – quick change fixtures-design and development of fixtures for specified component."
+    },
+    {
+      "n": 6,
+      "title": "Design of Press Tool and Dies",
+      "hours": 8,
+      "topics": "Press working terminologies – operations – types of presses – press accessories – computation of press capacity – strip layout – material utilization – shearing action – clearances – press work materials – centre of pressure- design of various elements of dies – design of blanking, piercing dies- compound and progressive dies - design considerations in forging, extrusion, casting and plastic dies."
+    },
+    {
+      "n": 7,
+      "title": "Design of Forming Dies",
+      "hours": 8,
+      "topics": "Difference between bending and drawing – blank development for above operations – types of bending dies – press capacity – spring back – knockouts – direct and indirect – pressure pads – ejectors – variables affecting metal flow in drawing operations – draw die inserts – draw beads- ironing – design and development of bending, forming, drawing, reverse redrawing and combination dies – blank development for axisymmetric, rectangular and elliptic parts – single and double action dies."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Donaldson C, Tool Design, 2012, Tata McGraw-Hill.",
+    "Edward G Hoffman, Jigs & Fixture Design, 2004, Thomson – Delmar Learning, Singapore."
+  ],
+  "references": [
+    "Kempster, Jigs & Fixtures Design, 1978, The English Language Book Society.",
+    "Joshi, P.H, Jigs & Fixtures, 2004, 2nd Edition, Tata McGraw-Hill Publishing Company Limited, New Delhi.",
+    "Hiram E Grant, Jigs and Fixture, 2003, Tata McGraw-Hill, New Delhi.",
+    "Fundamentals of Tool Design, 1983, CEEE Edition, ASTME."
+  ],
+  "evaluation": [
+    "CAT, written assignment, Quiz, FAT."
+  ]
+}

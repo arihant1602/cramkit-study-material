@@ -1,0 +1,67 @@
+{
+  "code": "BAHUM101",
+  "title": "India Studies",
+  "credits": 1,
+  "totalHours": {
+    "lecture": 15
+  },
+  "objectives": [
+    "To introduce students to the foundations of India’s traditional knowledge systems, cultural heritage, and civilizational values.",
+    "To develop an understanding of India’s scientific, technological, and philosophical traditions, and their relevance to contemporary policy frameworks like NEP 2020.",
+    "To provide a conceptual and structural understanding of the Indian Constitution, its principles, governance mechanisms, and contemporary significance."
+  ],
+  "outcomes": [
+    "Explain the core concepts of India’s traditional knowledge systems, culture, civilization, and their historical significance.",
+    "Analyse India’s scientific, technological, and philosophical traditions and their influence on the development of the Indian Constitution and governance structures.",
+    "Evaluate the contemporary relevance of Indian knowledge systems and constitutional provisions in addressing modern societal challenges."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Traditional Knowledge, Culture & Civilization",
+      "hours": 3,
+      "topics": "Traditional Knowledge: definition, nature, characteristics, scope and importance - Kinds of traditional knowledge: Vedas, Upanishads, Śāstras - Traditional knowledge vs. Indigenous knowledge vs. Western knowledge - Introduction to culture and civilization -Features of Indian culture."
+    },
+    {
+      "n": 2,
+      "title": "Science, Technology & Knowledge Traditions in India",
+      "hours": 3,
+      "topics": "Scientific and technological developments in Ancient, Medieval, and Modern India - Importance of biodiversity in India - Arthashastra, Sukraniti, Kamandaka Niti - Contemporary need for incorporating Indian knowledge systems (IKS) - Indian Knowledge System in NEP 2020."
+    },
+    {
+      "n": 3,
+      "title": "Introduction to the Indian Constitution",
+      "hours": 3,
+      "topics": "Meaning, nature, and significance of the Constitution - Historical background: Colonial period, freedom struggle & Constituent Assembly - Salient features of the Indian Constitution - Preamble: Philosophy, ideals, and values - Sources of the Indian Constitution."
+    },
+    {
+      "n": 4,
+      "title": "Rights, Duties & Governance Structure",
+      "hours": 3,
+      "topics": "Fundamental Rights - Directive Principles of State Policy - Fundamental Duties - Union Government: President, Prime Minister, Parliament - State Government: Governor, Chief Minister, State Legislature - Federalism."
+    },
+    {
+      "n": 5,
+      "title": "Constitutional Processes",
+      "hours": 2,
+      "topics": "Amendments to the Constitution - Judicial System - Constitutional bodies - Social justice provisions: Reservations, welfare policies."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary relevance",
+      "hours": 1
+    }
+  ],
+  "textbooks": [
+    "Shikha Jain, Parul G. Manjul & Somya Joshi (2020). Traditional Knowledge Systems and Cultural Heritage. Aryan Books International.",
+    "Durga Das Basu (2018). Introduction to the Constitution of India (23rd ed.). LexisNexis."
+  ],
+  "references": [
+    "Bidyut Chakraborty & Rajendra Kumar Pandey (2008). Indian Government and Politics. SAGE Publications.",
+    "Amit Jha (2024). Traditional Knowledge System in India. Atlantic Publishers & Distributors.",
+    "Granville Austin (1966). The Indian Constitution: Cornerstone of a Nation. Oxford University Press."
+  ],
+  "evaluation": [
+    "Quiz and FAT."
+  ]
+}

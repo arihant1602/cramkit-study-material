@@ -1,0 +1,123 @@
+{
+  "code": "BACSE319",
+  "title": "Cryptography and Network Security",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To explore the concepts of security, number theory and types of cryptosystems.",
+    "To impart the concepts of digital signatures, authentication and hashing.",
+    "To apply the concepts of internet security and Network Endpoint."
+  ],
+  "outcomes": [
+    "Realize the fundamentals of security services and number theory.",
+    "Explore the different types of cryptosystems.",
+    "Comprehend the concepts of data integrity algorithms.",
+    "Analyze mutual trust models and user authentication.",
+    "Deduce the various network and Internet security mechanisms."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Cryptography Concepts",
+      "hours": 8,
+      "topics": "Information and Network Security Concepts - Security attacks - Security Services - Security Mechanisms - Elementary Number Theory - Euclidean Algorithm – Modular Arithmetic – Prime Numbers – Fermat’s and Eulers Theorems – Testing for Primality – Discrete Logarithms - Pseudo Random Bit Generation."
+    },
+    {
+      "n": 2,
+      "title": "Cryptographic Algorithms",
+      "hours": 9,
+      "topics": "Symmetric Key Cryptography - Stream Cipher – RC4 algorithm - Block Cipher - DES, Triple – DES, AES, Block Cipher Modes of Operation - Asymmetric Key Cryptography - RSA Algorithm, Elgamal Algorithm, Diffie-Hellman Key Exchange - Elliptic Curve Cryptography."
+    },
+    {
+      "n": 3,
+      "title": "Data Integrity Algorithms",
+      "hours": 9,
+      "topics": "Message Authentication Code - Secure Hash Algorithm: SHA 256 – SHA 512- Hash based Message Authentication Code –Entity Authentication-Digital Signatures– Standards - RSA Digital Signature - ElGamal based Digital Signature."
+    },
+    {
+      "n": 4,
+      "title": "Mutual Trust",
+      "hours": 7,
+      "topics": "Cryptographic Key Management and Distribution – Distribution of public keys – X.509 Certificates – Public Key Infrastructure – User Authentication – Remote User Authentication Principles – Kerberos – Federated Identity Management."
+    },
+    {
+      "n": 5,
+      "title": "Network Security and Post Quantum Cryptography",
+      "hours": 10,
+      "topics": "Electronic Mail Security – PGP,S/MIME - Transport Level Security – IP Security - Intrusion Detection System - Wireless Network Security -Introduction to Post Quantum Cryptography – Overview of NIST PQC standardization - PQC Algorithms - Lattice Based Cryptography."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Consider a sender and receiver who need to exchange data confidentially using symmetric encryption. Write program that implements DES encryption and decryption.",
+      "hours": 3
+    },
+    {
+      "text": "Consider a sender and receiver who need to exchange data confidentially using symmetric encryption. Write program that implements AES-128/192/256 cryptosystem.",
+      "hours": 3
+    },
+    {
+      "text": "(i) Implement RSA algorithm to verify the user transmitted messages.\n(ii) Implement Elliptic Curve Cryptography",
+      "hours": 2
+    },
+    {
+      "text": "Implement hashing algorithm that generates hash-based Message Authentication Code.",
+      "hours": 2
+    },
+    {
+      "text": "Find a Message Authentication Code for given variable size message by using SHA-128 and SHA-256 Hash algorithm. Measure the time consumptions for varying message size for both SHA-128 and SHA- 256.",
+      "hours": 4
+    },
+    {
+      "text": "Apply Digital Signature Standard for verifying the legal communication parties.",
+      "hours": 4
+    },
+    {
+      "text": "Verify the keys shared by implementing Diffie Hellman multiparty key exchange protocol while performing Man-in-the- Middle Attack.",
+      "hours": 2
+    },
+    {
+      "text": "Write a simple client and server application using SSL socket communication.",
+      "hours": 2
+    },
+    {
+      "text": "Write a simple client server model and capture the packets using packet capturing tools. Analyze the PCAP file and get the transmitted data (plain text) using any packet capturing tool. Implement the above scenario using SSH and observe the data.",
+      "hours": 2
+    },
+    {
+      "text": "Construct Intrusion Detection System rules to notify attack traffic flows.",
+      "hours": 2
+    },
+    {
+      "text": "Send and receive an encrypted email message using S/MIME.",
+      "hours": 2
+    },
+    {
+      "text": "Construct IP tables for incoming network traffic flows.",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "William Stallings, \"Cryptography and Network Security Principles and Practice\", Pearson Education, 8th Edition, 2023"
+  ],
+  "references": [
+    "Behrouz A Forouzan and Debdeep Mukhopadhyay, \"Cryptography and Network Security\", McGraw Hill, 3rd Edition, 2015",
+    "Christof Paar, Jan Pelzl, Tim Güneysu, \"Understanding Cryptography From Established Symmetric and Asymmetric Ciphers to Post-Quantum Algorithms\", Springer, 2nd Edition, 2024"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Seminar, Group Discussion, Presentation"
+  ]
+}

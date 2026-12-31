@@ -1,0 +1,87 @@
+{
+  "code": "BMEE414L",
+  "title": "Vehicle Body and Aerodynamics Engineering",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the classification of the vehicles on the basis of bodies.",
+    "To realize the importance of material selection in designing automotive bodies.",
+    "To interpret the concepts of aerodynamics used in designing automobiles.",
+    "To calculate various aerodynamic forces and moments acting on the vehicle, load distribution in vehicle body and stability of the vehicle.",
+    "To get familiar with the experimental and simulation techniques in aerodynamics."
+  ],
+  "outcomes": [
+    "Acquire knowledge of the various design principles.",
+    "Describe the importance of materials selection for body and trim.",
+    "Explicate the concepts of aerodynamics.",
+    "Develop the methods of improving the stability, safety and comfort associated with a vehicle from an aerodynamics view point.",
+    "Propose suitable simulation technique for aerodynamic analysis of vehicle"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Car Bodies",
+      "hours": 7,
+      "topics": "Types Saloon, convertibles, Limousine, Estate Van, racing and sports car – Visibility: regulations, driver’s visibility, tests for visibility – Methods of improving visibility and space in cars –Car body construction."
+    },
+    {
+      "n": 2,
+      "title": "Bus Bodies",
+      "hours": 7,
+      "topics": "Types: Mini bus, single decker, double decker, two level, split level and articulated bus – Bus body lay out – Constructional details: Types of metal sections used – Regulations – Conventional and integral type construction."
+    },
+    {
+      "n": 3,
+      "title": "Commercial Vehicle Bodies",
+      "hours": 7,
+      "topics": "Different types of commercial vehicle bodies – Light commercial vehicle body types – Construction details of flat platform body, Tipper body & Tanker body – Dimensions of driver’s seat in relation to controls – Drivers cab design."
+    },
+    {
+      "n": 4,
+      "title": "Body Materials and Trims",
+      "hours": 7,
+      "topics": "Steel sheet, timber, plastics, GRP, properties of materials – Corrosion – Anticorrosion methods – Selection of paint – Modern painting process in details – Body trim items –Body mechanisms."
+    },
+    {
+      "n": 5,
+      "title": "Vehicle Aerodynamics",
+      "hours": 7,
+      "topics": "Scope – Development trends – Flow phenomena related to vehicles – External and Internal flow problems – Resistance to vehicle motion –- Drag – Types of drag – Flow field around car – Aerodynamic development of cars – Optimization of car bodies for low drag."
+    },
+    {
+      "n": 6,
+      "title": "Stability, Safety, and Comfort",
+      "hours": 5,
+      "topics": "The origin of forces and moments – effects – vehicle dynamics under side wind – Force and Moment coefficients – Safety limit – dirt accumulation on vehicle – wind noise – Air flow around individual components"
+    },
+    {
+      "n": 7,
+      "title": "Experimental and Simulation Techniques in Aerodynamics",
+      "hours": 3,
+      "topics": "Principles of wind technology – Limitations of simulation – Scale models – Existing automobile wind tunnels – Climatic tunnels – Measuring equipment and transducers. Pressure measurement – velocity measurements – Flow visualization techniques – Road testing methods – Wind noise measurements - Development and simulation methods –cars, buses, trucks"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Powloski,J., ‘Vehicle Body Engineering’, Business Books Ltd., 1989",
+    "Yomi Obidi, ‘Theory and Applications of Aerodynamics for Ground Vehicles’, SAE Publications, 2014"
+  ],
+  "references": [
+    "John Fenton, ‘Vehicle Body layout and analysis’, Mechanical Engg. Publication Ltd., London, 1982",
+    "Geoffrey Davies, ‘Materials for Automobile Bodies’, Elsevier, 2012"
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

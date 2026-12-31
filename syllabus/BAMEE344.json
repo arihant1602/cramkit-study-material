@@ -1,0 +1,116 @@
+{
+  "code": "BAMEE344",
+  "title": "Electric Vehicle Instrumentation and Data Analytics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To develop a strong foundation in electrical measurements, instrument operation and high-voltage safety practices used in EV laboratories.",
+    "To gain practical knowledge in configuring and operating advanced EV testing equipment, data acquisition systems and virtual instrumentation for subsystem testing and performance analysis.",
+    "To apply data analytics, machine learning and AI-assisted engineering techniques for EV applications such as range prediction, fault diagnosis, battery state estimation and automated engineering"
+  ],
+  "outcomes": [
+    "Apply safety practices, lockout/tagout procedures, and PPE requirements while working with electrical and EV laboratory equipment.",
+    "Conduct and analyze electrical safety tests, including earth resistance, insulation resistance, and power quality measurements in EV systems.",
+    "Perform advanced testing techniques using programmable DC supplies, electronic loads, AC sources, and battery emulators for EV subsystem evaluation.",
+    "Acquire proficiency in virtual instrumentation, DAQ systems, and automated test sequencing for EV data acquisition and reporting.",
+    "Analyze EV measurement and sensor data using statistical, signal processing, and machine learning techniques for diagnostics and predictive maintenance applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Measurements Safety Standards and Instrumentation",
+      "hours": 9,
+      "topics": "SI units, standards, traceability, measurement errors, calibration. Electrical earthing purpose, types, EV lab system design. HV shock hazard categories, lockout/tagout, safe working practices. IEC 60364, IS 3043, AIS 038, AIS 156 - scope and applicability. Earth-resistance and insulation-resistance testers - principles and use. PPE for HV and EV labs.Multimeter, LCR meter, current clamp, Rogowski coil, non-contact tester. DSO, HV isolation probe, current probe, function generator, power supply - key specifications. True RMS meter, harmonic analyser, power quality analyser. A real case study to discuss the importance of measurements, calibration, safety working practices; Several case studies to understand the applicability of IEC 60364, IS 3043, AIS 038, AIS 156."
+    },
+    {
+      "n": 2,
+      "title": "Advanced Test Equipment and Virtual Instrumentation",
+      "hours": 9,
+      "topics": "Programmable DC supplies - modes, remote sensing, current limiting. Electronic loads - CC, CV, CP, CR modes, battery and charger test applications. Programmable AC sources, grid simulation for charger input testing. Battery emulators - programmable voltage and resistance, BMS and charger testing. Regenerative test systems - energy recovery, motor drive testing. DAQ systems - sampling rate, resolution, anti-aliasing, trigger modes. Virtual instrumentation - LabVIEW block diagram, front panel, DAQ card interface; automated test sequencing and report generation. Communication interfaces - GPIB, USB-TMC, LAN/VXI-11, RS-232, test bench integration. Testing automation concepts - Automated test sequencing, pass/fail criteria, repeatability, reproducibility, and industry-style test logs"
+    },
+    {
+      "n": 3,
+      "title": "Data Management Statistical Analysis and Signal Processing",
+      "hours": 8,
+      "topics": "EV test data types - time-series, CAN frames, event logs, calibration tables; CSV, TDMS, MAT formats. Concepts and Methods for Exploratory Data Analysis of EV Parameters. Why data analytics matters in EVs - diagnostics, energy optimisation, safety, and lifecycle management.; FFT and power spectral density as analysis tools; Exploratory data analysis of EV parameters - statistical profiling, correlation, and anomaly identification. Case Studies in EV Data Analytics: Multi‑Sensor Alignment, CAN Data, Failure Trends."
+    },
+    {
+      "n": 4,
+      "title": "Machine Learning and Predictive Modelling for EV Applications",
+      "hours": 8,
+      "topics": "Supervised / unsupervised methods for diagnostics, SOC/SOH estimation, and predictive maintenance; feature engineering from EV datasets, End-to-end EV analytics workflow. Regression and classification models with standard evaluation metrics; basic neural networks and validation discipline. Supervised learning for SOC and SOH estimation, energy consumption prediction, and fault classification; unsupervised learning for anomaly detection and usage pattern clustering, emphasizing robust and adaptable EV ML pipelines. Case studies on predictive maintenance and drive behaviour analytics."
+    },
+    {
+      "n": 5,
+      "title": "AI Assisted EV Data Analytics Tools Workflows and Engineering Practice",
+      "hours": 9,
+      "topics": "AI architecture and tool layers - data, model (LLMs, tokenisation, inference, context limits), application, and interface layers; infrastructure considerations for EV engineering. AI tools in practice - code-generation assistants, language models for standards interpretation, computer vision for inspection, predictive maintenance platforms, and automated report generation. Responsible AI use - prompt engineering, constraint specification, iterative refinement; hallucination risk, ground truth validation, domain boundaries, and safety-critical constraints; when not to use AI. Version control for shared EV analytics codebases. Data privacy, governance, and IP in EV datasets. Integrated case studies with traceability and reproducibility"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "EV Dataset Acquisition and Preprocessing — Download open-source EV battery or drive-cycle dataset (NASA PCoE, UCI, CALCE); perform missing value treatment, outlier removal, normalisation, and signal alignment in Python/MATLAB.",
+      "hours": 3
+    },
+    {
+      "text": "Exploratory Data Analysis of EV Battery Data — Statistical profiling, correlation analysis, and feature distribution visualisation using Python",
+      "hours": 3
+    },
+    {
+      "text": "Feature Engineering for Battery State Estimation — Derive engineered features (incremental capacity, energy throughput, differential voltage) from raw cell data",
+      "hours": 3
+    },
+    {
+      "text": "SOC Estimation using Machine Learning Regression — Train and validate a regression model (SVR or Random Forest) on battery discharge data.",
+      "hours": 3
+    },
+    {
+      "text": "SOC Estimation using LSTM Neural Network — Develop a sequence-to-one LSTM model in Python (TensorFlow/Keras) or MATLAB Deep Learning Toolbox on dynamic drive-cycle current-voltage data; evaluate on unseen drive cycles.",
+      "hours": 3
+    },
+    {
+      "text": "State of Health Estimation and Capacity Fade Modelling — Build an ML model (Gradient Boosting or Gaussian Process Regression) to predict capacity fade across ageing cycles using open-source cycle-ageing datasets.",
+      "hours": 3
+    },
+    {
+      "text": "EV Energy Consumption Prediction using Drive Cycle Data — Develop a predictive model for energy consumption per trip segment using speed, acceleration, gradient, and auxiliary load features on open-source drive-cycle data.",
+      "hours": 3
+    },
+    {
+      "text": "Fault Detection in Battery Data using Anomaly Detection — Apply Isolation Forest or Autoencoder-based anomaly detection on battery current-voltage time series to identify abnormal charge or thermal events",
+      "hours": 3
+    },
+    {
+      "text": "Simulink-Based SOC Estimator Integration — Implement an Extended Kalman Filter (EKF) or ML-based SOC block in Simulink; validate against logged battery data and benchmark against the ML model from Experiment 4.",
+      "hours": 3
+    },
+    {
+      "text": "End-to-End AI-Assisted EV Analytics Workflow — Complete pipeline from raw dataset download through preprocessing, feature selection, model training, validation, prompt-assisted code generation, version-controlled submission, and automated PDF report generation using Python or MATLAB Live Script.",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Husain, I, \"Electric and Hybrid Vehicles: Design Fundamentals \", CRC Press, 3rd Edition, 2021",
+    "Plett, G. L., \" Battery Management Systems, Volume I: Battery Modeling \", Artech House, 3rd Edition, 2022"
+  ],
+  "references": [
+    "Ungar, L. Y, \"The Complete ATE Book: Introduction to Automatic Testing \", Independently Published, 2nd Edition, 2020",
+    "Geron, A, \"Hands-On Machine Learning with Scikit-Learn\", O Reilly Media, 3rd Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentation, Case Study"
+  ]
+}

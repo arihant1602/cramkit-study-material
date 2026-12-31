@@ -1,0 +1,122 @@
+{
+  "code": "BAMAT207",
+  "title": "Probability and Statistics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAMAT101",
+  "objectives": [
+    "Apply probability and statistical methods to solve engineering problems, including system reliability, risk assessment, and quality control.",
+    "To develop predictive models and analyze data using probability distributions, correlation, regression, and hypothesis testing for engineering applications.",
+    "To design experiments and interpret variability using ANOVA and structured experimental designs to optimize engineering systems and innovations."
+  ],
+  "outcomes": [
+    "Apply probability concepts, including axioms, conditional probability, and Bayes' theorem, to solve real-world problems.",
+    "Implement probability distributions to model random variables and analyze statistical properties.",
+    "Utilize hypothesis testing methods to evaluate statistical significance in experiments.",
+    "Demonstrate correlation and regression techniques for data analysis and predictive modeling.",
+    "Analyze ANOVA methods and experimental designs to interpret variability in datasets."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Probability and Random Variables",
+      "hours": 11,
+      "topics": "Basic Probability- Axioms, probability spaces, conditional probability, Bayes' theorem. Random Variables and Distributions - Discrete and Continuous random variables, probability mass functions, probability density functions. Joint Distributions - Joint, marginal, and conditional distributions. Expectation and Variance – Moments, variance, covariance, statistical independence. Functions of one-dimensional random variables. Spam filtering, password strength estimation, disease prediction, and network packet loss analysis."
+    },
+    {
+      "n": 2,
+      "title": "Probability Distributions",
+      "hours": 9,
+      "topics": "Bernoulli, Binomial, Poisson, Geometric, Negative Binomial, Uniform, Normal, Exponential, Gamma, and Weibull distributions. Central limit theorem, Sampling Distributions – t, F, Chi-square (Concept Only). Modelling software bug occurrences, estimating download failure rates, and analysing system response times."
+    },
+    {
+      "n": 3,
+      "title": "Testing of Hypothesis",
+      "hours": 8,
+      "topics": "Formulating and testing hypotheses, Simple and composite hypotheses, Type I and Type II errors. Parametric Tests – 𝑍-test, 𝑡-test and paired sample 𝑡-test for single and two population means and 𝐹-test for difference of two population variances, Chi-square test for Goodness of fit and independence of attributes. Confidence Intervals - Constructing and interpreting confidence intervals. Testing software performance, comparing algorithm accuracies and validating sensor data quality."
+    },
+    {
+      "n": 4,
+      "title": "Correlation and Regression",
+      "hours": 9,
+      "topics": "Pearson's correlation and Spearman's rank correlation coefficient. Multiple and partial correlation. Simple and Multiple linear regression: model, assumptions, estimation and interpretation of regression coefficients. Model diagnostics and validation. Predicting software defect counts, estimating CPU load from system parameters, and forecasting user traffic in web applications."
+    },
+    {
+      "n": 5,
+      "title": "Analysis of Variance (ANOVA)",
+      "hours": 6,
+      "topics": "One-way and Two-way Analysis of Variance – CRD, RBD and LSD. Comparing classification model accuracies across datasets, evaluating the effect of hyperparameter settings on model performance and analysing query response times across different database indexing strategies."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Introduction, understanding data types, importing and exporting data sets.",
+      "hours": 2
+    },
+    {
+      "text": "Exploratory Data Analysis - Tabulation and Data Visualization - Create histograms, box plots, and scatter plots to visualize the data distributions and relationships.",
+      "hours": 2
+    },
+    {
+      "text": "Exploratory Data Analysis - Simulation and Descriptive Statistics - Summarize data using central tendency, variability, skewness and kurtosis.",
+      "hours": 2
+    },
+    {
+      "text": "Fitting of Probability Distributions – Discrete and Continuous",
+      "hours": 2
+    },
+    {
+      "text": "Testing of Hypothesis and Confidence Intervals – Z and t-test of hypothesis",
+      "hours": 2
+    },
+    {
+      "text": "Testing of Hypothesis and Confidence Intervals – F and Chi-square test of hypothesis",
+      "hours": 2
+    },
+    {
+      "text": "Simple linear Regression and Correlation Analysis – Modelling, Estimating and Interpreting correlation and regression coefficients.",
+      "hours": 4
+    },
+    {
+      "text": "Multiple Linear Regression and Correlation Analysis – Modelling, Estimating and interpreting correlation and regression coefficients.",
+      "hours": 4
+    },
+    {
+      "text": "Performing One-way ANOVA – CRD - Modelling, Estimation and interpretation of Coefficients.",
+      "hours": 4
+    },
+    {
+      "text": "Performing Two-way ANOVA –RBD & LSD- Modelling, Estimation and interpretation of Coefficients.RBD and LSD.",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Introduction to Probability and Statistics for Engineers and Scientists, Sheldon M. Ross, 6th Edition, Academic Press Inc., ISBN-978-0128243466, 2021.",
+    "Richard Arnold Johnson, Irwin Miller, John E. Freund- Probability and Statistics for Engineers, Pearson Education Ltd., 9th Edition, 2018.",
+    "Probability and Statistics with R, Maria Dolores Ugarte, Ana F. Militino, and Alan T. Arnholt, 2nd Edition, Chapman and Hall/CRC, 2016."
+  ],
+  "references": [
+    "An Introduction to Probability and Statistics, V. K. Rohatgi and A. K. Md. Ehsanes Saleh, John Wiley & Sons, 3rd Edition, 2015.",
+    "Applied Statistics and Probability for Engineers\" by Douglas C. Montgomery and George C. Runger, 7th Edition, John Wiley & Sons, 2018.",
+    "Michael Baron, Probability and Statistics for Computer Scientists, 3rd Edition, CRC Press / Chapman & Hall, 2019.",
+    "The Book of R: A First Course in Programming and Statistics, Tilman M. Davies, No Starch Press, 1st Edition, 2016.",
+    "Applied Statistics: Theory and Problem Solutions with R, Dieter Rasch, Rob Verdooren, and Jürgen Pilz, Wiley, 1st Edition, 2019."
+  ],
+  "evaluation": [
+    "CAT / Quiz / Case study/Study-oriented Project / Final Assessment Test.",
+    "Lab Continuous Assessment and Lab Final Assessment Test."
+  ]
+}

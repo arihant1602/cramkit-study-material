@@ -1,0 +1,82 @@
+{
+  "code": "BKOR101L",
+  "title": "Basic Korean – Level 1",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To learn the basic Korean alphabet.",
+    "To enable to read and speak basic Korean necessary for daily life: salutations, self- introduction.",
+    "To know basic verbs and noun ending and conjugation",
+    "To read and write the bulletin board writings, invitations, menu card, simple memo note and sign boards."
+  ],
+  "outcomes": [
+    "Read and write Korean.",
+    "Greet with Korean and introduce her/himself in Korean.",
+    "Grasp basic grammar and writing in Korean.",
+    "Understand and produce key expressions for everyday activities."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 3,
+      "topics": "Introduction to Korean Language, Culture, Cross Cultural Communication. After completing the lessons, students will be able to understand Korean Culture."
+    },
+    {
+      "n": 2,
+      "title": "Korean Alphabets – Hangeul – I",
+      "hours": 6,
+      "topics": "Philosophy of Korean alphabets, Introducing phonics, the character system. In this module, students will learn the Korean alphabet or Korean writing system called 'Hangeul'. After completing the lessons, the students will be able to understand the principles of how each letter was invented. Also, students will be able to read and write Hangeul."
+    },
+    {
+      "n": 3,
+      "title": "Korean Alphabets – Hangeul – II",
+      "hours": 6,
+      "topics": "Philosophy of Korean alphabets, Introducing phonics, the character system. In this module, students will learn the Korean alphabet or Korean writing system called 'Hangeul'. After completing the lessons, the students will be able to understand the principles of how each letter was invented. Also, students will be able to read and write Hangeul."
+    },
+    {
+      "n": 4,
+      "title": "Basic Grammar",
+      "hours": 4,
+      "topics": "Noun, Pronoun Basic Verb and Greetings & Introducing, after completing the lessons, students will be able to understand basic grammar, basic greetings and introducing oneself."
+    },
+    {
+      "n": 5,
+      "title": "Self-Introduction & Essential expressions - I",
+      "hours": 3,
+      "topics": "In this module, Students will learn how to greet and answer those questions in Korean. After completing the lessons, students will be able to introduce themselves, greet a person and talk about someone's nationalities and occupations."
+    },
+    {
+      "n": 6,
+      "title": "Self-Introduction & Essential expressions - II",
+      "hours": 3,
+      "topics": "In this module, Students will learn how to ask someone's nationalities and answer those questions in Korean. After completing the lessons, students will be able to introduce themselves, greet a person and talk about someone's nationalities and occupations."
+    },
+    {
+      "n": 7,
+      "title": "Location and Positions",
+      "hours": 3,
+      "topics": "Talking about location, expressing movement, place marker & writing. In this module, students will learn how to explain where a thing is, where I am and where I go to. Students will learn many vocabularies related with various places."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "references": [
+    "Introduction to Sejong Korean E-Books",
+    "https://nuri.iksi.or.kr/e-book/ecatalog5.jsp?Dir=303&catimage=&callmode=admin",
+    "https://nuri.iksi.or.kr/e-book/ecatalog5.jsp?Dir=611&catimage=&callmode=admin"
+  ],
+  "evaluation": [
+    "CAT / Assignment / Quiz / Seminar/ FAT"
+  ]
+}

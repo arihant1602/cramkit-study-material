@@ -1,0 +1,89 @@
+{
+  "code": "BMEE404L",
+  "title": "Design of Transmission Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE301L",
+  "objectives": [
+    "To provide the knowledge on materials selection and mechanical properties from manufacturer’s catalogue.",
+    "To impart knowledge on design procedure of flexible and rigid mechanical transmission drives.",
+    "To analyze various components of forces acting on the power transmission elements and evaluate load carrying capacity."
+  ],
+  "outcomes": [
+    "Design flexible power transmission systems such as belt drives, chain drives and wire ropes.",
+    "Examine the selection of rolling and sliding contact bearings in power transmission systems.",
+    "Recommend suitable materials and design gears using manufacturer’s catalogue.",
+    "Analyze forces acting on the gear tooth and design based on strength and wear considerations",
+    "Construct the layout of multispeed gearbox used in machine tools.",
+    "Design different types of clutches and brakes used in the mechanical drives."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Design of Flexible Mechanical Drives",
+      "hours": 7,
+      "topics": "Introduction to flexible drives – Design of flat belt drive and pulley – Design of V-belt drive and pulley – Ratio of Tensions – Belt materials – Design procedure using manufacturer’s catalogue – Design of chain drives and sprockets – Load carrying capacity – Design of wire ropes – construction and designation – Selection procedure."
+    },
+    {
+      "n": 2,
+      "title": "Design of Bearings",
+      "hours": 6,
+      "topics": "Rolling contact bearings – Types – Designation – Design procedure – Selection of rolling contact bearings – Design of sliding contact bearings – Types – Basic concepts of hydrodynamic lubrication – Bearing characteristics number – Design parameters for journal bearing – Bearing life – Heat generation and heat dissipation."
+    },
+    {
+      "n": 3,
+      "title": "Parallel Axes Gear Drives",
+      "hours": 7,
+      "topics": "Gear Nomenclature – Stresses on gear tooth – Gear Materials – Design of spur gear pair – Design of helical gear pair – Surface compressive stress and bending stress calculation – Force analysis of parallel axes gear drives – Design based on beam strength and wear considerations – Gear tooth failures."
+    },
+    {
+      "n": 4,
+      "title": "Design of Bevel Gears",
+      "hours": 5,
+      "topics": "Introduction to bevel gear drive – Types – Terminology of bevel gears – Stresses on bevel gear tooth – Design of bevel gear drive using manufacturer’s catalogue – Equivalent number of teeth – Force analysis on bevel gear – Design based on beam strength and wear considerations"
+    },
+    {
+      "n": 5,
+      "title": "Design of Worm and Worm Wheel",
+      "hours": 6,
+      "topics": "Friction in worm gear pair – Design procedure for worm and worm wheel – Selection of materials – Efficiency of worm gear drive – Modes of failure – Thermal considerations – Analysis of forces – Design based on beam strength and wear considerations."
+    },
+    {
+      "n": 6,
+      "title": "Design of Multispeed Gearbox",
+      "hours": 5,
+      "topics": "Introduction to multispeed gearbox – Components of speed reduction unit – Principles for optimum gearbox design – Progression ratio – Construction of kinematic layout and speed diagram – Centre distance calculation – Selection of number of teeth."
+    },
+    {
+      "n": 7,
+      "title": "Design of Clutches and Brakes",
+      "hours": 7,
+      "topics": "Friction materials – Types of clutches – Uniform pressure and uniform wear theories – Design of disc or plate clutches – Cone clutch – Centrifugal clutch – Types of mechanical brakes – Design procedure – Block brakes with short and long shoe – Internal expanding shoe brakes – Band brakes – Disc brakes – Thermal considerations."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Bhandari V.B, Design of Machine Elements, 2020, 5th edition, Tata Mc Graw Hill."
+  ],
+  "references": [
+    "Richard G. Budynas, Keith Nisbett J, Shigley’s Mechanical Engineering Design, 2020, 11th edition (in SI Units), McGraw Hill.",
+    "Robert L. Norton, Machine Design, 2018, 5th edition, Pearson.",
+    "Juvinal R.C, Kurt M. Marshek, 2016, Machine Component Design, Wiley.",
+    "Robert L Mott, Machine Elements in Mechanical Design, 2020, Pearson Education.",
+    "PSG Design Data: Data Book of Engineers, Kalaikathir Achchagam, 2020."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT."
+  ]
+}

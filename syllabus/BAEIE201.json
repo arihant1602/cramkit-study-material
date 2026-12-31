@@ -1,0 +1,132 @@
+{
+  "code": "BAEIE201",
+  "title": "Electrical and Electronics Measurement",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAEEE101",
+  "objectives": [
+    "Understand the basics of electrical and electronic measurement systems.",
+    "Impart the knowledge of measuring instruments, operating principles, and limitations.",
+    "Design of data acquisition systems and Implementation of virtual instrumentation."
+  ],
+  "outcomes": [
+    "Understand the constructional features of the measurement system and evaluate the errors in the process",
+    "Comprehend the concepts and working principles of electrical measuring meters.",
+    "Design DC and AC bridges to measure resistance, capacitance and inductance.",
+    "Analyze the working of digital instruments and display devices.",
+    "Design and implementation of DAQ system to realize virtual instrumentation."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Measurement and Instrumentation",
+      "hours": 8,
+      "topics": "Functional elements of measurement; Classification of measuring instruments; Essential components of measuring instruments: deflecting system, controlling system and damping system. Sources of error in measurement; Classification of errors; Error analysis: Combination of errors; Statistical evaluation of measurement data; Techniques for reducing error; Loading effect of instruments; Calibration and standards."
+    },
+    {
+      "n": 2,
+      "title": "Electrical Instruments",
+      "hours": 12,
+      "topics": "Voltage and Current Measurement: Operation and comparison of moving iron, moving coil meters, dynamometer, induction type & rectifier type meters; Extension of range and calibration of voltmeter and ammeter; Power Measurement: Electrodynamometer type wattmeter: Theory & its errors, Methods of correction; Energy Measurement: energy meter; Power factor meter; Q meter; Instrument transformers: CT and PT construction, theory and operation."
+    },
+    {
+      "n": 3,
+      "title": "DC and AC Bridges",
+      "hours": 9,
+      "topics": "Resistance Measurements: Low, medium and high resistances; Voltmeter-Ammeter method; Series and Shunt type ohmmeter; DC Bridges: Wheatstone and Kelvin double bridge; AC Bridges: Maxwell Bridge, Anderson bridge, Hay’s bridge, Desauty’s bridge, Wien Bridge, Schering Bridge; Transformer ratio Bridges; Megger; Potentiometers."
+    },
+    {
+      "n": 4,
+      "title": "Electronic Instruments and Display Devices",
+      "hours": 8,
+      "topics": "Comparison of analog and digital instruments; Digital method for measuring frequency, period, phase difference and time interval; Digital voltmeter; Digital Multimeter; Digital Energy meter; Digital Storage Oscilloscope; Function generators; Spectrum Analyzer; Displays; LED, LCD."
+    },
+    {
+      "n": 5,
+      "title": "Data Acquisition and Virtual Instrumentation",
+      "hours": 6,
+      "topics": "Elements of digital data acquisition system: Transducer, Sample and Hold circuits, Signal Conditioning: Instrumentation Amplifier, Multiplexing, A/D converters: Types, resolution, dynamic range, accuracy; D/A converters: Types, D/A boards; Digital I/O boards, Data logger; Virtual Instrumentation: Data Acquisition with LabVIEW."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Lectures by Industry or Research experts."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Design a bridge circuit to measure resistance in low and medium ranges.",
+      "hours": 1
+    },
+    {
+      "text": "Design of the inductance measurement bridge circuit.",
+      "hours": 1
+    },
+    {
+      "text": "Design of the capacitance measurement bridge circuit",
+      "hours": 1
+    },
+    {
+      "text": "Calibrate single-phase energy meter at unity power factor",
+      "hours": 1
+    },
+    {
+      "text": "Calibrate single-phase electro dynamometer type wattmeter with direct loading",
+      "hours": 1
+    },
+    {
+      "text": "Measurement of insulation resistance using Megger.",
+      "hours": 1
+    },
+    {
+      "text": "Arithmetic operations, For loop and ‘While’ loop in LabVIEW.",
+      "hours": 1
+    },
+    {
+      "text": "Build a Virtual Instrument (VI) to acquire and process real-time signals using NI DAQ cards",
+      "hours": 2
+    },
+    {
+      "text": "Develop a VI to read LVDT output voltage using USB 6221.",
+      "hours": 1
+    },
+    {
+      "text": "Build a VI diagram using formula node in case structure palette",
+      "hours": 1
+    },
+    {
+      "text": "Develop a VI to activate an alarm for a pre-set value",
+      "hours": 2
+    },
+    {
+      "text": "Develop a VI to monitor the liquid level",
+      "hours": 1
+    },
+    {
+      "text": "Build a VI to generate different types of waveforms.",
+      "hours": 1
+    }
+  ],
+  "textbooks": [
+    "Shawney A.K., \"A course in Electrical and Electronic Measurements and Instrumentation\", Dhanpat Rai and Sons, 28th Edition, 2020",
+    "Gary W. Johnson, Richard Jennings, \"LabVIEW Graphical Programming\", McGraw Hill Education, 4th Edition, 2017"
+  ],
+  "references": [
+    "David A. Bell, \"Electronic Instrumentation and Measurements\", Oxford university press, 3rd Edition, 2013",
+    "E. W. Golding, F. C. Widdis, \"Electrical Measurements and Measuring Instruments\", Medtech, 6th Edition, 2019",
+    "Cooper W. D. and Helfrick A. D., \"Modern Electronic Instrumentation and Measurement Techniques\", Pearson India Education, 4th Edition, 2015",
+    "H. S. Kalsi, \"Electronic Instrumentation and Measurements\", McGraw Hill Education, 4th Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar"
+  ]
+}

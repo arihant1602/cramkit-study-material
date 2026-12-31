@@ -1,0 +1,105 @@
+{
+  "code": "BAECE340",
+  "title": "Sensor Technology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To teach the fundamental principles of various sensors and transducers highlighting various case studies.",
+    "To impart skills required for understanding signal conditioning and data acquisition circuits.",
+    "To provide knowledge of various sensor fabrication techniques."
+  ],
+  "outcomes": [
+    "Explain the fundamental principles of sensors and transducers, including analysis of measurement systems.",
+    "Analyse the working principles and characteristics of electrical, thermal and self-generating sensors along with their associated case studies and AFE ICs.",
+    "Compare the working principle of optical, magnetic, chemical and other sensors along with their real-world application case studies.",
+    "Design of various signal conditioning and data acquisition circuits involving AFE ICs and other compensation techniques.",
+    "Differentiate various thin and thick films sensor fabrication techniques."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Principles of Sensors and Measurement",
+      "hours": 6,
+      "topics": "Introduction to Sensors and Transducers, Static and Dynamic characteristics of sensors; General concepts and terminology of measurement systems, units and standards, errors in measurement."
+    },
+    {
+      "n": 2,
+      "title": "Electrical Thermal and Self Generating Sensors",
+      "hours": 10,
+      "topics": "Resistive - strain gauges, Capacitive, Inductive - LVDT. Thermal sensors - Thermocouples, RTDs, thermistors; Self-Generating Sensors - Thermoelectric sensors, Piezoelectric Sensors, Pyroelectric sensors, Photovoltaic sensors.Case Studies: Load Cells - measurement of Force/Pressure; Level measurement - Resistive/capacitive; Accelerometers - measurement of acceleration, Fall detection; Cantilevers - Measurement of acceleration, displacement. Use of corresponding AFE ICs."
+    },
+    {
+      "n": 3,
+      "title": "Optical Magnetic Chemical and Other Sensors",
+      "hours": 10,
+      "topics": "Optical -photodiodes, phototransistors, LDRs, optical encoders, Fiber optic sensors; Magnetic - Hall effect sensors, AMR, GMR, Magnetostrictive sensors; Electrochemical sensors, Gas sensor - MOS, catalytic, optical gas sensors; pH sensors, Biosensors. Case studies: Cantilevers - biosensor applications; Interdigitated electrodes - humidity and gas detection systems."
+    },
+    {
+      "n": 4,
+      "title": "Signal Conditioning and Data Acquisition",
+      "hours": 10,
+      "topics": "Potential divider circuits. DC Bridges/AC Bridges; OPAMP-Amplification, filtering; ADC/DAC, multiplexing; microcontroller/microprocessor interfacing; Interfacing with Analog front ends (AFEs); DAQ systems; noise reduction and grounding. Sensor Compensation Circuits-Temperature, Non-linearity and Offset Compensation. Cold junction compensation."
+    },
+    {
+      "n": 5,
+      "title": "Sensor Fabrication Techniques",
+      "hours": 9,
+      "topics": "Fabrication techniques: Thick Film Sensor Fabrication - Screen Printing Technology; Thin Film Sensor Fabrication (MEMS) - PVD, CVD, Lithography, Micromachining Techniques, Contemporary Issues."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Measurement of Linear strain/Shear strain",
+      "hours": 4
+    },
+    {
+      "text": "Temperature Measurement using Thermocouple/RTD/Thermister",
+      "hours": 4
+    },
+    {
+      "text": "Linear Displacement Measurement using LVDT",
+      "hours": 4
+    },
+    {
+      "text": "Linear Displacement Measurement using LDR",
+      "hours": 4
+    },
+    {
+      "text": "Measurement of Angular Displacement using Capacitive Transducer",
+      "hours": 4
+    },
+    {
+      "text": "Measurement of Internal Capacitance using Piezoelectric Crystal",
+      "hours": 4
+    },
+    {
+      "text": "Study of MEMS accelerometer (e.g., ADXL335).",
+      "hours": 2
+    },
+    {
+      "text": "Interfacing temperature/humidity sensor with microcontroller (e.g., Arduino).",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Winncy Y. Du, \"Resistive, Capacitive, Inductive, and Magnetic Sensor Technologies\", CRC press London, 1st Edition, 2019",
+    "Ramon Pallas-Areny & John G. Webster, \" Sensors and Signal Conditioning\", Wiley India Pvt Ltd, 2nd Edition, 2012"
+  ],
+  "references": [
+    "Jacob Fraden, \"Hand Book of Modern Sensors: physics, Designs and Applications\", Springer, 3rd Edition, 2014",
+    "Patranabis D, \"Sensors and Transducers\", Prentice Hall of India NewDelhi, 2nd Edition, 2009",
+    "B. C. Nakra and K. K. Chaudhary, \"Instrumentation, Measurement and Analysis\", McGraw Hill Education India Private Limited, 4th Edition, 2016",
+    "Jon. S. Wilson, \"Sensor Technology Hand Book\", Elsevier Inc, 1st Edition, 2005"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Final Assessment, Seminar, Course Project, Case Study"
+  ]
+}

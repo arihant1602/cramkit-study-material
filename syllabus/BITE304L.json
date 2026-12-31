@@ -1,0 +1,88 @@
+{
+  "code": "BITE304L",
+  "title": "Web Technologies",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BCSE103E",
+  "objectives": [
+    "To develop understanding of the web architecture and web languages.",
+    "To familiarize with web development tools and techniques.",
+    "To illustrate web development environment and methodologies."
+  ],
+  "outcomes": [
+    "Develop interactive and responsive web pages using HTML, CSS and Bootstrap",
+    "Use JavaScript and JQuery to create dynamic web pages.",
+    "Formulate web applications that employ the MVC architecture and integrate Client and Server using the AJAX.",
+    "Exhibit the working of server-side scripts and open-source databases",
+    "Devise sophisticated full stack web applications by combining advanced web frameworks and technologies."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Web Essentials",
+      "hours": 7,
+      "topics": "Evolution of web - Web architecture - HTML5: Text tags, Graphics, Form elements, Semantic tags - CSS3: Selectors, Backgrounds and borders, Text effects, Cascading and inheritance of style properties, Box Model, Positioning - Introduction to responsive design- Bootstrap: Containers, Grids, Typography, Flex, and Forms."
+    },
+    {
+      "n": 2,
+      "title": "Client-side Scripting",
+      "hours": 6,
+      "topics": "JavaScript basics –Arrays- Functions - JavaScript object – HTML DOM - DOM methods – Events- Form Validation-Regular expressions- JQuery."
+    },
+    {
+      "n": 3,
+      "title": "Web Application and Angular JS",
+      "hours": 6,
+      "topics": "Web applications- Web application frameworks: MVC framework-Angular JS: Introduction, Data binding, Directives, Modules, Scopes, Controllers, Expressions, Filters, Events, Form- Single Page Application-Multiple Views and Routing – Service."
+    },
+    {
+      "n": 4,
+      "title": "Client/Server Communication",
+      "hours": 5,
+      "topics": "HTTP- Request/Response Model- HTTP Methods- REST APIs-AJAX –AJAX calls - XMLhttp object- Data formats-JSON -AJAX with JQuery"
+    },
+    {
+      "n": 5,
+      "title": "Server-side Web Application Development",
+      "hours": 6,
+      "topics": "Node.js - NPM – Call backs - Events- Express framework: Request-Response, Routing- Template engines – Cookies - Sessions - File uploading - Sending email."
+    },
+    {
+      "n": 6,
+      "title": "NoSQL Database",
+      "hours": 5,
+      "topics": "Introduction to NoSQL Databases - MongoDB database: Basics - Manipulating and accessing MongoDB Documents – Client/Server/Database interaction."
+    },
+    {
+      "n": 7,
+      "title": "Component-based front-end JS library",
+      "hours": 8,
+      "topics": "Introduction to component-based front-end library: ReactJS – Environment setup – React HTML render – JSX – React Components: functional components, class components- Component Life Cycle - React State – React Props – React Forms – React Events– React Conditionals– React Lists – React Router – React CSS – Hooks - Custom hook - Create a sample React app."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Expert lecture from industry and R & D organizations"
+    }
+  ],
+  "textbooks": [
+    "Brad Dayley, Brendan Dayley, Caleb Dayley, “Node.js, Mongo DB and Angular JS Web Development”, 2017, 2nd Edition, Addison Wesley - Oreilly, USA.",
+    "Vasan Subramanian, “Pro MERN Stack: Full stack web app development”, 2019, 2nd Edition, APress, Oreilly."
+  ],
+  "references": [
+    "Jessica Minnick, Responsive, “Web Design with HTML 5 & CSS, Cengage Learning”, 2020, 9th Edition.",
+    "Ethan Brown, “Web Development with Node and Express”, 2019, 2nd Edition, O'Reilly Media Inc.",
+    "Frank Zammetti, “Modern Full-Stack Development: Type Script, React, Node. JS”, 2020, 1st Edition, Apress."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ]
+}

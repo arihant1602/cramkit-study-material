@@ -1,0 +1,75 @@
+{
+  "code": "BAITE402",
+  "title": "Deep Reinforcement Learning",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To learn the core concepts and mathematical principles of reinforcement learning",
+    "To familiarize deep reinforcement learning techniques for solving complex tasks across diverse domains",
+    "To design effective environments for deploying reinforcement learning in real-world applications"
+  ],
+  "outcomes": [
+    "Knowledge on key principles and mathematical foundations of reinforcement learning for adaptive problem-solving in dynamic environments",
+    "Apply model-free reinforcement learning approaches to optimize sequential decisions under uncertainty",
+    "Analyze model-based reinforcement learning methods to enhance learning efficiency and predictive performance",
+    "Assess hybrid and multi-agent reinforcement learning techniques across varied real-world applications",
+    "Recognize the impact of reward mechanisms and environment configurations on reinforcement learning performance"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Reinforcement Learning Paradigm",
+      "hours": 8,
+      "topics": "Introduction - Key Components of Reinforcement Learning (RL) - Model Free vs. Model Based, Online vs. Offline RL - Markov Decision Processes - Bellman Equations - Policy Iteration and Value Iteration - Exploration and Exploitation - ε-Greedy Strategy, Upper Confidence Bound, Thompson Sampling, Softmax and Boltzmann Exploration"
+    },
+    {
+      "n": 2,
+      "title": "Model Free Techniques",
+      "hours": 9,
+      "topics": "Monte Carlo Methods - First Visit and Every Visit, Off-Policy vs. On-Policy Learning - Temporal Difference Learning - SARSA - Q-Learning - Deep Q-Networks - Double DQN - Dueling DQN - Conservative Q-Learning - Prioritized Experience Replay - Policy Gradient Methods: REINFORCE, Baseline and Variance Reduction Techniques - Proximal Policy Optimization - Actor - Critic Methods"
+    },
+    {
+      "n": 3,
+      "title": "Model Based Techniques",
+      "hours": 9,
+      "topics": "Learning Environment Models - Monte Carlo Tree Search - Dyna-Q Algorithm - Probabilistic Model Based RL - World Models in RL: Latent Space Representations, Model Based Planning with Neural Networks, Dreamer Algorithm and Simulated Learning"
+    },
+    {
+      "n": 4,
+      "title": "Hybrid and Multi Agent Reinforcement Learning",
+      "hours": 9,
+      "topics": "Hybrid RL Approaches: Combining Model Free and Model Based Learning, Meta Reinforcement Learning, Hierarchical RL - Transformer Based RL - Multi-Agent RL: Types of MARL, Independent Q-Learning vs. Centralized Learning, Self-Play and Evolutionary Strategies, Communication and Coordination in Multi-Agent Systems"
+    },
+    {
+      "n": 5,
+      "title": "Reward Optimization and Environment Design",
+      "hours": 8,
+      "topics": "Reward Engineering and Shaping: Sparse vs. Dense Rewards, Potential Based Reward Shaping, Intrinsic Motivation and Curiosity-Driven Learning - Curriculum Learning and Transfer Learning: Progressive Environment Complexity, Domain Adaptation and Multi-Task RL - Environment Design and Simulation Platforms: Robotics - Autonomous Driving - 3D Navigation - Game - High-Speed RL for Robotics using GPU Acceleration"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Richard S. Sutton, Andrew G. Barto, \"Reinforcement Learning\", MIT Press, 2nd Edition, 2019",
+    "Nimish Sanghi, \"Deep Reinforcement Learning with Python\", APress, 2024"
+  ],
+  "references": [
+    "Phil Winder, \"Reinforcement Learning: Industrial Applications of Intelligent Agents\", O Reilly, 2020",
+    "Laura Harding Graesser, Keng Wah Loon, Laura Graesser, Wah Loon Keng, \"Foundations of Deep Reinforcement Learning: Theory and Practice in Python\", Pearson Education, 2019",
+    "Howard M. Schwartz, \"Hybrid and Multi-Agent Reinforcement Learning\", Wiley, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

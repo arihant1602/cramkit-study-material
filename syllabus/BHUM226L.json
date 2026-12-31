@@ -1,0 +1,87 @@
+{
+  "code": "BHUM226L",
+  "title": "Corporate Finance",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide foundational knowledge of corporate finance.",
+    "To analyse and interpret major corporate issues and challenges.",
+    "To advance strategic financial decision-making skills"
+  ],
+  "outcomes": [
+    "Understand the foundational theories and concepts of corporate finance",
+    "Analyze capital budgeting process and techniques",
+    "Estimate cost of capital with due consideration of risk and returns.",
+    "Evaluate long term financing decisions",
+    "Develop strategic understanding of Mergers, Acquisition and Corporate Restructuring",
+    "Demonstrate application orientation skills in valuation"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Corporate Finance: Introduction",
+      "hours": 6,
+      "topics": "Scope and Objectives of Corporate Finance - Overview of Financial Management Process - Financial Goals and Constraints - Role of Financial Manager - Tools of Corporate Finance -Understanding of Financial Statements and Cash Flows - Corporate Financing Decision – Corporate Taxes"
+    },
+    {
+      "n": 2,
+      "title": "Net Present Value and Investment rules",
+      "hours": 6,
+      "topics": "Time Value of Money - Present and Future Value of Single Payments - Capital Budgeting Tools and Techniques and Decisions"
+    },
+    {
+      "n": 3,
+      "title": "Cost of Capital, Risk and Return",
+      "hours": 7,
+      "topics": "Concepts of Risk and Return – Diversifiable and Non - Diversifiable Risk – Risk Return Trade off- Cost of Capital - Cost of Debt Capital - Cost of Equity Capital - Cost of Preference Capital- Weightage Average Cost of Capital- Capital Asset Pricing Model (CAPM) - Security Market Line (SML)."
+    },
+    {
+      "n": 4,
+      "title": "Long Term Financing",
+      "hours": 5,
+      "topics": "Early Stage Financing – Venture Capital - IPO – FPO - Rights Issue. Equity – Common and Preferred Stock; Debt – Bank Loans- Bonds – International Bonds - Capital Dilution – Leasing - Types of Leasing."
+    },
+    {
+      "n": 5,
+      "title": "Mergers, Acquisition and Corporate Restructuring",
+      "hours": 6,
+      "topics": "Merger and Acquisition in India, Forms of Merger, Concept of Acquisition, Difference between Merger and Acquisition, Strategic Rationales for M&A, Steps in M&A Process, Due Diligence, Regulatory Framework for M&A - Corporate Restructuring."
+    },
+    {
+      "n": 6,
+      "title": "Valuation: Principles and Practice",
+      "hours": 8,
+      "topics": "Concept of Valuation - Equity Valuation – Valuation Models - Dividend Discount Model - Discounted Cash Flow Model - Residual Income Model – Asset - based Model."
+    },
+    {
+      "n": 7,
+      "title": "International Corporate Finance",
+      "hours": 5,
+      "topics": "Foreign Exchange Markets - Exchange Rates – Exchange Rate Risk – Interest Rate – Interest Rate Risk – International Capital Budgeting – Political Risk – Risk Management Tools."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Aswath Damodaran (2020) Corporate Finance: Theory and Practice John Wiley & Sons.",
+    "Ross, S. A., Westerfield, R., Jordan, B. D., & Biktimirov, E. N. (2021) Fundamentals of Corporate finance. McGraw-Hill"
+  ],
+  "references": [
+    "Brealey Myer (2013) Principles of Corporate Finance McGraw-Hill Education. Vernimmen, P., Quiry, P., & Le Fur, Y. (2022). Corporate finance: theory and",
+    "practice. John Wiley & Sons.\nJonathan Berk, Peter DeMarzo, Jarrad Harford, Fundamentals of Corporate",
+    "Finance (2019, 3rd Edition), Pearson, India."
+  ],
+  "evaluation": [
+    "CAT / Assignments / Quiz/ Final Assessment Test"
+  ]
+}

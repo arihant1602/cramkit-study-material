@@ -1,0 +1,78 @@
+{
+  "code": "BAITE310",
+  "title": "Generative Physical Artificial Intelligence",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To identify the probabilistic models that enable the physical AI systems",
+    "To analyze various generative modeling techniques for robotics applications and autonomous systems",
+    "To apply multi-modal systems for collaborative robotics and networked physical environments"
+  ],
+  "outcomes": [
+    "Interpret generative modeling principles for representing physical systems",
+    "Apply generative models to solve complex physical AI systems",
+    "Design intelligent agent through advanced search algorithms",
+    "Evaluate robot localization and navigation strategies through state estimation, mapping, and planning algorithms",
+    "Develop multi-modal collaborative systems through networked multi-robot communication"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Generative Modeling",
+      "hours": 7,
+      "topics": "Generative Versus Discriminative Modeling – The Rise of Generative Modeling – The Generative Modeling Framework – Representation Learning – Generative Model Taxonomy – The Generative Deep Learning Codebase – Variational Autoencoders – Generative Adversarial Networks"
+    },
+    {
+      "n": 2,
+      "title": "Generative Learning Models",
+      "hours": 9,
+      "topics": "Autoregressive Models – Normalizing Flow Models – Energy-Based Models – Diffusion Model – The Forward and Reverse Diffusion Process – The Reparameterization Trick – Diffusion Schedules – The U-Net Denoising Model"
+    },
+    {
+      "n": 3,
+      "title": "Intelligent Decision Systems",
+      "hours": 9,
+      "topics": "Common Sense Knowledge of AI – Cybernetics and Robotics – Reasoning – Basic Search Algorithms – Problem-Solving Agents – Searching for Solutions – Uniform Search – Informed Search – Markov Decision Processes – Reinforcement Learning for Robotics – Imitation Learning – Sim-to-real Challenges"
+    },
+    {
+      "n": 4,
+      "title": "Robot Localization and Planning",
+      "hours": 9,
+      "topics": "State Estimation – Localization by Sensor – Mobile Robot Localization – Simultaneous Localization and Mapping – Network Localization and Navigation – Robot Planning – Knowledge Representation and Classic Logic – Discrete Planning – Planning and Navigation of An Autonomous Mobile Robot – World Foundational Models for Robotics"
+    },
+    {
+      "n": 5,
+      "title": "Multi Modal Systems and Collaborative Robotics",
+      "hours": 9,
+      "topics": "Conversational & Multimodal AI applications in Robotics – Multi-Modal Information Fusion Based on Visionary Functionalities – Multi-Robot Task Allocation – Networked Multi-Robot Systems – Robotic simulators (Gazebo, PyBullet, MuJoCo, Isaac Sim) – Physics Engine Basics – Synthetic Data Generation – Domain Randomization – Digital Twin Concepts"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "David Foster, \"Generative Deep Learning\", OReilly Media, 2nd Edition, 2022",
+    "Kwang-Cheng Chen, University of South Florida, \"Artificial Intelligence in Wireless Robotics\", River Publishers, 1st Edition, 2022"
+  ],
+  "references": [
+    "Lentin Joseph, Jonathan Cacace, \"Mastering ROS for Robotics Programming: Best practices and troubleshooting solutions when working with ROS\", Packt Publishing, 3rd Edition, 2021",
+    "Enes Bilgin, \"Mastering Reinforcement Learning with Python: Build next-generation, self-learning models using reinforcement learning techniques and best practices\", Packt Publishing, 1st Edition, 2020",
+    "Sanjuna Mariam Mathews, Harikrishnan K, \"Roboverse: ROS, ROS2 and Beyond A Learning Journey through ROS, ROS2, NVIDIA Omniverse, and Digital Twin Technologies\", JEC PUBLICATION, 1st Edition, 2024",
+    "Ian Millington, \"Game Physics Engine Development: How to Build a Robust Commercial-Grade Physics Engine for Your Game \", CRC, 2nd Edition, 2010",
+    "Khaled El Emam, Lucy Mosquera, Richard Hoptroff, \"Practical Synthetic Data Generation: Balancing Privacy and the Broad Availability of Data. \", OReilly Media, 1st Edition, 2020",
+    "Gopee Mukhopadhyay, \"AI Breakthroughs: Theories and Concepts for Today\", Educohack Press, 1st Edition, 2025"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

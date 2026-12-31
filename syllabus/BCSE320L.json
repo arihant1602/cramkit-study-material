@@ -1,0 +1,84 @@
+{
+  "code": "BCSE320L",
+  "title": "Web Application Security",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To study and practice fundamental techniques to develop secure web applications.",
+    "To identify web applications vulnerabilities and understand vulnerability management.",
+    "To assess web application security attacks and defence."
+  ],
+  "outcomes": [
+    "Understand security challenges and the need for Authentication and Authorization in web-based systems and applications.",
+    "Familiarize the Application Programming Interface analysis and vulnerability management of securing a web-based system.",
+    "Learn the web application hacking techniques and prevention solutions.",
+    "Apply the best practices of Secure Credentials, session management, and Security Automation in web applications.",
+    "Develop the best strategies to prevent XSS, CSRF, XXE, Injection, DOS attacks and Securing Third-Party Dependencies."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Web Application Reconnaissance",
+      "hours": 5,
+      "topics": "Information Gathering - Web Application Mapping - Structure of Modern Web Application: Modern Versus Legacy Web Applications, REST APIs, JavaScript Object Notation, Browser DOM, SPA Frameworks, Authentication and Authorization Systems, Web Servers, Server- Side Databases, Client-Side Data Stores."
+    },
+    {
+      "n": 2,
+      "title": "Sub Domain and Application Programming Interface Analysis",
+      "hours": 7,
+      "topics": "Sub Domain: Multiple Applications per Domain - Browser’s Built-In Network Analysis Tools - Search Engine Caches - Accidental Archives - Social Snapshots - Zone Transfer Attacks - Brute Forcing Subdomains and Dictionary Attacks - Application Programming Interface Analysis(API): Endpoint Discovery and Endpoint Shapes, Authentication Mechanisms."
+    },
+    {
+      "n": 3,
+      "title": "Web Application Vulnerability",
+      "hours": 6,
+      "topics": "Detecting Client-Side and Server-Side Frameworks - Secure Versus Insecure Architecture Signals - Multiple Layers of Security - Adoption and Reinvention - Common Vulnerabilities and Exposures Database"
+    },
+    {
+      "n": 4,
+      "title": "Web Application Hacking",
+      "hours": 6,
+      "topics": "Cross-Site Scripting (XSS): XSS Discovery and Exploitation, Stored XSS, Reflected XSS, DOM-Based XSS, Mutation-Based XSS - Cross-Site Request Forgery (CSRF): Query Parameter Tampering, CSRF Against POST Endpoints - XML External Entity (XXE): Direct and Indirect XXE."
+    },
+    {
+      "n": 5,
+      "title": "Web Application Attacks",
+      "hours": 6,
+      "topics": "SQL Injection - Code Injection - Command Injection - Denial of Service (DoS): regex DoS (ReDoS), Logical DoS Vulnerabilities, Distributed DoS - Exploiting Third-Party Dependencies."
+    },
+    {
+      "n": 6,
+      "title": "Securing Web Applications",
+      "hours": 7,
+      "topics": "Defensive Software Architecture - Vulnerability Analysis and Management - Secure Sockets Layer and Transport Layer Security - Secure Credentials, Hash Credentials - Secure-Coding Anti-Patterns - Security Automation: static and dynamic analysis - Vulnerability Regression Testing - Bug Bounty Programs."
+    },
+    {
+      "n": 7,
+      "title": "Vulnerability Management and Hacking Prevention",
+      "hours": 6,
+      "topics": "Common Vulnerability Scoring System - Defending Against attacks: XSS, CSRF, XXE, Injection, and DOS - Securing Third-Party Dependencies."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Andrew Hoffman, Web Application Security- Exploitation and Countermeasures for Modern Web Applications, March 2020, 1st Edition, O’Reilly Media, California."
+  ],
+  "references": [
+    "D. Stuttard and M. Pinto, The Web Applications Hackers Handbook, 2011, 2nd Edition, Indianapolis, IN: Wiley, John Sons, United States.",
+    "Malcolm McDonald, Web Security for Developers: Real Threats, Practical Defense, 2020, Illustrated edition, No Starch Press, United States."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz, FAT"
+  ]
+}

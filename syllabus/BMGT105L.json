@@ -1,0 +1,87 @@
+{
+  "code": "BMGT105L",
+  "title": "Consumer Behavior",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To learn the dynamics of consumer behavior and market.",
+    "To critically evaluate various factors influencing the buying behavior of individuals.",
+    "To execute consumer research survey based on the given problem."
+  ],
+  "outcomes": [
+    "Appraise the basics of consumer behavior and consumer decision making process.",
+    "Analyze psychological and personal factors that influence consumer behavior.",
+    "Evaluate social, cultural, and digital influence on consumer behavior.",
+    "Associate various theories of consumer behavior in consumer decision making process.",
+    "Comprehend the significance of marketing and consumer ethics.",
+    "Apply consumer research process for a given problem."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Consumer Behavior - Basics",
+      "hours": 5,
+      "topics": "Evolution of consumer behavior, dynamism in consumer behavior, consumer behavior and technology, market segmentation, targeting, and positioning, customer value, satisfaction, and retention, effects of marketing mix on consumer behavior, consumer decision making and integration of various disciplines, and consumer decision making process."
+    },
+    {
+      "n": 2,
+      "title": "Psychological Influence - Perception and Learning",
+      "hours": 6,
+      "topics": "Meaning of perception, components of perception, perception process, theories of perception, perception level, challenges in formulating consumer perception, perception and semiotics, perception and positioning, perceived quality and perceived risk, meaning of learning, elements of learning, categories of learned behavior, dimensions of learning, theories of learning, and learning and memory."
+    },
+    {
+      "n": 3,
+      "title": "Psychological Influence - Motivation, Beliefs, and Attitude",
+      "hours": 6,
+      "topics": "Types of motives, drivers of motivation, categories and theories of motivation, consumers’ emotions, motivation and decision making, types of beliefs and consumer behavior, elements and characteristics of attitude, attitude formation, tri-component model of attitude, multi-attribute models, cognitive dissonance, and conflict resolution."
+    },
+    {
+      "n": 4,
+      "title": "Personal, Social, and Cultural Influence",
+      "hours": 9,
+      "topics": "Understanding personality, elements of personality, personality theory, self-concept, personality traits, anthromorphism, elements and categories of lifestyle, values and lifestyle, approaches to marketing strategies based on personality and lifestyle, types of reference groups, role of reference groups, impact of reference groups on marketing strategies, family and consumer behavior, family structure, family life cycle, cultural influence on consumer behavior, cultural theories, Indian culture and socialization, and effect of cross-cultures on consumer behavior."
+    },
+    {
+      "n": 5,
+      "title": "Digital and Social Media Influence",
+      "hours": 6,
+      "topics": "Media integration and consumer behavior, theoretical frameworks - TRA and UG, consumer behavior on digital platforms, blogs and consumer behavior, virtual and brand communities influence on consumer behavior, usage of mobile and its influence on consumer behavior, virtual shopping and its influence on consumer behavior, luxury and consumer behavior, and changing tri-component model of attitude."
+    },
+    {
+      "n": 6,
+      "title": "Information Processing and Decision Making",
+      "hours": 6,
+      "topics": "Understanding information processing, information processing theories, information processing and persuasive communication, information processing and memory, methods of information processing, information retrieval, levels of decision making, decision making methods, and consumer decision making models."
+    },
+    {
+      "n": 7,
+      "title": "Marketing Ethics and Consumer Behavior Research",
+      "hours": 5,
+      "topics": "Socially responsible marketing, consumers’ privacy, misleading labels, camouflaged advertising, consumer ethics, and consumer research and process."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Schiffman Leon G., Wisenblit Joe, Kumar S. Ramesh, Consumer Behavior, 2018, 12th Edition, Pearson Education, India",
+    "Jain, Varsha, and Jagdish Sheth. Consumer Behavior: A digital Native, 2019, 1st Edition, Pearson Education, India"
+  ],
+  "references": [
+    "David L Mothersbaugh, Del I. Hawkins, Amit Mookerjee, Consumer Behavior: Building Marketing Strategy, 2019, 13th Edition, McGraw-Hill, India",
+    "Hoyer, Wayne D., Deborah J. MacInnis, and Rik Pieters, Consumer Behavior, 2016, 7th Edition, Cengage Learning, USA",
+    "Marieke de Mooij, Consumer Behaviour and Culture: Consequences for Global Marketing and Advertising, 2019, 3rd Edition, SAGE, USA"
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz, and FAT"
+  ]
+}

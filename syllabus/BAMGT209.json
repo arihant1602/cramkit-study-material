@@ -1,0 +1,128 @@
+{
+  "code": "BAMGT209",
+  "title": "Data Driven Marketing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "objectives": [
+    "Develop analytical competence in exploring, processing, and interpreting marketing data using tools such as Python and Excel to derive actionable business insights.",
+    "Enable learners to apply advanced marketing analytics techniques—including clustering, multidimensional scaling (MDS), and conjoint analysis—for segmentation, targeting, positioning, and product-related decisions.",
+    "Foster the ability to integrate customer, sales, and campaign analytics to design data-driven strategies for pricing, promotion, and distribution that enhance marketing effectiveness and decision-making"
+  ],
+  "outcomes": [
+    "Use marketing data using Python, Excel, and visualization tools to identify key trends, relationships, and performance indicators.",
+    "Apply clustering, multidimensional scaling (MDS), and conjoint analysis techniques for effective segmentation, targeting, positioning, and product decisions.",
+    "Analyze pricing, promotional, and distribution strategies using data-driven models for revenue optimization and market performance improvement.",
+    "Critique customer insights, campaign analytics, and product forecasting models to enhance marketing effectiveness and decision-making.",
+    "Assess the impact of data-driven marketing strategies through dashboards, performance metrics, and evidence-based evaluation methods."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Exploring and Visualizing Marketing Data",
+      "hours": 3,
+      "topics": "Data Exploration for Marketing - Identifying Key Attributes - Customer and Campaign Analysis with Python (groupby, value_counts) - Marketing Metrics and Conversion Ratios - Pivot Tables for Performance Summarization - Data Visualization with Pandas, Seaborn, and Matplotlib - Excel for Marketing KPIs and Dashboarding."
+    },
+    {
+      "n": 2,
+      "title": "Data Driven Segmentation Targeting and Brand Positioning",
+      "hours": 4,
+      "topics": "Unsupervised Learning for Segmentation-K-Means clustering, and interpreting clusters- From Segmentation to Targeting: linking customer clusters to marketing strategies and campaign personalization. - Advanced Techniques: high-dimensional data, multidimensional scaling (MDS) for perceptual mapping and Brand Positioning."
+    },
+    {
+      "n": 3,
+      "title": "Customer Insights and Product Forecasting through Data Analytics",
+      "hours": 5,
+      "topics": "Understanding customer preferences and needs - Conjoint Analysis for product features, pricing, and decision-making - Forecasting New Product Sales using S-curves and the Bass Diffusion Model - Product Portfolio Analysis and Life Cycle Management- Data-driven strategies for product mix, portfolio evaluation, and product launch decisions."
+    },
+    {
+      "n": 4,
+      "title": "Data Driven Pricing Revenue Optimization and Distribution Analytics",
+      "hours": 8,
+      "topics": "Estimating demand curves and using Solver for price optimization - Pricing strategies including price bundling, nonlinear pricing, and price skimming - Revenue management principles and dynamic pricing - Practical applications linking pricing data to profitability, marketing strategy, and revenue optimization. Market Identification - Market Channel Analytics - Retail Scoring - Sales Dashboard Creation - Inventory Models - Supply Chain and Distribution Analytics: Tools and Techniques."
+    },
+    {
+      "n": 5,
+      "title": "Promotional customer and Sales Analytics",
+      "hours": 8,
+      "topics": "Ad Stock Models - Promotional Channel Analytics - Digital Analytics - Social Media Analytics - Google Analytics. Customer Sentiment Analysis, Market Basket Analysis - Customer Life Time Value (CLTV) - Customer Retention - Monte Carlo Simulation - E-commerce Sales Models - Sales and Profitability Metrics - Rapid decision models - Data Driven Presentations"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Guest Lectures from Industry Experts, Recent Trends"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Slicing, Dicing, grouping, and visualizing Marketing Data",
+      "hours": 2
+    },
+    {
+      "text": "K-Means Clustering for Consumer Segmentations",
+      "hours": 2
+    },
+    {
+      "text": "Conjoint Analysis for Product Decisions",
+      "hours": 2
+    },
+    {
+      "text": "Multidimensional Scaling (MDS) for Brand Perceptual Mapping",
+      "hours": 2
+    },
+    {
+      "text": "Demand Curve Estimation and Price Optimization",
+      "hours": 2
+    },
+    {
+      "text": "Market Channel Analytics",
+      "hours": 2
+    },
+    {
+      "text": "Advertisement Impact Analysis: Adstock Model",
+      "hours": 3
+    },
+    {
+      "text": "Promotional Channel Analytics",
+      "hours": 3
+    },
+    {
+      "text": "Market Basket Analysis",
+      "hours": 3
+    },
+    {
+      "text": "Analyzing the Consumer Life Time Value",
+      "hours": 3
+    },
+    {
+      "text": "Consumer Sentiment Analysis",
+      "hours": 3
+    },
+    {
+      "text": "Social Media and Web Analytics",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Grigsby, M. and Page, K. , \"Marketing Analytics: A Practical Guide to Improving Consumer Insights Using Data Techniques \", Kogan Page Ltd, 3rd Edition, 2022",
+    "Mirza Rahim Baig, Gururajan Govindan & Vaibhav Kumar , \"Data Science for Marketing Analytics: A Practical Guide to Forming a Killer Marketing Strategy through Data Analysis with Python \", Packt Publishing Limited, 2nd Edition, 2021",
+    "Unemyr, M. and Wass, M. , \"Data-Driven Marketing with Artificial Intelligence: Harness the Power of Predictive Marketing and Machine Learning\", Amazon KDP, 1st Edition, 2018",
+    "Grigsby, M. and Page, K, \"Marketing Analytics: A Practical Guide to Improving Consumer Insights Using Data Techniques\", Kogan Page Ltd, 3rd Edition, 2022",
+    "Mirza Rahim Baig, Gururajan Govindan & Vaibhav Kumar, \"Data Science for Marketing Analytics: A Practical Guide to Forming a Killer Marketing Strategy through Data Analysis with Python\", Packt Publishing Limited, 2nd Edition, 2021"
+  ],
+  "references": [
+    "Wayne L. Winston , \"Marketing Analytics: Data-Driven Techniques with Microsoft Excel\", Wiley, 1st Edition, 2014",
+    "Paul W. Farris, Neil T. Bendle, Phillip E. Pfeifer, David J. Reibstein , \"Marketing Metrics: The Definitive Guide to Measuring Marketing Performance\", Pearson, 2nd Edition, 2010"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Group Discussion, Course Project"
+  ]
+}

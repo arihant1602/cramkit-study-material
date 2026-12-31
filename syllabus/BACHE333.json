@@ -1,0 +1,73 @@
+{
+  "code": "BACHE333",
+  "title": "Transport Phenomena",
+  "credits": 4,
+  "weekly": {
+    "lecture": 4,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "objectives": [
+    "To introduce the fundamental principles and mechanisms of momentum, heat, and mass transport.",
+    "To develop analytical skills for solving transport problems using the shell balance and equation of change approaches.",
+    "To enable students to apply transport equations and analogies in complex systems involving steady-state conduction, diffusion, and chemical reactions"
+  ],
+  "outcomes": [
+    "Explain the fundamental principles of momentum, heat, and mass transport.",
+    "Apply shell momentum balances to determine velocity distributions for various laminar flow systems.",
+    "Formulate and solve fluid flow problems using the equations of continuity and motion.",
+    "Apply shell energy balances to determine temperature distributions in systems with various heat sources.",
+    "Solve steady-state mass transfer problems using shell mass balances, and apply dimensionless analysis and transport analogies to interpret mass transfer behaviour."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Transport Phenomena",
+      "hours": 10,
+      "topics": "Introduction – Mechanisms of Transport Phenomena – Molecular, microscopic, and macroscopic levels – Momentum, heat, and mass transport – Governing equations – Newtonian and non-Newtonian fluids – Time-dependent and time-independent fluids – Rheological models – Effect of temperature and pressure on molecular transport properties of gases and liquids."
+    },
+    {
+      "n": 2,
+      "title": "Shell Momentum Balances",
+      "hours": 12,
+      "topics": "Shell momentum balances and boundary conditions – Momentum flux and velocity distribution – Flow of a falling film on an inclined flat plate – Flow through a vertical circular tube – Flow through an annulus – Flow of two adjacent immiscible fluids – Laminar slit flow with stationary and with a moving wall – Flow around a sphere."
+    },
+    {
+      "n": 3,
+      "title": "Equations of Change",
+      "hours": 12,
+      "topics": "Vector and Tensor Analysis – Basic concepts – Eulerian and Lagrangian viewpoint –Equation of Continuity – Equation of Motion – Simplified form of Equation of Motion – Navier-Stokes Equation – Use of Equations of Change to solve different flow problems (at least six)."
+    },
+    {
+      "n": 4,
+      "title": "Shell Energy Balances",
+      "hours": 12,
+      "topics": "Shell energy balances and boundary conditions – Steady state temperature distribution – Heat conduction with an electrical heat source – Heat conduction with a viscous heat source – Heat conduction with a chemical reaction heat source – Heat conduction with a nuclear heat source – Heat conduction from a sphere to a stagnant fluid."
+    },
+    {
+      "n": 5,
+      "title": "Shell Mass Balances",
+      "hours": 12,
+      "topics": "Molecular mass transport – Convective mass transport – Dimensionless numbers and dimensional analysis in mass transfer – Analogies among mass, energy, and momentum transfer – Shell mass balances and boundary conditions – Steady state concentration distribution – Diffusion through a stagnant gas film – Diffusion with a homogeneous chemical reaction – Diffusion with a heterogeneous chemical reaction."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Industry Expert Lecture"
+    }
+  ],
+  "textbooks": [
+    "Bird, R.B., Stewart, W.E., Lightfoot, E.N., Transport Phenomena, 2012, 2nd ed., John Wiley & Sons Inc., India., \"Transport Phenomena\", John Wiley and Sons Inc India, 2nd Edition, 2012"
+  ],
+  "references": [
+    "Welty, J., Rorrer, G.L., Foster, D.G., , \"Fundamentals of Momentum, Heat, and Mass Transfer\", John Wiley and Sons Inc India, 7th Edition, 2019",
+    "Plawsky, J.L., , \"Transport Phenomena Fundamentals\", CRC Press USA, 4th Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "code": "BPHY101L",
+  "title": "Engineering Physics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To explain the dual nature of radiation and matter.",
+    "To apply Schrödinger’s equation to solve finite and infinite potential problems and apply quantum ideas at the nanoscale.",
+    "To understand the Maxwell’s equations for electromagnetic waves and apply the concepts to semiconductors for engineering applications."
+  ],
+  "outcomes": [
+    "Comprehend the phenomenon of waves and electromagnetic waves.",
+    "Understand the principles of quantum mechanics.",
+    "Apply quantum mechanical ideas to subatomic domain.",
+    "Appreciate the fundamental principles of a laser and its types.",
+    "Design a typical optical fiber communication system using optoelectronic devices."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to waves",
+      "hours": 7,
+      "topics": "Waves on a string - Wave equation on a string (derivation) - Harmonic waves- reflection and transmission of waves at a boundary (Qualitative) - Standing waves and their eigenfrequencies."
+    },
+    {
+      "n": 2,
+      "title": "Electromagnetic waves",
+      "hours": 7,
+      "topics": "Physics of divergence - gradient and curl - Qualitative understanding of surface and volume integral - Maxwell Equations (Qualitative) - Displacement current - Electromagnetic wave equation in free space - Plane electromagnetic waves in free space - Hertz’s experiment."
+    },
+    {
+      "n": 3,
+      "title": "Elements of quantum mechanics",
+      "hours": 6,
+      "topics": "Need for Quantum Mechanics: Idea of Quantization (Planck and Einstein) - Compton effect (Qualitative) – de Broglie hypothesis - - Davisson-Germer experiment - Wave function and probability interpretation - Heisenberg uncertainty principle - Schrödinger wave equation (time dependent and time independent)."
+    },
+    {
+      "n": 4,
+      "title": "Applications of quantum mechanics",
+      "hours": 5,
+      "topics": "Eigenvalues and eigenfunction of particle confined in one dimensional box - Basics of nanophysics - Quantum confinement and nanostructures - Tunnel effect (qualitative) and scanning tunneling microscope."
+    },
+    {
+      "n": 5,
+      "title": "Lasers",
+      "hours": 6,
+      "topics": "Laser characteristics - spatial and temporal coherence - Einstein coefficients and their significance - Population inversion - two, three and four level systems - Pumping schemes - threshold gain coefficient - Components of a laser - He-Ne, Nd:YAG and CO2 lasers and their engineering applications."
+    },
+    {
+      "n": 6,
+      "title": "Propagation of EM waves in optical fibers",
+      "hours": 6,
+      "topics": "Introduction to optical fiber communication system - light propagation through fibers - Acceptance angle - Numerical aperture - V-parameter - Types of fibers – Attenuation - Dispersion-intermodal and intramodal. Application of fiber in medicine - Endoscopy."
+    },
+    {
+      "n": 7,
+      "title": "Optoelectronic devices",
+      "hours": 6,
+      "topics": "Introduction to semiconductors - direct and indirect bandgap – Sources: LED and laser diode, Photodetectors: PN and PIN."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "H. D. Young and R. A. Freedman, University Physics with Modern Physics, 2020, 15th Edition, Pearson, USA.",
+    "D. K. Mynbaev and Lowell L. Scheiner, Fiber Optic Communication Technology, 2011, 1st Edition, Pearson, USA"
+  ],
+  "references": [
+    "H. J. Pain, The Physics of vibrations and waves, 2013, 6th Edition, Wiley Publications, India.",
+    "R. A. Serway, J. W. Jewett, Jr, Physics for Scientists and Engineers with Modern Physics, 2019, 10th Edition, Cengage Learning, USA.",
+    "K. Krane, Modern Physics, 2020, 4th Edition, Wiley Edition, India.",
+    "M.N.O. Sadiku, Principles of Electromagnetics, 2015, 6th Edition, Oxford University Press, India. nd",
+    "W. Silfvast, Laser Fundamentals, 2012, 2 Edition, Cambridge University Press, India."
+  ],
+  "evaluation": [
+    "Written assignment, Quiz, CAT and FAT"
+  ]
+}

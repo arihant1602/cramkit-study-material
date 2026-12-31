@@ -1,0 +1,68 @@
+{
+  "code": "BCSE204P",
+  "title": "Design and Analysis of Algorithms Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To provide mathematical foundations for analyzing the complexity of the algorithms",
+    "To impart the knowledge on various design strategies that can help in solving the real world problems effectively",
+    "Synthesize efficient algorithms in various engineering design situations"
+  ],
+  "outcomes": [
+    "Demonstrate the major algorithm design paradigms.",
+    "Explain major graph algorithms, string matching and geometric algorithms along with their analysis."
+  ],
+  "experiments": [
+    {
+      "text": "Greedy Strategy : Activity Selection & Huffman coding"
+    },
+    {
+      "text": "Dynamic Programming : ALS, Matrix Chain Multiplication , Longest Common Subsequence, 0-1 Knapsack"
+    },
+    {
+      "text": "Divide and Conquer : Maximum Subarray and Karatsuba faster integer multiplication algorithm"
+    },
+    {
+      "text": "Backtracking: N-queens"
+    },
+    {
+      "text": "Branch and Bound: Job selection"
+    },
+    {
+      "text": "String matching algorithms : Naïve, KMP and Rabin Karp,suffix trees"
+    },
+    {
+      "text": "MST and all pair shortest path algorithms"
+    },
+    {
+      "text": "Network Flows : Ford –Fulkerson and Edmond - Karp"
+    },
+    {
+      "text": "Intersection of line segments &Finding Convexhull, Finding closest pair of points"
+    },
+    {
+      "text": "Polynomial time algorithm for verification of NPC problems"
+    },
+    {
+      "text": "Approximation and Randomized algorithms"
+    }
+  ],
+  "textbooks": [
+    "Thomas H. Cormen, C.E. Leiserson, R L.Rivest and C. Stein, Introduction to Algorithms, Third edition, MIT Press, 2009."
+  ],
+  "references": [
+    "Jon Kleinberg and ÉvaTardos, Algorithm Design, Pearson Education, 1st Edition, 2014.",
+    "Rajeev Motwani, Prabhakar Raghavan; Randomized Algorithms, Cambridge University Press, 1995 (Online Print – 2013)",
+    "Ravindra K. Ahuja, Thomas L. Magnanti, and James B. Orlin, Network Flows: Theory, Algorithms, and Applications, 1st Edition, Pearson Education, 2014."
+  ],
+  "evaluation": [
+    "Continuous assessments, FAT."
+  ]
+}

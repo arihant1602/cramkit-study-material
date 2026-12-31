@@ -1,0 +1,117 @@
+{
+  "code": "BAEEE101",
+  "title": "Basic Engineering",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "• To introduce fundamental principles of major engineering disciplines.",
+    "• To create awareness of interdisciplinary engineering systems and their applications"
+  ],
+  "outcomes": [
+    "Analyse the electrical circuits, electrical motors and the role of power electronics in industrial applications.",
+    "Acquire foundational knowledge of electronic devices and communication systems.",
+    "Apply BIS standards to create basic 2D and 3D representations of engineering components.",
+    "Explain the fundamental principles and applications of manufacturing processes, energy conversion systems, and mechanical automation technologies.",
+    "Analyse real-world examples where bio-inspired solutions have led to breakthroughs in engineering."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Principles of Electrical Engineering: Circuits and Power conversion equipment",
+      "hours": 12,
+      "topics": "Electric circuit components, Mesh current analysis, Node voltage analysis, Thevenin's and Superposition theorems, Single phase AC circuits- RL, RC, RLC, Power and Energy Calculations, Power Factor, Basics of Electrical Safety and Earthing.\nIntroduction to electro mechanical energy conversion, principle of operation of Electrical Machines - DC Motor, Induction motors, BLDC Motor and single phase Transformer, Concepts of Power Electronics and Industrial Applications of Electrical Drives (Qualitative Analysis)"
+    },
+    {
+      "n": 2,
+      "title": "Foundations of Electronics and Communication systems: Devices, Circuits, and Systems",
+      "hours": 8,
+      "topics": "Characteristics of PN Junction Diode, Zener Diode, BJT and MOSFET. Rectifiers and Voltage Regulators. Introduction to Operational Amplifiers. Electromagnetic Specturm. Elements of Communication Systems. Overview of cellular communication. Fundamentals of Satellite Communication and Radar."
+    },
+    {
+      "n": 3,
+      "title": "Engineering Graphics and CAD",
+      "hours": 9,
+      "topics": "Introduction to Engineering Drawing – Importance and scope of engineering graphics, BIS standards for lines, lettering and dimensioning. Orthographic Projections – Principles of projection, first angle and third angle projections. Introduction to Projection of Solids- Isometric Projections and perspective projections. Freehand Sketching – Sketching of simple machine components and objects. Drawing of a simple residential floor plan as per IS SP7, Introduction to CAD. Manufacturing Processs, Energy conversions and"
+    },
+    {
+      "n": 4,
+      "title": "Mechanical Automation",
+      "hours": 9,
+      "topics": "Basic Metal Casting, Forming, Joining and Cutting Processes - Introduction to CNC Machining. Additive Manufacturing (3D Printing): Principles and Applications.\nFundamentals of Thermal engineering systems, Internal Combustion Engine. Introduction to Power Plants. Introduction to Refrigeration and Air Conditioning. Basics of Fuel Cells and Sustainable Energy Technologies.\nIntroduction to Mechanisms - Four-bar mechanism and its inversions- Hexapod mechanisms. Mechanical Components and Motion Control in mechanical systems. Introduction to Robotics and Automation – Pneumatic and hydraulic actuators.\n5 hours"
+    },
+    {
+      "n": 5,
+      "title": "Bio-Inspired Design in Engineering",
+      "topics": "Introduction to Biomimicry- Core principles. Case Studies Across Disciplines: Velcro inspired by burrs, self-healing materials based on skin regeneration -Termite mound-inspired ventilation systems in green buildings-Insect-inspired drones and soft robotics-Neural networks based on the human brain -Identify a problem and brainstorm a bio-inspired solution.",
+      "hours": 5
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Lectures by Industry or Research experts"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Verification of KCL and KVL in an Electrical Circuit"
+    },
+    {
+      "text": "Verification of Mesh and Nodal Analysis in an Electrical Circuit"
+    },
+    {
+      "text": "Time domain analysis of a single phase series RL Circuit"
+    },
+    {
+      "text": "Measurement of Power and power factor in a single phase RL Circuit using 3- volt meter method"
+    },
+    {
+      "text": "Speed Control of a PMDC Motor with DC-DC Buck Converter"
+    },
+    {
+      "text": "Measurement of Earth Resistance using an Meggar"
+    },
+    {
+      "text": "Analysis of a Zener Diode Voltage Regulator"
+    },
+    {
+      "text": "Single-Phase Full-Wave Diode Rectifier with Resistive Load"
+    },
+    {
+      "text": "Design and Testing of a Light Dimmer Circuit Using a Darlington Pair."
+    },
+    {
+      "text": "Create a 2D profile using basic sketch tools and apply appropriate geometric and dimensional constraints."
+    },
+    {
+      "text": "Develop a simple 3D solid model using features such as extrude, revolve, cut, fillet, chamfer, and shell."
+    },
+    {
+      "text": "Generate detailed 2D engineering drawings of simple parts from 3D solid models, including multiple views, dimensions, and annotations."
+    }
+  ],
+  "textbooks": [
+    "Allan R. Hambley, “Electrical Engineering -Principles & Applications”, 2019, 6th Edition, Pearson Education",
+    "R.L. Boylestad and L. Nashelsky, “Electronic Devices and circuit theory”, 11th Edition, person Publications",
+    "Louis E Frenzel Jr, “Principles of Electronics Communication Systems”, 2016, McGraw Hill Eduation.",
+    "Bhatt N. D., Engineering Drawing, Charotar Publishing House Pvt. Ltd, 2019."
+  ],
+  "references": [
+    "John bird, “Electrical Circuit Theory and Technology”, 4th edition, Newnes Publications, Elsevier, 2010",
+    "George Kennedy,Brendan Davis, Srm Prasanna “Electronic Communication Systems”, McGraw Hills, 2011",
+    "Serope Kalpakjian, and Steven Schmid, Manufacturing Engineering and Technology, 2020, 8th edition, Pearson education.",
+    "Nag P. K., Basic & Applied Thermodynamics, 2009, 2nd Edition, McGraw Hill Education.",
+    "Rattan S. S, Theory of Machines, Tata McGraw Hill, 2019",
+    "Craig, John. J. (2008), Introduction to Robotics: Mechanics and Control, Second Edition, Pearson Education, New Delhi."
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz, Seminar, Project, FAT"
+  ]
+}

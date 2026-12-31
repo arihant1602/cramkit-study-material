@@ -1,0 +1,71 @@
+{
+  "code": "BACHE334",
+  "title": "Chemical Sensors for Industrial Applications",
+  "credits": 4,
+  "weekly": {
+    "lecture": 4,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "objectives": [
+    "Understand the priniciples of chemical and biological sensors",
+    "Design modern sensors for the industries",
+    "Assemble and apply IoT based sensors for real time application"
+  ],
+  "outcomes": [
+    "Develop understanding of sensor components",
+    "Demonstrate the principles of sensors",
+    "Design the electrodes for the sensors",
+    "Construct sensors for the chemical industries",
+    "Build schemes to develop IoT based sensors for chemical industries"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Basics of chemical sensors",
+      "hours": 10,
+      "topics": "Sensor types, Electrochemical sensors, Biosensors, Urea and glucose sensor, Carbon nanomaterials-based FETs, Monolithic graphine FET sensors, fuel cell-based sensors, ceramic sensor, IOT sensors, and Problems in electrochemical and bio sensors"
+    },
+    {
+      "n": 2,
+      "title": "Electrodes and thin films for sensors",
+      "hours": 12,
+      "topics": "Reference electrode, counter electrode, ionic electrodes, transparent electrodes, flexible electrodes, thin film, micro fluidics, and Probems related to micro electrode design"
+    },
+    {
+      "n": 3,
+      "title": "Materials and fabrication procedures",
+      "hours": 12,
+      "topics": "Preparation of Polymers and composite materials, calibration of Transducers, Wafers preparation, Substrate preparation, interconnects, fabrication of silicon on insualtor, 3D printing, E-Jet printing, material printing, and High resolution E-jet printing, and steps to make printed electronic circuit board"
+    },
+    {
+      "n": 4,
+      "title": "Sensor Assembly and Sensor testing",
+      "hours": 12,
+      "topics": "Device assembly, Steps in sensor calibration, potentiometric ion selective sensors, current – voltage curve, Problems in voltametric and conducto-metric techniques as chemical sensors to obtain electrical properties, optical properties, impedance measurement of sensors"
+    },
+    {
+      "n": 5,
+      "title": "Molecule recognition in sensors",
+      "hours": 12,
+      "topics": "Chemical agents, Spectroscopic methods, Biological agents. Thermodynamic and kinetic interaction, visible absorption spectroscopy, reagents, and light scattering methods, Problems related to sensor characteristics, sensor selectivity, time factors, precision, and sensitivity, and artefact and prototype demonstration of modern sensors and Machine learning tools."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Brian Eggins , \"Chemical sensors and biochemical sensors\", John Wiley Sons, 2nd Edition, 2004"
+  ],
+  "references": [
+    "Jerome S. Schultz and R.F Taylor, \"Handbook of Chemical and Biological Sensors\", CRC press, 2nd Edition, 1996"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

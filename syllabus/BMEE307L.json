@@ -1,0 +1,85 @@
+{
+  "code": "BMEE307L",
+  "title": "Product Design and Development",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To discuss about Product requirement analysis, concept generation, detailed design verification by quick design techniques.",
+    "To provide students with technical and practical knowledge and skills required to engage in Product development projects and intellectual property rights."
+  ],
+  "outcomes": [
+    "Illustrate the basics of product design and development processes and organisation policies.",
+    "Infer the workplace management, health and safety management.",
+    "Apply the methods of generating, evaluating and testing to select the best product concept.",
+    "Demonstrate the methods of design problem solving and concept generation to testing.",
+    "Practice the industrial design and Design for X.",
+    "Infer the process of intellectual property rights."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 7,
+      "topics": "The design process –product life cycle –product development process – Collaborative product development – concurrent engineering - Strategic Planning and Opportunity Identification for new products – Identifying Market Opportunities – Communication with Stake holders in line with organizational policy and requirements"
+    },
+    {
+      "n": 2,
+      "title": "Organizational Competency Management",
+      "hours": 6,
+      "topics": "Organization’s policies and procedures for working with colleagues, Competency, skills and knowledge requirements for working effectively; health and safety management – OSHA; Competency development, Training need analysis; skills need analysis"
+    },
+    {
+      "n": 3,
+      "title": "Product Specifications",
+      "hours": 5,
+      "topics": "Voice of Customer – customer survey – need gathering methods – Explore systematically - Establishing product specification -competitive benchmarking; House of Quality, Lean Thinking"
+    },
+    {
+      "n": 4,
+      "title": "Problem Solving",
+      "hours": 5,
+      "topics": "Need for design creativity - Creative thinking – creativity and problem solving – TRIZ- Morphological approach"
+    },
+    {
+      "n": 5,
+      "title": "Concept Generation",
+      "hours": 5,
+      "topics": "Concept Generation - Concept Screening- Concept Scoring – Concept Testing methods - Case Studies"
+    },
+    {
+      "n": 6,
+      "title": "Embodiment Design and Industrial design",
+      "hours": 6,
+      "topics": "Introduction to embodiment design – product architecture – Configuration Design – Parametric Design - Test and Validation – Detail design - Industrial design – human factors design"
+    },
+    {
+      "n": 7,
+      "title": "Design for X, Prototype and IP",
+      "hours": 9,
+      "topics": "Design for Manufacture - Design for Assembly - Design for serviceability – design for environment –- Design for Quality - Reliability – Sustainability. Failure Mode and Effect Analysis - Test and Inspection –Warranty; Cost evaluation –categories of cost – overhead costs – activity based costing Prototyping and Testing; Product Testing- Standards, Certification and Documentation. – Intellectual Property Rights - Patents, Design Patents, Trade Marks, Trade Secrets and copyrights"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Karl T. Ulrich, Steven D. Eppinger, Product Design and Development, 2015, 6th Edition, McGraw-Hill."
+  ],
+  "references": [
+    "George E. Dieter, Linda C. Schmidt, Engineering design, 2017, 4th Edition, McGraw- Hill.",
+    "Kevin Otto, Kristin Wood, Product Design, 2004, Pearson Education.",
+    "Armstrong S, Engineering and Product Development Management: The Holistic Approach, 2001, Cambridge University Press."
+  ],
+  "evaluation": [
+    "CAT, written assignment, Quiz, FAT."
+  ]
+}

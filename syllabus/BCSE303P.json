@@ -1,0 +1,72 @@
+{
+  "code": "BCSE303P",
+  "title": "Operating Systems Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce the operating system concepts, designs and provide skills required to implement the services.",
+    "To describe the trade-offs between conflicting objectives in large scale system design.",
+    "To develop the knowledge for application of the various design issues and services."
+  ],
+  "outcomes": [
+    "Interpret the evolution of OS functionality, structures, layers and apply various types of system calls of various process states.",
+    "Design scheduling algorithms to compute and compare various scheduling criteria.",
+    "Apply and analyze communication between inter process and synchronization techniques.",
+    "Implement page replacement algorithms, memory management problems and segmentation.\nDifferentiate the file systems for applying different allocation, access technique, representing virtualization and providing protection and security to OS."
+  ],
+  "experiments": [
+    {
+      "text": "Study of Basic Linux Commands"
+    },
+    {
+      "text": "Implement your own bootloader program that helps a computer to boot an OS."
+    },
+    {
+      "text": "Shell Programming (I/O, Decision making, Looping, Multi-level branching)"
+    },
+    {
+      "text": "Creating child process using fork () system call, Orphan and Zombie process creation"
+    },
+    {
+      "text": "Simulation of CPU scheduling algorithms (FCFS, SJF, Priority and Round Robin)"
+    },
+    {
+      "text": "Implement process synchronization using semaphores / monitors."
+    },
+    {
+      "text": "Simulation of Banker s algorithm to check whether the given system is in safe state or not. Also check whether addition resource requested can be granted immediately"
+    },
+    {
+      "text": "Parallel Thread management using Pthreads library. Implement a data parallelism using multi-threading"
+    },
+    {
+      "text": "Dynamic memory allocation algorithms - First-fit, Best-fit, Worst-fit algorithms"
+    },
+    {
+      "text": "Page Replacement Algorithms FIFO, LRU and Optimal"
+    },
+    {
+      "text": "Implement a file locking mechanism."
+    },
+    {
+      "text": "Virtualization Setup: Type-1, Type-2 Hypervisor (Detailed Study Report)"
+    }
+  ],
+  "textbooks": [
+    "Fox, Richard, “Linux with Operating System Concepts”, 2022, 2nd Edition, Chapman and Hall/CRC, UK."
+  ],
+  "references": [
+    "Love, Robert, \"Linux System Programming: talking directly to the kernel and C library\", 2013, 2nd Edition, O'Reilly Media, Inc, United States.",
+    "Abraham Silberschatz, Peter B. Galvin, Greg Gagne, “Operating System Concepts”, 2018, 10th Edition, Wiley, United States."
+  ],
+  "evaluation": [
+    "Continuous Assessments, FAT"
+  ]
+}

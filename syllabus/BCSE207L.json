@@ -1,0 +1,83 @@
+{
+  "code": "BCSE207L",
+  "title": "Programming for Data Science",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To provide necessary knowledge on data manipulation and to perform analysis on the practical problems using a programming approach.",
+    "To generate report and visualize the results in graphical form using programming tools.",
+    "To learn and implement R programs for data science."
+  ],
+  "outcomes": [
+    "Engrave and use R language to solve problems.",
+    "Design a suitable form for analysis from real-time data.",
+    "Formulate insights from the data through statistical inferences.",
+    "Evaluate and visualize the results, analyze the performance of the models."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Functions in R",
+      "hours": 2,
+      "topics": "Programming with R- Running R Code - Including Comments - Defining Variables, Functions -Built-in R Functions - Loading Functions - Writing Functions - Using Conditional Statements."
+    },
+    {
+      "n": 2,
+      "title": "Vectors and Lists",
+      "hours": 3,
+      "topics": "Vector - Vectorized Operations - Vector Indices - Vector Filtering - Modifying Vectors, Lists - Creating Lists - Accessing List Elements - Modifying Lists- Applying Functions to Lists with lapply()."
+    },
+    {
+      "n": 3,
+      "title": "Data Wrangling",
+      "hours": 4,
+      "topics": "Understanding Data - The Data Generation Process - Finding Data - Types of Data - Interpreting Data - Using Data to Answer Questions - Data Frames - Working with Data Frames -Working with CSV Data."
+    },
+    {
+      "n": 4,
+      "title": "Manipulating Data with dplyr and tidyr",
+      "hours": 5,
+      "topics": "Data Manipulation - Core dplyr Functions- Performing Sequential Operations -Analyzing Data Frames by Group - Joining Data Frames Together - dplyr in Action: Analyzing Flight Data- Reshaping Data with tidyr -From Columns to Rows: gather() - From Rows to Columns: spread() - tidyr in Action: Exploring Educational Statistics."
+    },
+    {
+      "n": 5,
+      "title": "Accessing Databases and Web APIs",
+      "hours": 5,
+      "topics": "An Overview of Relational Databases -A Taste of SQL-Accessing a Database from R - Accessing Web APIs -RESTful Requests -Accessing Web APIs from R -Processing JSON Data -APIs in Action: Finding Cuban Food in Seattle."
+    },
+    {
+      "n": 6,
+      "title": "Data Visualization",
+      "hours": 6,
+      "topics": "Designing Data Visualizations - The Purpose of Visualization - Selecting Visual Layouts - Choosing Effective Graphical Encodings - Expressive Data Displays - Enhancing Aesthetics - Creating Visualizations with ggplot2- A Grammar of Graphics - Basic Plotting with ggplot2 - Complex Layouts and Customization - Building Maps- ggplot2 in Action: A case study."
+    },
+    {
+      "n": 7,
+      "title": "Interactive Visualization in R",
+      "hours": 3,
+      "topics": "The Plotly Package - The Rbokeh Package - The Leaflet Package - Interactive Visualization in Action: Exploring Changes to the City of Seattle."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Michael Freeman and Joel Ross, Programming Skills for Data Science: Start Writing Code to Wrangle, Analyze, and Visualize Data with R, Addison-Wesley, 2018."
+  ],
+  "references": [
+    "Benjamin S. Baumer, Daniel T. Kaplan and Nicholas J. Horton, Modern Data Science with R, Chapman and Hall/CRC, 2021.",
+    "John Mount and Nina Zumel, Practical Data Science with R, 2nd edition, Wiley, 2019."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Quizzes, Assignment, Final Assessment Test"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "code": "BMEE313E",
+  "title": "Non- destructive Testing",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BMEE209L, BMEE209P",
+  "objectives": [
+    "To provide a basic understanding with case studies on different NDT & E techniques.",
+    "Impart knowledge on inspecting materials with industry specifications and standards.",
+    "To get knowledge about the advanced NDT techniques."
+  ],
+  "outcomes": [
+    "Infer the knowledge of various NDT techniques.",
+    "Apply the NDT techniques to identify surface defects of engineering components.",
+    "Use the subsurface NDT techniques to identify the defects.",
+    "Examine and quantify closed discontinuities to assess the structural integrity of engineering components.",
+    "Analyse the outputs of the acquired data from NDT techniques.",
+    "Evaluate the output results in the different modality."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction NDT",
+      "hours": 6,
+      "topics": "Fundamentals of characterisation studies, Codes, Standards and Specifications, Defects in Materials due to various processing, Visual Testing – vision certification, lighting, material attributes, environmental factors, visual perception, direct and indirect methods – mirrors, magnifiers, boroscopes and fibroscopes– light sources and special lighting–calibration."
+    },
+    {
+      "n": 2,
+      "title": "Surface inspection Techniques",
+      "hours": 5,
+      "topics": "Dye penetrant testing – visible, fluorescent method, Selection of penetrant method - Theory of magnetism and Principle of Magnetic Particle Testing - Wet Magnetic Particle Testing (WMPT) and Dry Magnetic Particle Testing (DMPT)."
+    },
+    {
+      "n": 3,
+      "title": "Ultrasonic Testing",
+      "hours": 8,
+      "topics": "Introduction, Elastic wave propagation in solids, Bulk waves, Particle motion and Wave fronts, Reflection and refraction at interfaces, Attenuation and scattering, Ultrasonic transducers, Inspection techniques, Flaw characterization, Material properties characterization, Immersion testing, Applications."
+    },
+    {
+      "n": 4,
+      "title": "Acoustic emission testing",
+      "hours": 4,
+      "topics": "AE sources, Wave propagation in metals and alloys, AE signal intensity in attenuation media, AE equipments, Signal features, Data collection and analysis, source location, Applications."
+    },
+    {
+      "n": 5,
+      "title": "Eddy current testing",
+      "hours": 7,
+      "topics": "Generation of eddy currents – effect of change of impedance on instrumentation – properties of eddy currents – eddy current sensing elements, probes, type of coil arrangement – absolute, differential, lift off, operation–Through encircling coils, type of arrangements – absolute, differential fill factor, operation - Factors affecting sensing elements and coil impedance - test part and test system– Applicable codes and standards."
+    },
+    {
+      "n": 6,
+      "title": "Radiography Testing",
+      "hours": 7,
+      "topics": "Introduction to Radiography – radiography sources - Film Radiography - Film handling and storage - Effect of film processing on film characteristics - Radiographic Image Quality and Radiographic Techniques - Special Radiographic Techniques and Interpretation of radiographs - Radiation hazards evaluation and control - Applicable codes and standards of Radiography techniques."
+    },
+    {
+      "n": 7,
+      "title": "Advanced NDT",
+      "hours": 6,
+      "topics": "Leak testing, Hydro testing, Holography, Thermography, Magnetic Barkhausen Effect, and In-situ metallography. Industrial applications of flaw detection probability, Wave propagation in guided wave modes in isotropic and composite plate structures, Mode conversion, diffraction and scattering of ultrasonic waves in isotropic and anisotropic media, Pulsed eddy current NDT, Electromagnetic acoustic technique (EMAT). Scanning Acoustic Microscopy (SAM) and Scanning Laser Acoustic Microscopy."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary ISsues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Inspection of welds/samples using solvent removable visible dye penetrant"
+    },
+    {
+      "text": "Inspection of welds using solvent removable fluorescent dye penetrant."
+    },
+    {
+      "text": "Inspection of welds/samples by Magnetic Particle Testing – Dry method"
+    },
+    {
+      "text": "Inspection of welds/samples by Magnetic Particle Testing – Wet method"
+    },
+    {
+      "text": "Detection of surface flaws in non- ferrous material using eddy current testing."
+    },
+    {
+      "text": "Non- conductive coating dimensional variations measurement using eddy current testing."
+    },
+    {
+      "text": "Calibration and detection of sub / deep surface flaws using Ultrasonic testing."
+    },
+    {
+      "text": "Evaluate the location of sub / deep surface flaws using Ultrasonic testing."
+    },
+    {
+      "text": "Detection of sub / deep surface flaws using Ultrasonic testing."
+    },
+    {
+      "text": "Evaluate the location of sub / deep surface flaws using Ultrasonic testing."
+    }
+  ],
+  "textbooks": [
+    "Wong B. Stephen, Non-Destructive Testing - Theory, Practice and Industrial Applications, 2015, 1st edition, Lambert Academic Publishing, USA.",
+    "Lab manual prepared by the faculty member."
+  ],
+  "references": [
+    "Prasad, J C. G. Krishnadas Nair, Non-Destructive Test and Evaluation of Materials, 2017, 2nd edition, McGraw Hill Education (India) Private Limited.",
+    "Raviprakash, Non-Destructive Testing Techniques, 2010, 1st edition, New Age International Private Limited Published.",
+    "Baldev Raj, M. Thavasimuthu, and Jayakumar T, Practical Non-Destructive Testing, 2009, 3rd edition , Narosa publications."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT",
+    "Continuous assessment, FAT, Oral examination"
+  ]
+}

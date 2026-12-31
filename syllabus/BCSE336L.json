@@ -1,0 +1,84 @@
+{
+  "code": "BCSE336L",
+  "title": "Financial Data Analytics",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To learn to model financial time series using liner ARMA type time series.",
+    "To study and analyze to test and model heteroscedastic effects using ARCH / GARCH type time series.",
+    "To learn how to test for unit root and construct ARMA models."
+  ],
+  "outcomes": [
+    "Approach and analyze any financial data.",
+    "Differentiate between various time series models.",
+    "Perform cross-validation of various financial models developed.",
+    "Forecast future observations on financial data."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Financial data and their properties",
+      "hours": 4,
+      "topics": "Asset Returns – Bond Yields and Prices – Implied Volatility – Examples and Visualization of financial data – Multivariate returns."
+    },
+    {
+      "n": 2,
+      "title": "Linear models for financial time series",
+      "hours": 4,
+      "topics": "Simple autoregressive models – Simple moving average models – Simple ARMA models – Unit Root nonstationarity – Exponential smoothing."
+    },
+    {
+      "n": 3,
+      "title": "Seasonal and Long memory models",
+      "hours": 4,
+      "topics": "Seasonal models – Regression models with time series errors – Long memory models."
+    },
+    {
+      "n": 4,
+      "title": "Asset Volatility and Volatility models",
+      "hours": 4,
+      "topics": "Characteristics of Volatility – Structure of a model – Testing for ARCH Effect – ARCH Model – GARCH Model – GARCH-M Model – Exponential Garch Model – Threshold GARCH model – Stochastic volatility model – alternative approaches."
+    },
+    {
+      "n": 5,
+      "title": "Applications of Volatility Models",
+      "hours": 4,
+      "topics": "Garch Volatility Term structure – Option pricing and hedging – Time Varying Correlations and Betas – Minimum Variance Portfolios – Prediction."
+    },
+    {
+      "n": 6,
+      "title": "High Frequency Financial Data",
+      "hours": 4,
+      "topics": "Nonsynchronous trading – Bid ask spread of trading prices – Empirical characteristics of trading data – Models for price changes."
+    },
+    {
+      "n": 7,
+      "title": "Value at Risk",
+      "hours": 4,
+      "topics": "Risk measure and Coherence – Risk metrics –Extreme value approach to Value at Risk – Peak over thresholds."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Ruey S. Tsay An Introduction to Analysis of Financial Data with R, Wiley, 2013."
+  ],
+  "references": [
+    "Analysis of Financial Time Series, by Ruey S. Tsay, 3rd edition, Wiley Series in Probability and Statistics, 2010.",
+    "William G. Foote, Financial Engineering Analytics: A Practice Manual Using R, 2018.",
+    "Statistical Analysis of Time-Series Data in SPlus, by Ren´e Carmona, Springer, March 4, 2004."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT / Project / Seminar"
+  ]
+}

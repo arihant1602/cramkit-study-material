@@ -1,0 +1,126 @@
+{
+  "code": "BACSE318",
+  "title": "Machine Learning",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce foundational principles, types, and mathematical frameworks of machine learning with a focus on real-world applications and challenges.",
+    "To develop proficiency in designing, implementing, and evaluating diverse models using appropriate tools and workflows.",
+    "To enable understanding of advanced topics and optimization strategies in modern ML systems."
+  ],
+  "outcomes": [
+    "Describe the scope, categories, and challenges of machine learning with clarity and precision.",
+    "Apply supervised learning techniques using appropriate regression and classification models with suitable evaluation metrics.",
+    "Implement advanced clustering algorithms for static, parallel, and streaming data scenarios in unsupervised learning contexts.",
+    "Construct ensemble-based models, optimize hyper parameters using AutoML frameworks, and address fairness through causal inference and bias mitigation techniques.",
+    "Analyse real-world use cases by deploying reinforcement learning models and demonstrating ethical awareness in ML-driven applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Machine Learning",
+      "hours": 9,
+      "topics": "Scope, Applications, Challenges - Types of ML: Supervised, Unsupervised, Reinforcement Learning - Mathematical Foundations - ML Workflow & Tools: Data Collection, Preprocessing, Model Selection - Dimensionality Reduction: Principal Component Analysis, Linear Discriminant Analysis, the t-distributed Stochastic Neighbor Embedding."
+    },
+    {
+      "n": 2,
+      "title": "Supervised Learning",
+      "hours": 9,
+      "topics": "Regression Models: Linear Regression, Polynomial Regression - Loss Functions: MSE, MAE, RMSE - Classification Models: Logistic Regression, Decision Trees, Random Forest, Support Vector Machines, k-Nearest Neighbors - Evaluation Metrics: Accuracy, Precision, Recall, F1-score, ROC Curve - Bias-Variance Tradeoff, Over fitting & Under fitting - Cross-validation & Hyper parameter Tuning – Loss Function: Binary Cross-Entropy – Categorical Cross-Entropy."
+    },
+    {
+      "n": 3,
+      "title": "Unsupervised Learning",
+      "hours": 9,
+      "topics": "Advanced Clustering Techniques: Clustering for Non-Euclidean Spaces - CURE - Scalable and Parallel Clustering - MapReduce-based Clustering, Parallel K-Means, Parallel DBSCAN, Big Data Frameworks - Clustering for Evolving & Streaming Data: Stream Clustering Concepts CluStream Framework - Micro-clusters and macro-clusters, Pyramidal time frame model - DenStream and D-Stream - Representation & Manifold Learning: Uniform Manifold Approximation and Projection, Isomap, Locally Linear Embedding."
+    },
+    {
+      "n": 4,
+      "title": "Ensemble AutoML and Optimization",
+      "hours": 9,
+      "topics": "Ensemble and Hybrid Systems: Model Ensembling - Weighted Voting, Blending - Model Stacking - Snapshot Ensembles and Fast Geometric Ensembles - Diverse Model Architectures for Ensemble Learning - AutoML & Hyperparameter Optimization: AutoML Systems - Auto-Sklearn, AutoGluon - Hyperparameter Optimization - Meta-learning and Neural Architecture Search - Causality and Fairness in ML: Introduction to Causal Inference in ML (DAGs, Counterfactuals) - Fairness Metrics - Equal Opportunity, Demographic Parity - Disparate Impact and Fair Model Design - Bias Mitigation: Pre-processing and In-processing Approaches."
+    },
+    {
+      "n": 5,
+      "title": "Reinforcement Learning and ML Applications",
+      "hours": 7,
+      "topics": "Reinforcement Learning Basics: Markov Decision Process, Q-Learning, Deep Q- Networks - ML in Real-World Applications: NLP (Chatbots, Sentiment Analysis), Computer Vision (Image Classification, Object Detection), Healthcare & Finance - Ethics in ML - Future Trends in ML."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Linear & Multiple Polynomial Regression",
+      "hours": 2
+    },
+    {
+      "text": "Naïve Bayes classifier",
+      "hours": 2
+    },
+    {
+      "text": "Decision trees – ID3 & CART, Random forest",
+      "hours": 2
+    },
+    {
+      "text": "Logistic regression",
+      "hours": 2
+    },
+    {
+      "text": "Support Vector Machines – Linear & Non-linear",
+      "hours": 2
+    },
+    {
+      "text": "CURE, DBSCAN, Parallel K-Means",
+      "hours": 4
+    },
+    {
+      "text": "CluStream/DenStream on streaming datasets",
+      "hours": 4
+    },
+    {
+      "text": "Visualize data with UMAP, t-SNE, LLE, and Isomap",
+      "hours": 2
+    },
+    {
+      "text": "Auto-Sklearn and AutoGluon",
+      "hours": 4
+    },
+    {
+      "text": "Q-Learning",
+      "hours": 2
+    },
+    {
+      "text": "Sentiment Analysis",
+      "hours": 2
+    },
+    {
+      "text": "Image Classification / Object Detection",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Aurélien Géron, \"Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow: Concepts, Tools, and Techniques to Build Intelligent Systems\", O Reilly Media, 3rd Edition, 2022",
+    "Kevin Murphy, \"Probabilisitic Machine Learning: An Introduction/Advanced Topics\", MIT Press, 1st Edition, 2023"
+  ],
+  "references": [
+    "Tom Mitchell, \"Machine Learning\", McGraw Hill Education, 1st Edition, 2017",
+    "Jure Leskovec, Anand Rajaraman, Jeffrey David Ullman, \"Mining of Massive Datasets\", Cambridge University , 3rd Edition, 2020",
+    "Gautam Kunapuli, \"Ensemble Methods for Machine Learning\", O Reilly, 1st Edition, 2023",
+    "Tanay Agrawal, \"Hyperparameter Optimization in Machine Learning.\", Springer, 1st Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Seminar, Group Discussion, Presentaion"
+  ]
+}

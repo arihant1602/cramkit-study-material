@@ -1,0 +1,88 @@
+{
+  "code": "BHUM203L",
+  "title": "Introduction to Psychology",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To describe the nature of human behaviour and mental functions",
+    "To provide knowledge of the concepts of the psychological processes",
+    "To apply the psychological principles for understanding human behavior"
+  ],
+  "outcomes": [
+    "Describe the basic concepts of Psychology.",
+    "Understand the knowledge of the processes of sensation and perception.",
+    "Acquire an in-depth knowledge of learning, memory, forgetting and decision making.",
+    "Analyze the importance of motivation and emotions.",
+    "Apply the theoretical foundations to describe human personality and intelligence.",
+    "Develop and implement the resilience strategies to promote mental health."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Psychology",
+      "hours": 6,
+      "topics": "Nature of psychology - Neurobiological approach - Behavioural approach - Cognitive approach - Psychoanalytic approach - Humanistic approach - The broad province of contemporary psychology - Methods of psychology."
+    },
+    {
+      "n": 2,
+      "title": "Sensation and Perception",
+      "hours": 6,
+      "topics": "General characteristics of sensation: Absolute thresholds - Difference thresholds – Object perception and perceptual constancies - Organization and perception - Movement perception- Depth perception - Visual coding and pattern recognition - Extra sensory perception."
+    },
+    {
+      "n": 3,
+      "title": "Learning, Memory and Forgetting",
+      "hours": 6,
+      "topics": "Classical conditioning - Operant conditioning - Multiple response learning - Cognitive learning – Application of learning theories in organizational setting - Kinds of remembering – Retrieval processes - Nature of forgetting - Improving memory."
+    },
+    {
+      "n": 4,
+      "title": "Motivation and Emotion",
+      "hours": 6,
+      "topics": "Physiological bases of motivation: Hunger – Obesity - Thirst - Theories of motivation - Physiological responses in emotion - Theories of emotion - Emotional expression."
+    },
+    {
+      "n": 5,
+      "title": "Personality and Intelligence",
+      "hours": 6,
+      "topics": "Social learning approach - Rogers’ approach - Self-esteem - Self-regulation - Self-presentation - Assessment of personality - Guilford’s model of intelligence - Gardner's theory of multiple intelligence -Test of personality and intelligence related to placement context - Genetic basis and extremes of intelligence - Emotional intelligence."
+    },
+    {
+      "n": 6,
+      "title": "Conflict and Adjustment",
+      "hours": 6,
+      "topics": "Understanding conflict - Frustration - Reaction to frustration - Defense Mechanisms - Adjustment - Coping with mal-adjustment."
+    },
+    {
+      "n": 7,
+      "title": "Mental Health",
+      "hours": 7,
+      "topics": "Abnormal behaviour - Kinds of stressors - Coping with stress - Anxiety disorders – Depressive disorder – Factors affecting mental health - Enhancing mental health."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Hilgard, E. R., Atkinson, R. C., & Atkinson, R. L., (2017), Introduction to Psychology, 16th Edition, Oxford and IBH."
+  ],
+  "references": [
+    "Feldman, S. R., (2021), Understanding Psychology, 15th Edition, McGraw Hill Education.",
+    "Myers, D.G., (2018), Psychology, 12th Edition, Worth Publishers.",
+    "Plotnik, R., & Kouyoumdjian, H., (2018), Introduction to Psychology, 10th Edition, Cengage",
+    "Weiten W. Dunn D. & Hammer E. Y. (2017), Psychology Applied to Modern Life: Adjustment in the 21st Century, 12th Edition, Cengage Learning.",
+    "Morgan, C.T., King, R.A., Weisz, J.R., & Schopler, J., (2014), Introduction to Psychology, 7th Edition, McGraw Hill Education."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT."
+  ]
+}

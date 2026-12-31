@@ -1,0 +1,58 @@
+{
+  "code": "BPHY101P",
+  "title": "Engineering Physics Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "12th or equivalent",
+  "objectives": [
+    "To apply theoretical knowledge gained in the theory course and get hands-on experience of the topics."
+  ],
+  "outcomes": [
+    "Comprehend the dual nature of radiation and matter by means of experiments.",
+    "Get hands-on experience on the topics of quantum mechanical ideas in the laboratory.",
+    "Apply low power lasers in optics and optical fiber related experiments."
+  ],
+  "experiments": [
+    {
+      "text": "To determine the dependence of fundamental frequency with the length and tension of a stretched string using sonometer."
+    },
+    {
+      "text": "To determine the characteristics of EM waves using Hertz experiment"
+    },
+    {
+      "text": "To determine the wavelength of laser source (He-Ne laser and diode lasers of different wavelengths) using diffraction grating"
+    },
+    {
+      "text": "To demonstrate the wave nature of electron by diffraction through graphite sheet"
+    },
+    {
+      "text": "To determine the Planck’s constant using electroluminescence process"
+    },
+    {
+      "text": "To numerically demonstrate the discrete energy levels and the wavefunctions using Schrodinger equation (e.g., particle in a box problem can be given as an assignment)"
+    },
+    {
+      "text": "To determine the refractive index of a prism using spectrometer (angle of prism will be given)"
+    },
+    {
+      "text": "To determine the efficiency of a solar cell"
+    },
+    {
+      "text": "To determine the acceptance angle and numerical aperture of an optical fiber"
+    },
+    {
+      "text": "To demonstrate the phase velocity and group velocity (simulation)"
+    }
+  ],
+  "evaluation": [
+    "Continuous assessment / FAT / Oral examination"
+  ],
+  "scanned": true
+}

@@ -1,0 +1,73 @@
+{
+  "code": "BMEE302P",
+  "title": "Metal Casting and Welding Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BMEE209L, BMEE209P",
+  "objectives": [
+    "To provide an insight on foundry practices.",
+    "To impart practical exposure on the effect of welding parameters on joint characteristics."
+  ],
+  "outcomes": [
+    "Assess the properties of moulding sand and demonstrate the melting practices.",
+    "Evaluate the effect of welding parameters on microstructure and weld quality.",
+    "Investigate the weldability of various materials."
+  ],
+  "experiments": [
+    {
+      "text": "Determination of permeability, shear strength and compression strength of the given foundry sand."
+    },
+    {
+      "text": "Determination of the grain fineness of the given foundry sand."
+    },
+    {
+      "text": "Determination of clay content for the given moulding sand sample and to study the variation of compression strength for various moisture contents."
+    },
+    {
+      "text": "Determination of flowability for the given foundry sand."
+    },
+    {
+      "text": "Prepare the mould for the given pattern with the core using two boxes and three – box moulding process."
+    },
+    {
+      "text": "Foundry melting practice – demonstration."
+    },
+    {
+      "text": "To study the effect of heat input on microstructure of weld metal and HAZ of Al / Ni alloys performed under GTAW process."
+    },
+    {
+      "text": "To study the effect of FSW process parameters (tool rotational speed, axial load, and travel speed) on the butt welding of Al alloy."
+    },
+    {
+      "text": "Study the bead on plate experiment (bead profile, penetration, and its dilution) on Austenitic stainless steel by using GMAW process."
+    },
+    {
+      "text": "To study the weldability of plastic material using ultrasonic welding machine."
+    },
+    {
+      "text": "To study the residual stress measurement of the friction stir welded specimen (Demonstration)."
+    },
+    {
+      "text": "Effect of shielding gases on the weld performance of GMAW process. (Case study)"
+    }
+  ],
+  "textbooks": [
+    "John K.C, Metal Casting and Joining, 2015, PHI publications.",
+    "P. L. Jain, Principles of Foundry Technology, 2009, 5th edition, TMH Publications.",
+    "Parmar R.S, Welding Engineering and Technology, 2013, Khanna Publishers. 3. Lab Manual prepared by course faculty"
+  ],
+  "references": [
+    "Srinivasan N. K., ‘Foundry Technology’, 1986, Khanna Publications",
+    "Richard L Little, Welding and welding technology, 2020, Mc Graw Hill"
+  ],
+  "evaluation": [
+    "Continuous assessment, FAT, Oral examination"
+  ]
+}

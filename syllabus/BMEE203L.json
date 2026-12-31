@@ -1,0 +1,87 @@
+{
+  "code": "BMEE203L",
+  "title": "Engineering Thermodynamics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To apply the laws of thermodynamics and describe their significance.",
+    "To provide fundamental knowledge of ideal and real gases.",
+    "To analyse vapour, gas power cycles and determining properties of gas mixtures.",
+    "To establish the relationship between commonly measurable properties and the properties that cannot be measured directly."
+  ],
+  "outcomes": [
+    "Demonstrate the understanding of basic thermodynamics concepts such as systems, forms of energy - work and heat, temperature.",
+    "Analyse the properties of pure substances, ideal and real gases.",
+    "Apply the first law of thermodynamics for closed and open systems.",
+    "Apply the second law of thermodynamics and entropy principles for engineering systems.",
+    "Analyse the performance of vapour and gas power cycles.",
+    "Evaluate the mixture properties using gas laws.",
+    "Assess the substance properties using thermodynamic relations."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction and basic concepts of thermodynamics",
+      "hours": 4,
+      "topics": "Systems and control volume, properties of a system, state and equilibrium, quasi-static equilibrium, processes and cycles, forms of energy, pressure, work and heat transfer, temperature and the Zeroth law of thermodynamics."
+    },
+    {
+      "n": 2,
+      "title": "Properties of pure substances",
+      "hours": 6,
+      "topics": "Phases of a pure substance, phase change process of pure substances, property diagrams for phase change processes, vapour property tables, Ideal gas equation of state, real gases- Van der Waals equation of state, compressibility factor, Benedict-Webb Rubin equation."
+    },
+    {
+      "n": 3,
+      "title": "The first law of thermodynamics",
+      "hours": 8,
+      "topics": "Energy analysis of closed and open systems, energy analysis of steady flow devices-boiler, turbine, heat exchangers, pumps and nozzles, energy analysis of unsteady flow processes, limitations of the first law of thermodynamics."
+    },
+    {
+      "n": 4,
+      "title": "The second law of thermodynamics",
+      "hours": 8,
+      "topics": "Thermal energy reservoirs, heat engines, heat pumps and refrigerators, Kelvin-Planck and Clausius statement and their equivalence, reversible and irreversible processes, Carnot cycle, Carnot principles, thermodynamic temperature scale, Entropy, Clausius-inequality, TdS equations, entropy change, entropy balance, the increase of entropy principles, Exergy-availability and irreversibility."
+    },
+    {
+      "n": 5,
+      "title": "Vapour and gas power cycles",
+      "hours": 9,
+      "topics": "Carnot vapour power cycle, Ideal Rankine cycle, ideal re-heat Rankine cycle, ideal regenerative Rankine cycle, the effect of isentropic efficiencies, Air standard assumptions, Otto, Diesel cycle, Brayton, Stirling cycle and Ericsson cycles."
+    },
+    {
+      "n": 6,
+      "title": "Gas mixtures",
+      "hours": 4,
+      "topics": "Composition of the gas mixture, mole and mass fractions, Dalton’s law, Amagat’s law, properties of gas mixtures."
+    },
+    {
+      "n": 7,
+      "title": "Thermodynamic property relations",
+      "hours": 4,
+      "topics": "Maxwell relations, Clapeyron equation, General equations for du, dh, ds, Cv and Cp, Joule- Thomson coefficient."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Yunus A. Cengel, Michael A. Boles and Mehmet Kanoglu, Thermodynamics: An Engineering Approach, 2019, 9th Edition, McGraw Hill Education."
+  ],
+  "references": [
+    "Michael J Moran, Howard N Shapiro, Daisie D. Boettner and Margaret B. Bailey Fundamentals of Engineering Thermodynamics, 2015, 8th Edition, Wiley.",
+    "Nag P. K., Engineering Thermodynamics, 2017, 6th Edition, McGraw Hill Education."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT."
+  ]
+}

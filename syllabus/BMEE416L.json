@@ -1,0 +1,89 @@
+{
+  "code": "BMEE416L",
+  "title": "Autonomous Vehicle Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To impart the required fundamentals of autonomous vehicles design and test",
+    "To provide an exposure about sensors and sensor fusion technology in automotive systems.",
+    "To develop design skills in autonomous vehicle systems"
+  ],
+  "outcomes": [
+    "Understand the required fundamentals of Autonomous Driving",
+    "Comprehend the sensors and sensor fusion technology",
+    "Discuss the autonomous vehicle localization",
+    "Realize the perception system for autonomous driving system",
+    "Discuss the autonomous vehicles decision, planning and control",
+    "Analysis of issues involved in the complex traffic environments"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Autonomous Driving Technologies",
+      "hours": 6,
+      "topics": "Autonomous Driving Technologies Overview - Autonomous Driving Algorithms - Sensing, Perception, Object Recognition and Tracking, and Action - Autonomous Driving Client System - Robot Operating System (ROS) and Hardware - Autonomous Driving Cloud Platform –Simulation, HD Map Production and Deep Learning Model Training."
+    },
+    {
+      "n": 2,
+      "title": "Sensors and Sensor Fusion Technology",
+      "hours": 6,
+      "topics": "Sensors - LiDAR, RADAR, IMU Sensors, GNSS and Cameras – Sensors Calibration– Intrinsic Calibration, Photogrammatic Calibration and Self-Clibration – Exrinsic Calibration- Temporal Calibration – Sensor Fusion – High, Low and Mid-level fusion - classical sensor fusion algorithms and deep learning sensor fusion algorithms."
+    },
+    {
+      "n": 3,
+      "title": "Autonomous Vehicle Localization",
+      "topics": "Localization with GNSS – Overview, Error analysis, Satellite-based augmentation systems, Real-Time Kinematic and Differential GPS, Precise Point Positioning, GNSS INS Integration – Localization with LiDAR and HD maps – LiDAR Overview, HD Maps Overview, Localization with LiDAR and HD Map - Visual Odometry – Stereo Visual Odometry, Monocular Visual Odometry, and Visual Interial Odometry – Dead Reconing and Wheel Odometry – Wheel Encoders, Wheel Odometry Errors and Reduction of Wheel Odometry Errors.",
+      "hours": 7
+    },
+    {
+      "n": 4,
+      "title": "Perception in Autonomous Driving",
+      "hours": 6,
+      "topics": "Introduction – Datasets – Detection – Segmentation – Stereo, Optical Flow, and Scene Flow – Tracking – Deep Learning in Autonomous Driving Perception."
+    },
+    {
+      "n": 5,
+      "title": "Prediction and Routing",
+      "hours": 6,
+      "topics": "Planning and control overview – Traffic Prediction – Behaviour prediction as classification and Vehicle Trajectory Generation – Lane Level Routing – Route construction using weighted directed graph, typical routing algorithms and Routing Graph cost: Weak or Strong Routing."
+    },
+    {
+      "n": 6,
+      "title": "Decision, Planning and Control",
+      "hours": 6,
+      "topics": "Behavioural Decisions – Markov Decision Process Approach, Scenario-based Divide and Conquer Approach – Motion Planning – Vehicle Model, Road Model, and SL-Coordination System – Motion Planning with Path planning and Speed planning, Motion Planning with Longitudinal planning and Lateral planning – Feedback control – Bicycle model and PID control."
+    },
+    {
+      "n": 7,
+      "title": "Autonomous Vehicles in Complex Traffic Environments",
+      "hours": 6,
+      "topics": "Complex Traffic Environments Overview – Autonomous Driving Architecture – Localization and HD map – Perception – Prediction, Decision and Planning – Safety and Security Strategies – Simulation – Level Verification, Vehicle – End Monitoring – Remote Monitoring – Production Deployments."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Shaoshan Liu, Liyun Li, Jie Tang, Shuang Wu, Jean-Luc Gaudiot. Creating Autonomous Vehicle Systems. Morgan and Claypool Publishers.",
+    "Tim Schule, Advanced Microsystems for Automotive Applications: Smart Systems for Green and Automated Driving, 2015, Springer Publishers, USA"
+  ],
+  "references": [
+    "O. Vermesan Internet of Things - Converging Technologies for Smart Environments dI t\nVermesan, t dE\nDigitizing t 2015 Ri the Industry: P bli\nInternet of h thingsTh N th l d connecting Physical, Digital and",
+    "Virtual Worlds, Jan 2016, River Publishers, The Netherlands. Daniel Minouli, Building the Internet of Things with IPv4 and IPv6, Oct 2015, John",
+    "Wiley, USA",
+    "Marko Wolf, Secure In-Vehicle Communications, 2012, Springer, USA.",
+    "The Internet of Things and Connected Cars, Business White paper, 2015, HPE"
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

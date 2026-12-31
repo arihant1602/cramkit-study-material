@@ -1,0 +1,135 @@
+{
+  "code": "BECM302E",
+  "title": "Augmented and Virtual Reality",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce the fundamentals of virtual reality systems, including geometric modelling, transformations, graphical rendering, optics, and human vision.",
+    "To build a personal VR or AR application for their portfolio",
+    "To develop Virtual and Augmented Reality industry committed innovative technologies that can be used in the development and production of immersive environments in the fields of entertainment, education, training, medical and industrial innovation."
+  ],
+  "outcomes": [
+    "Understand the design, types and the principles of immersive technologies.",
+    "Design, create, and integrate 3D art elements into a virtual reality environment.",
+    "Applying motion tracking techniques, visual, and interactive elements into a virtual reality environment.",
+    "Design, create, and calibrate the platform, motion tracking and lighting in augmented reality environment.",
+    "Develop techniques to work on multiple platforms, including PC, mobile devices, etc.,",
+    "Geometric modeling and using immersive effects of visual and audio assets to AR/VR experiences.",
+    "Adapt VR/AR designs to meet requirements of the current marketplace.",
+    "Analyze and design prototypes for serious applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Design and Art Across Digital Realities",
+      "hours": 5,
+      "topics": "Introduction – How human interacts with computers – Modalities through Ages – Types of Common Human Computer Interaction (HCI) Modalities: Visual, Auditory and Physical - New Modalities – Note on Hand Tracking and Hand Pose Recognition – Voice, Hands and Hardware Inputs over Next Generation – Sensory Design – Sensory Principles"
+    },
+    {
+      "n": 2,
+      "title": "Introduction to Virtual Reality",
+      "hours": 6,
+      "topics": "A Brief History of Virtual Reality - The five Classic Components of a VR System - Reality, Virtuality and Immersion -Virtual Reality for Art – VR for Animation – 3D Art Optimization –Ideal Solution – Topology – Baking – Draw Calls – VR Tools to Create 3D Art – Acquiring 3D models – Creating 3D models."
+    },
+    {
+      "n": 3,
+      "title": "Motion tracking, navigation and controllers in VR",
+      "hours": 6,
+      "topics": "Position and Motion Trackers - Magnetic, Mechanical and Ultrasonic Trackers - Navigation and Manipulation Interfaces - Three-Dimensional Probes and Controllers - Data Gloves and Gesture Interfaces - Human Perception and Cognition – Visual System – Effects of VR Simulations on Users - Cyber-sickness, before and now - Guidelines for Proper VR Usage - User Centered Design, User Experience and an Ethical Code of Conduct"
+    },
+    {
+      "n": 4,
+      "title": "Introduction to Augmented Reality",
+      "hours": 6,
+      "topics": "History of AR – Selection of AR Platform – Integrating Hardware and Software – Optical & Inertial Calibration – Tracking – AR Computer Vision – Mapping – Platforms – Lightings"
+    },
+    {
+      "n": 5,
+      "title": "Creating Cross-Platform Augmented Reality and Virtual Reality",
+      "hours": 6,
+      "topics": "Cross Platform Game Engines – Understanding 3D graphics – Virtual Camera – Degree of Freedom – Virtual Reality Toolkit – Best Practices"
+    },
+    {
+      "n": 6,
+      "title": "Modeling Interactivity Sound in Immersive Environments",
+      "hours": 6,
+      "topics": "Geometric Modeling - Kinematics Modeling - Physical Modeling - Behavior Modeling - Model Management – Handling locomotion: Locomotion in AR/VR, Effective use of audio: Audio in AR/VR, Common Interaction Paradigms: Inventory for AR, Augmented Reality Raycasts"
+    },
+    {
+      "n": 7,
+      "title": "Use Cases in the field of VR/AR",
+      "hours": 6,
+      "topics": "Health: VR/AR Health Technology Application Design, Sports: Five Key Principles of AR and VR for Sports, Training: Enterprise Training, Soft Skills Training, Voice Recognition"
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends in AR/VR",
+      "hours": 4,
+      "topics": "Intelligent system design using the AI enabled AR/VR"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "VR/AR engines - UNITY Basics/ Google ARCore/ Vuforia, etc.,",
+      "hours": 3
+    },
+    {
+      "text": "3D environment creation using UNITY",
+      "hours": 3
+    },
+    {
+      "text": "2D environment creation using UNITY",
+      "hours": 3
+    },
+    {
+      "text": "Configure project settings according to VR platform requirements",
+      "hours": 3
+    },
+    {
+      "text": "Creating a standalone VR application",
+      "hours": 3
+    },
+    {
+      "text": "Configure project settings according to AR platform requirements",
+      "hours": 3
+    },
+    {
+      "text": "Creating a standalone AR application",
+      "hours": 3
+    },
+    {
+      "text": "Set up ARCore development environment",
+      "hours": 3
+    },
+    {
+      "text": "Determine the components needed for a user to physically manipulate objects in a VR environment",
+      "hours": 3
+    },
+    {
+      "text": "Understand types of head tracking and degrees of movement in VR equipment",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Erin Pangilinan, Steve Lukas and Vasanth Mohan, “Creating Augmented and Virtual Realities Theory & Practice for Next-Generation Spatial Computing”, O’REILLY 2019",
+    "Coiffet P, Burdea GC. Virtual reality technology. John Wiley & Sons; 2017 Nov 1."
+  ],
+  "references": [
+    "Tom Dieck MC, Jung TH, Loureiro SM, editors. Augmented Reality and Virtual Reality: New Trends in Immersive Technology. Springer Nature; 2021.",
+    "Jason Jerald. 2015. The VR Book: Human-Centered Design for Virtual Reality. Association for Computing Machinery and Morgan & Claypool Publishers",
+    "Tony Parisi. 2015. Learning Virtual Reality ISBN: 9781491922828",
+    "Michael Madary and Thomas K. Metzinger. 2016. Real Virtuality: A Code of Ethical Conduct. Recommendations for Good Scientific Practice and the Consumers of VR- Technology. Frontiers in Robotics and AI 3, February: 1–23. http://doi.org/10.3389/frobt.2016.00003"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz and Final Assessment Test",
+    "Continuous Assessment and FAT"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "code": "BHUM204L",
+  "title": "Industrial Psychology",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce the nature, scope and applications of the industrial psychology",
+    "To Acquire knowledge of the employment selection and appraisal process considering workplace wellbeing",
+    "To be able to take role of employees and managers"
+  ],
+  "outcomes": [
+    "Describe the utility and research methods used in the Industrial Psychology.",
+    "Acquire practical knowledge of training and performance evaluation.",
+    "Understand workplace assessment tools and techniques.",
+    "Enhance leadership skills and team building.",
+    "Appraise the issues of equity and inclusion at work place.",
+    "Analyse and address stress and well-being related issues."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Industrial Psychology",
+      "hours": 8,
+      "topics": "Industrial Psychology-definition – Major Fields - Brief History - Employment of Industrial Psychologists - Research Methods – Importance of Research -Process - Statistics, Job Analysis & Job Evaluation."
+    },
+    {
+      "n": 2,
+      "title": "Evaluating the Quality of Performance Measures",
+      "hours": 7,
+      "topics": "Total Quality Management – Importance - Identifying Criteria & Validating Tests and Measures, Screening Methods - Intensive Methods."
+    },
+    {
+      "n": 3,
+      "title": "Employees Performance and Evaluation",
+      "hours": 5,
+      "topics": "Performance Goals and Feedback, Performance Coaching and Evaluation, Evaluating Employee Performance."
+    },
+    {
+      "n": 4,
+      "title": "Organisational Fairness and Diversity Management",
+      "hours": 6,
+      "topics": "Employee Motivation, Psychological contracting - Satisfaction and Commitment, Diversity, Fairness and Inclusion -Work place Harassment and Vishakha Guidelines."
+    },
+    {
+      "n": 5,
+      "title": "Leadership and Organisational Development",
+      "hours": 6,
+      "topics": "Leadership – Styles and Skills, Organizational Climate and Culture, Organizational Development – Factors contributing to organizational development, Current work paradigm."
+    },
+    {
+      "n": 6,
+      "title": "Group Behaviour and Team",
+      "hours": 6,
+      "topics": "Group Behaviour: Group dynamic – work dynamic, Teams in Organizations, conflict management – Negotiation and persuasion - The Organization of Work Behaviour."
+    },
+    {
+      "n": 7,
+      "title": "Stress and Well-being",
+      "hours": 5,
+      "topics": "Understanding Stress: Types, Sources of stress and demands of life and work, Managing Burnout, Building Resilience and Enhancing well-being at work."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Aamodt M. (2016), Industrial/Organizational Psychology: An Applied Approach, 8th Edition, Wadsworth Publishing Co."
+  ],
+  "references": [
+    "Frank J. Landy & Jeffrey M. Conte (2016), Work in the 21st Century: An Introduction to Industrial and Organizational Psychology, 5th Edition, John Wiley & Sons Inc",
+    "Paul E. Levy (2017), Industrial/Organizational Psychology: Understanding the Workplace, 5th Edition, Worth Publishers.",
+    "Satoris S. Culbertson & Paul M. Muchinsky (2022), Psychology Applied to Work, 13th Edition, Hypergraphic Pr",
+    "Ronald E. Riggio (2017), Introduction to Industrial and Organizational Psychology, 6th Edition, Pearson."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT."
+  ]
+}

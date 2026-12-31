@@ -1,0 +1,83 @@
+{
+  "code": "BCHI101L",
+  "title": "Chinese I",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "Develop basic Chinese and do simple conversation.",
+    "Write Chinese writing system and basic Chinese characters.",
+    "Understand basic language texts relating to common daily settings and develop translation ability (Chinese to English & vice-versa)."
+  ],
+  "outcomes": [
+    "Greeting people in Chinese and use of personal pronouns and interrogative pronouns.",
+    "Express family names and understand yes – no question and correct use of phonetics.",
+    "Create expressions related to nationality, place of origin and special questions.",
+    "Learnoccupations in Chinese, Adverbials of time and place and noun and pronouns and create expressions related to age, numbers, special questions in Chinese."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Phonetics 语音 YuYin",
+      "hours": 3,
+      "topics": "• Phonetics: Syllable initials:/ pb/ /7 p/m /f ;;\n• Syllable simple finals:/ a //o// e//i/u// U;\n• Phonetics: Syllable initials:/ d//t/ /nil;\n• Syllable compound finals: an// ie //uo/\n• Phonetics: Syllable initials:/ g/k/ h/;\n• Syllable compound finals::/ ai // ao//ei//en/\n• Phonetics: Syllable initials:/j//q//x/;\n• Syllable compound finals: /ang //eng//ong//iang// iong/\n• Phonetics: Syllable initials:/z/c//s/;\n• Phonetics: Syllable initials:/zh//ch//sh//r;\n• Tones: /1// 2 // /4/"
+    },
+    {
+      "n": 2,
+      "title": "Writing System 书写系统 shuxiexitong",
+      "hours": 4,
+      "topics": "• Chinese Characters\n• Radicals\n• Stroke order"
+    },
+    {
+      "n": 3,
+      "title": "Greetings 问候 wenhou",
+      "hours": 3,
+      "topics": "• Learn the basic ways to greet people, and tell one’s own name and others name\n• The personal pronouns“ 你 ， 我 ， 他 /她 ， 您 ， 您 们 ”\n• Question with the interrogative pronoun\" 谁 ”"
+    },
+    {
+      "n": 4,
+      "title": "Family Names 名姓 mingxing",
+      "hours": 4,
+      "topics": "• Learn to ask and tell Family names, given names\n• Special questions with “{t2”\n• The Affirmative-Negative questions"
+    },
+    {
+      "n": 5,
+      "title": "Nationality 国籍 guoji",
+      "hours": 4,
+      "topics": "• Learn to ask and tell one’s Nationality and origin)\n• Using “4S” to express negation\n• Special questions with “哪儿 ”or “什么 地 方 ”"
+    },
+    {
+      "n": 6,
+      "title": "Occupation 职业 zhiye",
+      "hours": 5,
+      "topics": "• Learn to ask and tell one’s occupation\n• Adverbials of time and place\n• Noun/pronoun+“89”+noun"
+    },
+    {
+      "n": 7,
+      "title": "Numbers 数字 shuzi",
+      "hours": 5,
+      "topics": "• Age (Learn to ask and tell one’s age)\n• The numerals\n• The special questions with “JL”\n• Time (Learn to tell time in native speakers’ style)\n• Currency (Get idea about the usage of notes and coins in China)\n• The questions with “44>” and “怎么 ”"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Jiang Liping (2014) «HSK Standard Course 1) Beijing, Beijing Language and Culture University Press, ISBN7-5619-3709-9."
+  ],
+  "references": [
+    "Kang Yuhua & Lai Siping, (2005) «Conversational Chinese 301) Book-1& 2, Beijing, Beijing Language and Culture University Press, ISBN 978-7-5619-1403-8/ H 05014."
+  ],
+  "evaluation": [
+    "CAT, Digital assignment, Quiz, FAT"
+  ],
+  "scanned": true
+}

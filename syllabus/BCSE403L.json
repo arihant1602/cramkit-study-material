@@ -1,0 +1,86 @@
+{
+  "code": "BCSE403L",
+  "title": "Digital Image Processing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide the basic knowledge on image processing concepts.",
+    "To develop the ability to apprehend and implement various image processing algorithms.",
+    "To facilitate the students to comprehend the contextual need pertaining to various image processing applications."
+  ],
+  "outcomes": [
+    "Ascertain and describe the basics of image processing concepts through mathematical interpretation.",
+    "Acquire the knowledge of various image transforms and image enhancement techniques involved.",
+    "Demonstrate image restoration process and its respective filters required and attain the knowledge of color image processing techniques.",
+    "Experiment the various image segmentation and morphological operations for a meaningful partition of objects.",
+    "Design the various basic feature extraction procedures and illustrate the various image compression techniques and their applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Digital Image Fundamentals",
+      "hours": 6,
+      "topics": "Introduction: Digital Image, Applications, Fundamental steps of Digital Image Processing, Components of an Image Processing System, Elements of Visual Perception, Image Sensing and Acquisition, Image Sampling and Quantization, Relationship between pixels, Mathematical Tools used in Digital Image Processing."
+    },
+    {
+      "n": 2,
+      "title": "Intensity Transformations and Spatial Filtering",
+      "hours": 6,
+      "topics": "Intensity Transformation Functions, Spatial Enhancement Techniques - Histogram Processing, Fundamentals of Spatial Filtering, Smoothing Spatial Filters, Sharpening Spatial Filters, Combining Spatial Enhancement Methods."
+    },
+    {
+      "n": 3,
+      "title": "Image Transforms and Filtering in the Frequency Domain",
+      "hours": 6,
+      "topics": "Discrete Fourier Transform, Discrete Cosine Transform, Smoothing in the Frequency Domain, Sharpening in the Frequency Domain, Wavelet Transformation - Haar Transform."
+    },
+    {
+      "n": 4,
+      "title": "Image Restoration and Color Image Processing",
+      "hours": 6,
+      "topics": "Model of Image Degradation/Restoration, Noise models, Restoration in the presence of noise only spatial filtering, Inverse filtering, Weiner filtering, Color Fundamentals, Color Models, Color Image Smoothing and Sharpening."
+    },
+    {
+      "n": 5,
+      "title": "Image Segmentation and Morphological Image Processing",
+      "hours": 7,
+      "topics": "Point, Line and Edge Detection, Edge Based Segmentation - Thres holding based segmentation, Region growing and Region splitting and merging, Segmentation using morphological water sheds, Erosion, Dilation, Opening, Closing, Hit or Miss Transform, Thinning, Thickening, Skeletonization."
+    },
+    {
+      "n": 6,
+      "title": "Feature Extraction",
+      "hours": 6,
+      "topics": "Boundary Preprocessing, Boundary feature descriptors, Histogram based features, Homogenous region extraction and representation, Texture descriptors, GLCM, LBP, SIFT, SURF."
+    },
+    {
+      "n": 7,
+      "title": "Image Compression and Watermarking",
+      "hours": 6,
+      "topics": "Lossless compression versus lossy compression, Huffman coding, Arithmetic coding, Block Truncation coding, JPEG, Digital Image Watermarking – visible and invisible watermarking - digital watermarking based on DWT."
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Rafael C. Gonzalez and Richard E. Woods, Digital Image Processing, Fourth Global Edition, Pearson Education Limited, United States, Printed in Malaysia, 2018."
+  ],
+  "references": [
+    "S. Sridhar Digital Image Processing, Second Edition, Oxford University Press, India, 2016",
+    "William K. Pratt, Digital Image Processing, John Wiley, 4th Edition, 2007."
+  ],
+  "evaluation": [
+    "CAT, Assignments, Quiz, FAT."
+  ],
+  "scanned": true
+}

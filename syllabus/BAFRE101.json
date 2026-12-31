@@ -1,0 +1,89 @@
+{
+  "code": "BAFRE101",
+  "title": "French Level I",
+  "credits": 2,
+  "weekly": {
+    "lecture": 1,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 15,
+    "lab": 30
+  },
+  "objectives": [
+    "To develop basic proficiency in the French language, focusing on speaking, listening, reading and writing skills, by providing cultural insights.",
+    "To align with the A1 level of the CEFR (Common European Framework of Reference for Languages), equivalent to Alliance Française standards.",
+    "To enable the students to communicate effectively in general and in a professional context."
+  ],
+  "outcomes": [
+    "Introduce oneself and setup a basic dialogue in the target language.",
+    "Communicate using the basic grammar and vocabulary levels in the target language.",
+    "Demonstrate comprehension of the spoken/written language in translating simple sentences."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Bonjour et Bienvenue",
+      "hours": 3,
+      "topics": "Communication : saluer et se présenter\nMorphosyntaxe : les salutations, être et avoir, les nombres 1 à 31, les pronoms personnels sujets, les pronoms toniques (moi, toi, lui, elle…)\nSavoirs interculturels : la France et la langue française, le langage corporel (gestes, expressions faciales, postures….)\nRessources en ligne :\nApprentissage du français- -TV5 Monde Apprendre : https://apprendre.tv5monde.com -Français Facile : https://www.francaisfacile.com"
+    },
+    {
+      "n": 2,
+      "title": "C est qui",
+      "hours": 3,
+      "topics": "Communication : présenter une personne, parler de sa famille\nMorphosyntaxe : les articles définis/indéfinis, les verbes du premier groupe, les nombres jusqu’à 1000, les adjectifs possessifs (mon, ton, son..), les professions Savoirs interculturels : le monde francophone\nRessources en ligne :\nGrammaire et vocabulaire interactifs- - Le Point du FLE : https://www.lepointdufle.net - Bescherelle : https://bescherelle.com"
+    },
+    {
+      "n": 3,
+      "title": "Une histoire de temps",
+      "hours": 3,
+      "topics": "Communication : parler de la météo, des saisons et de son emploi du temps Morphosyntaxe : les saisons, les mois, les jours de la semaine, la date, les moments de la journée (matin, après-midi, soir, nuit), l’heure, l’adjectif interrogatif « quel », les verbes du 2e groupe : conjugaison et emploi (ex. choisir, finir)\nSavoirs interculturels : les fuseaux horaires des territoires français Ressources en ligne :\nExercices et jeux interactifs - Bonjour de France : https://www.bonjourdefrance.com\nLearningApps : https://learningapps.org"
+    },
+    {
+      "n": 4,
+      "title": "Ca se trouve ou",
+      "hours": 3,
+      "topics": "Communication : décrire son quartier, demander/indiquer le chemin\nMorphosyntaxe : les lieux de la ville, l’impératif présent, les verbes aller et prendre, les prépositions de lieu (dans, sur, sous..), l’article contracté, les transports Savoirs interculturels : les capitales régionales françaises.\nRessources en ligne :\nCompréhension orale et écoute - Podcast Français Facile : https://www.podcastfrancaisfacile.com\nRFI Savoirs : https://savoirs.rfi.fr"
+    },
+    {
+      "n": 5,
+      "title": "C est quoi le programme",
+      "hours": 3,
+      "topics": "Communication : décrire sa routine, parler de ses loisirs, proposer/accepter/refuser une sortie\nMorphosyntaxe : les verbes pronominaux (se lever, se laver, se reposer, se coucher..), les verbes faire et jouer, la négation verbale\nSavoirs interculturels : La répartition des tâches domestiques en France Ressources en ligne :\nCulture et civilisation francophone - Institut Français : https://www.institutfrancais.com\nCulturethèque (ressources en ligne de l’Alliance Française) : https://www.culturetheque.com"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Cours interactifs avec supports audio-visuels.",
+      "hours": 3
+    },
+    {
+      "text": "Apprentissage en laboratoire pour améliorer l’écoute et la prononciation.",
+      "hours": 3
+    },
+    {
+      "text": "Jeux de rôle et mises en situation pour une communication authentique.",
+      "hours": 3
+    },
+    {
+      "text": "Travaux de groupe et discussions pour favoriser l’échange.",
+      "hours": 3
+    },
+    {
+      "text": "Utilisation des Outils Numériques et multimédia pour un apprentissage hybride-\n• Plateformes d'apprentissage interactives: TV5 Monde Apprendre (https://apprendre.tv5monde.com) et Français Facile (https://www.francaisfacile.com) pour des exercices de compréhension orale et écrite.\n• Applications de grammaire et vocabulaire: Le Point du FLE (https://www.lepointdufle.net) pour des fiches explicatives et exercices interactifs.\n• Jeux pédagogiques et quiz en ligne: Bonjour de France (https://www.bonjourdefrance.com) et LearningApps (https://learningapps.org) pour une approche ludique de l’apprentissage.\n• Ressources audio et podcasts: Podcast Français Facile (https://www.podcastfrancaisfacile.com) et RFI Savoirs (https://savoirs.rfi.fr) pour améliorer la compréhension orale et la prononciation.\nExploration culturelle et civilisation francophone: Institut Français (https://www.institutfrancais.com) et Culturethèque\n(https://www.culturetheque.com) pour découvrir la diversité de la francophonie.",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Ragini Mehta, Siba Barkataki, \"Le Nouvel Horizon, méthode de français\", Goyal Publishers Distributors Pvt Ltd Delhi, 1st Edition, 2022",
+    "Ragini Mehta, Siba Barkataki,, \"Le Nouvel Horizon, Le cahier d’exercices\", Goyal Publishers Distributors Pvt Ltd Delhi, 1st Edition, 2022"
+  ],
+  "references": [
+    "Elodie Heu-Boulhat, Marie Gatin, Emmanuel Nicolas, Marion Perrard, Violette Petitmengin, Caroline Spérandio, , \"ÉDITO A1, méthode de français,\", Les Editions Didier France, 1st Edition, 2023",
+    "Elodie Heu-Boulhat, Marie Gatin, Emmanuel Nicolas, Marion Perrard, Violette Petitmengin, Caroline Spérandio, \" ÉDITO A1, cahier d’exercices\", Les Editions Didier France, 1st Edition, 2023"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Group Discussion, Presentaion"
+  ]
+}

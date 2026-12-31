@@ -1,0 +1,91 @@
+{
+  "code": "BEVD101L",
+  "title": "Electronic Materials",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Give the students a solid background, in relevant concepts, principles, and properties of electronic materials which are constituents of modern semiconductor devices.",
+    "Understand and comprehend basic materials physics and materials properties and use them for device application.",
+    "Correlate electronic materials properties with the semiconductor device characteristics."
+  ],
+  "outcomes": [
+    "Learn and understand the concept of crystal structures and their defects.",
+    "Know the classical and quantum theory of materials.",
+    "Learn and understand the optical and thermal properties of materials.",
+    "Know the dielectric, ferroelectric, and magnetic properties of materials.",
+    "Understand the concept of superconductivity in materials.",
+    "Gain knowledge about various kinds of nanomaterials."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Crystal structures, Defects",
+      "hours": 6,
+      "topics": "Crystal system and Bravais lattices -Crystal structures Crystallographic planes and directions - Defects and imperfection in crystals - Analysis of crystal structures - X-ray diffraction - Bragg's law, Reciprocal lattice, Amorphous solids."
+    },
+    {
+      "n": 2,
+      "title": "Classical theory of materials",
+      "hours": 6,
+      "topics": "Drude-Lorentz Classical free electron theory of metals, electrical conductivity, relaxation time, drift velocity, Matthiessen’s rule, Temperature dependence of resistivity, Thermal conductivity, Wiedemann-Franz law, drawbacks of classical theory, Hall effect - theory - experimental proof; Hall Sensors."
+    },
+    {
+      "n": 3,
+      "title": "Quantum Theory of Materials",
+      "hours": 8,
+      "topics": "Need for quantum mechanics, Schrodinger equation - Tunnel barrier, Electronic structure of H atom, Harmonic oscillator - H2 molecule, Electronic Band structure - free electron band, electron in a one-dimensional potential well, Bloch theorem, Kronig-Penny Model, k-space, Brillouin Zone, Fundamentals of Metals, semiconductors and insulators (properties of materials useful for device application), Fermi-Dirac statistics, Fermi energy, Fermi Surface, effective mass. Electronic band models (E-k diagram) of representative metals, semiconductors and insulators, Density of states. Electrons, holes, excitons."
+    },
+    {
+      "n": 4,
+      "title": "Thermal & Optical properties of Materials",
+      "hours": 6,
+      "topics": "Lattice vibrations - Harmonic oscillator and lattice waves, Phonons and Thermal properties: Monatomic, diatomic harmonic crystals, phonons, sound velocity, Heat Capacity - Debye model - Phonon density of states, Einstein model. Optical Properties - Photoconductivity, Optical absorption and transmission, Photoluminescence, Electroluminescence."
+    },
+    {
+      "n": 5,
+      "title": "Dielectric, Ferroelectric, Piezoelectric, & Magnetic properties of materials",
+      "hours": 7,
+      "topics": "Insulators & Dielectric materials, Polarization, Clausius - Mosotti relation, Dielectric constant, Temperature & frequency dependence of dielectric constant, Dielectric loss, breakdown. Ferroelectric and Piezoelectric materials, and their applications in devices. Magnetic parameters and their relations - Origin of magnetization - orbital magnetic moment, spin magnetic moment, Bohr magneton, Properties (Qualitative description) of dia, para, antiferro and ferromagnetic materials - Domain theory of ferromagnetism, Hysteresis, applications."
+    },
+    {
+      "n": 6,
+      "title": "Superconductivity",
+      "hours": 5,
+      "topics": "Superconductors, types, properties, Meissner Effect - Effect of Magnetic Field - Critical Current Superelectrons - electrodynamics of Superelectrons - Penetration depth - BCS theory - Josephson Effect - Applications - SQUID."
+    },
+    {
+      "n": 7,
+      "title": "Nanomaterials",
+      "hours": 5,
+      "topics": "Fundamentals of Quantum wells, Quantum wires, Quantum dots and their applications."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lecture from Industries and R & D Organizations"
+    }
+  ],
+  "textbooks": [
+    "Safa O. Kasap, Principles of Electronic Materials and Devices, 2018, 4th Edition, McGraw-Hill Education.",
+    "Rolf E. Hummel, Electronic Properties of Materials, 2014, 4th Edition, Springer."
+  ],
+  "references": [
+    "David Jiles, Introduction to the Electronic Properties of Materials, 2017, 2nd Edition, CRC Press.",
+    "Manijeh Razeghi, Fundamentals of Solid-State Engineering, 2019, 4th Edition, Springer.",
+    "Charles Kittel, Introduction to Solid-State Physics, 2019, 8\" Edtion, Wiley India.",
+    "M. A. Wahab, Solid State Physics - Structure and Properties of Materials, 2021, 3 Edition, Narosa Publishing House.",
+    "Paul Harrison and Alex Valavanis, Quantum Wells, Wires and Dots, 2016, 4th edition, John Wiley."
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz and Final Assessment Test"
+  ],
+  "scanned": true
+}

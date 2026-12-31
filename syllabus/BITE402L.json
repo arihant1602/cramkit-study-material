@@ -1,0 +1,86 @@
+{
+  "code": "BITE402L",
+  "title": "Distributed Computing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BITE303L, BITE303P",
+  "objectives": [
+    "To provide a conceptual overview of the characteristics of distributed systems and the challenges associated in their design.",
+    "To highlight the very demanding requirements of distributed applications.",
+    "To illustrate, how all the architectural concepts, algorithms and technologies can be used in the design of an application."
+  ],
+  "outcomes": [
+    "Identify the core concepts of distributed systems: the way in which several machines orchestrate to correctly solve problems in an efficient, reliable and scalable way.",
+    "Analyze the core architectural concepts to meet the challenges in implementing distributed systems.",
+    "Examine important approaches in distributed systems to support synchronization and fault tolerance.",
+    "Derive solution that ensures reliability, security, scalability and robustness in Internet.",
+    "Build distributed application that demonstrates file system concepts, services, concurrency control and transactions."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Trends in Distributed Systems and System Model",
+      "hours": 5,
+      "topics": "Trends in Distributed Systems - Resource Sharing – Challenges - Introduction to Physical Models - Architectural Models - Fundamental models - Types of Networks - Network Principles - Internet Protocols."
+    },
+    {
+      "n": 2,
+      "title": "Inter-Process communication and Remote Invocation",
+      "hours": 7,
+      "topics": "Introduction to Inter-Process Communication - API for Internet Protocols - External Data Representation and Marshalling - Multicast communication - Request-Reply protocols - Remote Procedure Call - Remote Method Invocation"
+    },
+    {
+      "n": 3,
+      "title": "Distributed Objects and Web Services",
+      "hours": 6,
+      "topics": "Distributed Objects - From Objects to Components - Web Services - Service Descriptions and IDL for Web Services - Coordination of Web Services - Applications of Web Services"
+    },
+    {
+      "n": 4,
+      "title": "Synchronization (Time and Global state), Coordination and Agreement",
+      "hours": 7,
+      "topics": "Clocks - Events and Process States - Synchronizing Physical Clocks - Logical Time and Logical Clocks - Global States - Distributed Mutual Exclusion - Elections, Coordination and Agreement in Group Communication"
+    },
+    {
+      "n": 5,
+      "title": "Operating System Support",
+      "hours": 7,
+      "topics": "The Operating System Layer - Protection, Processes and Threads - Communication and Invocation - Operating System Architecture - Virtualization at the Operating System Level."
+    },
+    {
+      "n": 6,
+      "title": "Distributed File Systems and Name Services",
+      "hours": 5,
+      "topics": "File Service Architecture - Name Services and Domain Name System - Directory Services Case study: Sun Network File System, The Andrew File System."
+    },
+    {
+      "n": 7,
+      "title": "Transactions, Concurrency Control and Distributed Transactions",
+      "hours": 6,
+      "topics": "Transactions - Nested Transactions – Locks - Optimistic Concurrency Control - Flat and Nested Distributed Transactions - Atomic Commit Protocols - Concurrency Control in Distributed Transactions - Distributed Deadlocks."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Coulouris, J. Dollimore, and T. Kindberg, “Distributed Systems: Concepts and Designs”, 5th Edition, 2017, Addison Wesley."
+  ],
+  "references": [
+    "Andrew.S.Tanenbaum, Maarten Van Steen, “Distributed Systems –Principles and Paradigms”, 3rd Edition, 2016, Prentice Hall.",
+    "Mukesh Singhal and N. G. Shivaratri, “Advanced Concepts in Operating Systems, Distributed, Database, and Multiprocessor Operating Systems”, 2017, 1st Edition, McGraw Hill.",
+    "Vijay K. Garg, “Elements of Distributed Computing”, 2014, 1st Edition, Wiley & Sons."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ]
+}

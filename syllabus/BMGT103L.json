@@ -1,0 +1,88 @@
+{
+  "code": "BMGT103L",
+  "title": "Organizational Behavior",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To familiarize the basic concepts of organizational behavior.",
+    "To understand, evaluate, and manage individual and group behavior effectively in an organization.",
+    "To formulate appropriate strategies based on individual and group behaviour."
+  ],
+  "outcomes": [
+    "Appraise the basic organizational and individual behaviour.",
+    "Describe the various dimensions of motivations.",
+    "Measure and monitor different aspects of stress and emotions.",
+    "Explain the various elements of groups and teams.",
+    "Analyze the different dimensions of organizational structure, culture, and change.",
+    "Formulate leadership traits for effective work culture."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Organisational Behaviour - Essentials",
+      "hours": 5,
+      "topics": "Understanding organizational behaviour, learning style, OB model, demographic and cultural diversity in organizations, ethical behaviour, tools of OB research, and challenges and opportunites for OB."
+    },
+    {
+      "n": 2,
+      "title": "Attitudes, Personality, and Values",
+      "hours": 7,
+      "topics": "Individual attitudes, attitudes and behaivour, job attitudes, job satisfaction, job dissatisfaction, job satisfaction and job performance, personality frameworks, personality traits in OB, personality and situations, understanding values, values and workplace, and international values."
+    },
+    {
+      "n": 3,
+      "title": "Motivation",
+      "hours": 7,
+      "topics": "Theories of motivation - need-based and process-based theories, designing a motivating environment, motivating employees through job design, employee involvement, benefits, and rewards to employees, and goal setting."
+    },
+    {
+      "n": 4,
+      "title": "Managing Stress and Emotions",
+      "hours": 4,
+      "topics": "Meaning of stress, sources of stress, consequences of stress at work, avoiding and managing stress, understanding emotions, sources of emotions, and emotional intelligence."
+    },
+    {
+      "n": 5,
+      "title": "Group Behaviour, Work Teams, and Communications",
+      "hours": 8,
+      "topics": "Group development, group size and dynamics, difference between groups and teams, types of teams, team design characteristics, management of teams, and barriers to effective teams, communication - functions, directions, and modes of communication, barriers to effective communication, power and politics, and conflict and negotiation."
+    },
+    {
+      "n": 6,
+      "title": "Organizational Structure, Culture, and Change",
+      "hours": 6,
+      "topics": "Different types of organizational structures - common and alternate designs, organizational designs and employee behaviour, organizational culture - role of culture in organizaitons, creating and sustaining organizational culture, organizational change - forces, resistance, and approcaches to organizational change."
+    },
+    {
+      "n": 7,
+      "title": "Leadership",
+      "hours": 6,
+      "topics": "Theories of leadership - tradional and contemporary styles, positive and responsible leadership, attributes of a leader, developing leaders across the organization, leadership grid, and challenges to understanding leadership."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organisations"
+    }
+  ],
+  "textbooks": [
+    "Stephen P. Robbins and Timothy A. Judge, Organizational Behaviour, 2019, 14th Edition, Pearson Education, India",
+    "Knud Sinding, Robert Kreitner, and Angeloi Kinecki, Organisational Behaviour, 2018, 6th Edition, McGraw-Hill Education, UK"
+  ],
+  "references": [
+    "Organizational Behavior, Open Textbook, University of Minnesota Libraries Publishing, 2017, ISBN 13: 9781946135155",
+    "J.Stewart Black et.al., Organizational Behavior, OpenStax Textbook, Rice University, USA, Web Version Last updated: Feb 23, 2021",
+    "Christopher P. Neck, Jeffrey D. Houghton and Emma L. Murray, Organizational Behavior: A Skill-Building Approach, 2019, 2nd Edition. Sage Publications, USA"
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz, and FAT"
+  ]
+}

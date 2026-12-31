@@ -1,0 +1,66 @@
+{
+  "code": "BCSE333P",
+  "title": "Statistical Inference Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To study statistical methods for hypotheses testing and solving inference problems.",
+    "To interpret the results in a way that draws evidence-based and well-informed decisions from data.",
+    "To derive conclusions from data and analyze its implications."
+  ],
+  "outcomes": [
+    "Understand the notion of a parametric model, point estimation of the parameters and properties of a good estimator.",
+    "Conquer the concept of interval estimation and confidence intervals.",
+    "Analyze and perform large-sample tests of hypotheses.",
+    "Discuss nonparametric tests of hypotheses.",
+    "Translate and correlate the statistical analysis into Statistical inference"
+  ],
+  "experiments": [
+    {
+      "text": "Methods of Estimation – MLE and Method of Moments",
+      "hours": 2
+    },
+    {
+      "text": "Estimation of Confidence intervals",
+      "hours": 4
+    },
+    {
+      "text": "P- value and Power of the test",
+      "hours": 2
+    },
+    {
+      "text": "Large Sample Tests- Test for Population mean & Population proportions",
+      "hours": 4
+    },
+    {
+      "text": "Small Sample Tests – t – test for population mean, Paired t-test",
+      "hours": 4
+    },
+    {
+      "text": "F- test for population variances",
+      "hours": 2
+    },
+    {
+      "text": "Chi-square test for goodness of fit and test for attributes",
+      "hours": 4
+    },
+    {
+      "text": "Test for correlation and test for regression",
+      "hours": 6
+    },
+    {
+      "text": "Non-parametric tests",
+      "hours": 4
+    }
+  ],
+  "evaluation": [
+    "Continuous assessment / FAT / Oral examination and others"
+  ]
+}

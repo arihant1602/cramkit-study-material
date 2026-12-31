@@ -1,0 +1,83 @@
+{
+  "code": "BSTS301P",
+  "title": "Advanced Competitive Coding – I",
+  "credits": 1.5,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 3
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To develop the step by step approach in solving problems with the help programming techniques of data structures.",
+    "To deploy algorithms in real time applications."
+  ],
+  "outcomes": [
+    "Provide a basic understanding of core Java concepts",
+    "Identify Bitwise algorithms for solving real world problems.",
+    "Illustrate various techniques for searching, sorting and hashing",
+    "Understand and implement Greedy Algorithm."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Algorithms",
+      "hours": 6,
+      "topics": "Java Introduction, Features, Structure, Data Types, Basic I/O Operators, Decision making and Control structure, Time & Space complexity."
+    },
+    {
+      "n": 2,
+      "title": "Math based problems",
+      "hours": 6,
+      "topics": "Simple Sieve, Segmented & Incremental Sieve, Euler's phi Algorithm, Strobogrammatic Number, Remainder Theorem, Toggle the switch & Alice Apple tree, Binary Palindrome."
+    },
+    {
+      "n": 3,
+      "title": "Bitwise algorithms",
+      "hours": 6,
+      "topics": "Booth's Algorithm, Euclid's Algorithm, Karatsuba Algorithm, Longest Sequence of 1 after flipping a bit Swap two nibbles in a byte"
+    },
+    {
+      "n": 4,
+      "title": "Arrays and Searching",
+      "hours": 6,
+      "topics": "Block Swap Algorithm, Max product subarray, Maximum sum of hour glass in matrix, Max Equilibrium Sum, Leaders in array, Majority element."
+    },
+    {
+      "n": 5,
+      "title": "Sorting and String",
+      "hours": 6,
+      "topics": "Lexicographically first palindromic string, Natural Sort order , Weightes substring ,Move hyphen to beginning, Manacher's Algorithm"
+    },
+    {
+      "n": 6,
+      "title": "Recursion and Back tracking",
+      "hours": 6,
+      "topics": "Sorted Unique Permutation, Maneuvering, Combination, Josephus trap, Maze Solving, N Queens Problem."
+    },
+    {
+      "n": 7,
+      "title": "Greedy Algorithm",
+      "hours": 6,
+      "topics": "Warnsdorff’s Algorithm, Hamiltonian Cycle, Kruskal's Algorithm ,Activity Selection Problem, Graph Coloring, Huffman Coding"
+    },
+    {
+      "n": 8,
+      "title": "Interview Preparation",
+      "hours": 3,
+      "topics": "Networking , Security, Cryption Techniques"
+    }
+  ],
+  "textbooks": [
+    "Mark Allen Weiss, “Data structures and algorithm analysis in C++”, 2019, 4th Edition, Pearson Education."
+  ],
+  "references": [
+    "J.P. Tremblay and P.G. Sorenson, “An Introduction to Data Structures with applications”, 2017, Second Edition, Tata Mc Graw Hill.",
+    "Richard M. Reese, Jennifer L. Reese, Alexey Grigorev , Java: Data Science Made Easy,2019, Pocket Publishing."
+  ],
+  "evaluation": [
+    "Written assignment, Quiz, Project & FAT."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "code": "BCSE301L",
+  "title": "Software Engineering",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce the essential Software Engineering concepts.",
+    "To impart concepts and skills for performing analysis, design ,develop, test and evolve efficient software systems of various disciplines and applications",
+    "To make familiar about engineering practices, standards and metrics for developing software components and products."
+  ],
+  "outcomes": [
+    "Apply and assess the principles of various process models for the software development.",
+    "Demonstrate various software project management activities that include planning , Estimations, Risk assessment and Configuration Management",
+    "Perform Requirements modelling and apply appropriate design and testing heuristics to produce quality software systems.",
+    "Demonstrate the complete Software life cycle activities from requirements analysis to maintenance using the modern tools and techniques.",
+    "Escalate the use of various standards and metrics in evaluating the process and product."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Overview Of Software Engineering",
+      "hours": 6,
+      "topics": "Nature of Software, Software Engineering, Software process, project, product, Process Models\nClassical Evolutionary models, Introduction to Agility - Agile Process-Extreme programming - XP Process – Principles of Agile Software Development framework - Overview of System Engineering"
+    },
+    {
+      "n": 2,
+      "title": "Introduction To Software Project Management",
+      "hours": 6,
+      "topics": "Planning, Scope, Work break-down structure, Milestones, Deliverables, Cost and Estimates - (Human Resources, Time-scale, Costs), Risk Management, RMMM Plan, CASE TOOLS, Agile Project Management, Managing team dynamics and communication, Metrics and Measurement"
+    },
+    {
+      "n": 3,
+      "title": "Modelling Requirements",
+      "hours": 8,
+      "topics": "Software requirements and its types, Requirements Engineering process, Requirement Elicitation, System Modeling – Requirements Specification and Requirement Validation, Requirements Elicitation techniques, Requirements management in Agile."
+    },
+    {
+      "n": 4,
+      "title": "Software Design",
+      "hours": 8,
+      "topics": "Design concepts and principles - Abstraction - Refinement - Modularity Cohesion coupling, Architectural design, Detailed Design Transaction Transformation, Refactoring of designs, Object oriented Design User-Interface Design"
+    },
+    {
+      "n": 5,
+      "title": "Validation And Verification",
+      "hours": 7,
+      "topics": "Strategic Approach to Software Testing, Testing Fundamentals Test Plan, Test Design, Test Execution, Reviews, Inspection and Auditing – Regression Testing – Mutation Testing - Object oriented testing - Testing Web based System - Mobile App testing – Mobile test Automation and tools – DevOps Testing – Cloud and Big Data Testing"
+    },
+    {
+      "n": 6,
+      "title": "Software Evolution",
+      "hours": 4,
+      "topics": "Software Maintenance, Types of Maintenance, - Software Configuration Management – Overview – SCM Tools. Re-Engineering, Reverse Engineering, Software Reuse"
+    },
+    {
+      "n": 7,
+      "title": "Quality Assurance",
+      "hours": 4,
+      "topics": "Product and Process Metrics, Quality Standards Models ISO, TQM, Six-Sigma, Process improvement Models: CMM & CMMI. Quality Control and Quality Assurance - Quality Management - Quality Factors - Methods of Quality Management"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Ian Somerville, Software Engineering, 10th Edition, Addison-Wesley, 2015"
+  ],
+  "references": [
+    "Roger S. Pressman and Bruce R. Maxim, Software Engineering: A Practitioner’s Approach, 10th edition, McGraw Hill Education, 2019",
+    "William E. Lewis , Software Testing and Continuous Quality Improvement, Third Edition, Auerbach Publications, 2017"
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT."
+  ]
+}

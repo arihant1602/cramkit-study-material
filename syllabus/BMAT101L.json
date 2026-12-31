@@ -1,0 +1,89 @@
+{
+  "code": "BMAT101L",
+  "title": "Calculus",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide the requisite and relevant background necessary to understand the other important engineering mathematics courses offered for Engineers and Scientists.",
+    "To introduce important topics of applied mathematics, namely Single and Multivariable Calculus and Vector Calculus etc.",
+    "Enhance to use technology to model the physical situations into mathematical problems, experiment, interpret results, and verify conclusions."
+  ],
+  "outcomes": [
+    "Apply single variable differentiation and integration to solve applied problems in engineering and find the maxima and minima of functions",
+    "Evaluate partial derivatives, limits, total differentials, Jacobians, Taylor series and optimization problems involving several variables with or without constraints",
+    "Evaluate multiple integrals in Cartesian, Polar, Cylindrical and Spherical coordinates.",
+    "Use special functions to evaluate various types of integrals.",
+    "Understand gradient, directional derivatives, divergence, curl, Green’s, Stokes and Gauss Divergence theorems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Single Variable Calculus",
+      "hours": 8,
+      "topics": "Differentiation- Extrema on an Interval Rolle’s Theorem and the Mean value theorem- Increasing and decreasing functions.-First derivative test-Second derivative test-Maxima and Minima-Concavity. Integration-Average function value - Area between curves - Volumes of solids of revolution."
+    },
+    {
+      "n": 2,
+      "title": "Multivariable Calculus",
+      "hours": 5,
+      "topics": "Functions of two variables-limits and continuity-partial derivatives —total differential-Jacobian and its properties."
+    },
+    {
+      "n": 3,
+      "title": "Application of Multivariable Calculus",
+      "hours": 5,
+      "topics": "Taylor’s expansion for two variables—maxima and minima—constrained maxima and minima- Lagrange’s multiplier method."
+    },
+    {
+      "n": 4,
+      "title": "Multiple integrals",
+      "hours": 8,
+      "topics": "Evaluation of double integrals—change of order of integration—change of variables between Cartesian and polar co-ordinates - evaluation of triple integrals-change of variables between Cartesian and cylindrical and spherical co-ordinates."
+    },
+    {
+      "n": 5,
+      "title": "Special Functions",
+      "hours": 6,
+      "topics": "Beta and Gamma functions—interrelation between beta and gamma functions-evaluation of multiple integrals using gamma and beta functions. Dirichlet’s integral -Error functions complementary error functions."
+    },
+    {
+      "n": 6,
+      "title": "Vector Differentiation",
+      "hours": 5,
+      "topics": "Scalar and vector valued functions – gradient, tangent plane—directional derivative-divergence and curl-scalar and vector potentials. Statement of vector identities-simple problems."
+    },
+    {
+      "n": 7,
+      "title": "Vector Integration",
+      "hours": 6,
+      "topics": "Line, surface and volume integrals - Statement of Green’s, Stoke’s and Gauss divergence theorems -verification and evaluation of vector integrals using them."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "George B.Thomas, D.Weir and J. Hass, Thomas Calculus, 2014, 13th edition, Pearson"
+  ],
+  "references": [
+    "Erwin Kreyszig, Advanced Engineering Mathematics, 2015, 10th Edition, Wiley India",
+    "B.S. Grewal, Higher Engineering Mathematics, 2020, 44th Edition, Khanna Publishers",
+    "John Bird, Higher Engineering Mathematics, 2017, 6th Edition, Elsevier Limited.",
+    "James Stewart, Calculus: Early Transcendental, 2017, 8th edition, Cengage Learning.",
+    "K.A.Stroud and Dexter J. Booth, Engineering Mathematics, 2013, 7th Edition, Palgrave Macmillan."
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz and FAT"
+  ],
+  "scanned": true
+}

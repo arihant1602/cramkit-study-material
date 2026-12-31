@@ -1,0 +1,81 @@
+{
+  "code": "BCSE415L",
+  "title": "Human Computer Interaction",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Learn the importance of a good interface design",
+    "Understand the importance of human psychology in designing good interfaces"
+  ],
+  "outcomes": [
+    "To design and develop processes and life cycle of Human Computer Interaction",
+    "To analyze product usability evaluations and testing methods",
+    "To apply the interface design standards/guidelines for cross cultural and disabled users",
+    "To categorize, design and develop human computer interaction in proper architectural structures"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "HCI Foundations",
+      "hours": 6,
+      "topics": "Input–output channels - Human memory - Thinking: reasoning and problem solving – Emotion - Individual differences - Psychology and the design of interactive systems - Text entry devices - Positioning, pointing and drawing - Display devices - Devices for virtual reality and 3D interaction."
+    },
+    {
+      "n": 2,
+      "title": "Human Factors as HCI Theory",
+      "hours": 5,
+      "topics": "Human Information Processing – Task Modeling and Human Problem Solving model - Human Reaction and Prediction of Cognitive Performance - Sensation and Perception of Information - Human Body Ergonomics."
+    },
+    {
+      "n": 3,
+      "title": "Design Interaction",
+      "hours": 7,
+      "topics": "Shneideman's eight golden rules - Norman's Seven principles - Screen Design - Design goals – Screen planning and purpose - Organizing screen elements – Ordering of screen data and content – screen navigation and flow – Visually pleasing composition – Amount of information – Focus and emphasis – Presentation information simply and meaningfully – Information retrieval on web – Statistical graphics – Technological consideration in interface design - Visual Display Layout - Information Structuring and Navigation - HCI in Software process - Design Rules - HCI for Users with Disability - Mobile devices - Earcon design for aural interface."
+    },
+    {
+      "n": 4,
+      "title": "Interaction Design Models",
+      "hours": 6,
+      "topics": "Model Human Processor - Working Memory - Long-Term Memory - Processor Timing - Keyboard Level Model – Operators - Encoding Methods - Heuristics for M Operator Placement – Keyboard Level Model - Application of the Keyboard Level Model - GOMS – CMN - GOMS Analysis - Modeling Structure - State Transition Networks."
+    },
+    {
+      "n": 5,
+      "title": "Interface in HCI",
+      "hours": 6,
+      "topics": "Visual Interface -Emotion in HCI - Knowledge driven in HCI - Multi user Interaction - Interface Selection Options - Wire-Framing - Process of design - User focus - Scenarios - Navigation design - Screen design and layout, Iteration and prototyping – Multimedia - Colors."
+    },
+    {
+      "n": 6,
+      "title": "Validation",
+      "hours": 5,
+      "topics": "Validations - Usability Testing - Interface Testing - User Acceptance Testing - Heuristic evaluation - Defining user experience - Goals and types of Evaluation - Evaluation through Expert analysis -Evaluation through user Participation - Choosing an evaluation method."
+    },
+    {
+      "n": 7,
+      "title": "Advanced Concepts",
+      "hours": 8,
+      "topics": "Augmented and Virtual Reality - Applications of augmented reality - Information and data visualization - Principle of game design - Applications - Games Mobile Ecosystem: Platforms, Mobile Design: Elements of Mobile Design - Collaboration and communication - Face-to-face communication - Conversation - Text-based communication - Group working - Dialog design notations - Diagrammatic notations - Textual dialog notations - Dialog semantics - Dialog analysis and design Human factors and security - Groupware - Meeting and decision support systems - Shared applications and artifacts - Frameworks for groupware - Implementing synchronous groupware - Mixed-Augmented and Virtual Reality - 3D UIs - Multimedia UI’s"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Gerard Jounghyun Kim, “Human Computer Interaction – Fundamentals and Practice”, CRC press, 2015."
+  ],
+  "references": [
+    "Regina Bernhaupt,”Game User Experience Evaluation”, Kindle 2015. Martin Helander, “Handbook of Human-Computer Interaction”, Elsevier publications,"
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz and FAT"
+  ]
+}

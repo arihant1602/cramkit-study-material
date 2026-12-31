@@ -1,0 +1,74 @@
+{
+  "code": "BACSE323",
+  "title": "Artificial Intelligence for Cybersecurity",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To understand Artificial Intelligence in solving cybersecurity problems.",
+    "To explore AI models in different cybersecurity areas.",
+    "To develop skills to build and test smart security systems using machine learning and explainable AI methods."
+  ],
+  "outcomes": [
+    "Gain foundational knowledge of AI applications in cybersecurity.",
+    "Explore different AI models and learning techniques for solving cybersecurity problems.",
+    "Apply machine learning methods to detect threats and improve system security.",
+    "Examine IoT systems, industrial control systems, and operational technology environments from cyberattacks using AI.",
+    "Design and evaluate intelligent cybersecurity systems to protect critical infrastructure."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of AI driven Cybersecurity",
+      "hours": 7,
+      "topics": "Cybersecurity and Threat Intelligence - Cyber Kill Chain - Key Terminologies - MITRE ATT&CK - Cybersecurity Life Cycle – Data in Cybersecurity - Artificial Intelligence in Cybersecurity – AI based Threat Intelligence Models – AI Trust, Explainability and Key Factors."
+    },
+    {
+      "n": 2,
+      "title": "AI Models in Cybersecurity",
+      "hours": 10,
+      "topics": "Learning Technologies Types - Learning Tasks and Algorithms in Cybersecurity - Detecting Anomalies and Multi-attacks - Exploring Security Dataset - Experimental Analysis - Understanding and Securing User Authentication Threats - Implementing Biometric - Cloud AI Solutions - Generative AI and LLM- Potentiality of Generative AI enabled Cybersecurity - Generative AI Methods and Modeling - Cybersecurity Large Language Modeling - Data Driven Rule Based Explainable Cybersecurity Modeling."
+    },
+    {
+      "n": 3,
+      "title": "AI in Cyber Defense",
+      "hours": 9,
+      "topics": "AI for IoT - Security Challenges in IoT System Architectures - Potentiality of AI Enabled Security Modelling - AI for Industrial Control Systems / Operational Technology - Cybersecurity - OT Components and Cybersecurity Issues - Cyber Modelling Process in ICS/OT Environment - Real-World ICS/OT Application and Challenges - CyberAI - AI Transparency and Accountability - Role of AI in Industry 5.0."
+    },
+    {
+      "n": 4,
+      "title": "AI for Critical Infrastructure",
+      "hours": 9,
+      "topics": "Critical Infrastructure - Critical Infrastructure Sectors - Impact on Society and Economy – Physical Security - Potentiality of AI-Based Cybersecurity - Cyber Modeling Process - Cybersecurity Use Cases - Potential Attacks and AI-based Cybersecurity Solutions- Domain Specific Attacks in Cybersecurity – Decision Theory and Game Theory – Bounded Rationality- Challenges on AI-Based Cybersecurity."
+    },
+    {
+      "n": 5,
+      "title": "Machine Learning in Cybersecurity",
+      "hours": 8,
+      "topics": "Machine Learning Process – Standardizing the data – Heuristic and Signature based Intrusion Detection – Data driven Methods - Feature Engineering for Cyber Threat Analysis - Anomaly Detection with data and algorithms – Malware Detection and Classification using decision tree - DoS and DDoS Attack Detection using SVM - Intrusion Detection and Behavioral Analysis - Malware Detection: Margin-Based Hyperplane Optimization - Lagrange Multiplier, Kernel Methods."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Iqbal H. Sarker, \"AI-Driven Cybersecurity and Threat Intelligence\", Springer, 1st Edition, 2024",
+    "Clarence Chio, David Freeman, \"Machine Learning and Security Protecting Systems with Data and Algorithms\", O Reilly Media Inc, 1st Edition, 2018"
+  ],
+  "references": [
+    "Stefan Rass, Stefan Schauer, Sandra Konig, Quanyan Zhu, \"Cybersecurity in Critical Infrastructures A Game-Theoretic Approach\", Springer, 1st Edition, 2020",
+    "Ravi Das, \"Practical AI for Cybersecurity\", CRC Press, 1st Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

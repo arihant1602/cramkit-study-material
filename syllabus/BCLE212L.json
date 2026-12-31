@@ -1,0 +1,86 @@
+{
+  "code": "BCLE212L",
+  "title": "Natural Disaster Mitigation and Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Provide adequate knowledge about disaster mitigation, preparedness, response, and recovery to face disaster among government bodies, institutions, NGO’s, etc.",
+    "Obtain the knowledge different disaster and its preparedness and mitigation methods.",
+    "Provide adequate knowledge about applications of space technology in disaster monitoring and information dissemination."
+  ],
+  "outcomes": [
+    "Understand the safety precautions and how to handle the disasters.",
+    "Develop skills in different disasters and its mitigation methods.",
+    "Examine how quickly to response and prepared for different disasters.",
+    "Understand how the space and communication technology used in disaster monitoring and early warning.",
+    "Learn the current affairs on disaster management and resilience to disasters."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Disasters",
+      "hours": 7,
+      "topics": "Natural Disasters Principles, Elements, Important Community needs-Hyogo Framework for Action (HFA)–Sendai Framework for Disaster Risk Reduction-Disaster Management System-Hazard, Vulnerability and Risk–History of Disaster Management in India-Disaster Management Act-Disaster Management Structure in India-Nodal Agencies for Disaster Management in India-Disaster Types."
+    },
+    {
+      "n": 2,
+      "title": "Water and Climate Related Disasters",
+      "hours": 6,
+      "topics": "Floods, Cyclones-Tornadoes and Hurricanes, Hailstorm, Cloud Burst, Heat Wave and Cold Wave, Snow Avalanches, Droughts, Famine, Sea Erosion, Thunder and Lighting – Definition, Cause, Types, Safety Precautions."
+    },
+    {
+      "n": 3,
+      "title": "Geology Related Disasters",
+      "hours": 5,
+      "topics": "Landslides and Mudflows, Earthquakes, Dam Failures / Dam Bursts, Mine Fires, Tsunami– Definition, Cause, Types, Safety Precautions."
+    },
+    {
+      "n": 4,
+      "title": "Chemical, Nuclear and Biological Related Disasters",
+      "hours": 5,
+      "topics": "Chemical and Industrial Disasters, Nuclear Disasters, Biological Disaster and Epidemics, Pest Attacks, Cattle Epidemics, Food Poisoning-Definition, Cause, Types, Safety Precautions."
+    },
+    {
+      "n": 5,
+      "title": "Accident Related Disasters",
+      "hours": 6,
+      "topics": "Forest Fires, Urban Fires, Mine Flooding, Oil Spill, Major Building Collapse, Serial Bomb Blasts, Festival Disasters and Fires, Electrical Disasters and Fires, Air, Road and Rail Accidents, Boat Capsizing, Village Fire-Definition, Cause, Types, Safety Precautions."
+    },
+    {
+      "n": 6,
+      "title": "Mapping and Monitoring",
+      "hours": 7,
+      "topics": "Modelling, risk analysis and loss estimation–Natural disaster risk Reduction Strategies- Prevention and mitigation-Applications of Space Technology (Satellite Communications, GPS, GIS and Remote Sensing and Information / Communication Technologies (ICT) in Early warning Systems-Disaster Monitoring and Support Centre–Information Dissemination– Mobile Communications-Social Media etc through case studies."
+    },
+    {
+      "n": 7,
+      "title": "Community Based Disaster Risk Reduction",
+      "hours": 7,
+      "topics": "Psychological effects after disasters-Socio Psycho care-Managing stress–Education and Training–Establishment of capacity building among various stake holders–Government, Educational institutions, Civil Society–Use of Multi-media knowledge products for self-education."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Bhandari, R.K, Disaster Education and Management, A Joyride for Students, Teachers and Disaster Managers, 2014, Springer, India.\nRanke, Ulrich, Natural Disaster Risk Management-Geosciences and Social",
+    "Responsibility, 2016, First Edition, Springer International Publishing."
+  ],
+  "references": [
+    "Brian Tomaszewski, Geographic Information Systems (GIS) for Disaster Management, 2014, CRC Press, UK.",
+    "Harsh K. Gupta, Disaster Management, 2006, Second Edition, Indian National Science Academy.",
+    "Dhawan, Disaster Management and Preparedness, 2012, First Edition, CBS Publisher Pvt. Ltd."
+  ],
+  "evaluation": [
+    "CAT, Assignment, Quiz, FAT."
+  ]
+}

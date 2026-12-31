@@ -1,0 +1,81 @@
+{
+  "code": "BAENG100",
+  "title": "Effective English Communication",
+  "credits": 2,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "objectives": [
+    "To develop fluency in basic communication skills at various academic and Social\nContexts.",
+    "To help students overcome learning difficulties in grammar, vocabulary and pronunciation."
+  ],
+  "outcomes": [
+    "Illustrate listening and reading competence in general and academic contexts",
+    "Demonstrate sufficient speaking skills in terms of pronunciation and discourse management",
+    "Apply grammar rules in oral and written communication",
+    "Employ appropriate vocabulary in diverse situations"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Listening",
+      "hours": 5,
+      "topics": "Listening for General Information, Listening for Specific Information -Listening to formal and informal conversations, listening to talks\nActivity: Listening and note-taking"
+    },
+    {
+      "n": 2,
+      "title": "Pronunciation",
+      "hours": 8,
+      "topics": "Reading Aloud - short and long passages, Listen & Repeat Drills - words with common endings, Tongue Twisters, Mute Words, Commonly Mispronounced Words Activity: Reading a Passage Aloud"
+    },
+    {
+      "n": 3,
+      "title": "Speaking",
+      "hours": 8,
+      "topics": "Self-Introduction, Situational Role Play – Formal and Informal Situations, Picture Description - Individual and Group work\nActivity: Role Play"
+    },
+    {
+      "n": 4,
+      "title": "Grammar",
+      "hours": 10,
+      "topics": "Parts of Speech – An overview of the eight parts of speech along with the simple and the progressive tense, Types of Sentences: Affirmative Sentences, Negative Sentences, Interrogative Sentences, and Exclamatory Sentences Activity: Interactive Worksheets and Pair/Group Activities"
+    },
+    {
+      "n": 5,
+      "title": "Vocabulary",
+      "hours": 8,
+      "topics": "Synonyms, Antonyms, Homophones, Homonyms, Everyday Vocabulary – Words Describing the Weather, People, and Emotions\nActivity: Interactive Worksheets and Pair/Group Activities"
+    },
+    {
+      "n": 6,
+      "title": "Reading",
+      "hours": 10,
+      "topics": "Activity: Reading Comprehension, Reading Newspaper Articles"
+    },
+    {
+      "n": 7,
+      "title": "Writing",
+      "hours": 11,
+      "topics": "Activity: Jumbled Sentences, Parts of the Paragraph, Paragraph Writing - Guided and Unguided"
+    }
+  ],
+  "textbooks": [
+    "Chase, B.T. & Johannsen, K.L. (2018). Pathways: Listening, speaking and critical thinking 1. 2nd ed. National Geographic Learning.",
+    "Douglas, N. & Bohlke, D. (2020). Reading explorer 3. 3rd ed. National Geographic Learning.",
+    "Murphy, R. (2024). Essential English grammar. 2nd ed. Cambridge University Press."
+  ],
+  "references": [
+    "Elbaum, S.N. & Peman, J.P. (2021). Grammar in context: Basic. 7th ed. National Geographic Learning.\nFolse, K. (2014). Great writing 1: Great sentences for great paragraphs. 4th ed.",
+    "National Geographic Learning.\nRedman, S. (2017). English vocabulary in use: Pre-intermediate and",
+    "intermediate. 4th ed. Cambridge University Press.\nSingleton, J. (2005). Writers at work: The paragraph. Cambridge University",
+    "Press."
+  ],
+  "evaluation": [
+    "Continuous assessment / FAT / Oral examination and others"
+  ]
+}

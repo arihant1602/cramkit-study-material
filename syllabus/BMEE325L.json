@@ -1,0 +1,92 @@
+{
+  "code": "BMEE325L",
+  "title": "Internal Combustion Engines",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE303L, BMEE303P",
+  "objectives": [
+    "To introduce students to the working of spark ignition and compression ignition engines.",
+    "To provide an in-depth knowledge of combustion process and engine management systems used in the engines.",
+    "To teach students about the usage of alternative fuels for IC engines.",
+    "To enhance the understanding of students in engine emissions and control techniques.",
+    "To create awareness about engine testing and certification.",
+    "To impart knowledge on the modern trends in IC engines."
+  ],
+  "outcomes": [
+    "Compare the merits and demerits of different types of fuel injection and power boosting systems used in IC engines.",
+    "Realize the combustion process in engines and the various sensors incorporated in the engine management systems.",
+    "Analyze the emissions from IC engines and its effects on human beings and environment.",
+    "Comprehend the various engine testing and certification process.",
+    "Identify and critically evaluate different types of alternative fuels for automotive engines.",
+    "Demonstrate the recent developments to enhance the performance of IC engines."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Engine configurations and mixture formation",
+      "hours": 8,
+      "topics": "Basic components and terminology of IC engines, working of four stroke/two stroke - SI/CI engine, classification and application of IC engines, engine performance and emission parameters. Mixture formation in spark ignition engines - spark ignition (SI) engine mixture requirements, feedback control carburetors, properties of fuel, injection systems, monopoint and multipoint injection, gasoline direct injection - air motion.\nMixture formation in compression ignition (CI) engines - direct and indirect injection systems, properties of fuel, fuel spray behaviour, spray structure, spray penetration and evaporation, air motion - injectors and nozzles."
+    },
+    {
+      "n": 2,
+      "title": "Combustion process in SI and CI engines",
+      "hours": 6,
+      "topics": "Combustion stoichiometric, stages of combustion in SI and CI engines, knocking combustion in engines, features and design consideration of combustion chambers for engines, cyclic variations, heat release rate correlations."
+    },
+    {
+      "n": 3,
+      "title": "Engine management systems",
+      "hours": 6,
+      "topics": "Fuel injection control, ignition timing control, lambda control, idle speed control, knock control, emission control, on-board diagnostics (OBD), open loop and closed loop control, basic sensor arrangement, types of sensors - oxygen sensor, fuel metering sensor, crank angle position sensor, MAF/MAP sensors, engine/vehicle speed sensor, detonation sensors, altitude sensor, throttle position sensor, engine oil/coolant temperature sensor."
+    },
+    {
+      "n": 4,
+      "title": "Engine emissions and control",
+      "hours": 6,
+      "topics": "Pollutant - sources and types, effect on environment and human health, formation of NOx, hydrocarbon emission mechanism, carbon monoxide formation, particulate emissions, methods of controlling emissions - catalytic converters and particulate traps, selective catalytic reduction (SCR), diesel oxidation catalyst (DOC), emissions measurement."
+    },
+    {
+      "n": 5,
+      "title": "Alternative fuels",
+      "hours": 6,
+      "topics": "Alcohol, hydrogen, natural gas, liquefied petroleum gas, producer gas, biodiesel, biogas - properties and production process, engine modifications, benefits and challenges as fuels, Indian and Euro norms."
+    },
+    {
+      "n": 6,
+      "title": "Engines testing and certification",
+      "hours": 5,
+      "topics": "Engine dynamometer, engine instrumentation - fuel flow measurement, air flow measurement, temperature and pressure measurement, in-cylinder combustion pressure measurement-Fuel injection pressure measurement.\nEngine certification - regulations overview (ECE, EEC, FMVSS, BS, ADR), type approval and conformity of production, regulation norms for engine, engine power test, Indian driving cycle, vehicle mass emission, evaporative emission."
+    },
+    {
+      "n": 7,
+      "title": "Advanced engine technologies",
+      "hours": 6,
+      "topics": "Low heat rejection engines, learn burn engines, stratified charge spark ignition engine, low temperature combustion mode, solar powered vehicles, plasma ignition, electric/hybrid vehicles, fuel cell vehicles, six stroke engine concept, rotary engines."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Ganesan V, Internal Combustion Engine, 2017, 4th edition, Tata Mc-Graw Hill, New Delhi.",
+    "Plint, Michael a Martyr, Anthony, Engine Testing : Theory and Practice, 2007, 3rd edition, SAE Publication."
+  ],
+  "references": [
+    "John B. Heywood, Internal Combustion Engine Fundamentals, 2018. 2nd Edition, McGraw-Hill Education.",
+    "Richard Stone, Introduction to Internal Combustion Engines, 2012, 4th edition, Palgrave Macmillan.",
+    "Gasoline Engine Management, 2004, 3rd Edition, Robert Bosch, Bentley Publications.",
+    "Diesel Engine Management, 2005, 4th Edition, Robert Bosch, Newness Publications. 4. Colin R. Ferguson, Allan T. Kirkpatrick, Internal Combustion Engines: Applied Thermosciences, 2015, 3rd Edition, John Wiley."
+  ],
+  "evaluation": [
+    "CAT, written assignment, Quiz, FAT."
+  ]
+}

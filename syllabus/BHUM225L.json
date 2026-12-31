@@ -1,0 +1,87 @@
+{
+  "code": "BHUM225L",
+  "title": "Personal Finance",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To explain the aspects of financial planning like savings, investment, taxation, insurance & retirement planning and to develop necessary skills to become a successful financial planner",
+    "To impart knowledge on various investment instruments",
+    "To make the students understand the personal finance planning process with its elements"
+  ],
+  "outcomes": [
+    "Describe outline the meaning and relevance of financial planning.",
+    "Identify the need for career planning and financial services.",
+    "Examine the concept of personal tax planning",
+    "Explain the concept of investment planning and its methods.",
+    "Analyze insurance planning and its relevance.",
+    "Demonstrate personal financial advisory skills."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Personal Finance Foundations",
+      "hours": 7,
+      "topics": "The financial planning process – setting goals-achieving goals. Time value of money and opportunity cost concepts. Economic Way of Thinking. Career Planning and Financial Planning - Career choice – opportunities – long term career development. Money management – personal financial records – asset and liability – budgeting."
+    },
+    {
+      "n": 2,
+      "title": "Macroeconomic Environment",
+      "hours": 6,
+      "topics": "Economic growth – Household Savings – Circular Flow of Income - Business Cycles - Inflation – Interest rates - Banking and financial markets."
+    },
+    {
+      "n": 3,
+      "title": "Tax Planning",
+      "hours": 6,
+      "topics": "Tax Planning - Income tax – Tax Slabs - Gross Income and Taxable Income – Eligible Deductions – HRA Calculations – HRA Exemptions - Tax Deducted at Source (TDS). Tax on property, wealth and earnings. Tax filing – PAN and TAN – Tax planning strategies. Capital Gains – Short Term and Long Term Capital Gains and Taxes."
+    },
+    {
+      "n": 4,
+      "title": "Credit Planning",
+      "hours": 5,
+      "topics": "Credit Planning - Types of Credit – Home, Auto and Personal loans. Mortgage Loans – Reverse Mortgage Loans - Consumer Credit - Credit Cards - Purchasing decisions - Credit Score (CIBIL)."
+    },
+    {
+      "n": 5,
+      "title": "Insurance Planning",
+      "hours": 7,
+      "topics": "Need for Protection Planning - Risks of Mortality - Life Insurance - Term Insurance - Whole Life Insurance – Endowment Policy - Money Back Policy - Children Policies - Annuity Plans – Unit Linked Insurance Policies (ULIP). Health insurance - Cashless Facility - Exclusions-Add – ons. Motor Insurance – Liability Only Policy – Package Policy - Coverage and Exclusions. Travel Insurance - Property and General insurance - Insurance and Tax planning."
+    },
+    {
+      "n": 6,
+      "title": "Investment Management",
+      "hours": 5,
+      "topics": "Investment plan - Process and Objectives - Risk and Return - Portfolio Risk and Return - Diversification. Factors influencing investment – asset allocation - source of information. Investing in stocks – short term vs long term – stock evaluation and analysis. Mutual funds and Systematic Investment Plans (SIP). Fixed income securities - real estate investments - Precious metals – alternate investments - Commodities - Various Savings Schemes."
+    },
+    {
+      "n": 7,
+      "title": "Retirement Planning",
+      "hours": 7,
+      "topics": "Controlling Financial Future: Retirement planning – Financial analysis - Planning for retirement income. Pension Schemes - Estate planning – Will – Trust - Estates."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Kapoor, J.R, Les R Dlabay, Robert J Hughes and M.M.Hart (2020), Personal Finance, McGraw Hill, Twelfth Edition.",
+    "Gitman, Joehnk, and Billingsley (2015), Personal Financial Planning, Cengage Learning, Thirteenth Edition."
+  ],
+  "references": [
+    "Thomas Garman and Raymond Forgue (2014), Personal Finance, South Western College, Publishing, 12th Edition.",
+    "Arthur J. Keown (2019), Personal Finance, Pearson, 8th Edition.",
+    "Jeff Madura (2020), Personal Finance, Pearson, 7th Edition."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT."
+  ]
+}

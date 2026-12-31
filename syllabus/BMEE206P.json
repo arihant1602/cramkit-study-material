@@ -1,0 +1,70 @@
+{
+  "code": "BMEE206P",
+  "title": "Machine Drawing Lab",
+  "credits": 2,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lab": 60
+  },
+  "prerequisite": "BMEE102P",
+  "objectives": [
+    "To provide the knowledge of design practices for common machine elements.",
+    "To train students to excel in part and assembly drawing of mechanical components.",
+    "To impart skills in applying CAD tools for conceptualizing product."
+  ],
+  "outcomes": [
+    "Use CAD tools efficiently to design machine elements.",
+    "Demonstrate the use of ISO/BIS standards in machine drawing.",
+    "Apply the concepts of conventional tolerancing and GD&T principles.",
+    "Illustrate the relative motion among parts in mechanical assembly."
+  ],
+  "experiments": [
+    {
+      "text": "Introduction to Machine Drawing: Study of Drawing Sheet Layout and Drawing Standards. Use of software packages for machine drawing and drafting."
+    },
+    {
+      "text": "Basics of Machine Drawing: Study of basic specifications and conventional representation of standard components i.e.Bolts, Screw, Rivets, Keys, Pins, Washers; Surface Roughness and Welding symbols in machine drawing."
+    },
+    {
+      "text": "Basic of Limits, Fits and Tolerances: Study of fundamental of Deviations, Shaft and Hole Terminology, Method of placing limit dimensions. Study of different types of Fits and Tolerances. Reading of machining grade. Use of tolerance tables."
+    },
+    {
+      "text": "Introduction to Limits, Fits and Tolerances in Machine Drawing: Incorporating Geometrical Tolerance and Dimensioning, GD&T Symbols, LMC, MMC, concept in engineering drawing."
+    },
+    {
+      "text": "Part Modeling of machine components: 3D Modeling of standard machine components i.e. Shaft, Pulley, Springs, Plummer-Block, Bracket."
+    },
+    {
+      "text": "Detailed Drawing of Part: Drafting of standard machine part components into production drawing-Orthographic Projection and Isometric Projection."
+    },
+    {
+      "text": "Modeling and Assembly of machine elements: 3D Modeling of standard machine elements i.e.Universal Coupling, Bench Vice, Radial Engine."
+    },
+    {
+      "text": "Detailed Drawing of Assembly: Drafting of standard assembly elements into Orthographic, Isometric and Section view. Applying Bill of Material concept."
+    },
+    {
+      "text": "Exploded Assembly Drawing: Understanding step of assembly of components. 1 Motion Study of Assembly: Applying motion among components in assembly. 0. Understanding Constraints Relations and Degree of Freedom."
+    }
+  ],
+  "textbooks": [
+    "Bhatt N. D, Machine Drawing, 2008, Charotar Publishing House Pvt. Limited, India.",
+    "French, T. E, Vierch, C. J, and Foster, R. J., Engineering Drawing and Graphic Technology.",
+    "Lab Manual prepared by course faculty members."
+  ],
+  "references": [
+    "Narayana K.L., Kannaiah, P., and Venkata Reddy K, Machine Drawing, 2016, 5th Ed., New Age International Publishers, India.",
+    "John K. C., Text Book of Machine Drawing, 2009, PHI Learning Pvt. Ltd.",
+    "Lockhart, S., Giesecke, F. E., Dygdon, J., Spencer, H., Mitchell, A., Johnson, C., Good man, M., Technical Drawing with Engineering Graphics, 2016, Prentice Hall, United Kingdom.",
+    "Lakshminarayanan, V., and Mathur, M. L., Text Book of Machine Drawing (with Computer\nGraphics), 2007, 12th Ed, Jain Brothers, India.",
+    "SP 46: 1988 Engineering Drawing Practice for Schools and Colleges, 1988, Bureau of Indian Standards.",
+    "Design Data: Data Book of Engineers by PSG College, 2019, 4th Ed., Kalaikathir Achagham Coimbatore publication, India."
+  ],
+  "evaluation": [
+    "Viva-voce examination, Lab performance & FAT"
+  ]
+}

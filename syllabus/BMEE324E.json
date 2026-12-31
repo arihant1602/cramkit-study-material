@@ -1,0 +1,127 @@
+{
+  "code": "BMEE324E",
+  "title": "Turbomachines",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "prerequisite": "BMEE203L, BMEE204L, BMEE204P",
+  "objectives": [
+    "To familiarize the student with the working of various Turbo machines.",
+    "To impart the design-oriented knowledge related to various Turbo machines.",
+    "To develop problem solving abilities in Turbo machines.",
+    "To develop the skills of experimental design."
+  ],
+  "outcomes": [
+    "Apply Euler’s equation of energy transfer for turbomachines.",
+    "Demonstrate the aerofoil and cascade nomenclature.",
+    "Design the stages of centrifugal compressors and fans.",
+    "Analyse the stage parameters and performance characteristics of Axial Fans and Axial Compressors.",
+    "Evaluate the performance parameters of radial and axial turbines.",
+    "Experimentally determine the performance characteristics of both power absorbing and power generating turbo machines."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Energy Transfer",
+      "hours": 5,
+      "topics": "Definition and classification of turbo machines, Specific work - T-s and h-s diagram - Euler’s equation of energy transfer - Losses - Various efficiencies - Effect of reheat - Preheat- Incompressible vs compressible turbomachines - review of incompressible turbomachines: Peloton, Francis, Kaplan Turbines and Centrifugal Pump."
+    },
+    {
+      "n": 2,
+      "title": "Cascading",
+      "hours": 3,
+      "topics": "Aerofoil section - Cascading of compressor and Turbine blades - Energy Transfer in terms of lift and drag co-efficient for compressor and turbine blades - variation of lift - Deflection and stagnation pressure loss with incidence."
+    },
+    {
+      "n": 3,
+      "title": "Centrifugal Compressors",
+      "hours": 4,
+      "topics": "Centrifugal Fans, Blowers and Compressors - Construction details – Inducers - Backward and Radial blades – Diffuser - Volute casing stage work - Stage pressure rise - Stage pressure co-efficient - Stage efficiency - Degree of reaction - Various slip factors."
+    },
+    {
+      "n": 4,
+      "title": "Axial Fans",
+      "hours": 4,
+      "topics": "Axial flow Fans with various guide vane mechanisms: Stage with upstream guide vanes - Stage with downstream guide vanes - Stage with both upstream and downstream guide vanes- Stage velocity triangles - Flow coefficient - Stage pressure coefficient - T-S diagram and h-s diagram - Degree of reaction."
+    },
+    {
+      "n": 5,
+      "title": "Axial Compressors",
+      "hours": 4,
+      "topics": "Axial Compressors with guide vane mechanisms - Stage velocity triangles - Flow coefficient- Stage pressure coefficient - Static pressure rise- T-S diagram and h-S diagram - Degree of reaction- work done factors - Stalling and Surging."
+    },
+    {
+      "n": 6,
+      "title": "Radial Turbines",
+      "hours": 3,
+      "topics": "Inward flow radial flow turbine stages - Cantilever IFR turbine and 90 IFR Turbine - Stage velocity triangles - T-S diagram and h-s diagram - Degree of reaction."
+    },
+    {
+      "n": 7,
+      "title": "Axial turbines",
+      "hours": 5,
+      "topics": "Axial turbine stages - Stage velocity triangles - T-s diagram and h-s diagram - work – Single stage Impulse Turbine - Speed ratio maximum utilization factor - Multistage velocity compounded impulse - Multi stage pressure compounded impulse - Reaction stage - Degree of reaction - Fifty percent reaction stages."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "To study the performance of gear pump at different discharge pressures"
+    },
+    {
+      "text": "To study the Performance of Reciprocating Pump at different discharge pressures."
+    },
+    {
+      "text": "To study the performance characteristics of Variable Speed Centrifugal Pump at different speeds and different discharge pressures."
+    },
+    {
+      "text": "To study the performance of jet Pump at different discharge pressures."
+    },
+    {
+      "text": "To study the performance of Submersible Pump at different discharge pressures."
+    },
+    {
+      "text": "To study the performance of Kaplan turbines at constant speed, constant load and different vane and blade positions"
+    },
+    {
+      "text": "To study the performance of Francis Turbine at constant speed, constant load and different vane positions"
+    },
+    {
+      "text": "To study the impact of jet on vanes."
+    },
+    {
+      "text": "To study the performance of a radial blower at different discharge pressures"
+    },
+    {
+      "text": "To study the performance of a constant speed Axial Fan"
+    },
+    {
+      "text": "To study the flow characteristics in a Boundary layer"
+    }
+  ],
+  "textbooks": [
+    "Yahya S.M, Turbine, Fans and Compressors, 2017, 4th Edition, Tata McGraw-Hill. Dubey M, Prasad BVSSS, Nema A, Turbomachinery, 2019, 1st Edition, McGraw Hill",
+    "Education (India)."
+  ],
+  "references": [
+    "Larry Dixon S, Cesare Hall, Fluid Mechanics and Thermodynamics of Turbomachinery, 2013, 7th Edition, Butterworth- Heinemann.",
+    "Kadambi, Prasad, Energy conversion Vol.III- Turbomachines, 2011, New Age International.",
+    "Korpela, Seppo A, Principles of Turbomachinery, 2019, John Wiley & Sons.",
+    "Round, George Frederick, Incompressible Flow Turbomachines: Design, Selection, Applications and Theory, 2004, Elsevier."
+  ],
+  "evaluation": [
+    "CAT, written assignment, Quiz, FAT.",
+    "Continuous assessment, FAT, Oral Examination."
+  ]
+}

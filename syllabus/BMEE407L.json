@@ -1,0 +1,88 @@
+{
+  "code": "BMEE407L",
+  "title": "Artificial Intelligence",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMAT202L, BMAT202P, BMEE211L",
+  "objectives": [
+    "To provide basic understanding on Artificial Intelligence with its sub-sets.",
+    "To impart knowledge of search algorithm, logics, reasoning and uncertainty.",
+    "To introduce the basic concepts of machine learning and its application in mechanical engineering."
+  ],
+  "outcomes": [
+    "Translate the characteristics of artificial intelligence and its sub-sets.",
+    "Implement appropriate algorithm for problem solving by searching.",
+    "Construct the logical agents and familiar in the application of fuzzy in AI.",
+    "Design the decision making algorithm with the reasoning of uncertainties.",
+    "Develop machine learning programs based on supervised, unsupervised and reinforcement learning.",
+    "Experiment the benefit of neural network in deep learning.",
+    "Apply machine learning approach to solve problems related to mechanical engineering."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundation of AI",
+      "hours": 4,
+      "topics": "Introduction – Foundations of AI – Evolution of AI – Intelligent Agents: Agents and environments, Concept of rationality, structure of agents – Structure of Knowledge based system - Risks and Benefits of AI."
+    },
+    {
+      "n": 2,
+      "title": "Problem-solving by searching",
+      "hours": 6,
+      "topics": "Uninformed search: Breath first search, Depth first search, iterative deepening – Heuristic search: Greedy search, A*search – Adversarial search: Minimax search, alpha-beta-pruning."
+    },
+    {
+      "n": 3,
+      "title": "Logic (Knowledge, reasoning and planning)",
+      "hours": 8,
+      "topics": "Propositional Logic – First Order Logic – Inference in First Order Logic – Knowledge representations – automated planning. Fuzzy: Fuzzy sets, operation and properties, Feature of membership functions, fuzzification and defuzzification, Fuzzy logic rules based system."
+    },
+    {
+      "n": 4,
+      "title": "Reasoning with uncertainty",
+      "hours": 6,
+      "topics": "Quantifying uncertainty – Probabilistic reasoning – Making Simple Decisions – Making Complex Decisions – Multiagent decision making."
+    },
+    {
+      "n": 5,
+      "title": "Machine Learning",
+      "hours": 6,
+      "topics": "Supervised learning: Decision trees, linear regressing and classification, and support vector machine – Unsupervised: Clustering, dimensionality reduction, Principal component analysis – Reinforcement: Passive and active reinforcement learning."
+    },
+    {
+      "n": 6,
+      "title": "Deep Learning",
+      "hours": 7,
+      "topics": "Simple feedforward networks – Computation graph for deep learning – Convolution neural networks – Learning algorithms – generalization – Recurrent Neural Networks - Deep reinforcement learning."
+    },
+    {
+      "n": 7,
+      "title": "Use cases",
+      "hours": 6,
+      "topics": "AI in manufacturing process: Materials characterization and machine process – AI in logistics and supply chain management – Prediction of mechanical system failure – diagnostic system – Human-in-loop for Machine human collaborative task."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Russell S, Norvig P, Artificial Intelligence - A Modern Approach, 2021, 4th edition, Prentice Hall.",
+    "Ivan Vasilev, Advanced Deep Learning with Python: Design and implement advanced next-generation AI solutions using TensorFlow and PyTorch, 2019, 1st edition, Packt Publishing Ltd."
+  ],
+  "references": [
+    "Bishop C. M, Pattern Recognition and Machine Learning, 2011, 2nd edition, Springer.",
+    "Nilsson N.J, Artificial Intelligence: A New Synthesis, 1998, 1st edition, Morgan Kaufmann."
+  ],
+  "evaluation": [
+    "CAT / Written assignment / Quiz / FAT /"
+  ]
+}

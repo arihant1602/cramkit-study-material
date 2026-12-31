@@ -1,0 +1,72 @@
+{
+  "code": "BITE303P",
+  "title": "Operating Systems Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BITE201L, BITE201P",
+  "objectives": [
+    "To simulate and implement operating system concepts such as scheduling, deadlock management, file management and memory management.",
+    "To provide necessary skills for developing and debugging programs in Linux environment."
+  ],
+  "outcomes": [
+    "Able to build shell program for process and file system management with system calls.",
+    "Able to implement and analyze the performance of different algorithm of Operating Systems like CPU scheduling, page replacement policies & deadlock avoidance.",
+    "Able to understand gcc compiler, and the high-level structure of the Linux kernel both in concept and source code."
+  ],
+  "experiments": [
+    {
+      "text": "Study of various Linux Shell Commands & Monitor the behaviour of operating system (kernel) using proc (process information pseudo-file system) utility and shell programming.",
+      "hours": 2
+    },
+    {
+      "text": "Write programs using the following system calls of Unix/Linux operating system - fork, exec, getpid, exit, wait, stat, open, read, write, close, fcntl, seek, opendir, readdir.",
+      "hours": 2
+    },
+    {
+      "text": "Implementation of Shared memory and Inter-process communication using pipes.",
+      "hours": 3
+    },
+    {
+      "text": "Implement multi-threading using the Pthread library.",
+      "hours": 3
+    },
+    {
+      "text": "Simulation of CPU scheduling algorithms- FCFS, SJF, Priority and Round Robin.",
+      "hours": 3
+    },
+    {
+      "text": "Solutions to process synchronization problems using semaphore functions like sem_wait(), sem_post etc.",
+      "hours": 3
+    },
+    {
+      "text": "Implement Banker’s algorithm for Deadlock avoidance",
+      "hours": 3
+    },
+    {
+      "text": "Implement the following memory allocation methods for fixed partition a. First Fit b. Worst Fit c. Best Fit",
+      "hours": 2
+    },
+    {
+      "text": "Implement the following page replacement algorithms a. FIFO b. LRU c. LFU",
+      "hours": 3
+    },
+    {
+      "text": "Simulate the following disk scheduling algorithms a. FCFS b. SSTF c. SCAN",
+      "hours": 3
+    },
+    {
+      "text": "Implement the following File allocation methods a. Sequential b. Indexed c. Linked",
+      "hours": 3
+    }
+  ],
+  "evaluation": [
+    "Continuous Assessments, Final Assessment Test"
+  ]
+}

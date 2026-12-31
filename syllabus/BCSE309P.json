@@ -1,0 +1,58 @@
+{
+  "code": "BCSE309P",
+  "title": "Cryptography and Network Security Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "Understand various Private and Public Key cryptographic algorithms.",
+    "To learn about hash functions and digital signature algorithms",
+    "Acquire knowledge in various network security models"
+  ],
+  "outcomes": [
+    "Implement various cipher techniques without using standard cryptographic library functions",
+    "Develop the various hash functions and digital signature algorithms for different applications",
+    "Develop various secured networking-based application"
+  ],
+  "experiments": [
+    {
+      "text": "Consider a sender and receiver who need to exchange data confidentially using symmetric encryption. Write program that implements DES encryption and decryption using a 64 bit key size and 64 bit block size"
+    },
+    {
+      "text": "Consider a sender and receiver who need to exchange data confidentially using symmetric encryption. Write program that implements AES encryption and decryption using a 64/128/256 bits key size and 64 bit block size."
+    },
+    {
+      "text": "Develop an chipper scheme by using RSA"
+    },
+    {
+      "text": "Develop a MD5 hash algorithm that finds the Message Authentication Code (MAC)"
+    },
+    {
+      "text": "Find a Message Authentication Code (MAC) for given variable size message by using SHA-128 and SHA-256 Hash algorithm\nMeasure the Time consumptions for varying message size for both SHA-128 and SHA- 256."
+    },
+    {
+      "text": "Develop the Digital Siganture standard(DSS)for verifying the legal communicating parties"
+    },
+    {
+      "text": "Design a Diffie Hellman multiparty key exchange protocol and perform Man-in-the- Middle Attack."
+    },
+    {
+      "text": "Develop a simple client and server application using SSL socket communication"
+    },
+    {
+      "text": "Develop a simple client server model using telnet and capture the packets transmitted with tshark Analyze the pcap file and get the transmitted data (plain text) using any packet capturing library.\nImplement the above scenario using SSH and observe the data"
+    },
+    {
+      "text": "Develop a web application that implements JSON web token"
+    }
+  ],
+  "evaluation": [
+    "Continuous Assessment, FAT"
+  ]
+}

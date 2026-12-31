@@ -1,0 +1,23 @@
+{
+  "code": "BMEE497J",
+  "title": "Project - I",
+  "credits": 3,
+  "objectives": [
+    "To provide sufficient hands-on learning experience related to the design, development and analysis of suitable product / process so as to enhance the technical skill sets in the chosen field."
+  ],
+  "outcomes": [
+    "Demonstrate professional and ethical responsibility.",
+    "Evaluate evidence to determine and implement best practice.",
+    "Mentor and support peers to achieve excellence in practice of the discipline.",
+    "Work in multi-disciplinary teams and provide solutions to problems that arise in multi-disciplinary work."
+  ],
+  "sections": [
+    {
+      "title": "Course content",
+      "text": "Project may be a theoretical analysis, modeling & simulation, experimentation & analysis, prototype design, fabrication of new equipment, correlation and analysis of data, software development, applied research and any other related activities.\nCan be individual work or a group project, with a maximum of 3 students. In case of group projects, the individual project report of each student should specify the individual’s contribution to the group project.\nPublications in the peer reviewed journals / International Conferences will be an added advantage."
+    }
+  ],
+  "evaluation": [
+    "Assessment on the project - project report to be submitted, presentation and project reviews"
+  ]
+}

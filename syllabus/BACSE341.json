@@ -1,0 +1,118 @@
+{
+  "code": "BACSE341",
+  "title": "Fundamentals of Augmented and Virtual Reality",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To impart knowledge of AR/VR system architectures, component interactions and key design constraints.",
+    "To design interactive AR/VR experiences using contemporary engines and Software Development Kit (SDKs) with attention to usability and performance.",
+    "To evaluate AR/VR systems using quantitative metrics with clearly stated assumptions and user safety."
+  ],
+  "outcomes": [
+    "Identify the distinguishing features of AR and VR for a given scenario and justify the selection using a brief comparison.",
+    "Implement marker-based and Simultaneous Localization and Mapping (SLAM) AR scenes and report tracking drift, relocalization rate and alignment error.",
+    "Build a basic VR interaction, measure frame rate and latency and report user comfort observations with the mitigation used.",
+    "Explore rendering pipeline features and their impact on frame rate and visual quality.",
+    "Evaluate an AR/VR interactive demo with measured usability results for real-world use cases."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "AR/VR fundamentals",
+      "hours": 5,
+      "topics": "Introduction to AR and VR - Significance, History, Differences - Concepts and Characteristics - 3D Graphics - Basics of Computer Vision and Multimodal Interaction - Current Landscape and Applications - AR Overview, Taxonomy, Types - AR Ergonomics"
+    },
+    {
+      "n": 2,
+      "title": "AR Tools, Techniques and Evaluation",
+      "hours": 9,
+      "topics": "Working of AR - Mobile AR - Calibration in AR - Enhancing Interactivity in AR Environments - Evaluating AR Systems - Software Tools and Technologies: OpenCV, ARCore, ARKit, Vuforia, Wikitude - Technological Issues in AR."
+    },
+    {
+      "n": 3,
+      "title": "AR Rendering with Tracking",
+      "hours": 10,
+      "topics": "Rendering Engines - AR Rendering Pipeline: Scene Graph and Rendering Architecture - Real-Time Techniques: Marker-Based and SLAM-Based Tracking - Software Stack: Tracking, Registration, Alignment, Rendering - Location-Based AR - Tangible AR - Hand-Gesture Interaction - Visualization - Projection Mapping - Spatial AR."
+    },
+    {
+      "n": 4,
+      "title": "VR Foundations with Graphics",
+      "hours": 9,
+      "topics": "Types of VR - Immersion - Virtual Environments - VR Basics and Interaction - VR Devices - OpenGL and Real-Time Rendering - Stereoscopy - Mapping - Modeling - Rendering - Rendering Pipelines and Real-Time Graphics - Performance Issues: Latency, Frame Rate, Resolution."
+    },
+    {
+      "n": 5,
+      "title": "Interaction, Usability and Human factors",
+      "hours": 10,
+      "topics": "Input Devices - Interaction Paradigms - Locomotion and Navigation Techniques - Feedback Modalities - User Experience (UX) Design in VR Environments - Spatial Audio and Multisensory Feedback - Motion Sickness, Comfort, Ergonomics - Accessibility in VR - Social and Psychological Aspects of VR - Case Studies."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "A museum wants to create an interactive 2D animation for children that explains the life cycle of a butterfly. The animation should allow users to click on different stages (egg, caterpillar, pupa, butterfly) and trigger animations with sound effects.",
+      "hours": 2
+    },
+    {
+      "text": "A real estate company wants to showcase a 3D model of a new apartment complex using AR. Users should be able to walk around the model, zoom in on rooms, and view interior layouts.",
+      "hours": 4
+    },
+    {
+      "text": "A textbook publisher wants to embed AR markers in science textbooks. When scanned, these markers should display 3D models of molecules and allow rotation and zoom.",
+      "hours": 2
+    },
+    {
+      "text": "A furniture company wants users to place virtual furniture in their homes using a mobile app. The app should detect surfaces and allow realistic placement and scaling.",
+      "hours": 4
+    },
+    {
+      "text": "A tourism board wants to create an AR app that guides users through a historical trail. At specific GPS coordinates, users see historical reconstructions and facts overlaid on the real world.",
+      "hours": 4
+    },
+    {
+      "text": "An educational toy company designs a dinosaur skeleton puzzle. When assembled and scanned, the app overlays skin textures and animates the dinosaur in AR.",
+      "hours": 2
+    },
+    {
+      "text": "A virtual piano learning app uses Leap Motion to track finger positions and gestures. Users can play notes and receive feedback on hand posture.",
+      "hours": 2
+    },
+    {
+      "text": "Create a virtual garden scene in which sphere shaped or cube shaped projects are present - Position them properly - Include a VR camera rig in the scene that tracks user's head and hands - Script an interaction in which VR controller can trigger an action such as picking up, moving or scaling a 3D object. Rotate and resize the objects in virtual world and let the user experience it.",
+      "hours": 4
+    },
+    {
+      "text": "In a car stadium environment, the track has a mat and a wooden sled with a dummy on top of it, the experiment is conducted from the viewing area, there are 3 bombs labeled sandpaper, glass, and OHP film, grab one of them and throw it on the mat, if it hits the mat well, the bomb will explode and the surface of the mat will change to the corresponding material. Give an initial velocity for the sled and calculate time the sled takes to come to rest.",
+      "hours": 2
+    },
+    {
+      "text": "Create a VR game in which you are the prince who would rescue a princess who is imprisoned inside a castle by a dragon. Dragon employs seven dwarfs to guard the princess. You need to side track these dwarfs and kill the dragon with a magical sword and retrieve the princess.",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "John Peddie, \"Augmented Reality: Where We Will All Live\", Springer, 2nd Edition, 2023",
+    "Ralf Doerner, Wolfgang Broll, Paul Grimm and Bernhard Jung, \"Virtual and Augmented Reality (VR/AR): Foundations and Methods of Extended Realities (XR)\", Springer, 1st Edition, 2022"
+  ],
+  "references": [
+    "M. Claudia tom Dieck, Timothy H. Jung, Sandra M. C. Loureiro, \"Augmented Reality and Virtual Reality: New Trends in Immersive Technology\", Springer, 1st Edition, 2021",
+    "Steve Aukstakalnis, \"Practical Augmented Reality: A Guide to the Technologies, Applications, and Human Factors for AR and VR\", Addison- Wesley Professional, 2nd Edition, 2016",
+    "Alan B. Craig, \"Understanding Augmented Reality: Concepts and Applications\", Morgan Kaufmann / Elsevier, 1st Edition, 2013",
+    "Steven M. LaValle, \"Virtual Reality\", Cambridge University Press, 1st Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Course Project, Case Study"
+  ]
+}

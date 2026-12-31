@@ -1,0 +1,117 @@
+{
+  "code": "BACSE305",
+  "title": "Foundations of Data Science",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To describe the fundamental concepts and components of data science, including data collection, preprocessing, analysis and interpretation.",
+    "To apply key statistical, computational and analytical techniques essential for extracting insights and developing data-driven solutions.",
+    "To implement data science tools and programming environments for solving real-world problems and communicating findings effectively."
+  ],
+  "outcomes": [
+    "Analyze the data science lifecycle, core concepts and key ethical principles.",
+    "Apply statistical and probabilistic methods to analyze and interpret data effectively.",
+    "Construct basic NoSQL operations to extract, clean and aggregate data for analysis.",
+    "Perform the analytics lifecycle on a real-world problem.",
+    "Analyze the text data for NLP tasks"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Importance of Data Science",
+      "hours": 9,
+      "topics": "Need for Data Science - Data Science Process - Business Intelligence and Data Science - Prerequisites for a Data Scientist - Tools and Skills required - Importance of Responsible AI, Core Ethical Principles, Transparency and Explainability, Privacy and Security, Robustness and Reliability."
+    },
+    {
+      "n": 2,
+      "title": "Mathematical Foundations",
+      "hours": 9,
+      "topics": "Role of data types- Storage and Analysis- Variable types - Importance in Statistical Analysis and model formulation - Shape of Data Distribution (Skewness, Kurtosis) - Application in summarizing and interpreting datasets - Sampling Techniques - Importance in Data Collection, analysis and model reliability - Probability Theory - Application in uncertainty modeling and data prediction - Probability types - Theoretical, Experimental and Subjective probability - Application in Estimation, Decision-making and Hypothesis Formulation - Probability Distribution Functions - Applications in data modeling, Statistical Inference and Predictive Analysis - Bayes Theorem. - Applications in classification, decision support and predictive modeling."
+    },
+    {
+      "n": 3,
+      "title": "Databases for Analytics",
+      "hours": 7,
+      "topics": "No-SQL: Introduction to No-SQL Databases - Aggregate Data Models - Key-Value Databases - Document Databases - Column Databases - Graph Databases."
+    },
+    {
+      "n": 4,
+      "title": "Analytics for Data Science",
+      "hours": 9,
+      "topics": "Analytics for Data Science - Examples of Data Analytics - Data Analytics Lifecycle: Data Discovery, Data Preparation, Model Planning, Model Building, Communicate Results."
+    },
+    {
+      "n": 5,
+      "title": "Text Analytics",
+      "hours": 9,
+      "topics": "Text analysis subtasks - Cleaning and Parsing, searching and retrieval, text mining, parts of speech tagging, stemming, lemmatization, Basic text analysis steps - Natural Language Processing (NLP), Major components of NLP, stages of NLP - Statistical Processing of Natural Language - Applications of NLP."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Demonstrate essential tools used in Data Science to understand their functionalities.",
+      "hours": 2
+    },
+    {
+      "text": "Implement the Data Science process from data collection to model evaluation using a sample dataset.",
+      "hours": 4
+    },
+    {
+      "text": "Apply Python libraries (NumPy, Pandas, Matplotlib) for data analysis and visualization.",
+      "hours": 2
+    },
+    {
+      "text": "Classify and visualize different data types and variable types using a real-world dataset.",
+      "hours": 2
+    },
+    {
+      "text": "Design and query a NoSQL document database to store and retrieve social media posts with hashtags and user metadata.",
+      "hours": 4
+    },
+    {
+      "text": "Design an appropriate document data model, insert sample data and perform analytical queries to generate both tabular and graphical insights.",
+      "hours": 4
+    },
+    {
+      "text": "Perform exploratory data analytics on a retail sales dataset to identify trends and key performance indicators.",
+      "hours": 4
+    },
+    {
+      "text": "Conduct data preparation by cleaning, transforming and normalizing raw input data for model readiness.",
+      "hours": 4
+    },
+    {
+      "text": "Given a raw text file containing customer reviews (or tweets/news articles). Perform the following text analysis subtasks step-by-step using Python (NLTK/spaCy/TextBlob)",
+      "hours": 2
+    },
+    {
+      "text": "Implement statistical and semantic processing for text mining and explore applications of NLP.",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Sanjeev Wagh, Manisha Bhende and Anuradha Thakare, \"Fundamentals of Data Science\", CRC Press, 1st Edition, 2022",
+    "Trevor Hastie and Robert Tibshirani and Friedman, \"The Elements of Statistical Learning: Data Mining, Inference and Prediction\", Springer , 2nd Edition, 2017",
+    "Pramod Sadalage and Martin Fowler, \"NoSQL Distilled\", Pearson Education, 3rd Edition, 2013"
+  ],
+  "references": [
+    "Avrim Blum, John Hopcroft and Ravindran Kannan, \"Foundations of Data Science\", Cambridge University Press, 1st Edition, 2020",
+    "Bart Baesens, \"Analytics in a Big Data World, The Essential Guide to Data Science and its Applications\", Wiley, 1st Edition, 2014"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

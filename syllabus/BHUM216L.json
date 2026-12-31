@@ -1,0 +1,90 @@
+{
+  "code": "BHUM216L",
+  "title": "Indian Culture and Heritage",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To enthuse the students to know more about India’s rich traditions and culture",
+    "To inspire the students to appreciate and respect the History and Society through the Ages",
+    "To familiarize students on heritage sites and its history and importance"
+  ],
+  "outcomes": [
+    "Illustrate the meaning of culture and heritage and the factors which contributed to the making of our culture.",
+    "Examine the glory of Indian history.",
+    "Trace the evolution of Indian society over centuries.",
+    "Identify the development of our heritage and its features.",
+    "Explain the significance, conditions and development of ancient Indian science and technology.",
+    "Critically analyse the modernization of Indian culture from the past to the present and the future."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Indian Culture",
+      "hours": 5,
+      "topics": "Concept and meaning of Culture - Culture and Civilization - Culture and Heritage - Importance of Culture in Human life - Indian Culture - Characteristics of Indian Culture - Unity and Diversity - Aspects of Indian Culture - Cultural Identities - Significance of Geography on Indian Culture - Cultural influences."
+    },
+    {
+      "n": 2,
+      "title": "History, Society and Culture through the Ages",
+      "hours": 9,
+      "topics": "Indus Valley Civilisation - Invasions and its impact on Indian culture - Ashoka the great - Legacy of Mauryans - Socio cultural development of Deccan and South India - Classical age of Gupta - Life of people under Delhi sultanate - Cultural development during Mughals - India in the 18th Century: Economy, Society and Culture - Origin and Evolution of Nationalist Movement."
+    },
+    {
+      "n": 3,
+      "title": "Indian Languages and Literature",
+      "hours": 4,
+      "topics": "Evolution of script and languages in India: Harappan Script and Brahmi Script - Role of Sanskrit: Vedas, Upanishads, Epics and Puranas - Buddhist and Jain literature in Pali and Prakrit – Evolution of regional Languages and literature: Sangam literature, Urdu and Hindi - Role of Christian missionaries in the Indian languages and literature."
+    },
+    {
+      "n": 4,
+      "title": "Religion and Philosophy",
+      "hours": 6,
+      "topics": "Vedic religion - Hinduism and branches - Jainism – Buddhism - Islam and Sufism - Sikhism - Bhakti movement - religious and social reform movements."
+    },
+    {
+      "n": 5,
+      "title": "Arts and Architecture",
+      "hours": 9,
+      "topics": "Origin and Evolution of Paintings in India - Concept of Performing Arts - Indian classical music: Ancient and Modern Indian Music and Folk Music - Dances of India: Various Dance forms - Indian Sculpture - Art schools in ancient India - Architecture: Meaning, Form and Context, The Temple, Medieval Architecture of India and Colonial Architecture – World Heritage Sites."
+    },
+    {
+      "n": 6,
+      "title": "Science and Technology",
+      "hours": 6,
+      "topics": "Development of Science in ancient India - Science and Technological developments in medieval India - Science and Technology in Modern India - Scientists of Ancient India - Medical Science in Ancient India."
+    },
+    {
+      "n": 7,
+      "title": "Education in India",
+      "hours": 4,
+      "topics": "Education in Ancient Period - Education in Modern Period - Recent development in Education - New Education Policy."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "S.B. Singh (2019), Culture and Heritage in India, Sivani Book.",
+    "Nitin Singhania (2021), Indian Art and Culture, McGraw Hill, 4th Edition. Poonam Dalal Dahiya (2017), Ancient and Medieval India, McGraw Hill",
+    "Education."
+  ],
+  "references": [
+    "Dr. S. Srikanta Sastri, Translated by S. Naganath (2021), Indian Culture, Notion Press.",
+    "Binod Bihari Satpathy (2018) Indian culture and heritage, Catholic University of Santa Maria.",
+    "Romila Thapar (2019), Cultural Pasts: Essays in Early Indian History, Oxford University Press.",
+    "Indra Deva and Shrirama (2018), Society and Culture in India: Their Dynamics through the Ages, Rawat Publications.",
+    "Devdutt Pattanaik (2021), Indian Culture, Art and Heritage, Pearson India."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT."
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "code": "BMGT101L",
+  "title": "Principles of Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide knowledge on management key concepts, evaluation of management thoughts and theories.",
+    "To understand the various functions of management and framework.",
+    "To gain a holistic understanding of multidisciplinary nature of management for effective functioning."
+  ],
+  "outcomes": [
+    "Understand the basic concepts of management.",
+    "Analyse the environmental factors that affect the organization and its growth.",
+    "Identify and apply appropriate techniques to manage an organisation.",
+    "Critically analyse the problem in each functions of the management.",
+    "Ascertain the role of technologies in management."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Management Basics",
+      "hours": 6,
+      "topics": "Management - nature and purpose, evolution of management concept, approaches to management process, functions and roles of management, influence of external and internal environment on decision making, factors affecting social responsibility and sustainability, and ethical business management."
+    },
+    {
+      "n": 2,
+      "title": "Planning",
+      "hours": 6,
+      "topics": "Types of plans, steps in planning, strategic planning process, SWOT matrix, portfolio matrix, Porter’s industry analysis and generic competitive strategies, decision making - importance of decision making, development of alternatives and evaluation of alternatives, and decision making under certainty, uncertainty and risk."
+    },
+    {
+      "n": 3,
+      "title": "Organizing",
+      "hours": 7,
+      "topics": "Formal and informal organization, organizational levels and span of management, organization reengineering, structure and process of organizing, departmentation, matrix organization, strategic business units, virtual organization, line and staff authority, decentralization and delegation of authority, and organization culture."
+    },
+    {
+      "n": 4,
+      "title": "Staffing",
+      "hours": 6,
+      "topics": "Overview to staffing functions, factors affecting staffing, position requirements, job design, job description, selection process and techniques, orientating new employees, performance appraisal and career strategy - appraisal criteria, team evaluation, rewards, and formulating career strategy, managerial training and development, conflict management, managing change, and learning organization."
+    },
+    {
+      "n": 5,
+      "title": "Leading",
+      "hours": 6,
+      "topics": "Understanding motivation, motivation theories, leadership traits, styles, and types, committees, groups, and team decision making, communication purpose, communication process, and barriers to effective communication."
+    },
+    {
+      "n": 6,
+      "title": "Controlling",
+      "hours": 6,
+      "topics": "Basic control process, critical control points, standards and bench marking, real-time information and control, feedforward or preventive control, control of overall performance, profit and loss control, control through ROI, management audits - balanced scorecard, bureaucratic and clan control, and control techniques and information technology."
+    },
+    {
+      "n": 7,
+      "title": "Managing Operations and Technology",
+      "hours": 6,
+      "topics": "Operations management and corporate strategy, value chain management, role of technology in modern management practices, virtual organization and its structure, online business management, applications of digital technology, e-commerce, m-commerce, social media, and artificial intelligence in business management, and challenges to modern management practices."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Harold Koontz and Heinz Weihrich, Essentials of Management: An International and Leadership Perspective, 2020, 11th edition, McGraw-Hill, India."
+  ],
+  "references": [
+    "Stephen P. Robbins, Mary Coulter and Agna Fernandez, Fundamentals of Management, 2019, 14th Edition, Pearson Education, India.",
+    "Robert N. Lussier, Management Fundamentals: Concepts, Applications, & Skill Development, 9th Edition, 2020, Sage Publications, USA",
+    "Pravin Durai, Principles of Management – Texts and Cases, 2019, 2nd Edition, Pearson Education, India."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz, and FAT"
+  ]
+}

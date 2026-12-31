@@ -1,0 +1,120 @@
+{
+  "code": "BAMEE318",
+  "title": "Vehicle Systems Engineering",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To enhance students’ understanding of vehicle chassis structures, layout configurations, body engineering principles, and integrated safety systems.",
+    "To provide comprehensive knowledge of various powertrain and drivetrain architectures and their operational characteristics.",
+    "To develop competency in vehicle handling dynamics, comfort systems, and convenience features."
+  ],
+  "outcomes": [
+    "Explain the layout, structural design, materials, and safety considerations of vehicle chassis and body systems.",
+    "Describe the working principles and performance characteristics of internal combustion engine (ICE) powertrain systems, including emission formation and control techniques.",
+    "Analyze drivetrain components such as clutches, gearboxes, propeller shafts, and differentials for efficient power transmission in conventional and electric vehicles.",
+    "Examine the principles and performance of vehicle control systems, including steering, braking, and stability mechanisms.",
+    "Evaluate suspension, comfort, and convenience systems to enhance ride quality, ergonomics, and user experience in modern vehicles."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Vehicle Body Systems",
+      "hours": 10,
+      "topics": "Vehicle classification, chassis types, automotive frames - materials, construction, load handling, vehicle nomenclature. Car body styling, structural components, design engineering - types, construction, materials, trims, ergonomics, manufacturing aspects. Passive safety - energy equation, powertrain layout, deceleration, deformation, crumple zones, restraint systems. Active safety - visibility, advanced technologies, ADAS."
+    },
+    {
+      "n": 2,
+      "title": "Vehicle Powertrain Systems",
+      "hours": 8,
+      "topics": "SI Engine - Construction, combustion stages, ignition phases, flame dynamics, burning velocity, cycle-to-cycle variations, GDI system, CI Engine - Combustion stages, fuel spray, droplet behavior, evaporation, knocking, detonation, CRDI system. Engine performance - Parameters, curves, improvement methods, Emissions - Formation, regulation, measurement, control techniques, Testing - Setup and basic measurements: speed, fuel and air consumption, pressures, power outputs, efficiencies, heat balance, emissions."
+    },
+    {
+      "n": 3,
+      "title": "Vehicle drivetrain Systems",
+      "hours": 9,
+      "topics": "Clutch - Necessity, types: single plate, multi-plate, centrifugal. Gearbox - Need, types: sliding-mesh, constant-mesh, synchromesh, EV reducer box, AMT, AT, CVT, ECVT, gear ratios for 3-speed and 4-speed. Driving thrust and torque reaction - Hotchkiss and torque tube drives, radius rods. Propeller shaft, universal joints. Final drives - types, double reaction, two-speed rear axle. Rear axle - full, three-quarter, semi-floating. Differential - conventional, non-slip, locks."
+    },
+    {
+      "n": 4,
+      "title": "Vehicle Control Systems",
+      "hours": 8,
+      "topics": "Front and stub axles, steering geometry, wheel alignment, true rolling condition, steering mechanisms and gear types, slip angle, oversteer and understeer, power-assisted and four-wheel steering. Vehicle forces, tyre grip, load transfer, braking distribution, stopping distance, braking efficiency. Brake types - drum, disc, mechanical, hydraulic, pneumatic, power-assisted, servo, retarders; constructional features, advantages and limitations."
+    },
+    {
+      "n": 5,
+      "title": "Vehicle Comfort and Convenience Systems",
+      "hours": 8,
+      "topics": "Ride comfort factors, need for suspension, spring types, solid and independent suspension, shock absorbers - types and construction, active suspension - requirements and characteristics. Seat design, steering column adjustment, HVAC, infotainment, horn, lighting, wiper, power window, sunroof drives, door mechanism, noise control, chassis accessories."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Study, measurement and schematic representation of important parameters for different chassis and body types",
+      "hours": 3
+    },
+    {
+      "text": "Experimental Investigation on Performance and Emission characteristics of SI engine",
+      "hours": 3
+    },
+    {
+      "text": "Experimental Investigation on Performance and Emission characteristics of CI engine",
+      "hours": 3
+    },
+    {
+      "text": "Dismantle, schematic representation and calculation of gearbox ratios different steering gear boxes.",
+      "hours": 3
+    },
+    {
+      "text": "Study of final drive, differential, rear axle and calculation of final reduction ratio.",
+      "hours": 3
+    },
+    {
+      "text": "Measurement and calculation of important parameters in steering linkage system (Steering ratio, Force ratio, etc.)",
+      "hours": 3
+    },
+    {
+      "text": "Determination of steering geometry parameters - camber, caster, toe-in/toe-out, KPI and turning radius",
+      "hours": 3
+    },
+    {
+      "text": "Assembling and disassembling of components of hydraulic/air brake system. calculation of brake force on the hydraulic brake system",
+      "hours": 3
+    },
+    {
+      "text": "Study on advanced vehicle technologies",
+      "hours": 3
+    },
+    {
+      "text": "Performance test on chassis dynamometer",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Halderman, James D., \"Automotive Chassis Systems \", Pearson United States, 8th Edition, 2020",
+    "Heywood, John B, \"Internal Combustion Engine Fundamentals McGraw-Hill Education\", McGraw Hill Education, 2nd Edition, 2018",
+    "Zhang, Y.; Mi, C, \" Automotive Power Transmission Systems\", John Wiley and Sons, 2nd Edition, 2018"
+  ],
+  "references": [
+    "James E Duffy, \"Modern Automotive Technology \", Goodheart Willcox, 9th Edition, 2021",
+    "Jack Erjavec, Rob Thompson, \"Automotive Technology: A Systems Approach Delmar Cengage Learning \", Cengage, 7th Edition, 2019",
+    "Donald E. Malen, \"Fundamentals of Automobile Body Structure Design\", SAE International, 2nd Edition, 2020",
+    "Julian Edgar, \"A Century of Car Aerodynamics - the Science and Art of Cars and Airflow \", Independently Published via Amazon Digital Services LLC KDP, 1st Edition, 2021",
+    "Mark Gonter - Ulrich W. Seiffert , \"Integrated Automotive Safety Handbook \", SAE International , 1st Edition, 2013"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentation"
+  ]
+}

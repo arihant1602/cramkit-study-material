@@ -1,0 +1,89 @@
+{
+  "code": "BCSE416L",
+  "title": "Game Programming",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide an in-depth introduction to technologies and techniques currently used in the game industry",
+    "To understand game design and development",
+    "To understand the processes, mechanics, issues in game design, and game engine development",
+    "To understand modeling, techniques, handling situations, and logic",
+    "To build and then integrate technologies such as multimedia, artificial intelligence, and physics modeling into a cohesive, interactive & immersive game application."
+  ],
+  "outcomes": [
+    "Design, develop, test, evaluate, debug, and modify code to meet design specifications for games.",
+    "Design unique gaming environments, levels and characters by choosing appropriate game strategies and patterns based on an analysis of past and present trends.",
+    "Create and document the games by applying programming concepts using various tools to meet requirements of the current marketplace."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Game Programming & Game engine architecture",
+      "hours": 5,
+      "topics": "Overview of game programming, Structure of a typical game team, game industry- game engine history- Real Time Game Architecture, Engine Support: Subsystem Start-Up and Shut-Down, Memory Management, Containers and Strings"
+    },
+    {
+      "n": 2,
+      "title": "Basics of 2D & 3D Graphics and Mathematics in Gaming & Rendering engine",
+      "hours": 6,
+      "topics": "2D Graphics: Sprites, Tiled Images and Backgrounds - 3D Graphics: 3D Graphics Pipeline, 3D Math, Coordinates and Coordinate Systems, Quaternion Mathematics, Transformations & Geometry - Rendering Pipeline"
+    },
+    {
+      "n": 3,
+      "title": "Lighting and Texturing Effects in game environment",
+      "hours": 7,
+      "topics": "Ray Tracing, Lighting in Computer Graphics, Types of Light Sources, Light Models - Materials: Lambert Diffuse, Phong -Bump Mapping - Lighting Technique: Point Lights, Bloom - Shadows in Games: Real-Time Versus Preprocessed Shadows - Types of Shadows - Texture mapping techniques - Special Effects: Blurring, Particle Systems, Weapon Effects"
+    },
+    {
+      "n": 4,
+      "title": "Game Physics",
+      "hours": 5,
+      "topics": "Basic Newtonian Mechanics- Forces: Gravitational Force, Friction, Centripetal Force - Energy: Kinetic Energy, Potential Energy - Basic Kinematics: The Relationship Between Force, Acceleration, Velocity and Location - Rigid Body Motion and Collision"
+    },
+    {
+      "n": 5,
+      "title": "Artificial Intelligence in Game for move prediction and optimization",
+      "hours": 7,
+      "topics": "Games for Artificial Intelligence, Game AI Panoram; AI Methods: Tree Search, Evolutionary Computation, Supervised Learning & Reinforcement Learning."
+    },
+    {
+      "n": 6,
+      "title": "Virtual and Augmented Reality",
+      "hours": 7,
+      "topics": "Immersive reality application areas - Entertainment, Education, Training, Medical, Industrial, Military. VR: Position and Motion Trackers - Magnetic, Mechanical and Ultrasonic Trackers - Navigation and Manipulation Interfaces; AR: Selection of AR Platform, Integrating Hardware and Software , Optical & Inertial Calibration Tracking AR Computer Vision"
+    },
+    {
+      "n": 7,
+      "title": "Game Design & Management",
+      "hours": 6,
+      "topics": "Game design, Differing game types, modes, and perspectives, scripting, audio engineering, Sound and Music, level design; Game project management, Game design documentation, Rapid prototyping and game testing"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Game Engine Architecture, 3rd Edition, Jason Gregory, A K Peters, 2019",
+    "Palmer G. Physics for game programmers. Berkeley: Apress; 2005",
+    "Artificial Intelligence and Games, Georgios N. Yannakakis and Julian Togelius, January 26, 2018, Springer"
+  ],
+  "references": [
+    "Sherrod A. Game Graphic Programming. Cengage Learning; 2008.",
+    "McShaffry M. Game coding complete. Nelson Education; 2014",
+    "Akenine-Mo, T., Haines, E. and Hoffman, N., 2018. Real-time rendering",
+    "Fundamentals of Game Design, 3rd Edition, Ernest Adams, New Riders; 2013",
+    "Game Design Foundations, Second Edition, Roger E. Pedersen, Jones & Bartlett Learning; 2009"
+  ],
+  "evaluation": [
+    "CAT / Written Assignment / Quiz / FAT"
+  ]
+}

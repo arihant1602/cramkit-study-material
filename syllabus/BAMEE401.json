@@ -1,0 +1,76 @@
+{
+  "code": "BAMEE401",
+  "title": "Production and Operations Management",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Understand the principles and significance of production and operations management in industries.",
+    "Apply forecasting, scheduling, and resource planning techniques for efficient operations.",
+    "Implement effective stores management, inventory control, and material handling practices."
+  ],
+  "outcomes": [
+    "Understand roles and functions of production and operations management.",
+    "Apply forecasting techniques for effective planning and decisions.",
+    "Design facility layouts and schedules using planning tools.",
+    "Use JIT, MRP, MRP II, and ERP for efficient resource management.",
+    "Implement inventory control and materials handling for efficiency."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction of Production and Operations Management",
+      "hours": 8,
+      "topics": "Introduction: Overview of Production and Operations Management, Introduction, objectives, role and functions of Operations Management, Principles of Process planning and process design, Functions of Production Planning and Control, Production Cycle, Types of Production Systems - Job Shop, Assembly, Batch, Continuous and Project."
+    },
+    {
+      "n": 2,
+      "title": "Forecasting Techniques",
+      "hours": 8,
+      "topics": "Importance of Forecasting- Types of Forecasting - Objectives of Forecasting - Process/Steps in Forecasting - Advantages and Limitations - Factors Affecting Forecasting - Methods of Forecasting: Time-series analysis, regression models, simulation, Delphi method, and AI-based predictive analytics."
+    },
+    {
+      "n": 3,
+      "title": "Facility Management and Scheduling",
+      "hours": 10,
+      "topics": "Facilities Management: Choice of site for location, Definition and objectives of Plant Layout Scheduling: Aggregate planning, Master Production schedule (MPS), Scheduling in Job shop, Mass, Continuous and project type production, Concept of PERT & CPM, Introduction and Terminology of Line balancing."
+    },
+    {
+      "n": 4,
+      "title": "JIT MRP and ERP",
+      "hours": 8,
+      "topics": "Introduction to resource requirement planning, concept of Just-In-Time (JIT) for efficient supply management, overview of Material Requirement Planning (MRP) for inventory and procurement, inputs and outputs of MRP systems, Manufacturing Resource Planning (MRP II) integrating operations, finance, and human resources, and scope and applications of Enterprise Resource Planning (ERP)."
+    },
+    {
+      "n": 5,
+      "title": "Inventory Management",
+      "hours": 9,
+      "topics": "Organization and layout of stores, stock verification, classification, and maintaining safety stock for essential items. Inventory control applies techniques such as ABC, VED, and combined matrices for effective management. Materials handling involves planning and movement of supplies through various systems, with emphasis on safety, efficiency, and reliability."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Aswathappa K. and Sridhara Bhat, \"Production and Operations Management\", HPH, 3rd Edition, 2025",
+    "Mahadevan. B, \"Operations Management\", Pearson Education, 1st Edition, 2010",
+    "Paneer Selvam, \"Production and Operations Management\", New Age International, 7th Edition, 2012"
+  ],
+  "references": [
+    "Buffa E, \"Modern Production and Operations Management,\", John wiley, 3rd Edition, 2015",
+    "Chary SN, \"Production and Operations Management,\", McGraw Hill, 6th Edition, 2019",
+    "Rama Murty, \"Production and Operations Management\", New Age International, 2nd Edition, 2012"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Course Project, Case Study"
+  ]
+}

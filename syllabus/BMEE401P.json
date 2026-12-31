@@ -1,0 +1,66 @@
+{
+  "code": "BMEE401P",
+  "title": "Computer Integrated Manufacturing Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BMHA202L, BMHA202P / BMEE306L & BMEE306P",
+  "objectives": [
+    "To impart knowledge on CAM & CIM software for various engineering applications.",
+    "To develop proficiency in the application of CIM to the realistic engineering problems."
+  ],
+  "outcomes": [
+    "Develop CNC programs for various geometries using CAM and CIM software.",
+    "Evaluate and interpret flexible integrated digital factory systems."
+  ],
+  "experiments": [
+    {
+      "text": "Manual Programming for CNC Tuning / Milling Machine."
+    },
+    {
+      "text": "Offline verification of CNC program using CNC controller simulator."
+    },
+    {
+      "text": "CAD/CAM based Part Programming and operation of a 3 axis CNC Milling Machine."
+    },
+    {
+      "text": "Demonstrate automatic feature recognition using CAM software."
+    },
+    {
+      "text": "CNC tool path verification and optimization using digital manufacturing software."
+    },
+    {
+      "text": "Simulation to predict and optimize performance of CNC machining operations."
+    },
+    {
+      "text": "Demonstrate factory shop floor data collection methods."
+    },
+    {
+      "text": "Modeling and Simulation of CIM system using software."
+    },
+    {
+      "text": "Simulation on flexible manufacturing systems."
+    },
+    {
+      "text": "Virtual Reality simulation of digital manufacturing machinery and factory."
+    }
+  ],
+  "textbooks": [
+    "Xun Xu, Integrating Advanced Computer-Aided Design, Manufacturing, and Numerical Control: Principles and Implementations, 2015, IGI Global.",
+    "Hans Bernhard Kief, Helmut A. Roschiwal, Karsten Schwarz, The CNC Handbook: Digital Manufacturing and Automation from CNC to Industry 4.0, 2021, Industrial Press.",
+    "Lab Manual prepared by course faculty."
+  ],
+  "references": [
+    "Mikell P. Grover, Automation, Production Systems and Computer-Integrated Manufacturing, 2019, Pearson Education, New Delhi.",
+    "Radhakrishnan P, Computer Numerical Control Machines and Computer Aided Manufacture, 2018, New Age International (P) Ltd."
+  ],
+  "evaluation": [
+    "Continuous assessment, FAT, Oral examination"
+  ]
+}

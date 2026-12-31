@@ -1,0 +1,65 @@
+{
+  "code": "BMEE204P",
+  "title": "Fluid Mechanics and Machines Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To train students practically with the procedures for measuring the co-efficient of discharge of orifice, mouthpiece, notches, orifice meter and venturi meter.",
+    "To train the students to determine the friction factor and minor losses in pipe components.",
+    "To equip the students to perform experiments in hydraulic machines and analyse the results."
+  ],
+  "outcomes": [
+    "Perform experiments on various flow measuring devices to calibrate them.",
+    "Perform experiments to determine friction factor and minor losses in pipe components.",
+    "Conduct experiments on hydraulic machines to assess their performance."
+  ],
+  "experiments": [
+    {
+      "text": "Determination of coefficient of discharge of an orifice."
+    },
+    {
+      "text": "Determination of coefficient of discharge of a mouthpiece."
+    },
+    {
+      "text": "Determination of coefficient of discharge of a rectangular/ triangular notch."
+    },
+    {
+      "text": "Determination of coefficient of discharge of a venturi meter / orifice meter."
+    },
+    {
+      "text": "Estimation of friction factor of a pipe."
+    },
+    {
+      "text": "Estimation of minor losses in pipe fittings."
+    },
+    {
+      "text": "Verification of the Bernoulli Theorem."
+    },
+    {
+      "text": "Study and calibration of a pitot static tube."
+    },
+    {
+      "text": "To study the performance of a centrifugal pump."
+    },
+    {
+      "text": "Study the performance of a Pelton Turbine."
+    },
+    {
+      "text": "Determination of static pressure distribution around an air foil."
+    }
+  ],
+  "textbooks": [
+    "Som S K, Gautam Biswas, Chakraborty S, Introduction to Fluid Mechanics and Fluid Machines, 2017, McGraw Hill",
+    "Lab Manual prepared by course faculty"
+  ],
+  "evaluation": [
+    "Continuous assessment, FAT, Oral examination"
+  ]
+}

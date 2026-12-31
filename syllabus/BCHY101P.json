@@ -1,0 +1,57 @@
+{
+  "code": "BCHY101P",
+  "title": "Engineering Chemistry Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To apply theoretical knowledge gained in the theory course and get hands-on experience of the topics."
+  ],
+  "outcomes": [
+    "Understand the importance and hands-on experience on analysis of metal ions by means of experiments.",
+    "Get practical experience on synthesis and characterization of the organic molecules and nanomaterials in the laboratory.",
+    "Apply their knowledge in thermodynamic functions, kinetics and molecular geometries through the experiments."
+  ],
+  "experiments": [
+    {
+      "text": "Thermodynamics functions from EMF measurements : Zinc – Copper system"
+    },
+    {
+      "text": "Determination of reaction rate, order and molecularity of ethylacetate hydrolysis"
+    },
+    {
+      "text": "Colorimetric estimation of Ni** using conventional and smart phone digital-imaging methods"
+    },
+    {
+      "text": "Laboratory scale preparation of important drug intermediate - para aminophenol for the synthesis for acetaminophen"
+    },
+    {
+      "text": "Magnesium-sea water activated cell – Effect of salt concentration on voltage generation"
+    },
+    {
+      "text": "Analysis of iron in an alloy sample by potentiometry"
+    },
+    {
+      "text": "Preparation of tin oxide by sol- gel method and its characterization"
+    },
+    {
+      "text": "Size dependent colour variation of Cu,O nanoparticles by spectrophotometer"
+    },
+    {
+      "text": "Determination of hardness of water sample by complexometric titration before and after ion-exchange process"
+    },
+    {
+      "text": "Computational Optimization of molecular geometry using Avogadro software"
+    }
+  ],
+  "evaluation": [
+    "Mode of assessment: Continuous assessment / FAT / Oral examination and others"
+  ],
+  "scanned": true
+}

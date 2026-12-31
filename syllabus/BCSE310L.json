@@ -1,0 +1,83 @@
+{
+  "code": "BCSE310L",
+  "title": "IoT Architectures and Protocols",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To impart knowledge on the infrastructure, sensor technologies and networking technologies of Internet of Things.",
+    "To analyze, design and develop solutions for Internet of Things.",
+    "To explore the real-life aspects of Internet of Things."
+  ],
+  "outcomes": [
+    "Identify the hardware and software components, challenges of Internet of Things.",
+    "Assess different Internet of Things technologies and their applications.",
+    "Design basic circuits using sensors interfacing, data conversion process and shield libraries to interface with the real world.",
+    "Build and demonstrate the project successfully by sensor requirements, coding, emulating and testing."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "IoT Fundamentals",
+      "hours": 5,
+      "topics": "Definition and Characteristics of Internet of Things (IoT) - Challenges and Issues - Physical Design of IoT - Logical Design of IoT - IoT Functional Blocks."
+    },
+    {
+      "n": 2,
+      "title": "IoT Communication Architectures and Protocols",
+      "hours": 7,
+      "topics": "Control Units – Communication modules – Bluetooth – Zigbee – WiFi – GPS - IoT Protocols (IPv6, 6LoWPAN, RPL, CoAP) – MQTT - Wired Communication - Power Sources."
+    },
+    {
+      "n": 3,
+      "title": "Technologies Behind IoT",
+      "hours": 5,
+      "topics": "Four pillars of IoT paradigm: RFID, Wireless Sensor Networks, Supervisory Control and Data Acquisition (SCADA) - M2M - IoT Enabling Technologies: BigData Analytics, Cloud Computing, Embedded Systems."
+    },
+    {
+      "n": 4,
+      "title": "Programming the Microcontroller for IoT",
+      "hours": 5,
+      "topics": "Working principles of sensors – IoT deployment for Raspberry Pi /Arduino/Equivalent platform – Reading from Sensors, Communication: Connecting microcontroller with mobile devices - Communication through Bluetooth - WiFi and USB - Contiki OS - Cooja Simulator."
+    },
+    {
+      "n": 5,
+      "title": "Resource Management in IoT",
+      "hours": 5,
+      "topics": "Scalability: Network Configuration Protocol, Open vSwitch Database Management Protocol - Routing and Protocols: Collection Tree, LOADng."
+    },
+    {
+      "n": 6,
+      "title": "IoT to Web of Things",
+      "hours": 9,
+      "topics": "Scope of Web of Things (WoT) – IoT Data Management: Set up cloud environment, Cloud access from sensors, Data Analytics Platforms for IOT- Resource Identification: Richardson Maturity Model - REST API."
+    },
+    {
+      "n": 7,
+      "title": "Applications of IoT",
+      "hours": 7,
+      "topics": "Business models for IoT - Green energy buildings and infrastructure - Smart farming - Smart retailing and Smart fleet management"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Simone Cirani, Gianluigi Ferrari, Marco Picone, Luca Veltri. Internet of Things: Architectures, Protocols and Standards, 2019, 1st Edition, Wiley Publications, USA."
+  ],
+  "references": [
+    "Bahga, Arshdeep, and Vijay Madisetti. Internet of Things: A Hands-on Approach, 2014,1st Edition, Universities press, India.\nVlasios Tsiatsis, Jan Holler, Catherine Mulligan, Stamatis Karnourskos and David",
+    "Boyle. Internet of Things: Technologies and Applications for a New Age of Intelligence, 2018, 2nd Edition, Academic Press, USA."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz, FAT, Project"
+  ]
+}

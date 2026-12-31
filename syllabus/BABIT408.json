@@ -1,0 +1,75 @@
+{
+  "code": "BABIT408",
+  "title": "Genomics and Proteomics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Familiarize with the basics of genomics and proteomics and the approaches therein",
+    "Importance of these omics analysis in understanding the living systems",
+    "Provide hands-on experience in the generation / analysis of the genomics and proteomics data"
+  ],
+  "outcomes": [
+    "Understand the concept and application of genomics and proteomics",
+    "Analyze the methods involved in sequencing and annotation of genomes and proteins",
+    "Examine the techniques used in studying functions and interactions of macromolecules in biological systems",
+    "Enumerate methods for profiling and quantification of proteins",
+    "Apply appropriate bioinformatics tools for analyzing genomics and proteomics data"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Genomics and Proteomics",
+      "hours": 7,
+      "topics": "Genomics: Genome organization in prokaryotes and viruses; Organelle genome and nuclear genome in eukaryotes; Human genome project: achievements, application and limitations; Proteomics: Proteoforms and complexity in proteomics; Human Proteome project and outcome; application of proteomics; Experimental workflows in genomics and proteomic analysis; Role of Artificial Intelligence in genomics and proteomics"
+    },
+    {
+      "n": 2,
+      "title": "Gene Sequencing and Expression Profiling",
+      "hours": 9,
+      "topics": "Gene sequencing:Classical methods to next generation sequencing; Evolution and genomic changes; Horizontal and vertical gene transfer; Traditional methods for expression profiling : Quantitative real time PCR; Global analysis of RNA expression: Microarrays and RNA seq; Data analysis"
+    },
+    {
+      "n": 3,
+      "title": "Comparative and Functional Genomics",
+      "hours": 9,
+      "topics": "Methods to compare genomics of prokaryotes, eukaryotes and viruses; Tools and databases; Traditional methods for expression profiling; Techniques for functional analysis; Gene function studies using genome editing, Systematic gene knockout; Genome wide random mutagenesis; Determining gene function by sequence comparison; Domain fusion method for functional annotation; Impact of genomics on human health and disease"
+    },
+    {
+      "n": 4,
+      "title": "Protein Sequencing and Proteome Mining",
+      "hours": 9,
+      "topics": "Protein separation techniques and application of LC-MS in proteome mining, top-down and bottom-up approaches; Conventional and mass spectrometry based sequencing of proteins: application of tandem mass spectrometry; peptide mass finger printing, peptide fragmentation finger printing; Gel-based proteome analysis: types of two-dimensional gel electrophoresis, differential gel electrophoresis, diagonal gel electrophoresis"
+    },
+    {
+      "n": 5,
+      "title": "Quantitative Proteomics and Interactomics",
+      "hours": 9,
+      "topics": "Quantitative proteomics: basic approaches, isotope labelling and label-free approaches, ICAT, iTRAQ, SILAC; Analysis of post-translational modifications; Data acquisition: Use of immunohistochemistry and Western blotting. Interactomics : use of antigen and antibody microarrays, cell-free expression based protein microarrays; Nucleic acid programmable microarrays, analysis of interaction of proteins with small molecules and biomacromolecules (Protein, nucleic acid and carbohydrates)."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Lectures by Industry Experts"
+    }
+  ],
+  "textbooks": [
+    "Arthur M. Lesk, \"Introduction to genomics \", Oxford University Press, 3rd Edition, 2025",
+    "Sanjeeva Srivastava, \"From Proteins to Proteomics: Basic concepts, Techniques and Application \", CRC Press Taylor and Francis group, 1st Edition, 2022"
+  ],
+  "references": [
+    "David P Clark, Nanette J Pazdernik, Michelle R McGehee and Bethany A Redar, \"Biotechnology: The technological applications of Genetics and Genomics\", Academic Press, 3rd Edition, 2025",
+    "Zhipeng Tao , \"Activity-based proteomics: Methods and Protocols, Methods in Molecular Biology vol. 2921\", Humana Press, 1st Edition, 2025"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

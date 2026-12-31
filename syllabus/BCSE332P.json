@@ -1,0 +1,65 @@
+{
+  "code": "BCSE332P",
+  "title": "Deep Learning Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "Introduce major deep neural network frameworks and issues in basic neural networks.",
+    "To solve real world applications using Deep learning."
+  ],
+  "outcomes": [
+    "Understand the methods and terminologies involved in deep neural network, differentiate the learning methods used in Deep-nets.",
+    "Identify and apply suitable deep learning approaches for given application.",
+    "Design and develop custom Deep-nets for human intuitive applications.",
+    "Design of test procedures to assess the efficiency of the developed model.",
+    "Understand the need for Reinforcement learning in real – time problems."
+  ],
+  "experiments": [
+    {
+      "text": "Demonstration and implementation of Shallow architecture, using Python, Tensorflow and Keras.\nGoogle Colaboratory - Cloning GitHub repository, Upload Data, Importing Kaggle's dataset, Basic File operations Implementing Perceptron, Digit Classification : Neural network to classify MNIST dataset",
+      "hours": 10
+    },
+    {
+      "text": "Hyper parameter tuning and regularization practice - Multilayer Perceptron (BPN)\nMini-batch gradient descent,",
+      "hours": 4
+    },
+    {
+      "text": "Convolution Neural Network application using Tensorflow and Keras, Classification of MNIST Dataset using CNN Face recognition using CNN",
+      "hours": 4
+    },
+    {
+      "text": "Object detection using Transfer Learning of CNN architectures",
+      "hours": 2
+    },
+    {
+      "text": "Image denoising (Fashion dataset) using Auto Encoders Handling Color Image in Neural Network aka Stacked Auto Encoders (Denoising)",
+      "hours": 2
+    },
+    {
+      "text": "Text processing, Language Modeling using RNN",
+      "hours": 2
+    },
+    {
+      "text": "Transfer Learning models for classification problems",
+      "hours": 2
+    },
+    {
+      "text": "Sentiment Analysis using LSTM",
+      "hours": 2
+    },
+    {
+      "text": "Image generation using GAN",
+      "hours": 2
+    }
+  ],
+  "evaluation": [
+    "CAT / Mid-Term Lab/ FAT"
+  ]
+}

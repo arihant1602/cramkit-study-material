@@ -1,0 +1,77 @@
+{
+  "code": "BAHUM108",
+  "title": "Public Policy and Administration",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce the students to the various aspects of Public Administration and Public Policy",
+    "To impart knowledge on administrative machinery in India and its contribution to public policy.",
+    "To study the various State and Central level programmes related to social and economic issues in India"
+  ],
+  "outcomes": [
+    "Familiarize with the conceptual aspects and theoretical frameworks of public administration",
+    "Describe the principles of public organisation and management",
+    "Acquire knowledge about the public finance management and budgeting system in India.",
+    "Acquire knowledge on the personnel administration system in, including the recruitment and service condition of central and state civil service cadres.",
+    "Demonstrate public policy making, implementation and evaluation",
+    "Appreciate various legal and welfare policies framed by the different governments."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Background of Public Administration",
+      "hours": 8,
+      "topics": "Meaning, nature and scope of public administration, Private and public administration, Evolution of public administration, New public administration"
+    },
+    {
+      "n": 2,
+      "title": "Basic Concepts and Principles",
+      "hours": 9,
+      "topics": "Hierarchy, Unity of Command, Span of Control- Delegation, Supervision, Co-ordination. Line, Staff and Auxiliary Agencies"
+    },
+    {
+      "n": 3,
+      "title": "Theories of Public Administration",
+      "hours": 8,
+      "topics": "Scientific theory, Classical theory, Bureaucratic theory, Human relations theory."
+    },
+    {
+      "n": 4,
+      "title": "Personnel and Financial Administration in India",
+      "hours": 9,
+      "topics": "Role of civil services: Recruitment, Training and Promotion- Role of All India Services in Indian administrative setup- The Budget and its process-formulation and implementation of budget in India."
+    },
+    {
+      "n": 5,
+      "title": "Public Policy The Process in India",
+      "hours": 9,
+      "topics": "Meaning, nature and significance of Public Policy- Evolution of Public Policy and Policy Sciences- Public Policy and Public Administration :policy of India through ages till current time - Formulation, Implementation of public policy in India - Case studies of flagship programmes -challenges of Policy implementation"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest Lectures and Expert Talks"
+    }
+  ],
+  "textbooks": [
+    "Bidyut Chakrabarty, Prakash Chand Kandpal , \"Public Administration\", Routledge, 1st Edition, 2024",
+    "B.L.Fadia and Kuldeep Fadia, \"Public Administration in India\", Sahitya Bhavan, 13th Edition, 2024",
+    "Rumki Basu, \"Public Administration: Concepts and Theories\", Sterling Publications, 5th Edition, 2019"
+  ],
+  "references": [
+    "Raymond W Cox III, Susan Buck, Betty Morgan (2015), Public Administration in Theory and Practice, Routledge, New York, \"Public Administration in Theory and Practice\", Routledge, 2nd Edition, 2015",
+    "Christoph Knill, JaleTosun , \"Public Policy: A New Introduction\", Sage Publications, 2nd Edition, 2020",
+    "Bidyut Chakrabarty, Prakash Chand , \"Public Policy: Concept, Theory and Practice \", Sage Publications, 1st Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

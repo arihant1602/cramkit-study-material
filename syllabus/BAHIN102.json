@@ -1,0 +1,137 @@
+{
+  "code": "BAHIN102",
+  "title": "Prayojanmulak Hindi",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "objectives": [
+    "Imperative to be proficient in both native and foreign languages.",
+    "Equipping students with vital communication skills to succeed in the highly competitive international arena.",
+    "The proposed course offers in-depth, practical exposure to the usage of Hindi in the professional sphere,"
+  ],
+  "outcomes": [
+    "Understand the language, usage and style,",
+    "Comprehend different forms and techniques of Functional Hindi",
+    "Acquainted with the newly emerged functional forms of Hindi- commercial, Administration, Banking, Insurance etc.",
+    "Acquire proficiency in communication and official language Hindi."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Hindi Bhasha Prayog kee Dhristi se Vividh Roop",
+      "hours": 5,
+      "topics": "Rashtra Bhasha - Rajbhasha - Sampark Bhasha - Rachnatmak Bhasha evam sanchar Bhasha - Bhoomandalikaran aur suchana kranti ka hindi par prabhav."
+    },
+    {
+      "n": 2,
+      "title": "Prayojanmulak Hindi samanya parichay",
+      "hours": 5,
+      "topics": "Prayojanmulak Hindi Samanya parichay - Visheshataayem - Aavashyakta evam upayogita - prayojanmulak hindi aur Sahitiyak Hindi mein samya - vaishmya - samsyayem aur samaadhan- seemayem aur sambhavanayem"
+    },
+    {
+      "n": 3,
+      "title": "Prayojanmulak Hindi karyakshetra ka parichay",
+      "hours": 5,
+      "topics": "Rajbhasha ke roop mein Hindi - vidhi kshetra mein Hindi - vyavasayik Hindi - Bank, Bhima, Vanijya aur vyapar - taknikee Hindi - vigyan suchana evam prodhogikee mein Hindi - Film samiksha kee Hindi - Fashion Jagat kee Hindi."
+    },
+    {
+      "n": 4,
+      "title": "Anuvaad Siddhant aur prayog",
+      "hours": 5,
+      "topics": "Anuvaad arth evam paribhasha - swaroop- mahattva- Anuvaad ke kshetra - Anuvaad ke prakar- Anuvaad kee samsyayem - Anuvaadak ke gun."
+    },
+    {
+      "n": 5,
+      "title": "Computer aur Hindi",
+      "hours": 2,
+      "topics": "Computer mein Hindi ka anuprayog - Hindi aur internet ka vikas - Hindi ke pramukh software- fonts- Machine anuvaad- sambhanayem aur seemayem - new media aur hindi Bhasha."
+    },
+    {
+      "n": 6,
+      "title": "Vigyapan aur Hindi",
+      "hours": 2,
+      "topics": "Paribhasha - Uddeshya - Vigyapan ke prakar - Vartaman yug mein vigyapan ka mahattva - Vigyapan kee Bhasha - Vigyapan aur Hindi"
+    },
+    {
+      "n": 7,
+      "title": "Paaribhashik Shabdawali",
+      "hours": 4,
+      "topics": "Arth evam swaroop - Paribhasha - saamanya Shabd tatha Paaribhashik shabdom mein antar- nirmaan prakriya - shabdawali ayog- aavishyakata evam mahattva - vikas - upyogita - apekshit gun - samasyayem - Adhunik yug mein paaribhashik shabdwali ka mahatva aur bhoomika"
+    },
+    {
+      "n": 8,
+      "title": "Guest Lecture",
+      "hours": 2,
+      "topics": "Guest lecture"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Vigyapan Nirman, Abhyas - vargikrit evam sajavati vigyapan, sansthanik Vigyapan",
+      "hours": 4
+    },
+    {
+      "text": "Anuvaad Samajik, Vaigyanik, Takneeke",
+      "hours": 3
+    },
+    {
+      "text": "Anuvaad - Vyigyanik",
+      "hours": 2
+    },
+    {
+      "text": "Anuvaad - Takneekee",
+      "hours": 3
+    },
+    {
+      "text": "Vibhinn Kshetraom kee paaribhashik shabdawali - vigyapan, Prashashanik, Karyalayom ke naam, padnaam, Prashasanik Vakyamsh",
+      "hours": 3
+    },
+    {
+      "text": "anuvaad",
+      "hours": 2
+    },
+    {
+      "text": "Prashashanik Shbdawali",
+      "hours": 2
+    },
+    {
+      "text": "Paribhashik Shabdawali - Karyalayom ke naam",
+      "hours": 2
+    },
+    {
+      "text": "Shabdawali - Padnaam.",
+      "hours": 2
+    },
+    {
+      "text": "Prashasanik Vyakyamsh,",
+      "hours": 2
+    },
+    {
+      "text": "Anuvaad",
+      "hours": 3
+    },
+    {
+      "text": "Anuvaad",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Anirudh Pathak , \"Prayojanmulak Hindi \", Arjun Publication, 1st Edition, 2020"
+  ],
+  "references": [
+    "Dr. S. A. Manjunath , \"Prayojanmulak Hindi\", Notion Press, 1st Edition, 2022",
+    "Dr. Deepak Vishwaasrao Paateel , \"Prayojanmulak Hindi \", Atharva Publications, 1st Edition, 2024",
+    "Dr. Asha Mohan & Dr. Jagdeesh Sharma, \"Prayojanmulak Hindi \", Sahitya Sarovar, 10th Edition, 2017",
+    "Vinod Godare, \"Prayojanmulak Hindi \", Vani Publication, 1st Edition, 2016"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar"
+  ]
+}

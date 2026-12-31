@@ -1,0 +1,86 @@
+{
+  "code": "BITE408L",
+  "title": "Network Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BITE305L, BITE305P",
+  "objectives": [
+    "To introduce network management models and design issues",
+    "To provide sound understanding of network management functions",
+    "To facilitate a mastery of network management protocols and standards"
+  ],
+  "outcomes": [
+    "Comprehend the network management architecture and organization",
+    "Analyze principles of network management models and standards",
+    "Investigate and manage the networked systems using SNMP protocols",
+    "Design a component to monitor remote networks",
+    "Apply network management tools for various applications"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Network Management Overview",
+      "hours": 4,
+      "topics": "Goals, Organization and functions – Network Management Architecture and Organization - Current Status and Future of Network management."
+    },
+    {
+      "n": 2,
+      "title": "Standards, Models and Language",
+      "hours": 8,
+      "topics": "Network management standards - Network management Models - Organization, Information, Communication and Functional Models."
+    },
+    {
+      "n": 3,
+      "title": "SNMPV1",
+      "hours": 8,
+      "topics": "SNMP Model - Organization Model - System Overview - Information Model - Communication and Functional Models."
+    },
+    {
+      "n": 4,
+      "title": "SNMPv2",
+      "hours": 6,
+      "topics": "Major changes in SNMPv2 - System architecture - Structure of Management Information – MIB – SNMPV?2 protocol."
+    },
+    {
+      "n": 5,
+      "title": "SNMPv3",
+      "hours": 6,
+      "topics": "Key features – Architecture – Applications – MIB – Security – User-based Security Model -Access Control."
+    },
+    {
+      "n": 6,
+      "title": "Remote Network Monitoring",
+      "hours": 5,
+      "topics": "Remote Monitoring - RMON SMI and MIB – RMON1 - A Case Study on Internet Traffic."
+    },
+    {
+      "n": 7,
+      "title": "Network Management Tools and Applications",
+      "hours": 6,
+      "topics": "System utilities for Management – Measurement of Network Statistics – Network Management Applications."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Mani Subramanian, Timothy A Gonsalves, N Usha Rani, \"Network Management Principles and Practices”, Addison Wesley New York, 2nd edition, 2012."
+  ],
+  "references": [
+    "William Stallings, \"SNMP, SNMPv2, SNMPv3, and RMON 1 and 2\", Pearson Education, 2012",
+    "Verma, Dinesh Chandra, \"Principles of Computer Systems and Network Management”, Springer US, 2009"
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ],
+  "scanned": true
+}

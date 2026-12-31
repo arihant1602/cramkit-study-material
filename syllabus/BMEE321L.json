@@ -1,0 +1,87 @@
+{
+  "code": "BMEE321L",
+  "title": "Composite Materials",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE202L, BMEE202P",
+  "objectives": [
+    "Provide students a basic understanding and uses of composite materials, develop skill to understand different composites manufacturing methods.",
+    "To enable the students to find physical and mechanical properties of composites using micromechanics and experimental methods.",
+    "Illuminate the knowledge and skills to design the composite laminate subjected to different in-plane loading conditions by applying the mechanics and failure theories of the composite materials."
+  ],
+  "outcomes": [
+    "Analyse the various fabrication techniques and select suitable method for given application.",
+    "Evaluate material properties of composite material using micromechanics.",
+    "Calculate displacement, strain and stresses in composite laminates.",
+    "Propose the construction of laminate for given loading conditions.",
+    "Examine the failure of laminate using different failure theories.",
+    "Evaluate experimentally the material properties of the composite laminates."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 5,
+      "topics": "Definition, Classification of Composites, Applications of Composites Reinforcing Fibers: Synthetic fiber, Natural Fibers; Matrix Materials: Polymers such as Thermosetting and Thermoplastic Polymers, Metals and ceramics.\nFabrication of PMC’s, MMC’s C/C and CMC’s Composites."
+    },
+    {
+      "n": 2,
+      "title": "Micromechanics of Unidirectional Composites",
+      "hours": 6,
+      "topics": "Introduction, Micromechanical Analysis of a Lamina-Volume and Weight Fractions and void content Prediction of Elastic constants using Micromechanics, Ultimate Strengths of a Unidirectional Lamina, Coefficients of thermal and Moisture expansion."
+    },
+    {
+      "n": 3,
+      "title": "Macro mechanical Analysis of Lamina",
+      "hours": 8,
+      "topics": "Introduction, Stress–Strain Relations for Orthotropic Materials, Transversely Isotropic Material, Isotropic Material, Transformation of Engineering Constants, Hooke’s Law and Stiffness and Compliance Matrices: General Anisotropic Material, Transformation of Stress and Strain, Orthotropic Material under Plane Stress Compliance Tensor and Compliance Matrix, Relations between Engineering Constants and Elements of Stiffness and Compliance Matrices, Transformation of Stiffness and Compliance Matrices."
+    },
+    {
+      "n": 4,
+      "title": "Analysis of Laminated Composites",
+      "hours": 8,
+      "topics": "Classical Lamination Theory (CLT): Introduction, Laminate Displacements and Strains, Laminate Stresses, Resultant Forces and Moments, Laminate Constitutive Relations, Laminate Description System Design, Construction and Properties of Laminates: Symmetric Laminates Unidirectional, Cross-Ply, and Angle-Ply Laminates Quasi-Isotropic Laminates"
+    },
+    {
+      "n": 5,
+      "title": "Theories of Failures",
+      "hours": 6,
+      "topics": "Strengths of an Orthotropic Lamina, Failure of Laminates, Maximum-Stress Theory, Maximum-Strain Theory, Maximum-Work Theory, Tsai-Hill’s Failure Criterion for Composites. Tensor Polynomial (Tsai-Wu) Failure criterion. Initial Failure Laminate Analysis after Initial Failure, Hygrothermal Stresses in Laminates"
+    },
+    {
+      "n": 6,
+      "title": "Experimental Characterization of Composites",
+      "hours": 4,
+      "topics": "Introduction, Measurement of Physical Properties, Density, Constituent Weight and Volume Fractions, Void Volume Fraction, Thermal Expansion Coefficients, Moisture Absorption and Diffusivity Moisture Expansion Coefficients"
+    },
+    {
+      "n": 7,
+      "title": "Mechanical Properties and Damage assessment of composites",
+      "hours": 6,
+      "topics": "Properties in Tension, Properties in Compression, In-Plane Shear Properties, Flexural Properties, Interlaminar Shear Strength and Fracture Toughness, In-Plane Fracture Toughness Tests, Dynamic properties, Impact Tests, Tests for Aerospace Applications, Damage Identification Using Non-destructive Evaluation Techniques, Ultrasonics Acoustic Emission X-Radiography Thermography Laser Shearography"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Autar K. Kaw, Mechanics of Composite Materials, 2006, 2nd Edition, Taylor & Francis"
+  ],
+  "references": [
+    "Robert Millard Jones Mechanics of Composite Materials 2nd Edition CRC Press.",
+    "Jack R. Vinson, Robert L. Sierakowski The behavior of structures composed of composite materials, 2006, Springer, Dordrecht",
+    "M. W. Hyer, Scott R. White Stress Analysis of Fiber-reinforced Composite Materials, 2009 DEStech Publications."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "code": "BACSE302",
+  "title": "Machine Learning and Optimization",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce core paradigms and theoretical principles of machine learning.",
+    "To develop the skills to design, implement and evaluate machine learning models for data driven applications.",
+    "To build expertise to optimize and fine-tune machine learning systems for efficiency and generalization."
+  ],
+  "outcomes": [
+    "Understand and apply various learning paradigms and principles to evaluate and design machine learning models.",
+    "Implement supervised learning models for real-world applications and evaluate their performance using suitable metrics.",
+    "Analyze unknown data patterns using appropriate clustering techniques.",
+    "Apply ensemble learning techniques by combining base learners to address real-time problems effectively.",
+    "Optimize machine learning models through hyperparameter tuning and performance improvement methods."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 7,
+      "topics": "Introduction - Learning Paradigms - Information Theoretic Learning - Version Spaces - Finite and Infinite Hypothesis Spaces - PAC Learning - VC Dimension - Inductive Bias - Occam's Razor - Empirical Risk Minimization - Structural Risk Minimization."
+    },
+    {
+      "n": 2,
+      "title": "Supervised Learning",
+      "hours": 12,
+      "topics": "Regression - Linear, Multiple Linear - Model Calibration and Uncertainty Estimation - Classification - Logistic Regression, KNN, Naive Bayes, Decision Tree - ID3, CART - Neural Network - Multi-Layer Perceptron - Gradient-Based Methods - Stochastic Gradient Descent, Momentum, Nesterov, Adam, RMSProp - Support Vector Machine(SVM) - Linear and Nonlinear - Loss Functions and Regularization - LASSO, RIDGE, Elastic Net, Huber - Evaluation Metrics."
+    },
+    {
+      "n": 3,
+      "title": "Unsupervised Learning",
+      "hours": 11,
+      "topics": "Clustering - Partitional - K-Means, K-Mode - Hierarchical - AGNES, DIANA - Density- Based - DBSCAN - Model-Based - Expectation Maximization, Gaussian Mixture Models, Self-Organizing Map - Principal Component Analysis (PCA) - Contrastive Self-Supervised Learning - SimCLR, BYOL, Manifold Learning and Spectral Clustering - Evaluation Metrics- Silhouette, Dunn, Davies, Bouldin."
+    },
+    {
+      "n": 4,
+      "title": "Ensemble Learning",
+      "hours": 5,
+      "topics": "Ensemble Learning - Bagging - Random Forests - Boosting- AdaBoost, XGBoost, LightGBM - Calibration and Confidence Estimation in Large Models - Expected Calibration Error and Maximum Calibration Error - Bias and Variance Trade-off."
+    },
+    {
+      "n": 5,
+      "title": "Hyperparameter Tuning and Optimization",
+      "hours": 8,
+      "topics": "Convex and Non-Convex Optimization - Optimality Conditions - Unconstrained and Constrained Optimization - Optimization Variants - Trust Region Methods - Stochastic Approximation - Mini-batch Stability - Hyperparameter Tuning - Grid Search, Random Search, Bayesian Optimization."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "High-precision and reliable wind speed forecasting remains a major challenge for meteorologists. Severe winds caused by convective storms can result in significant damage. Convective events such as thunderstorms, tornadoes, and large hail are natural hazards that can disrupt daily life, especially over complex terrain that favors convection.\nTask: Develop a predictive model for the meteorological department to forecast wind speed and reduce potential damage.\nDataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "Unwanted spam messages are a nuisance and pose privacy and security risks. A company wants to automatically classify incoming messages as spam or ham (not spam). Task: Build a classification model using Naive Bayes (MultinomialNB, GaussianNB, and BernoulliNB) to detect spam messages. Compare its performance with other baseline models.\nDataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "The Human Resources department of a mid-sized company is facing a high employee attrition rate, leading to increased recruitment and training costs, loss of institutional knowledge, and decreased morale.\nTask: Apply a Decision Tree Classifier to identify employees likely to leave the company.\nDataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "Customer reviews provide valuable insights that help improve product quality, boost sales, and increase profit. Task: Apply a Support Vector Machine (SVM) to determine whether the review given is positive or negative. Dataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "A company collects data about employees' years of experience and annual salary (in ₹). The HR department wants to predict the salary of a new employee based on his/her experience.\nTask: Build a Support Vector Regressor (SVR) model and optimize its performance. Compare the model's performance using R², MSE, and RMSE metrics.\nDataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "A retail company aims to segment its customers to design targeted marketing strategies. The dataset includes customer attributes such as age, annual income, and spending score. Task: Apply the K-Nearest Neighbors (KNN) algorithm to classify customers into distinct groups using appropriate distance metrics (e.g., Euclidean distance).\nDataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "Detecting fraudulent financial transactions is crucial for preventing financial losses from disputes and chargebacks. Task: Develop an automated system using Logistic Regression to detect fraudulent transactions.\nDataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "The house price dataset includes multiple numerical and categorical features that may be correlated or skewed, leading to overfitting with standard linear regression. Task: Preprocess the data, implement regularized regression models, tune hyperparameters, and apply k-fold cross-validation to evaluate performance. Analyze how regularization controls model complexity and interpret coefficients to identify key price factors.\nDataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "A healthcare organization wants to detect patients at risk of a rare heart disease based on medical records. Since only a small percentage of patients are diagnosed, the dataset is highly imbalanced.\nTask: Apply suitable class imbalance techniques to accurately identify high-risk patients while minimizing false negatives. Dataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "An international airline wants to accurately predict future sales and demand of its tickets in order to increase the booking price and gain profit.\nTask: Apply time series analysis techniques to model and predict sales trends over time.\nDataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "Utility companies need to forecast energy consumption to provide reliable services and plan dynamic pricing strategies. Task: Apply a Hierarchical Clustering algorithm to group households or businesses based on their electricity consumption patterns (e.g., hourly/daily usage).\nDataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "A retail store wants to gain insights into its customers by grouping them based on various characteristics such as geography, demography, purchasing behavior, and lifestyle. Task: Apply the K-Means clustering algorithm for customer segmentation.\nDataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "The Modified National Institute of Standards and Technology (MNIST) dataset contains images of handwritten digits. Task: Reduce the dimensionality of the dataset using PCA and t-SNE and analyze their effectiveness for digit recognition. Dataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "A wine manufacturing company wants to predict wine quality based on its physicochemical properties such as acidity, sugar content, pH level, sulphates, etc.\nTask: Apply ensemble learning techniques to accurately predict wine quality and identify key factors influencing it. Dataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    },
+    {
+      "text": "A Courier Company handles daily delivery requests from a central depot to various locations. Currently, routes are assigned manually.\nTask: Apply machine learning optimization techniques to determine the shortest and most efficient delivery routes to minimize time and fuel consumption.\nDataset can be obtained from Kaggle or UCI like public repository.",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Ethem Alpaydin, \"Introduction to Machine Learning\", MIT Press, 4th Edition, 2020",
+    "Aurélien Géron , \"Hands-On Machine Learning with Scikit - Learn, Keras, and TensorFlow\", O Reilly Media, 3rd Edition, 2023",
+    "Singiresu S. Rao, \"Engineering Optimization: Theory and Practice\", John Wiley and Sons, 4th Edition, 2020"
+  ],
+  "references": [
+    "Tom M. Mitchell, \"Machine Learning\", McGraw Hill, 3rd Edition, 1997",
+    "Jiawei Han, Jian Pei, and Hanghang Tong, \"Data Mining: Concepts and Techniques \", Morgan Kaufmann, 4th Edition, 2022",
+    "Amir Beck. , \"First-Order Methods in Optimization\", MOS SIAM Series on Optimization , 2nd Edition, 2023"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentation, Course Project"
+  ]
+}

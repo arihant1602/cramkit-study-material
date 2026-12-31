@@ -1,0 +1,109 @@
+{
+  "code": "BAFRE201",
+  "title": "French for Engineers: Language and Communication Lab",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "prerequisite": "BAFRE101/BFRE101L",
+  "objectives": [
+    "To recall and recognize frequently used vocabulary, expressions, and grammatical structures in French.",
+    "To comprehend spoken and written French in familiar contexts, such as conversations, directions and short texts.",
+    "To identify and differentiate between various tenses, sentence structures and formal/informal language use."
+  ],
+  "outcomes": [
+    "To understand the nuances of French discourse",
+    "To acquire and demonstrate complicated tasks such as elaborating, complaining and apologizing.",
+    "To describe the ideas, opinions and concepts in French.",
+    "To analyze and explain it in a multi-cultural context."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Revision linguistique",
+      "hours": 3,
+      "topics": "Grammaire : La révision des bases de la grammaire.\nLexique : Les salutations, La présentation de soi et de l’autrui, l’application de la conjugaison des verbes, l’heure et les temps, la construction des phrases\nSavoirs interculturels : Faire des contacts, Les échanges d’informations culturelles"
+    },
+    {
+      "n": 2,
+      "title": "L espace public",
+      "hours": 3,
+      "topics": "Grammaire: Les pronoms indéfinis, Les pronoms démonstratifs, Les pronoms compléments objets directs/ indirects, La formation du future simple, Le passé composé. Lexique : Les voyages, les transports, La nourriture, etc., Les lieux de la ville. Savoirs interculturels : Réserver les billets pour le voyage, réserver les chambres dans un hôtel, Demander des informations sur les lieux d’une ville, indiquer la direction à un étranger."
+    },
+    {
+      "n": 3,
+      "title": "C est la fete",
+      "hours": 5,
+      "topics": "Grammaire: Conditionnel, Subjonctif, Impératif, La négation de l’impératif, Les fêtes indiennes et françaises, Les goûts.\nLexique: Les fêtes : événements sportifs, spectacles, activités, grands festivals, Les cadeaux, Les préférences, Les intérêts\nSavoirs interculturels : Parler de ses goûts, raconter les vacances, construire des phrases complexes, Raconter les souvenirs de l’enfance, Parler des traditions de son pays d’origine."
+    },
+    {
+      "n": 4,
+      "title": "A la mode",
+      "hours": 5,
+      "topics": "Grammaire: les adjectifs qualificatifs, comparatifs, superlatifs\nLexique: dresser le portrait physique et émotionnel d’une personne, faire des appréciations, faire des achats, demander et indiquer des prix et des tailles, parler de la santé, donner des explications, Les mots interrogatifs.\nSavoirs interculturels: la mode en France, le système de santé en France"
+    },
+    {
+      "n": 5,
+      "title": "Les sorties",
+      "hours": 4,
+      "topics": "Grammaire: proposer/accepter/refuser une sortie, parler de ses activités, commander au restaurant, parler de son logement.\nLexique: les adverbes de fréquence, le futur proche, l’article partitif, les formules de politesse.\nSavoirs interculturels: la gastronomie francophone, la fête de la Chandeleur"
+    },
+    {
+      "n": 6,
+      "title": "Carnet de voyage",
+      "hours": 4,
+      "topics": "Grammaire: le passé récent (venir de), discours direct/indirect Lexique: réserver un logement, écrire une carte postale de ses vacances, exprimer une opinion\nSavoirs interculturels: la France d’Outre-Mer"
+    },
+    {
+      "n": 7,
+      "title": "Le monde professionnel",
+      "hours": 4,
+      "topics": "Grammaire: les verbes modaux (devoir/savoir/pouvoir/vouloir)\nLexique: rédiger un courriel, faire son CV, postuler à une petite annonce, exprimer son savoir-faire.\nSavoirs interculturels: le monde du travail en France et les échanges professionnels"
+    },
+    {
+      "n": 8,
+      "title": "Echanges interculturels",
+      "hours": 2,
+      "topics": "Rencontre avec des experts, échanges interculturels et colloques."
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Ressources Audio: Coffee Break French, Linguistica 360, News in Slow French.",
+      "hours": 3
+    },
+    {
+      "text": "Sites Internet: Duolingo, TV5 Monde Langue Française, FrenchPod101, BBC French, LingQ, Le Point du FLE.",
+      "hours": 3
+    },
+    {
+      "text": "Chaînes YouTube: Apprendre le français avec Alexa: Leçons interactives et engageantes pour les apprenants intermediaires, Français Authentique: Vidéos pour pratiquer l’écoute avec du français authentique, EdX Français : Cours vidéo gratuits des universités, avec exercices interactifs et contenus d’écoute.",
+      "hours": 3
+    },
+    {
+      "text": "Outils interactifs- Forvo: Prononciation des mots et phrases par des locuteurs natifs pour s’exercer à l’oral.",
+      "hours": 3
+    },
+    {
+      "text": "Quizlet en français: Créez des cartes mémoire interactives avec des enregistrements audio pour apprendre le vocabulaire.",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Clémence FAFA, \"Edito A2 Méthode de Français\", Didier Paris, 1st Edition, 2022",
+    "L. GUIACHINO & C. BARACCO, \"Nouvelle Génération A2, Méthode de français\", Didier Paris, 1st Edition, 2020"
+  ],
+  "references": [
+    "Clémence FAFA, \"Edito A2, Le cahier d’exercices\", Didier Paris, 1st Edition, 2022",
+    "L. GUIACHINO & C. BARACCO, \"Nouvelle Génération A2, Le cahier d’activités\", Didier Paris, 1st Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Group Discussion, Presentaion"
+  ]
+}

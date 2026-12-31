@@ -1,0 +1,123 @@
+{
+  "code": "BACSE320",
+  "title": "Penetration Testing and Vulnerability Assessment",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To gain a comprehensive understanding of security frameworks, recognize security incidents, and explore effective strategies to mitigate common vulnerabilities.",
+    "To analyse security weaknesses in networks, systems, and software applications.",
+    "To apply cyber kill chain concepts to analyse attack patterns and strengthen defence mechanisms."
+  ],
+  "outcomes": [
+    "Identify and assess security vulnerabilities in applications, websites, networks, systems, protocols, and configurations using both manual and automated techniques.",
+    "Execute and analyse exploits on targeted operating systems and services to evaluate potential security risks.",
+    "Demonstrate a thorough understanding of legal, ethical, and professional responsibilities in vulnerability assessment and penetration testing.",
+    "Perform comprehensive penetration tests on designated targets, document findings in detailed reports, and evaluate security threats within computer networks.",
+    "Apply acquired knowledge and hands-on skills to detect vulnerabilities, mitigate security risks, and enhance overall cybersecurity defences."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Essential of Pen Testing",
+      "hours": 8,
+      "topics": "Penetration Methodology - Pentest Types - Vulnerabilty Scanning - Vulnerabilty Assessments - Mobile Penetration Testing – Cloud Penetration Testing – Pentest Target and Specializations - CIA Triad - Security Controls - Access Controls - Incident Responses – Malware – Advanced Persistent Threats – Cyber Kill Chain – Air-gapped Machines – Dark Web."
+    },
+    {
+      "n": 2,
+      "title": "Network Intrusion Testing",
+      "hours": 10,
+      "topics": "Network Penetration Testing - Pre Connection Attacks – Packet Sniffing – Target Packet Sniffing –De-authentication Attacks - Fake Access Point - Gaining Access – Web Cracking – WPS Cracking – Handshake Theory - Wordlist Cracking - Fake authentication Attack – Securing Network from Attacks."
+    },
+    {
+      "n": 3,
+      "title": "Web Attacks",
+      "hours": 9,
+      "topics": "Post connection Attacks – Man-in-the-Middle Attacks – ARP Spoofing – Bypassing HTTPS – Session Hijacking – DNS Spoofing – Keylogger – Code Injection- Detecting ARP Poisoning – Suspicious Behaviour."
+    },
+    {
+      "n": 4,
+      "title": "Securing Web Applications",
+      "hours": 8,
+      "topics": "Secure Application Architecture - Defensive Software Architecture- Vulnerability Analysis and Management - Secure Credentials - Hash Credentials - Secure-Coding Anti-Patterns - Security Automation: static and dynamic analysis - Vulnerability Regression Testing - Bug Bounty Programs."
+    },
+    {
+      "n": 5,
+      "title": "Vulnerability Management and Hacking Prevention",
+      "hours": 8,
+      "topics": "Common Vulnerability Scoring System - Defending Against Attacks - XSS -CSRF - XXE - Injection - DOS - Securing Third Party Dependencies."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Set up Kali Linux in a virtual machine, configure DNS, and gather information about local networks.",
+      "hours": 2
+    },
+    {
+      "text": "Find open ports and check firewall rules.",
+      "hours": 2
+    },
+    {
+      "text": "Prevent Cross-Site Scripting attacks.",
+      "hours": 2
+    },
+    {
+      "text": "Test and analyze SQL injection attacks.",
+      "hours": 2
+    },
+    {
+      "text": "File Upload, Code Execution, and File Inclusion Vulnerabilities.",
+      "hours": 2
+    },
+    {
+      "text": "Attack and Detect Trojans with Browser Exploitation Framework.",
+      "hours": 4
+    },
+    {
+      "text": "Client-side attacks using Social Engineering and TDM Email Spoofing.",
+      "hours": 4
+    },
+    {
+      "text": "Experiments on Metasploit Framework.",
+      "hours": 2
+    },
+    {
+      "text": "Test and improve passwords using guessing and strengthening tools, then compare difficulty levels.",
+      "hours": 2
+    },
+    {
+      "text": "API Penetration test – Installing API in server.",
+      "hours": 2
+    },
+    {
+      "text": "Server side request forgery.",
+      "hours": 2
+    },
+    {
+      "text": "OWASP ZAP attack proxy – Penetration testing tool.",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Andrew Hoffman, \"Web Application Security- Exploitation and Countermeasures for Modern Web Applications\", O Reilly, 1st Edition, 2020"
+  ],
+  "references": [
+    "Phillip L. Wylie, Kim Crawley, \"The Pentester BluePrint: Starting a Career as an Ethical Hacker\", Wiley, 1st Edition, 2021",
+    "Sabih, Zaid, \"Learn Ethical Hacking from Scratch: Your stepping stone to penetration testing\", Packt Publishing Ltd, 1st Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Seminar, Group Discussion, Presentation"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "code": "BAITE304",
+  "title": "Data Analytics for Internet of Things",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Comprehend the fundamental concepts of data analytics in the context of Internet of Things",
+    "Develop skills in using data analytics platforms and frameworks for Internet of Things based solutions",
+    "Familiarize practical use cases where analytics enhances Internet of Things system performance and decision-making"
+  ],
+  "outcomes": [
+    "Explore the Internet of Things architectural layers and technology stack",
+    "Implement storage systems and querying techniques for analyzing Internet of Things data",
+    "Apply analytical algorithms to extract insights from Internet of Things data",
+    "Employ graph data analytics techniques for Internet of Things data",
+    "Integrate Artificial intelligence with Internet of Things for smart, efficient, and privacy-aware application"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Internet of Things Technology Stack",
+      "hours": 8,
+      "topics": "Sensing Technologies – IoT architectural and Wireless Support - Communication Protocols in IoT- MQTT, CoAP, HTTP LoRa, BLE- Cloud-Centric IoT Applications - Sensing through Smart Phones - IoT Contexts for Cognitive Services- Augmented and Virtual Reality Applications."
+    },
+    {
+      "n": 2,
+      "title": "Storing and Querying Internet of Things Data",
+      "hours": 9,
+      "topics": "Storage Systems – HDFS, HBase – Real-Time Streaming –Flink, Kafka, Spark– Querying on Big Data –Hive, Impala, Drill, Athena - Graph Databases – Cassandra, Neo4j – Data Ingestion – NiFi, Sqoop – Visualization – Tableau, PowerBI."
+    },
+    {
+      "n": 3,
+      "title": "Analytical algorithms",
+      "hours": 9,
+      "topics": "Types of Analytics – Descriptive Analytics – Statistical summaries – Aggregations – Diagnostic Analytics – Correlation Analysis – Root Cause Analysis – Predictive Analytics – Regression – Linear Regression – Logistic Regression – KNN – CNN – Time Series Forecasting – ARIMA – Exponential Smoothing Classification Models – Prescriptive Analytics – An IoT driven Case Study."
+    },
+    {
+      "n": 4,
+      "title": "Graph Data Analytics",
+      "hours": 9,
+      "topics": "Link Analysis – PageRank algorithm - Graph Neural Networks – Louvain, Girvan- Newman Algorithm - Web Spam Detection – Trust Rank, BERT - Anamoly and Outlier Detection - Path Finding - Partitioning of Graphs –Detecting Overlapping Communities – Clique Percolation Method - Case Study illustration."
+    },
+    {
+      "n": 5,
+      "title": "Artificial Intelligence Internet of Things Analytics",
+      "hours": 8,
+      "topics": "Overview of AI and IoT – AIoT Architecture and Components – AIoT Algorithms and Use case: GAN – IoT Cameras – Image Enhancement – Federated Learning – Privacy Preserving AI – Wearables – Smart Watches – Spiking Neural Networks – Low Power Real-time decision Transformers – Smart Assistants –Traffic Prediction – TinyML Models – MobileNet, SqueezeNet, DeepLabV3-lite – Gesture Recognition – Image Audio Classification."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Shriram K Vasudevan, Abhishek S Nagrajan, RMD Sundaram, \"Internet of Things\", Wiley India Pvt Ltd, 1st Edition, 2020",
+    "DT Editorial Services, \"Big Data, Black Book: Covers Hadoop 2, MapReduce, Hive, YARN, Pig, R and Data Visualization \", Dreamtech Press, 1st Edition, 2016",
+    "Jure Leskovec, Anand Rajaraman, Jeffrey David Ullman, \"Mining of Massive Datasets\", Cambridge University Press UK, 1st Edition, 2020"
+  ],
+  "references": [
+    "Raj Kamal, Preeti Saxena, \"Big Data Analytics\", McGraw Hill Education, 1st Edition, 2019",
+    "Kai Hwang, Min Chen, \"Big-Data Analytics for cloud, IoT and Cognitive Learning\", Wiley India Pvt Ltd, 1st Edition, 2017",
+    "Xiaofei Wang, Yiwen Han, Victor C. M. Leung, Dusit Niyato, Xueqiang Yan, Xu Chen, \"Edge AI: Convergence of Edge Computing and Artificial Intelligence\", Springer Nature Singapore, 1st Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

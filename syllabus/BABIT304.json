@@ -1,0 +1,106 @@
+{
+  "code": "BABIT304",
+  "title": "Structural Bioinformatics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BABIT103 - Cell and Molecular Biology",
+  "objectives": [
+    "Understand biomolecular structures, interactions, and organization",
+    "Study macromolecular dynamics, allosteric mechanisms, and regulation",
+    "Analyse biomolecular interactions, catalysis, and computational predictions"
+  ],
+  "outcomes": [
+    "Understand biomolecular structures and their functional roles",
+    "Apply computational methods for structure prediction and alignment",
+    "Evaluate macromolecular interactions and regulatory mechanisms",
+    "Model protein-ligand, protein-protein, protein-carbohydrate and protein-nucleic acid interactions",
+    "Engage with recent advances in structural bioinformatics"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Principles of biomolecular system",
+      "hours": 9,
+      "topics": "Organizations of biomolecular components; Structural data and Information; Concept of hydrophobic and hydrophilic interactions; Energy contribution and distance of non- covalent interactions."
+    },
+    {
+      "n": 2,
+      "title": "Structural modelling and analysis",
+      "hours": 9,
+      "topics": "Heuristic approaches: Physics-based approaches: AI Based approaches for modelling protein structures; Geometry of Biomolecules in 3D space; Structure Comparison and Alignment; RNA structure prediction"
+    },
+    {
+      "n": 3,
+      "title": "Structural Dynamics and Allostery",
+      "hours": 8,
+      "topics": "Foundation of Structure and Dynamics; Structural basis for macromolecular dynamics; Mechanism of Allosteric change and sites; Mechanism and Regulation of Multidomain complex; Evolutionary dynamics of multi- domain proteins; Software and tools."
+    },
+    {
+      "n": 4,
+      "title": "Decoding Molecular Recognition and Catalysis",
+      "hours": 9,
+      "topics": "Mechanism and Catalytic Site Atlas: Binding specificity and catalysis: Computation of Protein-Carbohydrate Interaction; Mechanism of Lysozyme action; Computation of Protein-Protein interaction: Mechanism of Chymotrypsin action"
+    },
+    {
+      "n": 5,
+      "title": "Protein Interactions with Nucleic Acids and Membranes",
+      "hours": 8,
+      "topics": "Computation of Protein-Nucleic Acid Interaction; DNA Ligase action, Intron-Splicing mechanism; Computation of Protein & Peptide-Membrane interaction; Membrane Binding Energy; Bilayer Thickness & Curvature; Protein-Lipid complex and signaling; Experimental and computational tools for membrane interaction"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Contemporary Topics"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Modeling of peptides and proteins",
+      "hours": 4
+    },
+    {
+      "text": "Modeling of carbohydrates",
+      "hours": 4
+    },
+    {
+      "text": "Computation of intramolecular interactions of biomolecules",
+      "hours": 4
+    },
+    {
+      "text": "Computation of protein-protein interaction",
+      "hours": 4
+    },
+    {
+      "text": "Computation of protein-DNA interaction",
+      "hours": 4
+    },
+    {
+      "text": "Geometrical analysis of biomolecules",
+      "hours": 5
+    },
+    {
+      "text": "Computation of biomolecular stability",
+      "hours": 5
+    }
+  ],
+  "textbooks": [
+    "Haspel, N., Jagodzinski, F., & Molloy, K, \"Algorithms and Methods in Structural Bioinformatics \", Springer, 1st Edition, 2022",
+    "Gáspári, \"Structural Bioinformatics: Methods and Protocols \", Springer, 1st Edition, 2020"
+  ],
+  "references": [
+    "Gu, J., & Bourne, P. E, \"Structural Bioinformatics \", Wiley, 1st Edition, 2011",
+    "Wei, D., Xu, Q., Zhao, T., & Dai, H, \"Advances in Structural Bioinformatics\", Springer, 1st Edition, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Seminar, Group Discussion, Presentaion"
+  ]
+}

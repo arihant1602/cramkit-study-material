@@ -1,0 +1,73 @@
+{
+  "code": "BACHE311",
+  "title": "Chemical Process Technology and Economics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 4,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "objectives": [
+    "To provide students with a comprehensive understanding of core chemical process industries, including chloro-alkali, cement, inorganic, industrial gases, and clean energy technologies, alongside an introduction to their economic considerations.",
+    "To equip students with knowledge of the manufacturing processes, economic aspects, and key products within the fertilizers, agrochemical, and related industries, as well as the fundamentals of petroleum technology from crude oil refining to secondary processes.",
+    "To develop students' ability to analyze and apply principles of process plant economics, including cash flow management, cost estimation, financial statements, and depreciation methods, in the context of industrial operations."
+  ],
+  "outcomes": [
+    "Describe the fundamental principles and processes involved in major inorganic chemical industries such as chloro-alkali, cement, and glass manufacturing, and discuss their environmental and techno-economic considerations.",
+    "Analyze the production methods and applications of industrial gases (CO2, hydrogen, oxygen, nitrogen) and articulate the significance of clean and renewable energy processes in modern industrial settings.",
+    "Explain the manufacturing of various fertilizers (ammonia, urea, phosphoric acid, potash) and agro-products, and identify key economic aspects related to their production.",
+    "Illustrate the different stages of petroleum refining, from crude oil processing to advanced secondary refining techniques, and comprehend the impact of crude oil composition on refining processes.",
+    "Evaluate the financial viability of industrial projects by applying concepts of cash flow, capital expenditure estimation, operational costs, and various depreciation calculation methods."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Chloro-Alkali, Cement & Inorganic Process Industries",
+      "hours": 12,
+      "topics": "Chloro-Alkali Industry; Sulphur and Sulphuric Acid; Cement Industry; Glass Manufacturing; Techno-Economic Considerations"
+    },
+    {
+      "n": 2,
+      "title": "Industrial Gases & Clean Energy Technologies",
+      "hours": 12,
+      "topics": "Industrial Gases CO₂, Hydrogen, Oxygen and Nitrogen; Producer Gas & Syn- Gas; Natural Gas Processing; Clean and Renewable Energy Processes; Economic Evaluation"
+    },
+    {
+      "n": 3,
+      "title": "Fertilizers, Agrochemical and Agro-products Industries",
+      "hours": 12,
+      "topics": "Nitrogenous Fertilizers- Ammonia, Urea, Nitric Acid; Phosphatic Fertilizers- Phosphoric acid, Mono- and Di-ammonium phosphate, Single and Triple super phosphate; Potassium Fertilizers Potash mining and refining; Economic Aspects; Pulp and Paper; Sugar; Fats, Oils, Soap and Detergent"
+    },
+    {
+      "n": 4,
+      "title": "Petroleum Technology",
+      "hours": 12,
+      "topics": "Overview of Refining Industry; Crude oil composition, classification, assays, Desalting, atmospheric and vacuum distillation; Petroleum refining processes - cracking - reforming - secondary refining processes"
+    },
+    {
+      "n": 5,
+      "title": "Process plant Economics",
+      "hours": 10,
+      "topics": "Cash flow for industrial operations, financial sources, Equipment costs, material transfer and handling costs, Estimation of capital requirements and operating expenses. Cost and asset accounting, financial statements, Interest and Investment costs, Taxes and Insurance, Depreciation- Calculation methods"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lectures of the experts from Industry and R &D organizations"
+    }
+  ],
+  "textbooks": [
+    "M. Gopala Rao and Marshall sittig, \"Dryden’s Outline of Chemical Technology\", East West press, India., 3rd Edition, 2010",
+    "James R Couper, \"Process Engineering Economics\", Marcel Dekker Inc., USA, 1st Edition, 2003"
+  ],
+  "references": [
+    "Austin G.T, \"Shreve's Chemical Process Industries\", McGraw Hill, USA, 5th Edition, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

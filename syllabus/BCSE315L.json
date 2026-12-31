@@ -1,0 +1,83 @@
+{
+  "code": "BCSE315L",
+  "title": "Wearable Computing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To explore Wearable components and building blocks of Wearable Computing.",
+    "To enumerate the details of Body Sensor Networks (BSN).",
+    "To Integrate Wearable and Cloud Computing for BSN applications."
+  ],
+  "outcomes": [
+    "Learn about software, hardware tools, protocols and components required for Wearable Computing.",
+    "Understand basics of Body Sensor Networks (BSN) and its Programming Framework.",
+    "Gain Knowledge about Cloud assisted BSN.",
+    "Learn About the necessary tools required for BSN applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Wearable Components",
+      "hours": 5,
+      "topics": "History - Internet of Things and Wearables - Wearables’ Mass Market Enablers - Human Computer Interface and Human Computer Relationship - A Multi Device World."
+    },
+    {
+      "n": 2,
+      "title": "Building Blocks for Wearable Computing",
+      "hours": 7,
+      "topics": "Bluetooth Low Energy (BLE) - Embedded Software Programming - Sensors for Wearables - Android Wear: Notification Settings and Control, Wear Network - Android Wear API: DataItem – DataMapItem – DataMap - Google Fit API: main package - data sub package"
+    },
+    {
+      "n": 3,
+      "title": "Body Sensor Networks",
+      "hours": 6,
+      "topics": "Typical m-Health System Architecture - Hardware Architecture of a Sensor Node - Communication Medium - Power Consumption Considerations - Communication Standards - Network Topologies - Commercial Sensor Node Platforms - Bio-physiological Signals and Sensors - BSN Application Domains - Developing BSN Applications - Programming Abstractions - Requirements for BSN Frameworks - BSN Programming Frameworks"
+    },
+    {
+      "n": 4,
+      "title": "Autonomic and Agent-Oriented Body Sensor Networks",
+      "hours": 7,
+      "topics": "Task-Oriented Programming in BSNs - SPINE framework - Task-Based Autonomic Architecture - Autonomic Physical Activity Recognition - Agent-Oriented Computing and Wireless Sensor Networks - Mobile Agent Platform for Sun SPOT (MAPS) - Agent- Based Modeling and Implementation of BSNs - Reference Architecture for Collaborative BSNs - C-SPINE: A CBSN Architecture"
+    },
+    {
+      "n": 5,
+      "title": "Integration of Wearable and Cloud Computing",
+      "hours": 7,
+      "topics": "Background - Motivations and Challenges- Reference Architecture for Cloud-Assisted BSNs - BodyCloud: A Cloud-based Platform for Community BSN Applications - Engineering Body Cloud Applications - SPINE Based Design Methodology"
+    },
+    {
+      "n": 6,
+      "title": "SPINE-Based Body Sensor Network Applications",
+      "hours": 6,
+      "topics": "Introduction – Background - Physical Activity Recognition - Step Counter - Emotion Recognition - Handshake Detection - Physical Rehabilitation"
+    },
+    {
+      "n": 7,
+      "title": "Installing SPINE",
+      "hours": 5,
+      "topics": "Introduction - SPINE1.x - Install SPINE 1.x - Use SPINE - Run a Simple Desktop Application Using SPINE1.3 - SPINE Logging Capabilities - SPINE2 - Install SPINE2 - Use the SPINE2 API - Run a Simple Application Using SPINE2"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Fortino, Giancarlo, Raffaele Gravina, and Stefano Galzarano, Wearable computing: from modelling to implementation of wearable systems based on body sensor networks, 2018, 1st edition, John Wiley & Sons, USA"
+  ],
+  "references": [
+    "Sanjay M. Mishra, Wearable Android™: Android wear & Google Fit app development, 2015, 1st edition, John Wiley & Sons, USA",
+    "Barfield, Woodrow, ed. Fundamentals of wearable computers and augmented reality, 2015, 1st edition, CRC press, USA"
+  ],
+  "evaluation": [
+    "CAT / Written Assignment / Quiz / FAT"
+  ]
+}

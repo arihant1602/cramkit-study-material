@@ -1,0 +1,85 @@
+{
+  "code": "BESP101L",
+  "title": "Spanish I",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "Demonstrate proficiency in reading, writing, and speaking in basic Spanish.",
+    "Learn vocabulary related to profession, education centers, day-to-day activities, food, culture, sports and hobby, family set up, workplace, market, and classroom activities.",
+    "Demonstrate the ability to describe things in simple forms and their details and translate from Spanish to English and vice versa."
+  ],
+  "outcomes": [
+    "Remember greetings, give personal details and identify genders by using correct articles.",
+    "Apply the correct use of SER, ESTAR, and TENER verbs to describe people, place, and things.",
+    "Discuss time and weather conditions by knowing months, days, and seasons in Spanish.",
+    "Create opinion about people and places by using regular verbs and reflexive verbs and creating small paragraphs about the daily routine, hometown, best friend, and family."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Abecedario; Saludos y Despedidas",
+      "hours": 4,
+      "topics": "El Abecedario, Saludos y Datos personales: Origen, Nacionalidad, Numeros Cardinales (1- 100)\nRecursos Gramaticales: Vocales y Consonantes, Silabas. Artículos definidos e indefinidos (Número y Género).\nRecursos Comunicativos: Saludar y despedirse: Aprender a Presentarnos, a preguntar cosas en clase."
+    },
+    {
+      "n": 2,
+      "title": "Datos personales; recursos para preguntar sobre las palabras",
+      "hours": 4,
+      "topics": "Edad y posesión. Números Cardinales (101-100 000), Profesión, Los días de la semana. Recursos Gramaticales: Pronombres personales. Adjetivos. Los verbos SER y TENER. Los verbos regulares (-AR, -ER, -IR) en el presente.\nRecursos Comunicativos: Escribe sobre mismo/a y los compañeros de la clase."
+    },
+    {
+      "n": 3,
+      "title": "Describir lugares; Expresar existencia y ubicación",
+      "hours": 4,
+      "topics": "Hacer un conocimiento del mundo Hispano. Vocabulario de Mi habitación, Países y Ciudades. Colores, Números Ordinales:\nDel Primero a Décimo (1 - 10). Descripción de lugares y cosas. Recursos Gramaticales: Adjetivos posesivos. El uso del verbo SER y ESTAR. Diferencia entre SER y ESTAR. ¿qué, cuál / cuáles, cuántos / cuántas, dónde, cómo, quién, cuándo? Recursos Comunicativos: Mi habitación, Mi Ciudad."
+    },
+    {
+      "n": 4,
+      "title": "Mi familia; Direcciones; Expresar la hora y los gustos",
+      "hours": 4,
+      "topics": "Mi familia. Direcciones. Expresar la hora.\nLos meses del afio. Expresar y preguntar sobre gustos e intereses. Recursos Gramaticales: Frases preposicionales. Uso del HAY. La diferencia entre MUY y MUCHO. Uso del verbo GUSTAR, JUGAR, Recursos Comunicativos: Mi familia. Dar opiniones sobre tiempo."
+    },
+    {
+      "n": 5,
+      "title": "El clima; habilidades y aptitudes; Cualidades y defectos de las personas",
+      "hours": 4,
+      "topics": "Expresar fechas, el tiempo y las direcciones. Presentar y Describir a una persona y lugar. Recursos Gramaticales: Los verbos irregulares (E-IE, O-UE, E-l) en el presente. Recursos Comunicativos: Mi mejor amigo/a. Expresar fechas. Traducción Inglés al español y español al inglés."
+    },
+    {
+      "n": 6,
+      "title": "Describir el diario; Las actividades cotidianas;",
+      "hours": 4,
+      "topics": "Describir el diario. Las actividades cotidianas. Identificar objetos, expresar necesidad. Recursos Gramaticales:Los Verbos y pronombres reflexivos y posesivos. Recursos Comunicativos:El horario. Traducción Inglés a español y español a inglés."
+    },
+    {
+      "n": 7,
+      "title": "La Gastronomía: Ir al Restaurante",
+      "hours": 4,
+      "topics": "La Gastronomía: ¡A Comer! Dar opiniones sobre alimentos y bebidas. Describir mi ciudad y Ubicar los sitios en la ciudad.\nRecursos Gramaticales: Los verbos irregulares. Estar + gerundio. Poder + Infinitivo.\nRecursos Comunicativos:En la cafetería, Conversación en un restaurante. Mi ciudad natal. Mi Universidad."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Jaime Corpas, Eva Garcia, Agustin Garmendia, AULA INTERNACIONAL 1, Curso de Espanol, 1 January 2016, GoyalPublishers and DistributorsPvt. Ltd, New Delhi, India"
+  ],
+  "references": [
+    "Shalu Chopra, VIVA LATINO 1, January 2019, Goyal Publishers and Distributors Pvt.Ltd, New Delhi, India",
+    "Ramón Diez Galan, NuevoDELE A1: Versión 2020. Preparación para el examen. Modelos de examen",
+    "DELE A1 (Spanish Edition), July 14, 2020, Independently Published. Spain. Charo Cuadrad, Pilar Melero, Enrique Sacristan, PROTAGONISTAS A1. LIBRO DEL ALUMNO, 1 January 2018, GoyalPublishers and DistributorsPvt. Ltd, New Delhi, India"
+  ],
+  "evaluation": [
+    "CAT, Digital Assignment, Quiz, FAT"
+  ],
+  "scanned": true
+}

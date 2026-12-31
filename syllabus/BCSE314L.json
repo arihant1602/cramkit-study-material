@@ -1,0 +1,84 @@
+{
+  "code": "BCSE314L",
+  "title": "Privacy and Security in IoT",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To impart knowledge on the state-of-the-art methodologies and Security in Internet of Things (IoT).",
+    "To understand the Privacy Preservation and Trust Models in Internet of Things (IoT).",
+    "To study the Internet of Things (IoT) Security protocols and Security framework."
+  ],
+  "outcomes": [
+    "Identify different Internet of Things technologies and their applications.",
+    "Assess the need for Privacy and security model for the Internet of Things.",
+    "Explore various Trust Model for IoT and customize real time data for IoT applications.",
+    "Design security framework and solve IoT security issues."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Security in IoT",
+      "hours": 3,
+      "topics": "IoT security: Vulnerabilities, Attacks and Countermeasures - Security Engineering for IoT development - IoT security lifecycle."
+    },
+    {
+      "n": 2,
+      "title": "Network Robustness and Malware Propagation Control in IoT",
+      "hours": 5,
+      "topics": "Network Robustness - Fusion Based Defense Scheme - Sequential Defense Scheme - Location Certificate Based Scheme - Sybil node detection scheme - Formal Modeling and Verification -Sybil Attack Detection in Vehicular Networks - Performance evaluation of various Malware Dynamics Models - Analysis of Attack Vectors on Smart Home Systems."
+    },
+    {
+      "n": 3,
+      "title": "Blockchain Technology in IoT",
+      "hours": 7,
+      "topics": "Technical Aspects - Integrated Platforms for IoT Enablement - Intersections between IoT and Distributed Ledger - Testing at scale of IoT Blockchain Applications - Access Control Framework for Security and Privacy of IoT - Blockchain Applications in Healthcare."
+    },
+    {
+      "n": 4,
+      "title": "Privacy Preservation in IoT",
+      "hours": 8,
+      "topics": "Privacy Preservation Data Dissemination: Network Model, Threat Model - Problem formulation and definition - Baseline data dissemination - Spatial Privacy Graph based data dissemination -Experiment Validation - Smart building concept-Privacy Threats in Smart Building - Privacy Preserving Approaches in Smart Building - Smart Meter Privacy Preserving Approaches."
+    },
+    {
+      "n": 5,
+      "title": "Privacy Protection in IoT",
+      "hours": 6,
+      "topics": "Lightweight and Robust Schemes for Privacy Protection in IoT Applications: One Time Mask Scheme, One Time Permutation Scheme - Mobile Wireless Body Sensor Network - Participatory Sensing"
+    },
+    {
+      "n": 6,
+      "title": "Trust Models for IoT",
+      "hours": 7,
+      "topics": "Trust Model Concepts - Public Key Infrastructures Architecture Components - Public Key Certificate Formats - Design Considerations for Digital Certificates - Public Key Reference Infrastructure for the IoT - Authentication in IoT - Computational Security for IoT."
+    },
+    {
+      "n": 7,
+      "title": "Security Protocols for IoT Access Networks",
+      "hours": 7,
+      "topics": "Time Based Secure Key Generation -Security Access Algorithm: Unidirectional, Bidirectional Transmission - Cognitive Security - IoT Security Framework - Secure IoT Layers - Secure Communication Links in IoT - Secure Resource Management, Secure IoT Databases."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Hu, Fei. Security and Privacy in Internet of Things (IoTs): Models, Algorithms, and Implementations, 2016, 1st edition, CRC Press, USA."
+  ],
+  "references": [
+    "Russell, Brian and Drew Van Duren. Practical Internet of Things Security, 2016,1st edition, PACKT Publishing Ltd, UK",
+    "Kim, S., Deka, G. C., & Zhang, P. (2019). Role of blockchain technology in IoT applications. Academic Press.",
+    "Whitehouse O Security of things: An Implementers’ guide to cyber-security for internet of things devices and beyond, 2014, 1st edition, NCC Group, UK."
+  ],
+  "evaluation": [
+    "CAT, Digital Assignment, Quiz and FAT"
+  ]
+}

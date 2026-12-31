@@ -1,0 +1,117 @@
+{
+  "code": "BAEVD301",
+  "title": "Verification Methodologies",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAEVD102 Digital System Design",
+  "objectives": [
+    "Understand the concepts of VLSI Verification Methodologies",
+    "Develop skills in writing testbenches using System Verilog",
+    "Apply industry standard framework for Verification"
+  ],
+  "outcomes": [
+    "Interpret the basic test environment for verification",
+    "Implement system Verilog test environment",
+    "Implement reusable class based test environment",
+    "Interpret coverage metrics and improve verification efficiency",
+    "Employ industry-standard framework for verification"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Verification",
+      "hours": 9,
+      "topics": "Introduction to VLSI verification - Types of verification - Functional Verification challenges and solutions – Functional Verification Process - Verification planning – Basic Testbench Functionality – Layered Testbench - Directed Testing – Constrained Random Stimulus – Coverage – Code Coverage and Functional Coverage"
+    },
+    {
+      "n": 2,
+      "title": "System Verilog",
+      "hours": 9,
+      "topics": "Introduction to System Verilog – Literal values-data Types – Arrays – Array methods – Creating new types with typedef – user defined structures – Enumerated types – Packages – operators – expressions – Procedural statements and control flow – Processes in System Verilog – Task and functions – Routine arguments – Returning from a routine – SV scheduling semantics – Developing System Verilog Test environment – Case Study"
+    },
+    {
+      "n": 3,
+      "title": "OOP based Testbench",
+      "hours": 8,
+      "topics": "OOP Terminology - Creating Object - object deallocation - copying objects - static variables - Global variables – Inheritance – Polymorphism – Program – Interface - Stimulus timing - Module interactions (Mailbox, Semaphores) - Connecting together – Developing reusable object based self-checking test environment – Generator – Transactor – Driver - Monitor – Scoreboard – Case Study"
+    },
+    {
+      "n": 4,
+      "title": "Randomization, Functional Coverage",
+      "hours": 8,
+      "topics": "Need for Randomization – Randomization in System Verilog – Constraint Details – Solution Probabilities – Controlling Multiple Constraint Blocks – Valid Constraints – In-line Constraints – Common Randomization Problems - Coverage Types – Anatomy of covergroup – Triggering a covergroup – Data Sampling – Cross Coverage – Coverage options – Developing constraint random verification environment"
+    },
+    {
+      "n": 5,
+      "title": "Universal Verification Methodology (UVM) Basics",
+      "hours": 9,
+      "topics": "System Verilog test environment Vs UVM based test environment - Basics of UVM Transaction Level Communication Protocol - Developing reusable verification components - Developing reusable verification environment – Case Study"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Developing self-checking Verification Environment in Verilog",
+      "hours": 2
+    },
+    {
+      "text": "Arrays in System Verilog",
+      "hours": 2
+    },
+    {
+      "text": "Inheritance & Polymorphism",
+      "hours": 2
+    },
+    {
+      "text": "Mailbox",
+      "hours": 2
+    },
+    {
+      "text": "Developing reusable verification components",
+      "hours": 4
+    },
+    {
+      "text": "Class based System Verilog self-checking test environment for FIFO",
+      "hours": 4
+    },
+    {
+      "text": "Coverage",
+      "hours": 2
+    },
+    {
+      "text": "UVM test environment",
+      "hours": 2
+    },
+    {
+      "text": "UVM Components",
+      "hours": 4
+    },
+    {
+      "text": "UVM testbench for APB/AHB Protocol",
+      "hours": 6
+    }
+  ],
+  "textbooks": [
+    "Ashok B. Mehta, \"Introduction to System Verilog\", Springer, New York, 1st Edition, 2021",
+    "Srivatsa Vasudevan, \"Practical UVM Step by Step with IEEE 1800.2\", R R Bowker, CA, USA, 2 nd Edition, 2020"
+  ],
+  "references": [
+    "Ashok B. Mehta, \"ASIC/SoC Functional Design Verification – A Comprehensive guide to Technologies and Methodologies\", Springer, New York, 1st Edition, 2017",
+    "Christian B Spear, \"System Verilog for Verification: A guide to learning the Testbench language features\", Springer, 3rd Edition, 2012"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

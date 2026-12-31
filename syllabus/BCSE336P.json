@@ -1,0 +1,45 @@
+{
+  "code": "BCSE336P",
+  "title": "Financial Data Analytics Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "Learn how to model financial time series using liner ARMA type time series.",
+    "Study how to test and model heteroscedastic effects using ARCH / GARCH type time series.",
+    "Acquire how to test for unit root and construct ARMA models."
+  ],
+  "outcomes": [
+    "Approach and analyze any financial data.",
+    "Differentiate between various time series models.",
+    "Perform cross-validation of various financial models developed.",
+    "Forecast future observations on financial data."
+  ],
+  "experiments": [
+    {
+      "text": "Given a simple daily return of a concern as data, implement and execute a R program to compute the sample mean, standard deviation, skewness, excess kurtosis, minimum and maximum of each simple return series.",
+      "hours": 8
+    },
+    {
+      "text": "Consider the daily range (daily high–daily low) of Apple stock from January 2, 2007 to December 23, 2011. One can obtain the data by the package quantmod from Yahoo. Compute the first 100 lags of ACF of the series. Is there evidence of long-range dependence? Why? If the range series has long memory, build an ARMA model for the data.",
+      "hours": 8
+    },
+    {
+      "text": "Consider the 30-year conventional mortgage rates from April 1971 to November 2011. Build a pure time series model for the monthly mortgage rate. Perform model checking and find the fitted model.",
+      "hours": 8
+    },
+    {
+      "text": "Use the quantmod package to obtain the daily prices of Apple stock from\nJanuary 2, 2007, to November 30, 2011.\nUse an ARMA–GARCH model to obtain the daily volatility of the stock. Compare the three volatility series.",
+      "hours": 6
+    }
+  ],
+  "evaluation": [
+    "Continuous assessment / FAT / Oral examination and others"
+  ]
+}

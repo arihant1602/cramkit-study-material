@@ -1,0 +1,84 @@
+{
+  "code": "BCSE323L",
+  "title": "Digital Watermarking and Steganography",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the basic principles, characteristics, various approaches and applications of digital watermarking and steganography.",
+    "To apply digital watermarking techniques as an authentication tool for distribution of content over the Internet and steganography techniques for covert communication.",
+    "To impart knowledge on the basics of the counter measures like steganalysis for assessing the data hiding methods."
+  ],
+  "outcomes": [
+    "Learn the fundamental concepts, principles, characteristics and performance measures of digital watermarking and steganography.",
+    "Acquire the various concepts of watermarking for digital authentication and authorization schemes related to electronic documents, image and video.",
+    "Gathering the various concepts of steganography to access the sensitive information concealing of message, image, audio or video within another file.",
+    "Design and implement efficient data hiding methods against steganalysis techniques."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Digital Watermarking",
+      "hours": 6,
+      "topics": "Importance of Watermarking - Application and Properties of Watermarking - Models of Watermarking - Basic Message Coding: Mapping Message into Message Vectors, Error Correction Coding - Watermarking with Side Information - Analyzing Errors."
+    },
+    {
+      "n": 2,
+      "title": "Digital Watermarking Schemes",
+      "hours": 7,
+      "topics": "Spatial Domain: Correlation based Watermarking, Least Significant bit Watermarking - Frequency domain: Discrete Wavelet Transform Watermarking, Discrete Fourier Transform Watermarking, Discrete Cosine Watermarking, Quantization Watermarking, Haar Transform Watermarking, Hadamard Transform Watermarking - Robust Watermarking - Fragile and Semi Fragile Watermarking."
+    },
+    {
+      "n": 3,
+      "title": "Digital Watermarking Security and Authentication",
+      "hours": 5,
+      "topics": "Watermarking Security: Security Requirements, Watermark Security and Cryptography, Watermarking Attacks and Tools - Content Authentication: Exact Authentication, Selective Authentication, Localization, Restoration."
+    },
+    {
+      "n": 4,
+      "title": "Steganography",
+      "hours": 7,
+      "topics": "Basics and Importance of Steganography - Applications and Properties of Steganography - Steganography: LSB embedding, Steganography in palette images -Steganography in JPEG images: JSteg data hiding in spatial and transform domain -Steganography Security."
+    },
+    {
+      "n": 5,
+      "title": "Audio and Video Steganography",
+      "hours": 6,
+      "topics": "Audio Steganography: Temporal domain techniques, Transform domain techniques, Cepstral Domain - Video Steganography: Introduction Video Streams, Substitution-Based Techniques, Transform Domain Techniques, Adaptive Techniques, Format-Based Techniques - Cover Generation Techniques Video Quality Metrics - Perceptual Transparency Analysis - Robustness against Compression and Manipulation."
+    },
+    {
+      "n": 6,
+      "title": "Wet Paper Code",
+      "hours": 6,
+      "topics": "Random Linear Codes - LT Codes - Perturbed Quantization, Matrix Embedding - Matrix Embedding Theorem - Binary Hamming Codes - Q-Ary Case Random Linear Codes for Large Payloads."
+    },
+    {
+      "n": 7,
+      "title": "Steganalysis",
+      "hours": 6,
+      "topics": "Steganalysis Principles - Statistical Steganalysis: Steganalysis as detection problem, Modeling images using features, Receiver operating Characteristics - Targeted Steganalysis : Sample pair analysis, Targeted attack on F5 using Calibration, Targeted attack on ± embedding - Blind Steganalysis: Features for steganalysis of JPEG images (cover vs all-stego and one class neighbor machine)."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Isues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Frank Y. Shih, Digital Watermarking and Steganography Fundamentals and Techniques, 2020, 2nd Ed. CRC Press, United States. (ISBN No. : 9780367656430)",
+    "J. Fridrich, Steganography in Digital Media: Principles, Algorithms, and Applications, 2010, 1st Ed. Cambridge: Cambridge University Press, United Kingdom. (ISBN No.: 978- 0-52-119019-0 )"
+  ],
+  "references": [
+    "I. J. Cox, M. L. Miller, J. A. Bloom, T. Kalker, and J. Fridrich, Digital Watermarking and Steganography, 2008, 2nd Ed. Amsterdam: Morgan Kaufmann Publishers In, United States. (ISBN No. : 978-0-12-372585-1 )",
+    "P. Wayner, Disappearing Cryptography: Information hiding: Steganography and Watermarking, 2008, 3rd ed. Amsterdam: Morgan Kaufmann Publishers In, United States. (ISBN No. : 978-0-08-092270-6 )"
+  ],
+  "evaluation": [
+    "CAT / Assignment / Quiz / FAT"
+  ]
+}

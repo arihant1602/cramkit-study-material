@@ -1,0 +1,129 @@
+{
+  "code": "BMEE314E",
+  "title": "Mechanical Vibrations and Acoustics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BMEE207L, BMEE207P",
+  "objectives": [
+    "To enable students to understand the fundamental concepts of mechanical vibrations and acoustics.",
+    "To impart knowledge on the concept of vibration for single, two and multi degree of freedom systems.",
+    "To formulate mathematical models and complete solution of mechanical vibration and acoustic problems.",
+    "Obtain linear vibratory models of dynamic systems with changing complexities (SDOF, MDOF)."
+  ],
+  "outcomes": [
+    "Formulate the equations of motion for the given vibratory systems.",
+    "Examine the free and forced vibration response of a single degree of freedom system under damped or un-damped condition.",
+    "Investigate dynamic characteristics of two degree of freedom systems.",
+    "Investigate the vibration response of multi-degree of freedom systems by performing modal analysis.",
+    "Examine the vibration response for continuous systems.",
+    "Demonstrate the fundamentals concepts of acoustics and its control methods."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Vibration",
+      "hours": 6,
+      "topics": "Introduction, Degree-of-freedom, Classification of vibration, Vibration terminology, Harmonic Motion, Periodic Motion, Modelling of vibratory system, Equations of motion, Force and moment balance, energy methods."
+    },
+    {
+      "n": 2,
+      "title": "Single degree of freedom System",
+      "hours": 6,
+      "topics": "Free vibration of undamped and damped SDOF systems, Harmonically excited vibration response of undamped and damped SDOF systems, Transmissibility, Estimation of damping, Logarithmic decrement, Quality factor, Introduction to Transient vibration."
+    },
+    {
+      "n": 3,
+      "title": "Two Degree of Freedom System",
+      "hours": 6,
+      "topics": "Introduction to two degrees of freedom system, Equation of motion, Coordinate coupling and principal coordinates, Normal mode analysis, Properties of mode shapes, Forced vibration, Vibration absorber, Vibration isolation."
+    },
+    {
+      "n": 4,
+      "title": "Multi Degree of Freedom System",
+      "hours": 7,
+      "topics": "Derivation of equation of motion, Free and forced vibration systems, Eigen value and Eigen vector, Orthogonal properties, Modal matrix, Modal analysis, Influence Coefficients, Approximate Numerical Methods."
+    },
+    {
+      "n": 5,
+      "title": "Vibration of Continuous Systems",
+      "hours": 6,
+      "topics": "Systems governed by wave equations, Transverse Vibration of strings, Longitudinal Vibration of bars, Torsional Vibration of Shafts, Lateral Vibration of beams."
+    },
+    {
+      "n": 6,
+      "title": "Fundamental of Acoustics",
+      "hours": 6,
+      "topics": "Introduction to acoustics, loudness, decibel scale, adding decibels, weighting sound levels, octave, music scales, sound pressure and power levels, sound fields – near, far and free and reverberant, inverse square law, wave number, Equation of state, continuity, Euler's equation. Linear wave equation and its solution."
+    },
+    {
+      "n": 7,
+      "title": "Acoustics Concepts",
+      "hours": 6,
+      "topics": "Acoustic intensity, specific acoustic impedance, plane waves, spherical waves, cylindrical waves, reflection and transmission, radiation, absorption and attenuation, noise control methods, vibration and acoustic measurements."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "To determine the radius of gyration ‘k’ of Simple and Compound Pendulum."
+    },
+    {
+      "text": "To verify the Dunkerley’s rule."
+    },
+    {
+      "text": "Determination of Natural Frequency in Longitudinal Vibrating System."
+    },
+    {
+      "text": "To study the forced vibration of the beam with different boundary conditions."
+    },
+    {
+      "text": "To study the forced damped vibration of spring mass system."
+    },
+    {
+      "text": "To determine the radius of gyration of using bi filar system."
+    },
+    {
+      "text": "To determine the radius of gyration using tri-filar system."
+    },
+    {
+      "text": "To determine the natural frequency of undamped torsional vibration of a single and two rotor shaft system."
+    },
+    {
+      "text": "To study the damped torsional vibration of single rotor system and to determine the damping coefficient."
+    },
+    {
+      "text": "Determination of natural frequency and damping of beam using accelerometer and impact hammer."
+    },
+    {
+      "text": "Measurement of Noise."
+    }
+  ],
+  "textbooks": [
+    "Rao S.S, Mechanical Vibrations, 2016, 6th Edition, Pearson Education.",
+    "Lawrence E. Kinsler, Austin R. Frey, Alan B, 2000, Coppens and James V. Sanders, Fundamentals of Acoustics, 4th Edition, John Wiley & Sons Inc, Delhi.",
+    "Lab manual prepared by the faculty member."
+  ],
+  "references": [
+    "Dukkipati RV, Advanced Mechanical Vibrations, 2012, Narosa Publications.",
+    "Kelly SG, Mechanical Vibrations, 2013, Mcgraw Hill (India) Ltd.,",
+    "W.T. Thomson, Theory of Vibration with Applications, 2013, 5th Edition, Prentice – Hall.",
+    "L. Meirovitch, Elements of Vibration Analysis, 2001, Tata McGraw-Hill: New Delhi.",
+    "Munjal M. L., Noise and Vibration Control, , 2013, World Scientific Publishers in Collaboration with IISc Press, Singapore."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT",
+    "Continuous assessment, FAT, Oral examination"
+  ]
+}

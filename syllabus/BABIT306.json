@@ -1,0 +1,76 @@
+{
+  "code": "BABIT306",
+  "title": "Systems Biology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BABIT103 - Cell and Molecular Biology",
+  "objectives": [
+    "Understand biological systems in terms of structure and dynamics of cellular and organism function.1. Understand biological systems in terms of structure and dynamics of cellular and organism function.",
+    "Develop knowledge on biological interaction networks and genome-level cellular metabolism.",
+    "Apply mathematics, statistics and computing in an integrated way to analyze biological systems."
+  ],
+  "outcomes": [
+    "Interpretation of the biological information with data analysis.",
+    "Build group and compare data, to gain information about single molecules compared to similar molecules.",
+    "Develop knowledge on genomic, transcriptomic and proteomic techniques work, and discuss their strengths and limitations.",
+    "Analyze the results of biological studies by making use of bioinformatics techniques.",
+    "5. Develop basic scripts and pipelines for automating and repeating analysis."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Transcription Networks Basic Concepts",
+      "hours": 8,
+      "topics": "Introduction to cellular cognition; Elements of transcription networks; Separation of timescales in regulatory networks; Role of input functions; Framework for understanding network dynamics; multi-dimensional input functions; Dynamics and response time of simple regulation."
+    },
+    {
+      "n": 2,
+      "title": "Network Motifs",
+      "hours": 9,
+      "topics": "Overview of patterns in biological networks; Functional implications: Introduction to randomized networks and their significance in studying biological systems; Definition and importance of network motifs in biological networks, Techniques for detecting network motifs through comparison with randomized networks; Autoregulation in gene circuits; Exploration of autoregulation as a key network motif."
+    },
+    {
+      "n": 3,
+      "title": "Global Structure of Transcription",
+      "hours": 9,
+      "topics": "Single-input module (SIM) network motifs, multi-output feedforward loops (FFLS), Multi-output FFLS and their structural characteristics, First-in-first-out (FIFO) temporal programs and their biological implications, Signal integration mechanisms, Exploration of Bi-Fans in gene regulation"
+    },
+    {
+      "n": 4,
+      "title": "Kinetic Proof reading and Conformational Proofreading",
+      "hours": 9,
+      "topics": "Kinetic proof reading of the genetic code, Limitations of equilibrium binding, Error rate reduction in translation, Immune system recognition, Equilibrium binding in immune recognition, Efficiency of immune recognition processes."
+    },
+    {
+      "n": 5,
+      "title": "Robustness in Bacterial Chemotaxis",
+      "hours": 8,
+      "topics": "Introduction to bacterial chemotaxis; Overview of chemotaxis and its significance in bacterial behavior, Understanding the concept of how bacteria \"think\" and respond to their environment; Chemotaxis behavior; Response and exact adaptation; Chemotaxis protein circuit; Regulatory mechanisms; Barkai-Leibler model of exact adaptation."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Industry expert lectures"
+    }
+  ],
+  "textbooks": [
+    "Uri Alon, \"An Introduction to Systems Biology: Design Principles of Biological Circuits\", Chapman and Hall CRC Press United States, 2nd Edition, 2015",
+    "Mark Ptashne, \"A Genetic switch\", Cold Spring Harbor Laboratory, 3rd Edition, 2015"
+  ],
+  "references": [
+    "James M. Bower, Hamid Bolouri , \"Computational Modeling of Genetic and Biochemical Networks \", MIT Press, 1st Edition, 2015",
+    "Julio Collado, \"Gene Regulation and Metabolism: Postgenomic Computational Approaches,\", MIT Press, 1st Edition, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Presentaion"
+  ]
+}

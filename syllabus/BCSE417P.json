@@ -1,0 +1,66 @@
+{
+  "code": "BCSE417P",
+  "title": "Machine Vision Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To enhance the image using various image enhancement methods",
+    "To segment the image and extract the features",
+    "To track object from the extracted video frame to support visual inspection process"
+  ],
+  "outcomes": [
+    "To identify the required operations that helps to segment an object from an enhanced image",
+    "To apply various techniques to analyze and extract features that helps in visual inspection and classification"
+  ],
+  "experiments": [
+    {
+      "text": "Program to display different types of images from different color models",
+      "hours": 3
+    },
+    {
+      "text": "To perform histogram equalization on the image.",
+      "hours": 3
+    },
+    {
+      "text": "Program to perform the edge detection process and extract edges from the input image",
+      "hours": 5
+    },
+    {
+      "text": "Program to perform segmentation, extract and display the segmented region\nProgram to analyze and describe the segmented region",
+      "hours": 7
+    },
+    {
+      "text": "Program to detect an object from the input frame",
+      "hours": 3
+    },
+    {
+      "text": "Program to track the object between two frames from image/video",
+      "hours": 3
+    },
+    {
+      "text": "program to demonstrate to understand a scene and generate caption",
+      "hours": 3
+    },
+    {
+      "text": "Program to classify defective object from the correct object",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Oge Marques, Practical Image and Video Processing using MATLAB, IEEE Press, Wiley Publications"
+  ],
+  "references": [
+    "S.Sridhar, Digital Image Processing, First Edition, Oxford Press",
+    "Edition, 2009"
+  ],
+  "evaluation": [
+    "CAT / Mid-Term Lab/ FAT"
+  ]
+}

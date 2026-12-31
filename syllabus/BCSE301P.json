@@ -1,0 +1,63 @@
+{
+  "code": "BCSE301P",
+  "title": "Software Engineering Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce the essential Software Engineering concepts.",
+    "To impart concepts and skills for performing analysis, design ,develop, test and evolve efficient software systems of various disciplines and applications",
+    "To make familiar about engineering practices, standards and metrics for developing software components and products."
+  ],
+  "outcomes": [
+    "Demonstrate the complete Software life cycle activities from requirements analysis to maintenance using the modern tools and techniques."
+  ],
+  "experiments": [
+    {
+      "text": "Analysis and Identification of the suitable process models"
+    },
+    {
+      "text": "Work Break-down Structure (Process Based, Product Based, Geographic Based and Role Based) and Estimations"
+    },
+    {
+      "text": "Requirement modelling using Entity Relationship Diagram(Structural Modeling)"
+    },
+    {
+      "text": "Requirement modelling using Context flow diagram, DFD ( Functional Modeling)"
+    },
+    {
+      "text": "Requirement modelling using State Transition Diagram ( Behavioral Modeling)"
+    },
+    {
+      "text": "OO design – Use case Model, Class Model"
+    },
+    {
+      "text": "OO design – Interaction Models"
+    },
+    {
+      "text": "OO design – Package, Component and deployment models"
+    },
+    {
+      "text": "Design and demonstration of test cases. Functional Testing and Non- Functional Testing (using any open source tools)"
+    },
+    {
+      "text": "Story Boarding and User Interface design Modelling"
+    }
+  ],
+  "textbooks": [
+    "Ian Somerville, Software Engineering, 10th Edition, Addison-Wesley, 2015"
+  ],
+  "references": [
+    "Roger S. Pressman and Bruce R. Maxim, Software Engineering: A Practitioner’s Approach, 10th edition, McGraw Hill Education, 2019",
+    "William E. Lewis, Software Testing and Continuous Quality Improvement, Third Edition, Auerbach Publications, 2017"
+  ],
+  "evaluation": [
+    "Continuous assessments, FAT."
+  ]
+}

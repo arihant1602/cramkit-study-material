@@ -1,0 +1,112 @@
+{
+  "code": "BABIT103",
+  "title": "Cell and Molecular Biology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "Recall the basics of cellular biology and understand structure and functions of cytoskeleton, membrane transport, and signal transduction",
+    "Introduce the molecular basis of life",
+    "Correlate the structure and interaction of different molecules and exemplify applications of molecular biology in other related disciplines"
+  ],
+  "outcomes": [
+    "Compare the features of prokaryotic and eukaryotic cells in terms of their composition, spatial and molecular organization of cellular organelles and cytoskeleton",
+    "Summarize the transport mechanisms and signal transduction in cell",
+    "Understand the molecular basis of life",
+    "Relate the transcription and translation",
+    "Illustrate the interaction of protein and DNA for regulation of gene expression"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Cell and Cytoskeleton",
+      "hours": 8,
+      "topics": "Introduction to cell morphology and cell organelles; Cytoskeletal elements and architecture: Intermediate filaments, Microtubules, and Microfilaments, Microtrabecular system (lattice) of cytoplasm; Shaping of the cells and mechanical support: cell to cell integration, Extracellular matrix, Cell locomotion (amoeboid, flagella, ciliary movement)"
+    },
+    {
+      "n": 2,
+      "title": "Membrane Transport and Cell Signaling",
+      "hours": 9,
+      "topics": "Transport types: Passive and active transport, Permeases; Na+/K+, Ca2+ - ATPase pumps; ATP dependent proton pumps: Cotransport, Symport, Antiport; Types: Autocrine, Paracrine, and Endocrine signaling molecules; Secondary signaling molecules: G-protein coupled signal transduction pathways involving cAMP, cGMP, IP3, DAG and Ca2+ as second messengers."
+    },
+    {
+      "n": 3,
+      "title": "DNA Replication and Repair Mechanism",
+      "hours": 9,
+      "topics": "Classical experiments to understand the mechanism of DNA replication; Proteins involved in replication; Replication in prokaryotes; End replication problem; Different models of DNA replication; Differences between prokaryotic and eukaryotic replication; Inhibitors of DNA replication; DNA repair pathways: Base excision repair, Nucleotide excision repair, Mismatch repair, Homologous recombination, and non-homologous end joining."
+    },
+    {
+      "n": 4,
+      "title": "Transcription",
+      "hours": 9,
+      "topics": "Events occurring in a promoter region; Mechanism of RNA synthesis: Initiation, Elongation, Termination and Transcription cycle; Differences between prokaryotic and eukaryotic transcription; Post-transcriptional modifications: mRNA, tRNA and rRNA; RNA splicing, Alternative splicing; Inhibitors of transcription; Reverse transcription: Classification and life cycle of retrovirus, Structure and function of reverse transcriptase, Mechanism of reverse transcription."
+    },
+    {
+      "n": 5,
+      "title": "Translation",
+      "hours": 8,
+      "topics": "Features of genetic code; Deciphering genetic code; Structure: mRNA, tRNA and Ribosomes; Translation process: Initiation, Elongation and Termination; Post-translational modification of proteins and their significance; Inhibitors of translation; Regulation of gene expression: Lac and Trp operon."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Micropipette usage and calibration",
+      "hours": 2
+    },
+    {
+      "text": "Study of eukaryotic cell types using permanent slides",
+      "hours": 4
+    },
+    {
+      "text": "Study of the stages of mitosis in onion root tips",
+      "hours": 4
+    },
+    {
+      "text": "Observe the stages of meiosis using permanent slides",
+      "hours": 4
+    },
+    {
+      "text": "Compare squamous cells of male and female for the presence of Barr bodies to confirm Lyon’s Hypothesis",
+      "hours": 2
+    },
+    {
+      "text": "Spectrophotometric analysis of DNA and RNA",
+      "hours": 2
+    },
+    {
+      "text": "Bacterial genomic DNA isolation",
+      "hours": 4
+    },
+    {
+      "text": "Plant genomic DNA isolation",
+      "hours": 4
+    },
+    {
+      "text": "Total cellular RNA isolation by Trizol method",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Geoffrey M Cooper, \"The Cell: a molecular approach\", Oxford University Press New York, 8th Edition, 2019",
+    "Lodish, H., Berk, A., Matsudaira, P., Kaiser, C.A., Krieger, M., Scott, M.P., et al., \"Molecular cell biology\", W H Freeman and Co New York, 9th Edition, 2021"
+  ],
+  "references": [
+    "Alberts, Bruce, Heald, Rebecca, Johnson, Alexander, Morgan, David, Raff, Martin, Roberts, Keith, Walter, Peter, \"Molecular Biology of the Cell\", Garland Science New York, 7th Edition, 2022",
+    "De Robertis E.D.P., \"Cell And Molecular Biology \", Lippincott Williams and Wilkins New York , 8th Edition, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Seminar, Group Discussion, Presentation"
+  ]
+}

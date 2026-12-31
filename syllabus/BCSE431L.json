@@ -1,0 +1,87 @@
+{
+  "code": "BCSE431L",
+  "title": "Fundamentals of Quantum Computing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide a mathematical foundation for Quantum Computing and provide the basics of working",
+    "To interpret the various aspects and applications of quantum computing.",
+    "To examine the factors that affect Quantum computation."
+  ],
+  "outcomes": [
+    "Ability to understand the concept behind quantum physics and the mathematical computations lies in it.",
+    "Explain the postulates and representation of a Qubit.",
+    "Explain the different basis in Quantum phenomena and its measurements.",
+    "Explain the working model of Quantum computing as teleportation and function finding",
+    "Explain the various factors that affect a qubit and handling methods"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Physical Properties of Quantum Particles and basic Mathematics of Quantum Computing",
+      "hours": 5,
+      "topics": "Physical properties: Double Slit Experiment; Light: Particle Vs Wave; Heisenberg Uncertainty Principle.\nLinear Algebra: Vector spaces – basis; Inner product; Outer product; Tensor product; Linear operators."
+    },
+    {
+      "n": 2,
+      "title": "Quantum Mechanics for Quantum Computing",
+      "hours": 6,
+      "topics": "Review of postulates, Bloch sphere, Single qubit states and gates, superposition; Two Qubit States and Gates - Bell States, Entanglement, CNOT gate, Phase oracles, Phase kickback, Entanglement generation"
+    },
+    {
+      "n": 3,
+      "title": "Notation and Basis in QC Quantum gates and circuits",
+      "hours": 6,
+      "topics": "Detailed exposure of one and two qubit gates and states, Examples of Dirac’s notation for quantum computing, Computational Basis, Orthonormality, Pauli Gates, Hadamard and Phase Gates- building quantum circuits"
+    },
+    {
+      "n": 4,
+      "title": "Fundamental Algorithms in QC-1",
+      "hours": 8,
+      "topics": "Teleportation Algorithm, Deutsch–Josza Algorithm, Grover search algorithm: Problem definition, Amplitude amplification, Grover oracle, diffuser, multiple solutions in the search space"
+    },
+    {
+      "n": 5,
+      "title": "Fundamental Algorithms in QC-2",
+      "hours": 8,
+      "topics": "Quantum Fourier Transform (QFT), and efficient representation of QFT as a quantum circuit. Application of the QFT to enable Quantum Phase Estimation (QPE). Order-finding problem – eigenvalue estimation approach to order finding – Shor's algorithm for order finding/factoring"
+    },
+    {
+      "n": 6,
+      "title": "Measurements and Errors",
+      "hours": 6,
+      "topics": "Computational complexity – black-box model – lower bounds for searching – general black-box lower bounds – polynomial method – block sensitivity – adversary methods – classical error correction – classical three-bit code – fault tolerance – quantum error correction – three- and nine-qubit quantum codes – fault-tolerant quantum computation"
+    },
+    {
+      "n": 7,
+      "title": "Programming a quantum computer",
+      "hours": 4,
+      "topics": "The IBMQ, coding a quantum computer using a Simulator to carry out basic quantum measurement and state analysis."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Chuck Easttom, “Quantum Computing Fundamentals”, 1st edition, Published by Addison-Wesley Professional (June 1st 2021)",
+    "Qiskit TextBook - https://qiskit.org/textbook/preface.html (2022)"
+  ],
+  "references": [
+    "Qiskit basic Quantum Computation course - https://qiskit.org/learn/intro-qc-qh/",
+    "Kasirajan, Venkateswaran. Fundamentals of quantum computing. Springer International Publishing, 2021.",
+    "Chris Bernhardt, Quantum Computing for Everyone, The MIT Press, Cambridge, 2020",
+    "Nielsen, Michael A., and Isaac L. Chuang, “Quantum Computation and Quantum Information” Cambridge University Press (5 April 2013)"
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "code": "BMEE306P",
+  "title": "Computer Aided Design and Finite Element Analysis Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BMEE202L, BMEE202P",
+  "objectives": [
+    "To enable the student’s skills in CAD and FEM software that can be used and implemented for various engineering applications.",
+    "To develop proficiency in the application of the finite element method (modelling, analysis, and interpretation of results) to realistic engineering problems."
+  ],
+  "outcomes": [
+    "Create CAD and FE models for trusses, frames, plate structures, machine parts, and engineering components using general-purpose CAD and FE software.",
+    "Evaluate and interpret the results of FEA analysis of engineering problems."
+  ],
+  "experiments": [
+    {
+      "text": "Parametric modelling – Curves, solids and surfaces",
+      "hours": 6
+    },
+    {
+      "text": "Importing and exporting the CAD models to analysis software",
+      "hours": 2
+    },
+    {
+      "text": "Analysis of loading and stress distribution in a simple & stepped bar with different cross section area and analysis of a 2D Truss structure",
+      "hours": 6
+    },
+    {
+      "text": "Analysis of beam deflection under different types of loading",
+      "hours": 4
+    },
+    {
+      "text": "Analysis of stress on a flat plate with a hole at its centre",
+      "hours": 2
+    },
+    {
+      "text": "Heat transfer analysis using pure conduction and heat generation.",
+      "hours": 2
+    },
+    {
+      "text": "Axis-symmetric analysis",
+      "hours": 2
+    },
+    {
+      "text": "Determining the natural frequencies and mode shapes for simple structure",
+      "hours": 2
+    },
+    {
+      "text": "Perform harmonic analysis on simple structure and plot the frequency response function.",
+      "hours": 2
+    },
+    {
+      "text": "Analysis of a 3D model",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Ibrahim Zeid, “Mastering CAD/CAM”, 2013, McGraw Hill Education (India) P Ltd., SIE.",
+    "Rao S. S., Finite Element Method in Engineering, 2010, 5th edition, Butterworth- Heinemann.",
+    "Lab Manual of prepared by course faculty members"
+  ],
+  "references": [
+    "Saeed Moaveni, Finite Element Analysis, Theory and Application with ANSYS, 2021, Pearson Fifth Edition.",
+    "Tirupathi R. Chandrupatla and Ashok D. Belugundu, Introduction to Finite Elements in Engineering, 2011, 4th Edition, Prentice Hall.",
+    "Seshu. P, Finite Element Analysis, 2013, Prentice Hall of India.",
+    "Reddy J.N, Introduction to Finite Element Method, 2019, McGraw -Hill International Edition."
+  ],
+  "evaluation": [
+    "Continuous assessment, FAT, Oral examination"
+  ]
+}

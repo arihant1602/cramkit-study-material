@@ -1,0 +1,89 @@
+{
+  "code": "BMEE215L",
+  "title": "Engineering Optimization",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "prerequisite": "BMAT101L, BMAT101P, BMAT201L",
+  "objectives": [
+    "To gain knowledge on linear, non-linear optimization tools and techniques.",
+    "To apply the knowledge gained in solving engineering problems.",
+    "To gain knowledge and apply modern heuristic algorithms to solve engineering optimization problems."
+  ],
+  "outcomes": [
+    "Formulate and solve Linear Programming Problems",
+    "Understand and apply suitable approach for solving transportation and assignment problems.",
+    "Demonstrate the usage of network optimization algorithms for traditional applications.",
+    "Apply goal programming and dynamic programming approach for solving problems of appropriate applications.",
+    "Apply classification optimization technique and suitable algorithms for non-linear programming problems.",
+    "Justify and apply evolutionary algorithm for solving optimization problems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Linear Programming Problem",
+      "hours": 9,
+      "topics": "Two-variable linear programming model-Graphical linear programming solution- Linear programming applications-Linear programming model in equation form- Transition from graphical to algebraic solution-Artificial starting solution-Special cases in the simplex method-Sensitivity analysis."
+    },
+    {
+      "n": 2,
+      "title": "Transportation and Assignment Models",
+      "hours": 8,
+      "topics": "Definition of the transportation model-Non-traditional transportation models-The transportation algorithm-The assignment model-The transhipment model."
+    },
+    {
+      "n": 3,
+      "title": "Network Models",
+      "hours": 9,
+      "topics": "Scope and definition of network models-Minimal spanning tree algorithm-Shortest route problem-Maximal flow model-CPM and PERT."
+    },
+    {
+      "n": 4,
+      "title": "Goal and Dynamic Programming",
+      "hours": 8,
+      "topics": "Goal Programming: A goal programming formulation-Goal programming algorithms.\nDeterministic dynamic programming: Recursive nature of computations in dynamic programming-Forward and backward recursion-Selected dynamic programming applications."
+    },
+    {
+      "n": 5,
+      "title": "Classical Optimization Techniques",
+      "hours": 8,
+      "topics": "Introduction, engineering applications of optimization-Classification of optimization problems-Single variable optimization-Multivariable optimization with no constraints- Multi variable optimization with equality and in equality constraints: Lagrange multipliers method, Kuhn-Tucker conditions."
+    },
+    {
+      "n": 6,
+      "title": "Unconstrained and Constrained Nonlinear Optimization",
+      "hours": 8,
+      "topics": "Unconstrained nonlinear optimization: Univariate method-Gradient of a function- Cauchy method-Fletcher-Reeves method.\nConstrained nonlinear optimization: Characteristics of a constrained optimization problem-Cutting plane method-Interior and exterior penalty function methods."
+    },
+    {
+      "n": 7,
+      "title": "Evolutionary Algorithms",
+      "hours": 8,
+      "topics": "Genetic Algorithm: Introduction-Representation of design variables-Representation of objective function and constraints- Genetic operators- Algorithm-Multi-objective optimization using NSGA-II."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Hamdy A. Taha, Operations Research: An Introduction, 2017, 10th Edition, Pearson Education, Inc.",
+    "Rao, S.S., Engineering optimization: theory and practice, 2019, 5th Edition, John Wiley & Sons, Inc."
+  ],
+  "references": [
+    "Authors, book title, year of publication, edition number, press, place",
+    "Arora, R.K. Optimization: algorithms and applications, 2015, 15 Edition, Chapman and Hall/CRC.",
+    "Deb, K., Optimization for engineering design: Algorithms and examples, 2012, 2nd Edition, PHI Learning Pvt. Ltd."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ],
+  "scanned": true
+}

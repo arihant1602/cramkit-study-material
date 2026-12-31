@@ -1,0 +1,89 @@
+{
+  "code": "BPHY203L",
+  "title": "Quantum Mechanics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BPHY202L",
+  "objectives": [
+    "Understand the origin and importance of quantum mechanics.",
+    "Realize the need of quantum mechanics in understanding various phenomena and their corresponding applications in the microscopic world."
+  ],
+  "outcomes": [
+    "Understand the foundations on which quantum mechanics is built.",
+    "Acquire knowledge about various aspects of waves and wave equations.",
+    "Gain knowledge about various basic principles in quantum mechanics.",
+    "Understand the significance of Schrodinger equation to analyze various conceptual and practical problems.",
+    "Realize the importance of quantum mechanics in real time applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "History of Quantum Mechanics",
+      "hours": 8,
+      "topics": "Failures of classical physics - Energy, momentum and waves - Nature of light - Black body radiation - Planck’s concept (hypothesis) - Wave particle duality - de Broglie hypothesis - Matter waves - Properties - Davisson Germer experiment - Wave packets and motion of wave packets - Group velocity and wave velocity - Heisenberg's uncertainty principle - Applications of uncertainty relation"
+    },
+    {
+      "n": 2,
+      "title": "Operators",
+      "hours": 6,
+      "topics": "Operators - position, linear momentum and energy operators - Eigen functions (Eigen vectors) - Eigen values - Matrices and Eigen values - Expectation values - Commutation relations - Hermitian operators - Pauli matrices - Hermitian Matrices - Unitary matrices - Eigenvalue Equations - Orbital angular momentum - formalism, commutation relations - Spin angular momentum"
+    },
+    {
+      "n": 3,
+      "title": "Schrodinger equation",
+      "hours": 6,
+      "topics": "Wave function - Physical significance - Schrodinger equation - Time dependent and independent wave equations - Bound state solution of the Schrodinger equation - Boundary and continuity conditions - Degeneracy - Orthogonality - Parity - Quantum harmonic oscillator - Eigen functions and Eigen values - Operator formulation"
+    },
+    {
+      "n": 4,
+      "title": "Exactly solvable problems in One dimension",
+      "hours": 5,
+      "topics": "Particle in a 1-D box - Eigen value - Eigen function- Energies and wavefunctions of ground and excited states - Ground state energy from uncertainty principle - Probability of existence"
+    },
+    {
+      "n": 5,
+      "title": "Exactly solvable problems in One Dimension - Il",
+      "hours": 7,
+      "topics": "Potential barrier - Solution of the step potential problem with energy less than or greater than the step height - Reflection and transmission coefficients - Finite potential barrier – Barrier penetration - Tunnelling, Reflection and Transmission coefficients - Quantum mechanical tunnelling - Multiple potential well - Periodic potentials and energy bands - Simple harmonic oscillator (Differential equation method - Ladder operator methods)"
+    },
+    {
+      "n": 6,
+      "title": "Three Dimensional problems",
+      "hours": 6,
+      "topics": "Particle in a Central Potential - Spherical Harmonics Parity - Particle in a spherical well - Hydrogen Atom - Energy eigenvalues - Quantum Numbers Degeneracy - Explicit form of the ground state wavefunction - Probability density in the ground state"
+    },
+    {
+      "n": 7,
+      "title": "Quantum Phenomena",
+      "hours": 5,
+      "topics": "Copenhagen interpretation - Superposition - Schrodinger’s cat - Single and two qubit states - Single and two qubit operators - Bell states - Quantum teleportation - Quantum computing - Quantum theory to information technologies"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lecture from industry and R & D organisations"
+    }
+  ],
+  "textbooks": [
+    "D. J. Griffiths, Introduction to Quantum Mechanics, 2018, 3@ Edition, Cambridge University Press, India.",
+    "A. C. Philips, Introduction to Quantum Mechanics, 2014, Wiley India."
+  ],
+  "references": [
+    "P.M. Mathews and K. Venkatesan, A Text book of Quantum Mechanics, 2017, Edition, McGraw Hill, India.",
+    "Robert Eisberg and Robert Resnick, Quantum Physics, 2004, 2nd Edition, Wiley.",
+    "Leonard I. Schiff and Jayendra Bandopadhyay, Quantum Mechanics, 2017, 4t Edition, Tata McGraw Hill, India.",
+    "G. Aruldhas, Quantum Mechanics, 2008, 2nd Edition, PHI Learning of India."
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz and FAT"
+  ],
+  "scanned": true
+}

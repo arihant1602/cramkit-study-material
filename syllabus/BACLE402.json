@@ -1,0 +1,76 @@
+{
+  "code": "BACLE402",
+  "title": "Engineering Geology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To understand the geological processes and geomaterials influencing the design and stability of civil engineering structures.",
+    "To acquire a comprehensive understanding of how to integrate sustainability and climate resilience principles into engineering geological practices and decision-making.",
+    "To enable students to apply remote sensing, GIS, and AI/ML tools effectively for geological investigation, subsurface analysis, and hazard prediction."
+  ],
+  "outcomes": [
+    "Explain the internal structure of the Earth, plate tectonics, and rock-forming processes relevant to civil engineering.",
+    "Identify and classify rocks, minerals, and soils and evaluate their engineering significance.",
+    "Analyze subsurface geological and geotechnical conditions using field, laboratory, and digital datasets.",
+    "Utilize GIS, remote sensing, IoT, and AI/ML tools for site investigation and hazard assessment.",
+    "Recommend geological solutions for sustainable and risk-resilient infrastructure design."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Earth System and Geological Processes",
+      "hours": 7,
+      "topics": "Importance of geology in civil engineering; structure and composition of the Earth; geological time scale; plate tectonics, earthquakes, and volcanoes; weathering and geomorphic processes; engineering significance of geological processes through global case studies (e.g., dams, tunnels, bridges)."
+    },
+    {
+      "n": 2,
+      "title": "Minerals, Rocks, and Engineering Geomaterials",
+      "hours": 9,
+      "topics": "Classification and identification of minerals and rocks; engineering significance of igneous, sedimentary, and metamorphic rocks; physical and mechanical properties; rock strength and durability; field identification and simple lab tests on geomaterials; application in construction material selection"
+    },
+    {
+      "n": 3,
+      "title": "Structural Geology, Soils, and Subsurface Exploration",
+      "hours": 9,
+      "topics": "Folds, faults, joints, and fractures and their effects on foundations, tunnels, and slopes; soil formation, clay mineralogy, and engineering classification; site investigation methods – drilling, sampling, bore logs, and geophysical surveys (resistivity, seismic refraction, GPR); interpretation of geological features for foundation design, tunnel alignment, and slope stability assessment"
+    },
+    {
+      "n": 4,
+      "title": "Groundwater, Geological Hazards, and Risk Assessment",
+      "hours": 9,
+      "topics": "Groundwater occurrence, aquifers, recharge and discharge; hydrological cycle; landslides, earthquakes, floods, and subsidence – causes, impacts, and mitigation; GIS and remote sensing in hazard mapping, IoT-based real-time hazard monitoring, ML-based landslide and flood susceptibility models; case studies on urban resilience and infrastructure safety"
+    },
+    {
+      "n": 5,
+      "title": "Geoinformatics, AI Applications, Field Work and Sustainable Practice",
+      "hours": 9,
+      "topics": "GIS and remote sensing in terrain and site analysis; UAV (drone) mapping and LiDAR; data analytics for geological datasets (spatial & temporal); AI/ML techniques – classification, regression, clustering for geological data; integration of digital twins for infrastructure-geology interaction; field geological mapping and contouring; preparation of GIS-based site investigation reports; sustainable practices in construction, slope stabilization, and water management"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest lectures from industry/research experts on emerging technologies."
+    }
+  ],
+  "textbooks": [
+    "Genske, D.D, \"Engineering Geology: An Introduction\", Springer Nature, Germany, , 2nd Edition, 2024",
+    "Parthasarathy, A., Panchapakesan, V., Nagarajan, R. , \"Engineering Geology \", Wiley India, New Delhi, 1st Edition, 2021",
+    "Bangar, K.M. , \"Principles of Engineering Geology\", Standard Publishers, 1st Edition, 2022"
+  ],
+  "references": [
+    "F.G.H. Blyth & M.H. de Freitas, , \"A Geology for Engineers\", Arnold– London, , 7th Edition, 2017",
+    "Goodfellow, M. & Higgins, A., , \"Artificial Intelligence in Geotechnical and Geological Engineering,\", Elsevier, 1st Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Course Project, Case Study"
+  ]
+}

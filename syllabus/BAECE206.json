@@ -1,0 +1,103 @@
+{
+  "code": "BAECE206",
+  "title": "Digital Signal Processing",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAECE101",
+  "objectives": [
+    "Build a foundation in the application of DFT and FFT algorithms for spectral analysis and filtering of discrete-time signals",
+    "Enable the design and realization of digital IIR and FIR filters using transformation techniques, windowing methods, and filter structures for practical signal processing applications",
+    "Introduce sampling rate conversion techniques for designing and implementing digital filters in multirate systems"
+  ],
+  "outcomes": [
+    "Apply DFT and FFT algorithms for spectral analysis and filtering of discrete-time signals",
+    "Develop various digital IIR and FIR filter designs for signal processing applications",
+    "Construct digital filter structures to realize the transfer functions of IIR and FIR filters",
+    "Interpret multirate signal processing techniques for efficient sampling rate conversion",
+    "Implement signal processing techniques and digital filters using both simulation and hardware platforms"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Frequency Domain Analysis of DT Signals through Transforms",
+      "hours": 11,
+      "topics": "Review of Discrete Time Fourier Transform DTFT and Z-Transform. Discrete Fourier Transform (DFT): Orthogonal transforms- Frequency Domain Sampling - Relation between DTFT and DFT, Properties of DFT- Circular Convolution, Short-time Fourier transform. Fast Fourier Transform: Radix-2 FFT algorithm: Decimation-in-time algorithm, Decimation-in-frequency algorithm, Fast computation based on index mapping, Sparse FFT. Applications of DFT: Linear Filtering- Overlap Add and Overlap Save Method, DFT for real sequences, Spectrum Estimation"
+    },
+    {
+      "n": 2,
+      "title": "Digital Infinite Impulse Response IIR Filter Design",
+      "hours": 10,
+      "topics": "Analog Filters: Introduction, Butterworth and Chebyshev Type-I Approximations-specifications, order calculation, normalized transfer function H(s) from the tables, Design of Analog low pass Filters – frequency Transformation.\nDigital IIR Filters: Concept of Digital Domain Filtering, 1st order IIR Lowpass, High-pass Filters, 2nd order IIR Bandpass, Band-stop Filters, IIR All-Pass Filters, Digital Filter Specification - LP, HP, BP and BS filter design- Impulse Invariant, Bilinear Transformation Techniques. Digital spectral Transformations, Application of IIR Filters – Noise Removal, Required Band Selection"
+    },
+    {
+      "n": 3,
+      "title": "Digital Finite Impulse Response FIR Filter Design",
+      "hours": 9,
+      "topics": "Linear Phase FIR Filters: Type-I, II, III and IV, zero locations for linear phase filters, Applicability of these types for designing lowpass to band-stop filters, Phase and Group Delay. Design of FIR Filters: Basis of Windowing in FIR Filter Design, Characteristics of Window Functions – Rectangular, Bartlett, Hamming, Hanning, Blackman and Kaiser. Design of FIR Filters with Windowing method and Frequency Sampling Techniques, Equi ripple FIR Filter Design"
+    },
+    {
+      "n": 4,
+      "title": "Realization of Digital Finite Impulse Response FIR and Infinite Impulse Response IIR Filters",
+      "hours": 5,
+      "topics": "IIR and FIR Filter Realization: Overview on Direct form (I and II), Cascade, Parallel Realization. Lattice and Lattice Ladder Realization, Parallel all-pass realization of IIR filters, Polyphase Structures for FIR and IIR Digital Filters"
+    },
+    {
+      "n": 5,
+      "title": "Multirate Digital Signal Processing",
+      "hours": 8,
+      "topics": "Sampling Rate Conversion: Basic Sampling Rate Conversion– Up-Sampler, Down- Sampler- Time Domain and Frequency Domain representation - Multirate Structure - Noble Identities, Fractional and Multistage Sampling Rate Conversion, Nyquist filter, Polyphase Decomposition for Realization of Interpolator and Decimator. Application of Multi-rate DSP: Design of digital filter banks-two-channel Quadrature Mirror Filters- Sub-band Coding for energy compaction of Speech Signals- Multi-rate Filters for Discrete Wavelet Transform"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary issues",
+      "hours": 2,
+      "topics": "Industry Expert Guest Lectures"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Introduction to Signals and Systems: Generation of elementary signals – study of sampling theorem and reconstruction- Filtering of signals through systems.",
+      "hours": 6
+    },
+    {
+      "text": "Design of tuned filters: FIR and IIR filters-Notch filters for audio, biomedical, live recorded voice and music signals",
+      "hours": 6
+    },
+    {
+      "text": "Spectral Analysis: Elementary spectrum estimation -non-parametric and parametric methods for speech signal",
+      "hours": 4
+    },
+    {
+      "text": "Audio and Speech Analysis: Cepstral analysis and homomorphic filtering to improve sound intelligibility",
+      "hours": 6
+    },
+    {
+      "text": "Adaptive Filter Design: Least Means Square Filter for non-stationary signals",
+      "hours": 4
+    },
+    {
+      "text": "Digital Signal Processor: Introduction to Hardware and Implementation of signal processing – real time signals.",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "S. K. Mitra, \"Digital Signal Processing: A Computer based Approach\", McGraw Hill, 4th Edition, 2013",
+    "J. G. Proakis, D. G. Manolakis, \"Digital Signal Processing: Principles, Algorithms and Applications\", Pearson Education Asia Prentice Hall of India, 2 nd Edition, 2014"
+  ],
+  "references": [
+    "R.S.Kaler, M.Kulkarni, Umesh Gupta, \"A textbook of Digital Signal Processing\", Dream tech Press Wiley India, 1st Edition, 2019",
+    "Emmanuel C. Ifeachor and Barrie W. Jervis, \"Digital Signal Processing - A Practical approach\", Pearson Education, 2nd Edition, 2009",
+    "Vaidyanathan, Parishwad P, \"Multirate systems and filter banks\", Pearson Education India, 1st Edition, 2024"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar, Presentation"
+  ]
+}

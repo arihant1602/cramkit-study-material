@@ -1,0 +1,72 @@
+{
+  "code": "BACLE106",
+  "title": "Urban Planning and Development",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To make the students to understand the fundamentals of urban and regional planning and their process.",
+    "To familiarize the students about infrastructure planning.",
+    "To impart knowledge about resource planning and make students understand planning of new Indian cities"
+  ],
+  "outcomes": [
+    "Describe urban and regional planning",
+    "Understanding urban processes",
+    "Plan infrastructure development",
+    "Plan for resources",
+    "Participate in planning of new Indian cities"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Urban and Regional Planning",
+      "hours": 7,
+      "topics": "Various definitions of town and country planning - Purpose of planning - History of planning in India - Components of planning; Benefits of planning - Arguments for and against planning - Reasoning and its various forms in planning: Space, place and location."
+    },
+    {
+      "n": 2,
+      "title": "Urban Processes",
+      "hours": 8,
+      "topics": "Criteria of location and development of towns in history, Political, economic, technological, social and cultural factors which have shaped settlements through history, Indian city typologies and study of urban growth, decline, renewal in different cities based on function, location etc."
+    },
+    {
+      "n": 3,
+      "title": "Infrastructure Planning",
+      "hours": 8,
+      "topics": "Planning and management of Storm Water System, Water Supply System, Sanitation & Sewer System and Solid Waste Management - Other Services such as Telecommunication Services - Locational criteria for mobile phone towers - Gas and oil pipelines - Electric substations requirements - capacity, location and space requirement."
+    },
+    {
+      "n": 4,
+      "title": "Resource Planning",
+      "hours": 8,
+      "topics": "Types of resources, exhaustive and renewable resources development - utilization and conservation of national, technological and human resources - resource management - recycling of resources and resource equilibrium - water resource management - waste land management - rural industrialization and use of non-conventional energy in rural development - major resource development programmes in India. - Introduction to Geographic Information Systems (GIS) - Introduction to GPS and Remote sensing in planning."
+    },
+    {
+      "n": 5,
+      "title": "Planning Of Indian Cities",
+      "hours": 12,
+      "topics": "Town planning schemes, comprehensive development plans, new towns to regional planning - Technological advances and their effect on the town; utopian thinking and movements about urban improvement and planning - the concept of neighbourhood planning - planning concept and city structure, plan and concept of new towns in India, The concept of ring towns and satellite towns; Delhi Master Plan and the concept of NCR - disorientation of contemporary towns from its cultural context; the concept of conservation; the role of planner as a central figure to understand the present day problems through the medium of the study of history - Planning in post liberalization area, Nature of planning reforms, JnNURM, SEZ, URIF, CCF, DMIC, changes in legal and institutional framework for planning, privatization of planning, corridor planning and its implications."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Gary Hack, et al., \"Local Planning: Contemporary Principles and Practice\", ICMA, 1st Edition, 2015",
+    "Pattanaik, B. , \"Introduction to Urban Development and Planning Paperback, 2020.\", SAGE, 1st Edition, 2020"
+  ],
+  "references": [
+    "Ministry of Housing and Urban Affairs, \"Urban And Regional Development Plans Formulation and Implementation (URDPFI) Guidelines.\", Ministry of Housing and Urban Affairs, 1st Edition, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentaion"
+  ]
+}

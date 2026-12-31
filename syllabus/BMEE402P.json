@@ -1,0 +1,74 @@
+{
+  "code": "BMEE402P",
+  "title": "Heat and Mass Transfer Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BMEE303L, BMEE303P",
+  "objectives": [
+    "To impart a comprehensive knowledge of various modes of heat and mass transfer.",
+    "To empower the students for solving heat transfer problems in the industry.",
+    "To equip the student in the design of heat exchangers."
+  ],
+  "outcomes": [
+    "Conduct the experiments on different heat transfer modes",
+    "Conduct the experiments on pin fin to assess its performance",
+    "Understand the various pool boiling regimes",
+    "Demonstrate the mass transfer mechanism"
+  ],
+  "experiments": [
+    {
+      "text": "Determination of the thermal conductivity of a given metal sample and comparison with tabulated values."
+    },
+    {
+      "text": "Determination of the thermal conductivity of a given liquid and comparison with tabulated values."
+    },
+    {
+      "text": "Heat conduction in spherical coordinate system."
+    },
+    {
+      "text": "Study of heat conduction by electrical analogy: experiment on a composite wall."
+    },
+    {
+      "text": "Determination of rate of heat transfer in natural convection from a cylinder 2 hours and comparison with theoretical calculations."
+    },
+    {
+      "text": "Determination of rate of heat transfer in forced convection from a heated pipe and comparison with theoretical calculations."
+    },
+    {
+      "text": "Prediction of temperature distribution and efficiency of a pin fin under forced and free convection and comparison with theoretical calculations."
+    },
+    {
+      "text": "Study of the regimes of pool boiling and determination of critical heat flux."
+    },
+    {
+      "text": "Determination of emissivity of a given surface."
+    },
+    {
+      "text": "Determination of Stefan-Boltzmann constant and comparison with reference value."
+    },
+    {
+      "text": "Demonstration of condenser, heat pipe and mass transfer apparatus. Laboratory examinations (model and final)"
+    }
+  ],
+  "textbooks": [
+    "Yunus A Cengel and Afshin J Ghajar, Heat and Mass Transfer: Fundamentals and Applications, 2015, 5th edition, McGraw-Hill.",
+    "Sachdeva R C, Fundamentals of Engineering Heat and Mass Transfer, 2017, 5th edition, New Age International.",
+    "Necati Ozisik M, Heat Transfer –A Basic Approach, 2016, McGraw Hill, New York.",
+    "Lab Manual prepared by course faculty"
+  ],
+  "references": [
+    "Theodore L. Bergman, Adrienne S. Lavine, Frank P. Incropera, David P. DeWitt, Fundamentals of Heat and Mass Transfer, 2018, 8th edition, Wiley.",
+    "J P Holman and Souvik Bhattacharyya, Heat Transfer, 2016, 10th edition, McGraw-Hill.",
+    "Kothandaraman, C.P, “Fundamentals of Heat and Mass Transfer”, 2015, New Age International, New Delhi."
+  ],
+  "evaluation": [
+    "Continuous assessment, FAT, Oral examination"
+  ]
+}

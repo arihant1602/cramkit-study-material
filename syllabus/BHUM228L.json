@@ -1,0 +1,89 @@
+{
+  "code": "BHUM228L",
+  "title": "Cost and Management Accounting",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To familiarize the students with the basic management and cost accounting concepts",
+    "To develop an understanding of the decision choices in business.",
+    "To gain the application of budgeting techniques in management decision making."
+  ],
+  "outcomes": [
+    "Gain a working knowledge of the principles of cost and Management accounting",
+    "Express the place and role of cost sheet in Organization",
+    "Prepare Material, Labour, Overheads cost and activity based costing to control them effectively",
+    "Apply the skills of Marginal costing techniques in managerial decision making",
+    "Assess the performance and control cost by analyzing the variance",
+    "Prepare Cash flow and different functional budgets"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Overview of Cost and Management Accounting",
+      "hours": 4,
+      "topics": "Meaning - Cost & Management Accounting – Accounting Information on Managerial Decisions - Differences between Management Accounting and Cost Accounting"
+    },
+    {
+      "n": 2,
+      "title": "Cost - Sheet",
+      "hours": 4,
+      "topics": "Meaning, Elements of Cost- Preparation of Cost sheet, Basics of Tender and Quotations"
+    },
+    {
+      "n": 3,
+      "title": "Materials, Labour, and Overhead Cost",
+      "hours": 8,
+      "topics": "Materials, Labour, Overhead: Purchase Procedure- MRP (Materials Requirement Planning), EOQ (Economic Ordering Quantity); Methods of Labor Remuneration; Overhead Absorption- Activity Based Costing"
+    },
+    {
+      "n": 4,
+      "title": "Marginal Costing",
+      "hours": 8,
+      "topics": "Introduction- Significance of P/V ratio, BEP (Break-even Point), MOS (Margin of safety) - Make or Buy Decisions, Accepting Order, Product Mix Decision, Shutdown"
+    },
+    {
+      "n": 5,
+      "title": "Standard Costing",
+      "hours": 7,
+      "topics": "Meaning, Characteristics, Objectives, Differences between Estimated Costing and Standard Costing, Budgeting, and Standard Costing Differences - Variance Analysis - Material Cost Variance only"
+    },
+    {
+      "n": 6,
+      "title": "Cash Flow",
+      "hours": 5,
+      "topics": "Preparation of Cash Flow – Investment Activities – Operating Activities – Financing Activities"
+    },
+    {
+      "n": 7,
+      "title": "Budgeting",
+      "hours": 7,
+      "topics": "Meaning, Nature, Functions of Budgeting, Process of Budget Control- Zero Based Budgeting, Preparation of Budget- Flexible Budget, Production Budget, Purchase Budget"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Colin Drury, 11th Edition (2020) Management and Cost Accounting, Cengage Learning Publication.",
+    "Jain, S.P. and K.L. Narang, (2019) Cost and Management Accounting, Kalyani Publishers."
+  ],
+  "references": [
+    "C.A. Chhawchharia, C.A. Yash 4th Edition, (2022), Cost & Management Accounting, Taxmann Books Publications.",
+    "CA. P C Tulsian (2022) Cost & Management Accounting, S.Chand Publications",
+    "M. N. Arora 11th Edition (2021), A Textbook of Cost and Management Accounting, S. Chand Publications.",
+    "Khan, M.Y. and P.K. Jain,(2013), Management Accounting, Tata McGraw Hill, Publishing, New Delhi",
+    "S.N. Maheshwari, (2013), Management Accounting, S. Chand Publications, New Delhi."
+  ],
+  "evaluation": [
+    "CAT / Assignment / Quiz / Seminar / FAT"
+  ]
+}

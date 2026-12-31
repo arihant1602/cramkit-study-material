@@ -1,0 +1,94 @@
+{
+  "code": "BMEE304L",
+  "title": "Metal Forming and Machining",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE209L, BMEE209P",
+  "objectives": [
+    "To impart knowledge on the basic principles of metal forming theories and processes.",
+    "To give an insight on metal cutting theories, machine tools, and machining processes."
+  ],
+  "outcomes": [
+    "Develop the yield criterion and workability behaviors of materials.",
+    "Evaluate various bulk and sheet metal forming processes for different functional requirements.",
+    "Demonstrate various machine tools and machining operations.",
+    "Analyse the mechanics of metal cutting processes.",
+    "Investigate the heat flow, tool life and tool wear during metal cutting process."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Metal Forming",
+      "hours": 6,
+      "topics": "Stress-Strain relations in elastic and plastic deformation, stress tensor, yield criteria, yield locus, octahedral shear stress and shear strains, invariants of stress strain, slip line field theory plastic deformations of crystals temperature and strain rate dependence, determination of flow stress- Slab analysis - Upper bound analysis - Slip line field analysis, recrystallization, Deformation zone geometry - Numerical problems."
+    },
+    {
+      "n": 2,
+      "title": "Bulk Forming of Metals",
+      "hours": 7,
+      "topics": "Forging: Classification of forging processes – Forging machines & equipment’s – Forging pressure & load in open die forging and closed die forging – Friction hill – Die-design parameters – Metal flowlines in forging – Forging defects – Residual stresses in forging - Powder metallurgy forging.\nRolling: Classification of rolling processes – Types of rolling mills – Expression for rolling load – Forces and geometrical relationships in rolling – Effect of front & back tension – Friction hill – Defects in rolled product.\nExtrusion: Classification of extrusion processes – Extrusion equipment’s – Deformation, lubrication & defects – Extrusion of tubes & seamless pipes – Hydrostatic extrusion. Drawing: Drawing equipment’s & Dies – Determination of drawing force & power – Estimation of redundant work – Optimal cone angle & dead zone formation – Drawing variables – Tube drawing processes."
+    },
+    {
+      "n": 3,
+      "title": "Sheet Metal Forming",
+      "hours": 5,
+      "topics": "Conventional processes, Forces in circular cup drawing, Redrawing, drawing of tubes from annular sheet dies, forming limit diagram, forming with hydrostatic pressure, explosive forming, electrohydraulic forming, magnetic pulse forming, HERF, electromagnetic forming. Forming limit criteria, defect in formed parts, principles and process parameters- Advantages -Limitations and Applications."
+    },
+    {
+      "n": 4,
+      "title": "Machine Tools and Operations",
+      "hours": 6,
+      "topics": "Generating motions of machine tools, Machines using single-point tools, operations and process parameters – work and tool holding in engine lathe, horizontal-boring machine, shaping machine, planning machine.\nMachines using multipoint tools, operations and process parameters – drilling machine, horizontal-milling machine, vertical-milling machine, broaching machine, taps and dies. Machines using abrasive wheels, operations and process parameters – horizontal-spindle surface-grinding machine, vertical-spindle surface-grinding machine, cylindrical-grinding machine, internal-grinding machine, centerless grinding machines. Cutting tool nomenclatures. Numerical expressions and simple problems on machining time and material removal rate."
+    },
+    {
+      "n": 5,
+      "title": "Mechanics of Metal Cutting",
+      "hours": 7,
+      "topics": "Orthogonal & oblique cutting, shear plane angle, shear stress and strain, principal chip types, theoretical determination of cutting forces – Ernst and Merchant’s theory, Lee and Shaffer’s theory, Oxley’s theory. shear angle relation, friction in metal cutting, energy in cutting process, Kronenberg relation and velocity relation, chip deviation and other effects on cutting forces, stress on tool, stress distribution, Dynamometers for measuring forces in turning, milling and drilling, numerical problems."
+    },
+    {
+      "n": 6,
+      "title": "Heat Flow in Metal Cutting and Tool Life",
+      "hours": 7,
+      "topics": "Heat generation in metal cutting, heat at tool-work interface, heat at tool-chip interface, heat in absence of flow zone, Temperature distribution in metal cutting, Measurement of cutting temperature – Work-tool Thermocouple, direct thermocouple measurements, radiation methods, evaluation of machinability.\nTool life, Taylor’s equation, tool failure, variables affecting the tool life causes of tool failures, forms of wear in metal cutting, cutting tool materials, cutting Fluids, action of coolants and lubricants, application of cutting fluids, surface roughness in machining and its measurement, tool geometries for improved surface finish, economics of metal-cutting operations."
+    },
+    {
+      "n": 7,
+      "title": "Gear generation and Unconventional machining methods",
+      "hours": 5,
+      "topics": "Gear generating principles - Gear Hobber - Gear finishing methods - Bevel gear generator. Classification of unconventional machining process – Principle of AJM, WJM, USM, EDM, ECM, LBM – Process characteristics – Applications."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "B.L. Juneja, Fundamentals of Metal Forming Processes, 2010, 2nd edition, New Age International.",
+    "K.C. Jain, A.K. Chitale, Textbook of Production Engineering, 2014, PHI Learning Pvt. Ltd."
+  ],
+  "references": [
+    "George E Dieter, Mechanical Metallurgy, Tata McGraw Hill, 1988",
+    "Helmi A. Youssef, Hassan A. El-Hofy, Mahmoud H. Ahmed, Manufacturing Technology: Materials, Processes, and Equipment, 2011, CRC Press, Taylor & Francis Group",
+    "Heinz Tschaetsch, Metal Forming Practise, 2005, Springer Berlin Heidelberg New York",
+    "Hosford W.F. Caddell R.M., Metal Forming – Mechanics and Metallurgy, 2011, 4th edition, Cambridge University Press.",
+    "Geoffrey Boothroyd and Winston. A. Knight, Fundamentals of Machining and Machine Tools, 2005, CRC Press, 3rd edition",
+    "Amitabha Battacharyya, Metal Cutting: Theory and Practice, 2011, New Central Book Agency",
+    "Amitabha Ghosh and A.K. Mallik, Manufacturing Science, 2010, 2nd edition, East-West Press.",
+    "Dixit U.S. and Ganesh Narayanan R, Metal Forming: Technology and Process Modelling, 2013, McGraw-Hill Education, Noida",
+    "P.N. Rao, Manufacturing Technology: Metal Cutting and Machine Tools, 2018, Volume 2, 4th Edition, McGraw Hill Education.",
+    "Serope Kalpakjian, and Steven Schmid, Manufacturing Engineering and Technology, 2020, 8th edition, Pearson education.",
+    "P. L. B. Oxley, “The Mechanics of Machining”, 1989, Ellis Horwood Ltd."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT."
+  ]
+}

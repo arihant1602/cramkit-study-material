@@ -1,0 +1,89 @@
+{
+  "code": "BMAT102L",
+  "title": "Differential Equations and Transforms",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BMAT101L, BMAT101P",
+  "objectives": [
+    "To impart the knowledge of Laplace transform, an important transform techniques for Engineers which requires knowledge of integration.",
+    "Presenting the elementary notions of Fourier series, this is vital in practical harmonic analysis.",
+    "Enriching the skills in solving initial and boundary value problems.",
+    "Impart the knowledge and application of difference equations and the Z-transform in discrete systems that are inherent in natural and physical processes."
+  ],
+  "outcomes": [
+    "Find solution for second and higher order differential equations, formation and solving partial differential equations.",
+    "Understand basic concepts of Laplace Transforms and solve problems with periodic functions, step functions, impulse functions and convolution.",
+    "Employ the tools of Fourier series and Fourier transforms.",
+    "Know the techniques of solving differential equations and partial differential equations.",
+    "Know the Z-transform and its application in population dynamics and digital signal processing."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Ordinary Differential Equations (ODE)",
+      "hours": 6,
+      "topics": "Second order non- homogenous differential equations with constant coefficients- Differential equations with variable coefficients- method of undetermined coefficients-method of Variation of parameters-Solving Damped forced oscillations and LCR circuit theory problems."
+    },
+    {
+      "n": 2,
+      "title": "Partial Differential Equations (PDE)",
+      "hours": 5,
+      "topics": "Formation of partial differential equations – Singular integrals – Solutions of standard types of first order partial differential equations – Lagrange’s linear equation-Method of separation of variables"
+    },
+    {
+      "n": 3,
+      "title": "Laplace Transform",
+      "hours": 7,
+      "topics": "Definition- Properties of Laplace transform-Laplace transform of standard functions - Laplace transform of periodic functions-Unit step function-Impulse function. Inverse Laplace transform-Partial fractions method and by Convolution theorem.."
+    },
+    {
+      "n": 4,
+      "title": "Solution to ODE and PDE by Laplace transform",
+      "hours": 7,
+      "topics": "Solution of ODE’s – Non-homogeneous terms involving Heaviside function, Impulse function - Solving Non-homogeneous system using Laplace transform - solution to First order PDE by Laplace transform."
+    },
+    {
+      "n": 5,
+      "title": "Fourier Series",
+      "hours": 6,
+      "topics": "Fourier series - Euler's formulae- Dirichlet's conditions - Change of interval - Half range series – RMS value – Parseval’s identity."
+    },
+    {
+      "n": 6,
+      "title": "Fourier Transform",
+      "hours": 6,
+      "topics": "Complex Fourier transform - properties - Relation between Fourier and Laplace Transforms- Fourier sine and cosine transforms – Parseval’s identity- Convolution Theorem and simple applications to solve PDE."
+    },
+    {
+      "n": 7,
+      "title": "Z-Transform",
+      "hours": 6,
+      "topics": "Definition of Z-transform and Inverse Z-transform - Standard functions - Partial fractions and convolution method. Difference equation - first and second order difference equations with constant coefficients - solution of simple difference equations using Z-transform."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Erwin Kreyszig, Advanced Engineering Mathematics, 2015, 10th Edition, John Wiley India.",
+    "B.S. Grewal, Higher Engineering Mathematics, 2020, 44th Edition, Khanna Publishers."
+  ],
+  "references": [
+    "Michael D. Greenberg, Advanced Engineering Mathematics, 2006, 2nd Edition, Pearson Education, Indian edition.",
+    "A First Course in Differential Equations with Modelling Applications, Dennis Zill, 2018, 11th Edition, Cengage Publishers."
+  ],
+  "evaluation": [
+    "CAT, written assignment, Quiz, FAT"
+  ],
+  "scanned": true
+}

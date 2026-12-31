@@ -1,0 +1,86 @@
+{
+  "code": "BCSE335L",
+  "title": "Healthcare Data Analytics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Describe how data-based healthcare can help in improving outcomes for patient health.",
+    "To design data models that combine patient records from multiple sources to form a patient centric view of data.",
+    "To use data analytics to find health concerns and solutions to the problem faced by a patient.",
+    "To find meaningful patterns and trends in healthcare data to help the overall population."
+  ],
+  "outcomes": [
+    "Explain the concepts of Healthcare Data Analytics and healthcare foundations.",
+    "Apply machine learning techniques on healthcare data analytics.",
+    "Measure and analyse the quality of health-care systems.",
+    "Develop models for effective predictions in healthcare applications.",
+    "Use modern day emerging technologies in healthcare data analytics process."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Healthcare Data Analytics",
+      "hours": 3,
+      "topics": "Introduction – Need for Healthcare Analytics - Foundations of Healthcare Analytics – Examples of Healthcare Analytics."
+    },
+    {
+      "n": 2,
+      "title": "Healthcare Foundations",
+      "hours": 5,
+      "topics": "Healthcare delivery - Healthcare financing - Healthcare policy – Handling Patient data: the journey from patient to computer - Standardized clinical codesets - Breaking down healthcare analytics: population, medical task, data format, disease."
+    },
+    {
+      "n": 3,
+      "title": "Machine Learning Foundations for Healthcare",
+      "hours": 8,
+      "topics": "Model frameworks for medical decision making: Tree-like reasoning, Probabilistic reasoning and Bayes theorem, Criterion tables and the weighted sum approach, Pattern association and neural networks - Machine learning pipeline: Loading the data, Cleaning and preprocessing the data, Exploring and visualizing the data, Selecting features, Training the model parameters, Evaluating model performance."
+    },
+    {
+      "n": 4,
+      "title": "Measuring Healthcare Quality",
+      "hours": 8,
+      "topics": "Introduction to healthcare measures, Medicare value-based programs: The Hospital Value- Based Purchasing (HVBP) program, The Hospital Readmission Reduction (HRR) program, The Hospital-Acquired Conditions (HAC) program, The End-Stage Renal Disease (ESRD) quality incentive program, The Skilled Nursing Facility Value-Based Program (SNFVBP), The Home Health Value-Based Program (HHVBP), The Merit-Based Incentive Payment System (MIPS)."
+    },
+    {
+      "n": 5,
+      "title": "Making Predictive Models in Healthcare",
+      "hours": 8,
+      "topics": "Introduction to Predictive Analytics – Obtaining and Importing the NHAMCS Dataset – Making the Response Variable - Splitting the Data into Train and Test Sets - Preprocessing the Predictor Variables – Building the Models – Using the Models to Make Predictions – Improving our Models."
+    },
+    {
+      "n": 6,
+      "title": "Healthcare Analytics Applications",
+      "hours": 6,
+      "topics": "Introduction - Descriptive Analytics Applications - Predictive Analytics Applications - Prescriptive Analytics Application."
+    },
+    {
+      "n": 7,
+      "title": "Healthcare and Emerging Technologies",
+      "hours": 5,
+      "topics": "Healthcare analytics and the internet - Healthcare and the Internet of Things - Healthcare analytics and social media - Healthcare and deep learning - Obstacles, ethical issues, and limitations."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Kumar, Vikas Vik. Healthcare Analytics Made Simple: Techniques in healthcare computing using machine learning and Python. Packt Publishing Ltd, 2018.",
+    "El Morr, Christo, and Hossam Ali-Hassan. Analytics in healthcare: a practical introduction. Springer, 2019."
+  ],
+  "references": [
+    "Dinov, Ivo D. \"Data Science and Predictive Analytics.\" Springer, Ann Arbor, MI, USA https://doi. org/10 1007 (2018): 978-3.",
+    "Yang, Hui, and Eva K. Lee, eds. Healthcare analytics: from data to knowledge to healthcare improvement. John Wiley & Sons, 2016."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT / Project / Seminar / group discussion"
+  ]
+}

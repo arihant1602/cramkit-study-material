@@ -1,0 +1,116 @@
+{
+  "code": "BACSE204",
+  "title": "Software Engineering",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To provide a comprehensive overview of software engineering principles, lifecycle models, and development methodologies for systematic software design and implementation.",
+    "To impart knowledge on project management frameworks and applying best strategies for planning, executing, and controlling software projects.",
+    "To apply effective testing and maintenance techniques and implement quality assurance practices for developing reliable software."
+  ],
+  "outcomes": [
+    "Demonstrate the ability to select appropriate software development methodologies for different project requirements.",
+    "Develop a comprehensive software project plan incorporating key project management activities.",
+    "Ability to model system requirements, design and apply testing strategies to ensure software reliability.",
+    "Comprehend the software maintenance practices and quality management techniques that support the long-term sustainability of software products.",
+    "Implement software development life cycle for real time projects."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 5,
+      "topics": "Nature of Software, Software Engineering. Software process, Software Engineering Practice, Generic Process Model, Perspective Process models, Specialized Process Model, Unified Process, Introduction to Agility - Agile Process-Extreme programming, Scrum, Other Agile Process Models ,Agile Tools, System Engineering."
+    },
+    {
+      "n": 2,
+      "title": "Software Project Management",
+      "hours": 10,
+      "topics": "The Management Spectrum, People, Product, Process, Project, Process and Project metrics, Estimation for software project- Project Planning Process- Milestones and Deliverables, Software Scope and Feasibility, Resources, Decomposition Techniques- Work breakdown structure, Empirical Estimation Models, Project Scheduling, RISK management, CASE Tools."
+    },
+    {
+      "n": 3,
+      "title": "Requirements Modeling and Design",
+      "hours": 12,
+      "topics": "Requirement Engineering process - Eliciting Requirements - Functional and Non Functional Requirements - Requirements Traceability Matrix - Validating Requirements - Requirement Analysis and Modeling: Data Modeling, Flow Oriented Modeling - Transaction, Transformation, Behavioral Modeling - Structured Language Specification - Formal Specification - Design concepts and principles, Modularity: Cohesion, coupling, Architectural design, Architectural styles, Detailed Design- Object-oriented analysis and design- Design patterns, User Interface Design."
+    },
+    {
+      "n": 4,
+      "title": "Software Testing and Metrics",
+      "hours": 8,
+      "topics": "Software Implementation guidelines – Testing - Unit Testing - Integration Testing - Validation Testing - System Testing - Acceptance Testing and its Types – Static testing – Dynamic testing – Black Box Testing – Boundary value analysis, Equivalence partitioning- Decision Tables - White Box Testing – Structural Testing, Computation of Logical Complexity – Cyclomatic Complexity- Testing Mobile applications – Testing Web applications - Regression Testing – Debugging - Automation tools-Selenium, Appium- Software Metrics – Requirements Metrics - OO design metrics – Testing and SCM metrics"
+    },
+    {
+      "n": 5,
+      "title": "Maintenance and Quality Management",
+      "hours": 8,
+      "topics": "Software Maintenance, Types of Maintenance, Re-Engineering, Reverse Engineering, Software Configuration Management (SCM) Overview, SCM Process, Quality management – Software quality, Software quality assurance- Elements of software quality assurance, Statistical software quality assurance, Software reliability- Process improvement models - CMM and CMMI."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Analysis and identification of a suitable process model based on a selected business application.\nSample Scenario:\nA university intends to develop an online examination platform to facilitate internal assessments and semester-end exams. The system should include features such as secure user authentication, randomized question paper generation, automated grading for objective-type questions, manual evaluation support for subjective responses, and comprehensive report generation. The project will be piloted with a small user group prior to full deployment. The development timeline is five months, with built-in flexibility to incorporate feedback during testing. Ongoing collaboration with faculty and IT staff is expected throughout the development life cycle.",
+      "hours": 3
+    },
+    {
+      "text": "Develop a Work Breakdown Structure (WBS) using Process-Based, Product-Based, Geographical-Based and Role-Based approaches for a business application of your choice.\nSample Scenario:\nA startup plans to launch a food delivery platform similar to Swiggy or Zomato. The app should allow users to browse restaurants, place orders, make payments, and track deliveries in real time. It must also support restaurant onboarding, delivery partner management, and customer feedback. The system should be scalable and secure, with a user-friendly interface.",
+      "hours": 3
+    },
+    {
+      "text": "Requirement modeling using Entity Relationship Diagram (Structural Modeling)\nSample Scenario:\nA company wants to develop an online bookstore where users can browse books, place orders, and make payments. The system should also allow authors and publishers to manage their book listings. The bookstore must track inventory, customer details, and order history",
+      "hours": 3
+    },
+    {
+      "text": "Requirement modeling using Context flow diagram, DFD (Functional Modeling)\nSample Scenario:\nA restaurant chain wants to develop an online food ordering system where customers can browse menus, place orders, and make payments. The system should also allow restaurant staff to manage orders and delivery personnel to track assigned deliveries.",
+      "hours": 3
+    },
+    {
+      "text": "Requirement modeling using State Transition Diagram (Behavioral Modeling)\nSample Scenario :\nDevelop a state machine diagram for an e-commerce application where customers can create service requests such as querying goods, purchasing items, and managing accounts (open, close, deposit, receive payment, reopen, resume). Account operations follow specific rules: opening requires an initial deposit, purchases are restricted by balance limits, and accounts can be suspended or permanently closed based on overdue payments. Design the state transitions based on these conditions.",
+      "hours": 3
+    },
+    {
+      "text": "Story Boarding and User Interface design Modeling Sample Scenario\nYou are tasked with designing a mobile banking application. Create a storyboard depicting the process of a user logging in, viewing their balance, transferring money, and receiving confirmation. Accompany your storyboard with user interface mockups for each step.",
+      "hours": 3
+    },
+    {
+      "text": "OO design – Use case Model, Class Model\nSample Scenario\nA university wants to develop an online platform where students can register for courses each semester. The system should allow students to log in, view available courses, register or drop courses, and view their schedules. Faculty members should be able to manage course offerings, approve enrollments, and communicate with students. Administrators will oversee the system, manage user roles, and generate reports.",
+      "hours": 3
+    },
+    {
+      "text": "OO design – Interaction Models\nSample Scenario\nA healthcare provider plans to develop an online appointment booking system that allows patients to register, search for doctors by specialty, book appointments, receive confirmations, and reschedule or cancel them as needed. Doctors should be able to manage availability, view schedules, and approve or reject appointments. The system must also notify patients via email or SMS. Design a UML interaction model that captures key interactions—such as 'Book Appointment' and 'Cancel Appointment'—involving users, system components, and external services.",
+      "hours": 3
+    },
+    {
+      "text": "OO design – Package, Component and deployment models Sample Scenario\nA national bank is developing an online banking platform that allows customers to perform transactions such as checking balances, transferring funds, paying bills, and managing accounts. The system must also support admin operations like fraud detection, user management, and audit logging. It should be accessible via web and mobile apps, with secure backend services and integration with third-party payment gateways.",
+      "hours": 3
+    },
+    {
+      "text": "Design and demonstration of test cases. Functional Testing and Non- Functional Testing\nSample Scenario\nA national railway service is developing an online ticket booking platform. The system allows users to search for trains, check seat availability, book tickets, make payments, and receive e-tickets. It also supports cancellation, refund processing, and real-time updates on train status. The platform must be accessible via web and mobile, and should handle high traffic during peak hours.",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Roger S. Pressman and Bruce R. Maxim, \"Software Engineering: A Practitioner's Approach\", McGraw Hill Education, 9th Edition, 2023"
+  ],
+  "references": [
+    "Rajib Mall, \"Fundamentals of software engineering\", PHI Learning Pvt Ltd, 5th Edition, 2018",
+    "Ian Somerville, \"Software Engineering\", Addison Wesley, 10th Edition, 2017",
+    "William E. Lewis, \"Software Testing and Continuous Quality Improvement\", Auerbach Publications, 3rd Edition, 2017"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Seminar, Presentaion"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "code": "BCSE406L",
+  "title": "NoSQL Databases",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To recognize the emergence, requirements and benefits of a NoSQL database.",
+    "To compare NoSQL databases with each other and relational systems.",
+    "To create wide-column, document, key-value, graph and object-oriented databases, add content, and run queries."
+  ],
+  "outcomes": [
+    "Define, compare and use the four types of NoSQL Databases.",
+    "Explain key value databases and apply queries on those databases.",
+    "Explain the detailed architecture, define objects, load data, query data and performance tune Document-oriented NoSQL databases.",
+    "Demonstrate an understanding of the detailed architecture, define objects, load data, query data and performance tune Column-oriented and Graph oriented NoSQL databases.",
+    "Evaluate NoSQL database development tools and programming languages."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 5,
+      "topics": "The Relational Database Revolution with SQL - Design Limitations - Impedance Mismatch - Schema Evolution - Horizontal Scalability- Motivations for Not Just/No SQL (NoSQL) Databases - Data Management with Distributed Databases – SQL Versus NoSQL Databases - The CAP Theorem - ACID and BASE - Types of Eventual Consistency - Types of NoSQL Databases"
+    },
+    {
+      "n": 2,
+      "title": "Key-Value Databases",
+      "hours": 4,
+      "topics": "From Arrays to Key-Value Databases - Essential Features of Key-Value Databases - Properties of keys - Characteristics of values - Data Modeling Terms for Key- Value Databases - Key - Architecture and Implementation terms - Designing Structured Values - Limitations of Key-Value Databases - Design Patterns for Key-Value Databases - Redis database - Queries - Case Study: Key-Value Databases for Mobile Application Configuration."
+    },
+    {
+      "n": 3,
+      "title": "Document Databases",
+      "hours": 6,
+      "topics": "Introduction to Document Databases – Mongo DB - Collections - Basic operations on collections (CRUD) - Find operation - Sorting - Limiting - Aggregate operations: Aggregation pipeline - Operators - Combining aggregate operators"
+    },
+    {
+      "n": 4,
+      "title": "Designing Document Databases",
+      "hours": 7,
+      "topics": "Partitioning - Types of Partitions - Vertical Partitioning - Horizontal Partitioning or Sharding - Separating Data with Shard Keys – Replication - Distributing Data with a Partitioning Algorithm - Data Modelling and Query Processing - Normalization – De- Normalization - Query Processor - Indexing - Distributed Consistency - Joins"
+    },
+    {
+      "n": 5,
+      "title": "Column Family Databases",
+      "hours": 6,
+      "topics": "Introduction to Column Family Databases - Google Big Table - Differences and Similarities to Key-Value and Document Databases - Architectures Used in Column Family Databases - Cassandra Architecture: Peer-to-Peer - Commit Log - Bloom Filter - Consistency Level - Processes and Protocols - Replication - Anti-Entropy - Gossip Protocol - Hinted Handoff - Handling of deletion - When to Use Column Family"
+    },
+    {
+      "n": 6,
+      "title": "Designing Column Family Databases",
+      "hours": 7,
+      "topics": "Column Family Database Terminology – Key space - Row Key - Column - Column Families – Cassandra - CQL Queries - Primary Key and Clustering Key - CRUD operations - Cluster - Partition - Replication - Consistency levels - Guidelines for Designing Tables - Indexing - Primary and Secondary Index"
+    },
+    {
+      "n": 7,
+      "title": "Graph Databases",
+      "hours": 8,
+      "topics": "Introduction to Graph Databases - What Is a Graph? - Graphs and Network Modeling - Advantages of Graph Database - Elements of Graphs - Operations on Graphs - Properties of Graphs and Nodes - Types of Graphs - Graph Design - Neo4J - Cypher Query Language: Creating, Removing and Querying Nodes and Relations - Basic Graph Traversal - Finding Path and Distance between nodes - Gremlin: Query by Graph Traversal - Using NoSQL and Relational Databases Together"
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Dan Sullivan, NoSQL for Mere Mortals, Addison-Wesley Professional, 2015"
+  ],
+  "references": [
+    "Adam Fowler, NoSQL For Dummies, For Dummies, 1st edition, 2015",
+    "Gerardus Blokdyk, NoSQL Databases A Complete Guide, 5STARCooks, 2021",
+    "Pramod J. Sadalage and Martin Fowler, NoSQL Distilled, Addison-Wesley, 1st edition, 2012",
+    "Guy Harrison, \"Next Generation database: NoSQL New SQL and Big Data”, Apress, 13t Edition, 2015."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ],
+  "scanned": true
+}

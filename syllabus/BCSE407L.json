@@ -1,0 +1,88 @@
+{
+  "code": "BCSE407L",
+  "title": "Computer Vision",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To solve real world problems with image or video as input.",
+    "To make use of low level image processing algorithms to provide information about the scene.",
+    "To emphasize on computer vision applications"
+  ],
+  "outcomes": [
+    "Analyze image formation using digital camera and its principles",
+    "Evaluate feature extraction and feature estimation for image or video",
+    "Apply 3D vision techniques",
+    "Identify the computer vision applications"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Low Level Vision",
+      "hours": 6,
+      "topics": "Image Formation – Sampling and Aliazing – Linear Filters and Convolution — Correlation and Patterns – Image Pyramid"
+    },
+    {
+      "n": 2,
+      "title": "Feature Detection and Matching",
+      "hours": 5,
+      "topics": "Points and patches-Feature detectors, Feature descriptors, Feature matching, Feature tracking; Edges: Edge detection and linking; Vanishing points"
+    },
+    {
+      "n": 3,
+      "title": "Segmentation",
+      "hours": 7,
+      "topics": "Active Contours – Split and Merge – Mean Shift and Mode Shift – Normalized cut — Graph cut and Energy based methods – Deep Learning based Segmentation Models for Computer Vision"
+    },
+    {
+      "n": 4,
+      "title": "Motion Estimation and Recognition",
+      "hours": 7,
+      "topics": "Translational alignment – Parametric Motion - Spline-based motion – Optical Flow — Layered Motion- Object Detection – Face Recognition – Scene Understanding"
+    },
+    {
+      "n": 5,
+      "title": "Stereo Correspondence and 3D Reconstruction",
+      "hours": 6,
+      "topics": "Epipolar Geometry – Local Methods – Multi view stereo – Shape from X – Active Range finding – Model based reconstruction"
+    },
+    {
+      "n": 6,
+      "title": "Image Stitching and Image Rendering",
+      "hours": 6,
+      "topics": "Stitching: Motion models, Global alignment, Compositing; Rendering: Layered depth images, Light fields and Lumi graphs, Environment Mattes"
+    },
+    {
+      "n": 7,
+      "title": "Computer Vision Applications",
+      "hours": 6,
+      "topics": "Contour tracking and rotoscoping – Medical Image Segmentation – Video summarization and compression – Stereo based head tracking – Z-keying and background replacement"
+    },
+    {
+      "n": 8,
+      "title": "Recent Trends",
+      "hours": 2,
+      "topics": "Guest lectures from Industry and, Research and Development Organizations"
+    }
+  ],
+  "textbooks": [
+    "Richard Szeliski, Computer Vision: Algorithms and Applications, Springer- Verlag London Limited, 2011"
+  ],
+  "references": [
+    "Richard Hartley and Andrew Zisserman, Multiple View Geometry in Computer Vision, Second Edition, Cambridge University Press, March 2004.",
+    "Marco Alexander Treiber, Optimization for Computer Vision: An Introduction to Core Concepts and Methods, Springer 2013",
+    "Alan C. Bovik, Handbook of Image and Video Processing, ISBN- 978- 0123885623, ELSEVIER, ACADEMIC PRESS, 2005",
+    "K. Fukunaga; Introduction to Statistical Pattern Recognition, Second Edition, Academic Press, Morgan Kaufmann, 1990.",
+    "R.C. Gonzalez and R.E. Woods, Digital Image Processing, Addison- Wesley, 1992"
+  ],
+  "evaluation": [
+    "CAT, written assignment , Quiz, FAT"
+  ],
+  "scanned": true
+}

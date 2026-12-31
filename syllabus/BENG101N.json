@@ -1,0 +1,60 @@
+{
+  "code": "BENG101N",
+  "title": "Effective English Communication",
+  "credits": 2,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lab": 60
+  },
+  "objectives": [
+    "To hone LSRW skills for effective communication",
+    "To enhance communication skills for future career aspirations",
+    "To gain critical communication skills in writing and public speaking"
+  ],
+  "outcomes": [
+    "Write effective sentences using appropriate grammar and vocabulary",
+    "Express clearly in everyday conversations with lucid pronunciation",
+    "Analyse the given listening inputs for effective comprehension",
+    "Apply different reading strategies to various texts and use them appropriately"
+  ],
+  "experiments": [
+    {
+      "text": "Fundamentals of Grammar: Parts of Speech, Articles, Tenses, Sentence Structure, Types of Sentences, Subject-Verb Agreement\nActivity: Exercises and worksheets"
+    },
+    {
+      "text": "Speaking for Self-Expression: Formal Self-Introduction, Expressing Oneself Activity: Self-Introduction, Just a Minute (JAM)"
+    },
+    {
+      "text": "Basic Listening: Listening to Simple Conversations, Short Speeches/Stories Activity: Gap fill exercises"
+    },
+    {
+      "text": "Reading Skills: Reading Strategies, Skimming and Scanning Activity: Cloze reading, Reading comprehension, Reading newspaper articles"
+    },
+    {
+      "text": "Drafting Paragraphs: Keywords Development, Writing Paragraphs using Connectives Activity: Picture and poster interpretation"
+    },
+    {
+      "text": "Vocabulary Enrichment: Synonyms and Antonyms, Prefixes and Suffixes, Word Formation, One Word Substitution, Frequently used Idioms and Phrases, Homophones and Homonyms\nActivity: Crossword puzzles and worksheets"
+    },
+    {
+      "text": "Listening for Pronunciation: Introduction to Phonemes, Listening to Native Speakers, Listening to Various Accents\nActivity: Listening and imitating, Spell Bee"
+    },
+    {
+      "text": "Interactive Speaking: Everyday Conversations, Team Interactions, Simulations Activity: Situational role plays"
+    },
+    {
+      "text": "Email and Letter Writing: Types and Format of Emails and Letters Activity: Official e-mails and letters, personal letters"
+    },
+    {
+      "text": "Reading for Comprehension: Short Stories by Indian Writers Activity: Summarising, loud reading"
+    }
+  ],
+  "evaluation": [
+    "Continuous assessment / FAT / Written assignments / Quiz/ Oral examination / Group activity"
+  ],
+  "scanned": true
+}

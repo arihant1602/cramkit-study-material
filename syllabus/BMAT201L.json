@@ -1,0 +1,91 @@
+{
+  "code": "BMAT201L",
+  "title": "Complex Variables and Linear Algebra",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BMAT102L",
+  "objectives": [
+    "To present comprehensive, compact, and integrated treatment of one of the most important branches of applied mathematics namely Complex variables to the engineers and the scientists.",
+    "To present comprehensive, compact, and integrated treatment of another most important branches of applied mathematics namely Linear Algebra to the engineers and the scientists.",
+    "To provide students with a framework of the concepts that will help them to analyse deeply about many complex problems."
+  ],
+  "outcomes": [
+    "Construct analytic functions and find complex potential of fluid flow and electric fields.",
+    "Find the image of straight lines by elementary transformations and to express analytic functions in power series.",
+    "Evaluate real integrals using techniques of contour integration.",
+    "Use the power of inner product and norm for analysis.",
+    "Use matrices and transformations for solving engineering problems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Analytic Functions",
+      "hours": 7,
+      "topics": "Complex variable - Analytic functions and Cauchy – Riemann equations; Laplace equation and Harmonic functions; Construction of Harmonic conjugate and analytic functions; Applications of analytic functions to fluid-flow and electric field problems."
+    },
+    {
+      "n": 2,
+      "title": "Conformal and Bilinear transformations",
+      "hours": 7,
+      "topics": "Conformal mapping - Elementary transformations; Translation, Magnification, Rotation, Inversion; Exponential and Square transformations (w Z%); Bilinear transformation; Cross-ratio-lmages of the regions bounded by straight lines under the above transformations;"
+    },
+    {
+      "n": 3,
+      "title": "Complex Integration",
+      "hours": 7,
+      "topics": "Functions given by Power Series - Taylor and Laurent series-Singularities - Poles — Residues; Integration of a complex function along a contour; Statements of Cauchy-Goursat theorem- Cauchy’s integral formula-Cauchy’s residue theorem-Evaluation of real integrals- Indented contour integral."
+    },
+    {
+      "n": 4,
+      "title": "Vector Spaces",
+      "hours": 6,
+      "topics": "Vector space – subspace; linear combination - span - linearly dependent – Independent — bases; Dimensions; Finite dimensional vector space. Row and column spaces; Rank and nullity."
+    },
+    {
+      "n": 5,
+      "title": "Linear Transformations",
+      "hours": 6,
+      "topics": "Linear transformations – Basic properties; Invertible linear transformation; Matrices of linear transformations; Vector space of linear transformations; Change of bases; Similarity."
+    },
+    {
+      "n": 6,
+      "title": "Inner Product Spaces",
+      "hours": 5,
+      "topics": "Dot products and inner products; Lengths and angles of vectors; Matrix representations of inner products; Gram - Schmidt – Orthogonalization."
+    },
+    {
+      "n": 7,
+      "title": "Matrices and System of Equations",
+      "hours": 5,
+      "topics": "Eigenvalues and Eigen vectors; Properties of Eigenvalues and Eigen vectors; Cayley- Hamilton theorem; System of linear equations; Gaussian elimination and Gauss Jordan methods."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "G. Dennis Zill, Patrick D. Shanahan, A first course in complex analysis with applications, 2013, 3rd Edition, Jones and Bartlett Publishers Series in Mathematics.",
+    "Jin Ho Kwak, Sungpyo Hong, Linear Algebra, 2004, Second edition, Springer."
+  ],
+  "references": [
+    "Erwin Kreyszig, Advanced Engineering Mathematics, 2015, 10th Edition, John Wiley & Sons (Wiley student Edition).",
+    "Michael, D. Greenberg, Advanced Engineering Mathematics, 20086, 2nd Edition, Pearson Education.",
+    "Bernard Kolman, David, R. Hill, Introductory Linear Algebra - An applied first course, 2011, 9th Edition Pearson Education.",
+    "Gilbert Strang, Introduction to Linear Algebra, 2015, 5th Edition, Cengage Learning",
+    "B.S. Grewal, Higher Engineering Mathematics, 2020, 44th Edition, Khanna Publishers."
+  ],
+  "evaluation": [
+    "Digital Assighments(Solutions by using soft skill), Quiz, Continuous Assessments, Final Assessment Test."
+  ],
+  "scanned": true
+}

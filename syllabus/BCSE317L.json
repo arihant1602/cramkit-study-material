@@ -1,0 +1,84 @@
+{
+  "code": "BCSE317L",
+  "title": "Information Security",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To learn various threats and attacks in a network.",
+    "To understand and explore fundamental techniques in developing secure applications.",
+    "To learn various methodologies for securing information systems ranging from operating systems to database management systems and to applications."
+  ],
+  "outcomes": [
+    "Apply fundamental knowledge on key security concepts, access control and authentication.",
+    "Comprehend the use of security techniques for securing the information.",
+    "Apply various data privacy policies in different areas of web based security systems.",
+    "Differentiate the needs and application of security in Operating System and Firewalls.",
+    "Analyze various method of securing databases."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Information Security Concepts",
+      "hours": 4,
+      "topics": "Information Security - Computer Security - Threats - Harm - Vulnerabilities - Program Security - Malicious code - Malwares: Viruses, Trojan Horses and Worms - Counter measures."
+    },
+    {
+      "n": 2,
+      "title": "Authentication and Access Control",
+      "hours": 6,
+      "topics": "Authentication - Key management schemes - Hierarchical Key Management Techniques - Security Standards - User Authentication Protocols - Implementing Access Controls - Access Control Models - Role Based Access Control - Attribute Based Access Control - Attribute based Encryption in Information Storage - Physical Access Controls."
+    },
+    {
+      "n": 3,
+      "title": "Operating Systems Security",
+      "hours": 7,
+      "topics": "Security in Operating System - Security in the design of OS: Simplified Design, Layered Design, Kernelized design, Reference Monitor, Trusted Systems, Trusted Systems Functions - Trusted Operating System Design - Rootkit."
+    },
+    {
+      "n": 4,
+      "title": "Security Countermeasures",
+      "hours": 7,
+      "topics": "Design of Firewalls - Types - Personal Firewalls - Configurations - Network Address Translation - Data Loss Prevention - Intrusion Detection and Prevention Systems: Types of IDSs, Intrusion Prevention system, Intrusion Response, Goals of IDSs, Strength and Limitations."
+    },
+    {
+      "n": 5,
+      "title": "Database Security",
+      "hours": 6,
+      "topics": "Database Security - Database Security Requirements - Reliability and Integrity - Sensitive Data - Types of Disclosures - Preventing Disclosures - Inference - Multilevel Databases - Multilevel Security - Database Attacks - SQL Injection Attacks."
+    },
+    {
+      "n": 6,
+      "title": "Web Security",
+      "hours": 6,
+      "topics": "Browser Attacks: Types, Failed Identification and Authentication - Misleading and Malicious Web Contents - Protection against Malicious Web Pages - Website Data: Code within Data, Cross Site Scripting Attacks - Prevention of Data Attacks - Fake e-mails - Spam Detection - Phishing Attacks - Phishing URL Detection and Prevention."
+    },
+    {
+      "n": 7,
+      "title": "Privacy Issues",
+      "hours": 7,
+      "topics": "Privacy Concepts: Aspects of Information Privacy, Computer-Related Privacy Problems - Threats to Personal Data Privacy - People-Based Privacy Concerns - Privacy Principles and Policies - Individual Actions to Protect Privacy - Governments and Privacy - Identify Theft - Privacy issues on the Web Data - Application of Cryptographic Techniques for Privacy Preservation."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Charles P. Pfleeger, Shari Lawrence Pfleeger, Jonathan Margulies, Security in Computing, 2018, Fifth Edition, Pearson, New York."
+  ],
+  "references": [
+    "Mark Stamp, Information Security: Principles and Practice, 2021, 3rd Edition, Wiley.",
+    "Joanna Lyn Grama, Legal and Privacy Issues in Information Security, 2020, 3rd Edition, Jones and Bartlett Publishers, Inc."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ]
+}

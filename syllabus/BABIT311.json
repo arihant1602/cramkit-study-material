@@ -1,0 +1,75 @@
+{
+  "code": "BABIT311",
+  "title": "Animal Biotechnology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "prerequisite": "BABIT207 - Genetic Engineering",
+  "objectives": [
+    "Recall the important aspects of animal cell culture",
+    "Learn best methodologies for the characterization of animal cell lines",
+    "Genetic modification techniques in animal cells and embryos"
+  ],
+  "outcomes": [
+    "Explain the concepts of animal cell culture and their applications",
+    "Compare strengths and limitations of different genetic modification procedures in animal cells.",
+    "Apply the fundamental knowledge of breeding and genetic modification- related technologies in laboratory, farm animals and wildlife conservation",
+    "Use different animal models in understanding human disease and use them for research as well as drug development process",
+    "Obtain holistic perspective of the ethical, legal and social aspects of use of animals for research purposes"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Animal Cell Culture and Applications",
+      "hours": 9,
+      "topics": "Importance of animal cell culture media; Primary and secondary cell culture; Cell Immortalization techniques; Scaling up of animal cell culture; Immobilization of cells; Cell line characterization and managing contaminants in culture; Cryopreservation; Application of animal cell culture for in vitro testing of drugs; Animal Cell culture derived human and animal viral vaccines and pharmaceutical proteins; Stem cell technology; CRISPR-Cas9 technology and applications."
+    },
+    {
+      "n": 2,
+      "title": "Genetic Modification Techniques in Animal Cells",
+      "hours": 9,
+      "topics": "Methods and efficiency in gene transfer: Biological methods (Viral mediated - Adeno- and Retro-viruses); Transient and stable transgene expression in cells; Selectable markers and their mode of action in animal cells; Cellular gene silencing: siRNA and shRNA technique; Gene editing: Meganucleases, TALEN, ZFN, and CRISPR-Cas9"
+    },
+    {
+      "n": 3,
+      "title": "Genetic Modification Techniques in Lab Animals",
+      "hours": 8,
+      "topics": "Production and breeding of Transgenic; Knock out mice by Cre-LoxP; Constitutive and inducible expression of transgenes in animals; Animal genome projects; Cloning and gene manipulations in conservation of wild animals."
+    },
+    {
+      "n": 4,
+      "title": "Animal Breeding Methods for Better Traits in Farm Animals",
+      "hours": 8,
+      "topics": "Cryopreservation of sperms and ova of livestock; Artificial insemination-estrous synchronization; Super-ovulation; Embryo transfer, Immunological methods to control reproduction; Monitoring reproductive status, in vitro fertilization; Prenatal genetic testing."
+    },
+    {
+      "n": 5,
+      "title": "Ethical Legal and Social Implications of Animal Biotechnology",
+      "hours": 9,
+      "topics": "Functional studies; Therapeutic production; disease modeling types and methods; Genetically modified animal models used in biomedical research (Cancer, Diabetes and Immunology); Ethical, Legal and social implications of animal biotechnology and genetically modified animals."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Bernard R. Glick and Cheryl L. Patten. , \"Molecular biotechnology : principles and applications of recombinant DNA \", Washington ASM Press USA, 5th Edition, 2017",
+    "Sandy Primrose and Richard Twyman. , \"Principles of Gene Manipulation and Genomics \", Wiley Blackwell publishing Oxford UK, 8th Edition, 2016"
+  ],
+  "references": [
+    "Ian Gordon, \"Reproductive Technologies in Farm Animals \", CABI Publishers Cambridge USA, 2nd Edition, 2017",
+    "R Ian Freshney, Amanda Capes-Davis, Carl Gregory, and Stefan Przyborski , \"Culture of Animal Cells: A manual of basic technique, and specialized applications\", Wiley Blackwell New Jersey, 7th Edition, 2016"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Presentaion"
+  ]
+}

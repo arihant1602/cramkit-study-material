@@ -1,0 +1,73 @@
+{
+  "code": "BAITE406",
+  "title": "Agentic Artificial Intelligence",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To understand the fundamental principles and components of agentic AI",
+    "To develop the essential skills for building and deploying intelligent AI agents",
+    "To enhance knowledge in creating effective memory systems and utilizing prompt engineering for optimizing agent performance"
+  ],
+  "outcomes": [
+    "Comprehend the core principles of Agentic AI",
+    "Build intelligent AI agents using basic building blocks",
+    "Explore the knowledge of developing the AI agent",
+    "Apply memory knowledge with effective prompting",
+    "Investigate the concepts of agent reasoning, evaluation, planning, and feedback"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Agentic AI",
+      "hours": 8,
+      "topics": "Introduction to Agents and their world – Defining agents - Understanding the component system of an agent - The rise of the agent era - AI interface - Five levels of AI agents - Inside the mind of AI Agent - Key specificities of AI agents - Limitations of AI agents - Power and practice of multi-agent systems - Agents Dilemma."
+    },
+    {
+      "n": 2,
+      "title": "Building Blocks for Agentic AI",
+      "hours": 8,
+      "topics": "Mastering the OpenAI API, Open source LLMs with LM Studio, Choosing the optimal LLM, Tools - The critical role of tools in the AI revolution- Building blocks, Avoiding tool overload, Comprehensive framework for tools, Digital tools."
+    },
+    {
+      "n": 3,
+      "title": "Developing AI Agents",
+      "hours": 9,
+      "topics": "Engaging GPT assistants, Exploring multi-agent systems, and Empowering agents with actions, Building autonomous assistants, Assembling and using an agent platform, Fundamentals of programming for AI development."
+    },
+    {
+      "n": 4,
+      "title": "Memory Knowledge with Effective Prompting",
+      "hours": 9,
+      "topics": "Retrieval augment generation (RAG) basics, semantic search and document indexing, constructing RAG with LangChain, building AI knowledge using RAG. Mastering agent prompts with prompt flow – Understanding agent profiles, prompt flow setting, evaluating profiles, understanding rubrics, grounding and evaluation, comparing profiles."
+    },
+    {
+      "n": 5,
+      "title": "Agent reasoning, evaluation, planning and feedback",
+      "hours": 9,
+      "topics": "Understanding direct solution prompting, reasoning in prompt engineering, evaluating self-consistency and tree of thought prompting. Agent planning and feedback – planning, understanding the sequential process, building a sequential planner, stepwise planner review, applications of agentic planning, agentic reasoning, evaluation and feedback to agentic systems."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Micheal Lanham, \"AI Agents in Action\", Manning, 1st Edition, 2025"
+  ],
+  "references": [
+    "Pascal Bornet, Jochen Wirtz, Tom Davenport, David De Cremer, Brian Evergreen, Phil Fersht, Rakesh Gohel, and Shail Khiyara., \" Agentic Artificial Intelligence: Harnessing AI Agents to Reinvent Business, Work, and Life\", Irreplaceable Publishing, 1st Edition, 2025",
+    "Gopi K. , \"The Beginner's Guide to Agentic AI\", Growproin, 1st Edition, 2025"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion"
+  ]
+}

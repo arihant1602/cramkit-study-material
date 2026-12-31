@@ -1,0 +1,85 @@
+{
+  "code": "BCSE327L",
+  "title": "Smart Contracts",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To understand the Smart Contracts in Blockchain.",
+    "To learn the tools and programming skills required to generate Smart Contracts.",
+    "To assess the efficiency of the security issues."
+  ],
+  "outcomes": [
+    "Understand the basics and objectives of Smart Contracts in a Blockchain.",
+    "Evaluate the various functionalities and features in an Ethereum to generate Smart Contracts.",
+    "Introduce the Solidity language in creation of a Smart Contracts.",
+    "Incorporate Smart Contracts in decentralized applications.",
+    "Assess the security issues and effectiveness of a Smart Contracts in real world scenarios."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Smart Contracts",
+      "hours": 2,
+      "topics": "Blockchain Terminologies - Cryptocurrency and Smart Contracts - Understanding the Virtual Machine of a Blockchain - Terminology, concepts and practices in Smart Contracts."
+    },
+    {
+      "n": 2,
+      "title": "Ethereum Smart Contracts",
+      "hours": 5,
+      "topics": "Definition of Ethereum - Prevalence of the Ethereum blockchain in Smart Contracts development - Ethereum Virtual Machine (EVM) - Instances of working Ethereum Smart Contracts."
+    },
+    {
+      "n": 3,
+      "title": "Various Aspects in Application of Smart Contracts",
+      "hours": 5,
+      "topics": "Market impact and scientific innovation – Trust - Security, using Merkle Trees - Future-resistance features in Smart Contracts applications - Workflow of developing a Smart Contracts - Execution environments in writing a Smart Contracts."
+    },
+    {
+      "n": 4,
+      "title": "Solidity Language Basics",
+      "hours": 4,
+      "topics": "Layout of a Solidity Source File - Structure of a contracts - Control structures – Functions - Scoping and declarations."
+    },
+    {
+      "n": 5,
+      "title": "Solidity with Contracts",
+      "hours": 4,
+      "topics": "Creating contracts - Object-oriented high level language features - Visibility and Getters – Events - Abstract Contracts."
+    },
+    {
+      "n": 6,
+      "title": "Decentralized Applications",
+      "hours": 4,
+      "topics": "Decentralized Application Architecture - Connecting to the Blockchain and Smart Contracts – Building dApps – Deployment."
+    },
+    {
+      "n": 7,
+      "title": "Security Issues",
+      "hours": 4,
+      "topics": "Shifting from Trust-in-People to Trust-in-Code - Data permanence - Selective-Obscurity - Security counter measures."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Gavin Zheng, Longxiang Gao, Liqun Huang, Jian Guan, Ethereum Smart Contracts Development in Solidity, 2021, 1st Edition, Springer Singapore."
+  ],
+  "references": [
+    "Dannen, C., Introducing Ethereum and solidity, 2017, (Vol. 318). Berkeley: Springer.",
+    "Modi, Ritesh, Solidity Programming Essentials: A beginner's guide to build smart contracts for Ethereum and Blockchain, 2018, Packt Publishing Ltd, United Kingdom.",
+    "Arvind Narayanan, Joseph Bonneau, Edward Felten, Andrew Miller, Steven Goldfeder, Bitcoin and cryptocurrency technologies: a comprehensive introduction, 2016, Princeton University Press."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ]
+}

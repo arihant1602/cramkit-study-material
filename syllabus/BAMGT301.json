@@ -1,0 +1,77 @@
+{
+  "code": "BAMGT301",
+  "title": "Financial and Cost Accounting",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Develop a conceptual understanding of financial and cost accounting principles and their relevance to managerial decision-making.",
+    "Enable students to prepare, interpret, and analyze financial statements, cash flow, and fund flow statements for business performance evaluation.",
+    "Equip learners to apply modern analytical tools—including AI, ML, and digital accounting systems—for financial reporting, cost control, and decision-making in dynamic business environments."
+  ],
+  "outcomes": [
+    "Explain the fundamental concepts, principles, and conventions of financial and cost accounting relevant to business decision-making.",
+    "Prepare accounting records—including journals, ledgers, trial balances, and final accounts—following accepted accounting standards.",
+    "Analyze financial statements using ratio analysis, trend analysis, and comparative techniques to evaluate organizational performance.",
+    "Prepare and interpret cash flow and fund flow statements to assess liquidity, solvency, and financial planning effectiveness.",
+    "Apply cost accounting techniques such as job costing, process costing, and marginal costing for pricing, budgeting, and decision support."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Accounting Framework",
+      "hours": 6,
+      "topics": "Accounting Concepts: Introduction, Techniques and Conventions, Accounting Cycle, Generally Accepted Accounting Principles (GAAP), International Financial Reporting Standards (IFRS), Financial Statements - Understanding & Interpreting Financial Statements, Role of AI in automating accounting processes and enhancing financial reporting accuracy."
+    },
+    {
+      "n": 2,
+      "title": "Accounting Process and Documentation",
+      "hours": 6,
+      "topics": "Book Keeping and Record Maintenance, Fundamental Principles and Double Entry System, Journal, Ledger, Trial Balance, Cash Book and Subsidiary Books, Rectification of Errors, AI-based accounting software for error detection and correction, Machine learning algorithms for transaction classification and reconciliation."
+    },
+    {
+      "n": 3,
+      "title": "Financial Statements and Analysis",
+      "hours": 12,
+      "topics": "Form and Contents of Financial Statements - Trading Account, Profit and Loss Account, Balance Sheet - Final Accounts, Analyzing and Interpreting Financial Statements, Ratio Analysis, Trend Analysis, Comparative Statements, Common Size Statements, Accounting Standards, Application of Machine Learning tools for financial statement analysis and prediction."
+    },
+    {
+      "n": 4,
+      "title": "Corporate Financial Reporting",
+      "hours": 7,
+      "topics": "Corporate Accounting Framework, Annual Reports and their components, Audit Reports and Statutory Requirements, Directors' Report, Notes to Accounts, Corporate Governance Reporting, AI applications in auditing and fraud detection, Case Study: Corporate Accounting Fraud Analysis (Satyam), Machine learning models for anomaly detection in financial reporting."
+    },
+    {
+      "n": 5,
+      "title": "Cash Flow and Fund Flow Analysis and Cost Accounting",
+      "hours": 12,
+      "topics": "Cash Flow Statement: Concept, Classification of Activities (Operating, Investing, Financing), Preparation, Methods (Direct and Indirect), Fund Flow Statement: Concept, Preparation, Interpretation and Analysis, Differences between Cash Flow and Fund Flow Statements, AI-based tools for cash flow prediction and liquidity management, Machine learning models for financial forecasting. Cost Accounting Systems, Elements of Cost, Cost Behavior Patterns, Cost Allocation Methods, Overhead Allocation, Unit Costing, Process Costing, Job Costing, Absorption Costing, Activity-Based Costing (ABC), Marginal Costing, Cost-Volume-Profit Analysis, Budgetary Control."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Contemporary Issues: Digital Transformation in Accounting, Blockchain Technology in Financial Recordkeeping, Ethical Considerations in AI-based Accounting Systems, Big Data Analytics in Cost Management, Sustainability Accounting and Reporting, Integrated Reporting Framework, Cloud-based Accounting Solutions, Robotic Process Automation (RPA) in Accounting Functions."
+    }
+  ],
+  "textbooks": [
+    "Anthony, R. N., Hawkins, D. F., & Merchant, K. A. , \"Accounting: Text and Cases\", McGraw Hill Education, 14th Edition, 2022",
+    "Horngren, C. T., Datar, S. M., & Rajan, M. V. , \"Cost Accounting: A Managerial Emphasis \", Pearson Education, 17th Edition, 2023"
+  ],
+  "references": [
+    "Gupta, R. L., & Radhaswamy, M. , \"Advanced Accounting \", Sultan Chand and Sons, 12th Edition, 2021",
+    "Drury, C. , \"Management and Cost Accounting \", Cengage Learning, 11th Edition, 2021",
+    "Kieso, D. E., Weygandt, J. J., & Warfield, T. D. , \"Intermediate Accounting \", Wiley, 18th Edition, 2023",
+    "Davenport, T. H., & Ronanki, R. , \"Artificial Intelligence for Business: A Roadmap for Getting Started with AI\", Harvard Business Review Press, 1st Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Presentation"
+  ]
+}

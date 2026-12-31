@@ -1,0 +1,91 @@
+{
+  "code": "BHUM217L",
+  "title": "Contemporary India",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the process of making the Constitution and the Integration and Reorganization of Indian States",
+    "To acquaint the students with the political developments in India after Independence",
+    "To comprehend the socio-economic changes and progress in India"
+  ],
+  "outcomes": [
+    "Understand the reconstructive events of post-independence India.",
+    "Examine the socio-economic transformation and political realignments in India.",
+    "Describe the Political developments since 1991.",
+    "Analyse the factors responsible for Socio – Economic issues.",
+    "Critically asses the opportunities and challenges in the globalized environment.",
+    "Review the progress of recent developments in India towards policy development."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Making of the Republic - The Constituent Assembly",
+      "hours": 6,
+      "topics": "The Legacy of Colonialism and National Movement - Framing of Indian Constitution - Constituent Assembly - Draft Committee Report - declaration of Indian Constitution - Features of Indian Constitution."
+    },
+    {
+      "n": 2,
+      "title": "Challenges of Nation Building (1947 – 1964)",
+      "hours": 6,
+      "topics": "India on the eve of Independence - Partition of India - Integration of Princely States - Internal and External policies of Nehru - Integration and Reorganization of Indian States - Socio- Economic Reforms - Planning Commission – Five year planning."
+    },
+    {
+      "n": 3,
+      "title": "Political, Social and Economic Developments (1964 – 1991)",
+      "hours": 5,
+      "topics": "Political Developments after Nehru Era - Green Revolution - White Revolution – Blue Revolution - Abolition of Privy Purses and Titles - Nationalization of Banks - The Emergency - Janata Government; Return of Congress to power."
+    },
+    {
+      "n": 4,
+      "title": "Political, Social and Economic Reforms since 1991",
+      "hours": 8,
+      "topics": "Political Developments - relations with neighboring countries - Liberalization, Privatization and Globalization - important economic achievements of Vajpayee - Economic growth under Manmohan Singh - Mahatma Gandhi National Rural Employment Guarantee Act - Economic Reforms and Policy Implementation under Modi - Make in India - Digital India - Atmanirbhar Bharat – Citizenship Amendment Act (CAA) - Confidence-building Measures in Kashmir – Post COVID-19 reality."
+    },
+    {
+      "n": 5,
+      "title": "Emerging Trends",
+      "hours": 6,
+      "topics": "An Emerging Global Power - ISRO and Its Achievements - India and Its Digitalization - Indian Smart Cities - Science, Technology and Education - Healthcare - IT - Service Industry – Governance - Concept of Society 5.0."
+    },
+    {
+      "n": 6,
+      "title": "Socio-Cultural and Economic Issues",
+      "hours": 6,
+      "topics": "Communalism and Separatist Movements - Unemployment and Income inequalities – Inflation - Child Labour - Poverty - Gender issues - Women safety."
+    },
+    {
+      "n": 7,
+      "title": "Empowerment Programs",
+      "hours": 6,
+      "topics": "Entrepreneurship Programs - A brief mention of ongoing welfare schemes of the Central and State Governments for women, aged, youth - Women Empowerment and Policy of Reservation."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Bipan Chandra (2017), India Since Independence, Imprint: India Penguin.",
+    "Deepak Singh (2022), India at 75 - History of Post-Independence India, Disha Publication."
+  ],
+  "references": [
+    "Chinmaya Saxena, Smiti Saxena (2021), India Post Independence, Notion Press.",
+    "Basu, Durga Das (2021), Introduction to the Constitution of India, 5th Edition, Nagpur: Lexis Nexis Butterworths Wadhwa.",
+    "Ramachandra Guha (2017), India After Gandhi: The History of the World's Largest Democracy. New York: Ecco (Harper Collins).",
+    "Neera Chandhoke and Praveen Priyadarshi (2009), Contemporary India: Economy, Society, Politics, Pearson Education India; First edition",
+    "Sanjaya Baru (2022), Journey of a Nation: 75 years of Indian Economy, Rupa Publications India.",
+    "L‚O-Paul Dana and Naman Sharma and Satya Ranjan Acharya (eds.) (2021),Organising Entrepreneurship and MSMEs across India, World Scientific India.",
+    "https://www.ibef.org/"
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT."
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "code": "BECE201L",
+  "title": "Electronic Materials and Devices",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce the students with concepts of electronic materials and their properties",
+    "To demystify semiconductor device physics and electronics.",
+    "To equip the students with the tools for solving problems of semiconductor devices and circuits.",
+    "To familiarize the students with various electronic devices and their circuit applications."
+  ],
+  "outcomes": [
+    "Comprehend the basics of electronic materials, crystal structure, electrical and thermal conduction in solids.",
+    "Draw and analyze the band diagrams of semiconductor devices.",
+    "Understand and model the carrier transport mechanisms in semiconductors.",
+    "Design and model the PN- junctions for given specifications.",
+    "Develop small signal models for BJT and also design BJT amplifiers under different Configurations.",
+    "Model MOS capacitors, MOSFETSs; learn and mitigate the short channel effects and design future technology nodes."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Electrical and Thermal conduction in Solids",
+      "hours": 6,
+      "topics": "Crystalline state – Crystalline defects – Single Cyrstal Growth -Czochralski Growth — Amorphous Semiconductor - Classical Theory: Drude Model – Temperature dependence of resistivity – The Hall Effect and Hall Devices – Thermal conduction – Electrical conductivity of non-metals – Skin Effect – Thin metal films."
+    },
+    {
+      "n": 2,
+      "title": "Semiconductor Fundamentals",
+      "hours": 7,
+      "topics": "Introduction to Solids, Crystals, and Electronic materials – Formation of energy bands — Energy band Model – Effective mass - Direct and indirect bandgap – Elemental and compound semiconductors, Intrinsic and extrinsic semiconductors. The density of states, Carrier statistics, Fermi level, Equilibrium carrier concentration, Quasi-equilibrium, and Quasi-Fermi level."
+    },
+    {
+      "n": 3,
+      "title": "Carrier Transport Mechanism",
+      "hours": 6,
+      "topics": "Charge carriers in semiconductors – Drift and Diffusion of carriers – Mobility – Generation, Recombination and injection of carriers – Carrier transport equations – Excess carrier lifetime."
+    },
+    {
+      "n": 4,
+      "title": "Junction diodes",
+      "hours": 8,
+      "topics": "PN Junction – Equilibrium and biased – Contact potential and space charge phenomena, Current – Voltage relationship, Diode capacitances, One-sided PN junction, Avalanche and Zener breakdown, Zener diode, small-signal model of PN junction. Metal-Semiconductor Contact: Schottky diode, current-voltage characteristics, Ohmic contacts. Varactor diode, Tunnel diode, Photo Diode, Solar Cells."
+    },
+    {
+      "n": 5,
+      "title": "Bipolar Junction Transistor",
+      "hours": 5,
+      "topics": "Device structure and physical operation, Current – Voltage relationship – CB, CE, and CC configuration – Nonideal effects – Base width modulation – Ebers-Moll model. Small signal models, Device capacitances – Equivalent circuit model."
+    },
+    {
+      "n": 6,
+      "title": "Field Effect Transistor",
+      "hours": 7,
+      "topics": "JFET, MOS Capacitors: Energy-band diagrams, flat-band, accumulation, depletion, inversion, threshold voltage, Capacitance-Voltage characteristics. MOSFETs: Current- Voltage characteristics, velocity saturation, leakage currents, short channel effects – Vi roll-off and drain-induced barrier lowering, scaling limits, alternative technologies. Equivalent circuit model-second order effects."
+    },
+    {
+      "n": 7,
+      "title": "Other Electronic Materials",
+      "hours": 4,
+      "topics": "Dielectrics, Insulators, Ferroelectric Materials, Supercapacitors, Graphene, Carbon Nanotubes, Superconductors"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Topics",
+      "hours": 2,
+      "topics": "Guest lecture from industry and R & D organizations"
+    }
+  ],
+  "textbooks": [
+    "S.0.Kasap, Principles of Electronic Materials and Devices 2018, 4th Edition, , McGraw Hill Education."
+  ],
+  "references": [
+    "Simon Sze, Ming-Kwei Lee, Semiconductor Devices, Physics and Technology,2012, 3rd Edition, Wiley International Student Version.",
+    "Ben G Streetman and Sanjay Kumar Banerjee, Solid State Electronic Devices, 2015, 7th Edition, Pearson.",
+    "Adel S. Sedra, Kenneth C. Smith & Arun N. Chandorkar, Microelectronic Circuits: Theory and Applications,2014, 7th Edition, Oxford University Press, New York.",
+    "Donald A. Neamen, Semiconductor Physics and Devices, 2017,4th Edition, McGraw Hill."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT / Project / Seminar / group discussion / fieldwork (include only those that are relevant to the course. Use ‘,’ to separate the evaluations. Eg. CAT, Quiz and FAT."
+  ],
+  "scanned": true
+}

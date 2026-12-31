@@ -1,0 +1,102 @@
+{
+  "code": "BABIT404",
+  "title": "Artificial Intelligence and Machine Learning in Biology",
+  "credits": 4,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 1,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "tutorial": 15,
+    "lab": 30
+  },
+  "objectives": [
+    "Provide a foundational understanding of machine learning (ML) and artificial intelligence (AI) principles relevant to biological data.",
+    "Introduce various biological data types, including omics, imaging, and time-series physiological data.",
+    "Teach key ML/AI techniques like supervised and unsupervised learning, deep learning, and their applications in genomics, proteomics, systems biology, and disease modeling."
+  ],
+  "outcomes": [
+    "Understand the fundamentals of ML and AI and their relevance to biology",
+    "Analyze biological data (genomics, proteomics, clinical) using ML techniques",
+    "Apply supervised and unsupervised learning methods for biological pattern discovery",
+    "Evaluate model performance using cross-validation and biological validation metrics",
+    "Design ML/AI pipelines for specific biological problems such as disease prediction or drug discovery"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of ML & AI in Biology",
+      "hours": 4,
+      "topics": "Overview of ML and AI; Scope in biological research: genomics, proteomics, systems biology; biological data types for ML and AI studies: sequences, images, expression profiles, clinical records."
+    },
+    {
+      "n": 2,
+      "title": "Data Preprocessing and Feature Engineering",
+      "hours": 6,
+      "topics": "Data cleaning, normalization, and transformation techniques; Handling missing values and outliers; Feature selection methods: statistical, filter, wrapper, and embedded techniques; Dimensionality reduction: PCA, t-SNE, UMAP; Feature construction in omics and image-based biological data."
+    },
+    {
+      "n": 3,
+      "title": "Machine Learning Algorithms for Biology",
+      "hours": 6,
+      "topics": "Supervised learning: Linear regression; logistic regression; decision trees; random Forests; SVM; k-NN; Neural networks (MLPS) Unsupervised learning: k-means; hierarchical clustering; DBSCAN; Autoencoders; PCA."
+    },
+    {
+      "n": 4,
+      "title": "Model Evaluation",
+      "hours": 6,
+      "topics": "Confusion matrix; ROC-AUC; precision-recall; cross-validation; Ensemble methods and overfitting/underfitting in biological contexts; ML applications in diagnostics; biomarker discovery; and phenotypic classification."
+    },
+    {
+      "n": 5,
+      "title": "Deep Learning and AI Tools in Biology",
+      "hours": 6,
+      "topics": "Deep learning for biological sequences: CNNs, RNNs, Transformers, AI in medical image analysis (e.g., histopathology, radiomics); Tools and platforms: TensorFlow, Keras, PyTorch, MXNet Bioconductor; AI-driven biosensors and wearable technologies in life sciences."
+    },
+    {
+      "n": 6,
+      "title": "Module:6 Contemporary Topics",
+      "hours": 2,
+      "topics": "Expert Lectures"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Predicting Disease Risk Based on Genomic Data Using Machine Learning using Python codes",
+      "hours": 5
+    },
+    {
+      "text": "Apply classification algorithms to biological datasets to predict discrete outcomes (disease presence, classification of genes, or biological states)",
+      "hours": 5
+    },
+    {
+      "text": "Use CNNs for sequence-based tasks such as DNA sequence classification, protein structure prediction, or variant classification based on genomic sequences",
+      "hours": 5
+    },
+    {
+      "text": "Use RNNs for sequential data tasks like sequence alignment, sequence-to- sequence prediction, and biological time-series analysis",
+      "hours": 5
+    },
+    {
+      "text": "Use Keras and TensorFlow to classify DNA sequences (promoters vs non- promoters) based on their nucleotide sequences",
+      "hours": 5
+    },
+    {
+      "text": "AI-Based Biosensors for Detecting Diabetes Risk Using Blood Glucose Levels from Public Datasets",
+      "hours": 5
+    }
+  ],
+  "textbooks": [
+    "Andreas Holzinger, \"Machine Learning for Health Informatics: State-of-the-Art and Future Challenges\", Springer, 1st Edition, 2020",
+    "Bharath Ramsundar, Peter Eastman, Patrick Walters, Vijay Pande, \"Deep Learning for the Life Sciences: Applying Deep Learning to Genomics, Microscopy, Drug Discovery, and More\", O’Reilly Media, 1st Edition, 2019"
+  ],
+  "references": [
+    "Rui Jiang, Xuegong Zhang, \"Applied Machine Learning for Bioinformatics and Computational Biology\", Springer, 1st Edition, 2021",
+    "Tiago Antão, \"Bioinformatics with Python Cookbook,\", Packt Publishing., 1st Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Final Assessment Test, Oral Examination"
+  ]
+}

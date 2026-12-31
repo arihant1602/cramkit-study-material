@@ -1,0 +1,72 @@
+{
+  "code": "BHUM101N",
+  "title": "Ethics and Values",
+  "credits": 2,
+  "totalHours": {
+    "lecture": 60
+  },
+  "objectives": [
+    "To understand and appreciate the ethical issues faced by an individual in profession, society and polity.",
+    "To understand the negative health impacts of certain unhealthy behavior.",
+    "To appreciate the need and importance of physical, emotional health and social health."
+  ],
+  "outcomes": [
+    "Students will be able to:",
+    "Follow sound morals and ethical values scrupulously to prove as good citizens.",
+    "Understand various social problems and learn to act ethically.",
+    "Understand the concept of addiction and how it will affect the physical and mental health.",
+    "ldentify ethical concerns in research and intellectual contexts, including academic integrity, use and citation of sources, the objective presentation of data, and the treatment of human subjects.",
+    "ldentify the main typologies, characteristics, activities, actors and forms of cybercrime."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Being Good and Responsible",
+      "topics": "Gandhian values such as truth and non-violence – Comparative analysis on leaders of past and present – Society’s interests versus self-interests - Personal Social Responsibility: Helping the needy, charity and serving the society."
+    },
+    {
+      "n": 2,
+      "title": "Social Issues 1",
+      "topics": "Harassment – Types - Prevention of harassment, Violence and Terrorism."
+    },
+    {
+      "n": 3,
+      "title": "Social Issues 2",
+      "topics": "Corruption: Ethical values, causes, impact, laws, prevention – Electoral malpractices; White collar crimes - Tax evasions – Unfair trade practices."
+    },
+    {
+      "n": 4,
+      "title": "Addiction and Health",
+      "topics": "Peer pressure - Alcoholism: Ethical values, causes, impact, laws, prevention – Ill effects of smoking - Prevention of Suicides;\nSexual Health: Prevention and impact of pre-marital pregnancy and Sexually Transmitted Diseases."
+    },
+    {
+      "n": 5,
+      "title": "Drug Abuse",
+      "topics": "Abuse of different types of legal and illegal drugs: Ethical values, causes, impact, laws and prevention."
+    },
+    {
+      "n": 6,
+      "title": "Personal and Professional Ethics",
+      "topics": "Dishonesty - Stealing - Malpractices in Examinations – Plagiarism."
+    },
+    {
+      "n": 7,
+      "title": "Abuse of Technologies",
+      "topics": "Hacking and other cyber crimes, Addiction to mobile phone usage, Video games and Social networking websites."
+    }
+  ],
+  "textbooks": [
+    "R R Gaur, R Asthana, G P Bagaria, “A Foundation Course in Human Values and Professional Ethics”, 2019, 2nd Revised Edition, Excel Books, New Delhi.",
+    "Hartmann, N., “Moral Values” , 2017, United Kingdom: Taylor & Francis."
+  ],
+  "references": [
+    "Rachels, James & Stuart Rachels, “The Elements of Moral Philosophy”, 9th edition, 2019, New York: McGraw-Hill Education.",
+    "Blackburn, S. “Ethics: A Very Short Introduction”, 2001, Oxford University Press.",
+    "Dhaliwal, K.K , “Gandhian Philosophy of Ethics: A Study of Relationship between his Presupposition and Precepts”, 2016, Writers Choice, New Delhi, India.",
+    "Ministry of Social Justice and Empowerment, “Magnitude of Substance Use in India”, 2019, Government of India.\nMinistry of Home Affairs, “Accidental Deaths and Suicides in India”, 2019, 5 *\nGovernment of India.\nMinistry of Home Affairs, “A Handbook for Adolescents/ Students on Cyber Safety”, 6\n2018, Government of India."
+  ],
+  "evaluation": [
+    "Poster making, Quiz and Term End - Quiz"
+  ],
+  "scanned": true
+}

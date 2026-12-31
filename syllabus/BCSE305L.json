@@ -1,0 +1,83 @@
+{
+  "code": "BCSE305L",
+  "title": "Embedded Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To expose students to various challenges and constraints of special purpose computing systems in terms of resources and functional requirements.",
+    "To introduce students to various components of typical embedded systems viz., sensors and actuators, data converters, UART etc., their interfacing, programming environment for developing any smart systems and various serial communication protocols for optimal components interfacing and communication.",
+    "To make students understand the importance of program modeling, optimization techniques and debugging tools for product development and explore various solutions for real time scheduling issues in terms of resources and deadline."
+  ],
+  "outcomes": [
+    "Identify the challenges in designing an embedded system using various microcontrollers and interfaces.",
+    "To summaries the functionality of any special purpose computing system, and to propose smart solutions to engineering challenges at the prototype level.",
+    "To examine the working principle and interface of typical embedded system components, create programme models, apply various optimization approaches including simulation environment and demonstration using debugging tools.",
+    "To evaluate the working principle of serial communication protocols and their proper use, as well as to analyze the benefits and drawbacks of real-time scheduling algorithms and to recommend acceptable solutions for specific challenges."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 5,
+      "topics": "Overview of Embedded Systems, Design challenges, Embedded processor technology, Hardware Design, Micro-controller architecture -8051, PIC, and ARM."
+    },
+    {
+      "n": 2,
+      "title": "I/O Interfacing Techniques",
+      "hours": 8,
+      "topics": "Memory interfacing, A/D, D/A, Timers, Watch-dog timer, Counters, Encoder & Decoder, UART, Sensors and actuators interfacing."
+    },
+    {
+      "n": 3,
+      "title": "Architecture of Special Purpose Computing System",
+      "hours": 6,
+      "topics": "ATM, Handheld devices, Data Compressor, Image Capturing Devices–Architecture and Requirements, Challenges & Constraints of special purpose computing system."
+    },
+    {
+      "n": 4,
+      "title": "Programming Tools",
+      "hours": 7,
+      "topics": "Evolution of embedded programming tools, Modelling programs, Code optimization, Logic analyzers, Programming environment."
+    },
+    {
+      "n": 5,
+      "title": "Real Time Operating System",
+      "hours": 8,
+      "topics": "Classification of Real time system, Issues & challenges in RTS, Real time scheduling schemes- EDF-RMS & Hybrid techniques, eCOS, POSIX, Protothreads."
+    },
+    {
+      "n": 6,
+      "title": "Embedded Networking Protocols",
+      "hours": 5,
+      "topics": "Inter Integrated Circuits (I2C), Controller Area Network, Embedded Ethernet Controller, RS232, Bluetooth, Zigbee, Wifi."
+    },
+    {
+      "n": 7,
+      "title": "Applications of Embedded Systems",
+      "hours": 4,
+      "topics": "Introduction to embedded system applications using case studies – Role in Agriculture sector, Automotive electronics, Consumer Electronics, Industrial controls, Medical Electronics."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Marilyn Wolf, Computers as Components – Principles of Embedded Computing System Design, Fourth Edition, Morgan Kaufman Publishers, 2016."
+  ],
+  "references": [
+    "Embedded Systems Architecture, Programming and Design, by Raj Kamal, McGraw Hill Education, 3e, 2015.",
+    "Embedded System Design A Unified Hardware/Sofware Introduction, by Vahid G Frank and Givargis Tony, John Wiley & Sons, 2009."
+  ],
+  "evaluation": [
+    "CAT, written assignment, Quiz, FAT."
+  ]
+}

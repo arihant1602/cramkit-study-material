@@ -1,0 +1,124 @@
+{
+  "code": "BACSE322",
+  "title": "Malware Analysis and Mitigation Techniques",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To establish malware taxonomy and life cycle.",
+    "To analyze malware samples using static, dynamic analysis and reverse engineering techniques.",
+    "To detect and analyze obfuscation and anti-malware techniques."
+  ],
+  "outcomes": [
+    "Explore tools and techniques for malware to understand its operation and purpose.",
+    "Analyze the executable file by examining their extensions, formats, and detect potential security threats.",
+    "Examine the anti-malware analysis techniques.",
+    "Elaborate skills to perform static and dynamic malware analysis on various malware samples.",
+    "Gain proficiency in using industry-standard malware analysis and mitigation tools to detect, analyze, and prevent cyber threats."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Malware",
+      "hours": 8,
+      "topics": "Introduction to Malware - Types of Malwares - RAT - Malware Attack Life Cycle - Malware Analysis - Hashing Tools- Portable Executable File Exploration - Citation File Format Explorer and Portable Executable View - File Type Identification Tools - Network Monitor- Reverse Engineering."
+    },
+    {
+      "n": 2,
+      "title": "OS and System Fundamentals",
+      "hours": 8,
+      "topics": "Visualizing a File in Native Hex Form - Unique File Fingerprint - Identifying Files - Manual Identification of File Formats- Process Creation -Virtual Memory – Virtual Memory Against Malware- Windows Internals-Win32 API- Windows Registry- Windows Processes- Windows Services."
+    },
+    {
+      "n": 3,
+      "title": "Malware Components",
+      "hours": 9,
+      "topics": "Malware Components - Distribution Mechanisms - Malware Packers - Persistence Mechanisms - Network Communication - Code Injection."
+    },
+    {
+      "n": 4,
+      "title": "Malware Analysis and Classification",
+      "hours": 9,
+      "topics": "Static Analysis - Dynamic Analysis - Introduction to Memory Forensics - Malware Payload Dissection and Classification- Key Logger - Information Stealers - Banking Malware - Point-of-Sale - Malware - Ransomware: WannaCry Case Study."
+    },
+    {
+      "n": 5,
+      "title": "Mitigation Techniques",
+      "hours": 9,
+      "topics": "Risk Management and Governance - Malware and Attack Technologies - Malicious activities - Malware Detection - Elements of Malicious operation – Models -Mitigation and Countermeasures - Replication Management and Coordination Mitigation – Client Side Vulnerabilities and Mitigations – Server Side Vulnerabilities and Mitigations."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Examining PE Files using PEview, PE explorer and Resource Hacker Disassembling Portable Executable (PE32) imports, exports, functions, main address, malicious string locations.",
+      "hours": 3
+    },
+    {
+      "text": "Sandboxing malware using SANDBOX tool, Virus Total Analysis, Anyrun Analysis.",
+      "hours": 3
+    },
+    {
+      "text": "Basic malware analysis:\n• File compilation date\n• Imports/exports, suspicious strings run-time effect\n• Procmon filter\n• Host-based signatures revealing files registry keys, processes, services\n• Network-based signatures",
+      "hours": 2
+    },
+    {
+      "text": "Advanced static malware analysis find address of main, code constructs, suspicious strings, imported functions, their tasks, intention of the malware impact of the malware via hex code.",
+      "hours": 2
+    },
+    {
+      "text": "Analyze the malware using IDA Pro for reverse-engineering the malware: strings analysis, local variables, graph mode to cross-references, Analyzing Functions.",
+      "hours": 4
+    },
+    {
+      "text": "Analyze the malware using OllyDbg: Debug the malware, Viewing Threads and Stacks, OllyDbg Code-Execution Options, Breakpoints, Loading DLLs, Exception Handling.",
+      "hours": 4
+    },
+    {
+      "text": "Analysis of Windows programs for processes, interactive remote shell, uploaded file, address of the subroutine, return value, Windows APIs.",
+      "hours": 2
+    },
+    {
+      "text": "Malware behavior analysis finding the source of malware persistence mechanism, multiple instances replication mechanisms, hiding strategies.",
+      "hours": 2
+    },
+    {
+      "text": "API calls for keylogging, constants involved post-infection actions of the malware, mutex, SendMessage API structure.",
+      "hours": 2
+    },
+    {
+      "text": "Malware self-defense, packing and unpacking, obfuscation and de-obfuscation using Packers and obfuscation tools.",
+      "hours": 2
+    },
+    {
+      "text": "Anti-disassembly and anti-debugging techniques used in the binary by patching the PE, set a breakpoint in the malicious subroutine.",
+      "hours": 2
+    },
+    {
+      "text": "Analyzing malicious Microsoft Office and Adobe PDF documents to locate malicious embedded code such as shellcode, VBA macros or JavaScript, disassemble and/ or debug, shellcode analysis.",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Abhijit Mohanta, Anoop Saldanha, \"Malware Analysis and Detection Engineering a Comprehensive Approach to Detect and Analyze Modern Malware\", Apress, 1st Edition, 2020",
+    "Awais Rashid, Howard Chivers, George Danezis, Emil Lupu, AndrewMartin, \" Cybersecurity Body of Knowledge\", CyBok, 1st Edition, 2019"
+  ],
+  "references": [
+    "Sikorski, Michael, and Andrew Honig, \"Practical Malware Analysis: The Hands-on Guide to Dissecting Malicious Software\", no starch press, 1st Edition, 2012",
+    "Ligh, Michael, Steven Adair, Blake Hartstein and Matthew Richard, , \"Malware Analyst's Cookbook and DVD: Tools and Techniques for Fighting Malicious Code\", Wiley Publishing, 1st Edition, 2010"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Seminar, Group Discussion, Presentation"
+  ]
+}

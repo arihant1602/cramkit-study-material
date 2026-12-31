@@ -1,0 +1,68 @@
+{
+  "code": "BITE308P",
+  "title": "Artificial Intelligence Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BITE201L, BITE201P",
+  "objectives": [
+    "To develop an understanding of the basic principles, models and algorithms of Artificial Intelligence.",
+    "To facilitate with the techniques for problem solving, knowledge representation and reasoning systems capability."
+  ],
+  "outcomes": [
+    "Solve various real-world problems using Artificial Intelligence techniques.",
+    "Apply different knowledge representations and reasoning techniques.",
+    "Employ planning and learning methods in solving complex problems."
+  ],
+  "experiments": [
+    {
+      "text": "Solving Missionaries and Cannibal’s problem",
+      "hours": 3
+    },
+    {
+      "text": "Water Jug Problem",
+      "hours": 3
+    },
+    {
+      "text": "8-Queens Problem",
+      "hours": 3
+    },
+    {
+      "text": "Travelling Salesman Problem",
+      "hours": 3
+    },
+    {
+      "text": "Alpha Beta Pruning",
+      "hours": 3
+    },
+    {
+      "text": "Solving Wampus Problem using Logic",
+      "hours": 3
+    },
+    {
+      "text": "Bayesian Classification Problem",
+      "hours": 3
+    },
+    {
+      "text": "Decision Tree Problem",
+      "hours": 3
+    },
+    {
+      "text": "Monkeys and Bananas Problem using Planning",
+      "hours": 3
+    },
+    {
+      "text": "Regression Problem",
+      "hours": 3
+    }
+  ],
+  "evaluation": [
+    "Continuous Assessments, Final Assessment Test"
+  ]
+}

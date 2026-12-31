@@ -1,0 +1,75 @@
+{
+  "code": "BAHST306",
+  "title": "Preclinical and Clinical Trial Design for Medical Devices",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Build foundational understanding of global, regional, and Indian regulatory frameworks for medical devices",
+    "Develop the capability to plan preclinical evaluations covering biocompatibility",
+    "Design ethically robust clinical investigations for medical devices with GCP principles."
+  ],
+  "outcomes": [
+    "Explain and compare US, EU, IMDRF, and Indian regulatory requirements, and map device classification to regulatory and clinical pathways",
+    "Preclinical test plan that integrates biological evaluation, performance / mechanical testing, software/electrical safety, and a risk management.",
+    "Device specific clinical investigation protocol that meets GCP requirements, articulates ethical safeguards and informed consent, and includes justified endpoints and statistical methods/sample size",
+    "Monitoring and data management plans that protect data integrity and participant safety, and prepare compliant submissions for investigational approvals and study oversight",
+    "Evaluate post market data and notable failure case studies to recommend corrective and preventive actions and strengthen PMS/PMCF activities for device lifecycle management."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to regulatory affairs for medical devices",
+      "hours": 8,
+      "topics": "Global regulatory landscape: U.S. FDA, European Union (EU), and International Medical Device Regulators Forum (IMDRF) and its comparison; Indian regulatory system: Study of the Medical Device Rules, 2017 (MDR2017), the role of the Central Drugs Standard Control Organization (CDSCO), and required documentation; Medical device classification: Understanding the risk-based classification system for medical devices (Class A, B, C, D) and its impact on the regulatory pathway."
+    },
+    {
+      "n": 2,
+      "title": "Preclinical evaluation of medical devices",
+      "hours": 9,
+      "topics": "Safety and performance evaluation: Comprehensive overview of the tests required before a device can be used on humans; Biological evaluation (biocompatibility): Tests to ensure the device material is not toxic or harmful to the body, often based on ISO 10993 standards; Physical and mechanical testing: Assessing the device's durability, strength, and functionality under various conditions; Electrical and software safety: Evaluation of devices for electrical hazards and software validation; Risk management: Application of the ISO 14971 standard for applying risk management to medical devices."
+    },
+    {
+      "n": 3,
+      "title": "Design and ethics of Clinical investigations of medical and diagnostic devices",
+      "hours": 9,
+      "topics": "Principles of Good Clinical Practice (GCP): Ethical and scientific quality standards for designing, conducting, and reporting trials; Trial design for devices: Designing clinical studies tailored for medical and diagnostic devices, which differ from drug trials. This includes defining objectives, creating protocols, and handling ethical considerations; Ethical committees and informed consent: Understanding the role of Institutional Ethics Committees (IECs) and the importance of informed consent from patients; Statistical methods: Essential biostatistics for designing clinical trials, determining sample size, and analyzing results."
+    },
+    {
+      "n": 4,
+      "title": "Clinical Investigation Process",
+      "hours": 9,
+      "topics": "Investigational Medical Device (IMD) applications: Regulations for getting approval to conduct clinical investigations with medical and diagnostic devices; Monitoring and data management: Techniques for monitoring trials, managing data, and ensuring data integrity; post-market surveillance: Tracking the performance and safety of a medical device after it has been approved and sold."
+    },
+    {
+      "n": 5,
+      "title": "Case studies in medical & diagnostic failures",
+      "hours": 8,
+      "topics": "Failure analysis case study for medical and diagnostic device Industry, quality failures, medical device failures in India and Global."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Contemporary Issues in Preclinical and Clinical practice of medical device"
+    }
+  ],
+  "textbooks": [
+    "Ashish Indani, , \"Essentials of Medical Device Clinical Research (Volumes 1, 2 & 3) \", B Jain Publishers Pvt Ltd, India, ISBN: 978-8131927830 , 4th Edition, 2022",
+    "Salah M. Abdel-aleem, , \"The Design and Management of Medical Device Clinical Trials: Strategies and Challenges, \", Wiley, USA, ISBN: 9781118164624., 1st Edition, 2023"
+  ],
+  "references": [
+    "Jack Wong, Raymond Tong, , \"Medical Regulatory Affairs: An International Handbook for Medical Devices and Healthcare Products e\", Taylor francis, an Informa business, USA, ISBN: 9781003611264, 4th Edition, 2025",
+    "RAPS, \"Fundamentals of Medical Device Regulations\", RAPS, 5th Edition, 2025"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation, Case Study"
+  ]
+}

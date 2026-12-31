@@ -1,0 +1,118 @@
+{
+  "code": "BAMEE345",
+  "title": "Battery Pack Design and Battery Management System",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To acquire fundamental knowledge of lithium-ion battery chemistries, battery pack architectures and Battery Management System functions in electric vehicle applications.",
+    "To develop analytical understanding of battery monitoring, state estimation, thermal management and protection strategies for safe and efficient EV battery operation.",
+    "To gain practical competency in battery pack design, assembly, performance validation and compliance with EV battery safety standards and testing protocols."
+  ],
+  "outcomes": [
+    "Develop a mathematical model of a cell and a battery pack.",
+    "Perform thermal simulation of EV batteries.",
+    "Perform different types of battery packages and testing.",
+    "Determine the capacity of battery cells and packs.",
+    "Evaluate different SoC techniques used in BMS."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Lithium Ion Cell Types Characterisation and Pack Configuration",
+      "hours": 8,
+      "topics": "Energy storage systems for EVs - comparative overview of cell chemistries (NMC, LFP, NCA, LTO) and trade-offs for EV applications. Types of cells - cylindrical (18650, 21700), prismatic and pouch cells - construction, advantages and limitations. Desired specifications of EV batteries - energy density, power density, cycle life, calendar life and operating temperature range. Cell charging characteristics - CC- CV phases; significance of C-rate on deliverable capacity and cycle life. Cell characterisation methodology - Hybrid Pulse Power Characterisation (HPPC) test procedure and data interpretation. Battery pack modelling - Thevenin model, parameter extraction from HPPC data. Series and parallel pack configurations - voltage and capacity scaling, fuse and balancing implications."
+    },
+    {
+      "n": 2,
+      "title": "Battery Management System Architecture Sensing and Protection",
+      "hours": 8,
+      "topics": "BMS functional block diagram - cell voltage sensing, current sensing, temperature sensing, protection logic, balancing circuit and communication interface. Isolated voltage sensing techniques - flying capacitor method, isolated amplifier and dedicated BMS IC. Current sensing - shunt-based, Hall-effect sensor and fluxgate sensor; accuracy and isolation requirements. Temperature sensor placement strategy across a battery pack. Protection logic - overvoltage, undervoltage, overcurrent, over-temperature and short-circuit; response time and trip threshold setting. Cell balancing - passive balancing circuit topology and active balancing topologies (capacitor-based, inductor-based) - comparison of efficiency and complexity. BMS communication protocols - CAN, SPI and I²C; message structure for cell data reporting."
+    },
+    {
+      "n": 3,
+      "title": "State of Charge and State of Health Estimation",
+      "hours": 9,
+      "topics": "SoC definition, significance and measurement challenges in EV BMS. OCV-based SoC lookup - OCV versus SoC table construction, hysteresis effect and accuracy limitations. Coulomb counting - current integration algorithm, initialisation, drift and calibration strategies. Kalman filter fundamentals - state estimation concept, prediction and update steps, process and measurement noise covariance. Extended Kalman Filter (EKF) for SoC estimation - linearisation of battery model, state vector definition and implementation on embedded microcontroller. Comparative evaluation of Coulomb counting versus EKF - accuracy under dynamic load, computational requirement and error propagation. State of Health estimation - capacity fade tracking, resistance growth monitoring and end-of-life criteria."
+    },
+    {
+      "n": 4,
+      "title": "Battery Pack Thermal Management",
+      "hours": 9,
+      "topics": "Heat generation mechanisms in lithium-ion cells - Joule heating (I²R losses), entropic heat and exothermic side reactions. Impact of temperature on cell capacity, internal resistance, cycle life and safety - low-temperature lithium plating and high-temperature degradation. Thermal runaway - trigger mechanisms, propagation within a pack, detection and mitigation strategies. Cooling topologies - passive air cooling, forced air cooling, liquid cooling and phase-change material; comparative analysis for EV pack design. Thermal interface materials - types, thermal conductivity and selection criteria. Thermal simulation using FEA tools - boundary condition setup and temperature distribution interpretation. Thermal management system design guidelines - coolant channel design and thermal uniformity targets."
+    },
+    {
+      "n": 5,
+      "title": "Battery Pack Assembly Testing and Safety Standards",
+      "hours": 9,
+      "topics": "Battery pack assembly sequence - cell incoming inspection, cell grading by capacity and internal resistance, cell sorting and matching for series strings. Spot welding - nickel strip welding, weld quality inspection and pull-force testing. Busbar design - material selection and cross-section for current rating. BMS integration with cell stack - wiring harness and connector selection. Pack mechanical enclosure - structural design, vibration resistance and IP rating. Pack electrical safety verification - hipot test, insulation resistance measurement and isolation monitoring. Battery pack capacity testing procedure - full charge and discharge, energy measurement and efficiency calculation. Safety standards for EV battery packs - AIS 038, IEC 62619 and UN 38.3."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Experimental extraction of cell parameters and mathematical modelling of a cell",
+      "hours": 3
+    },
+    {
+      "text": "Charging characteristics of a single cell for multiple C-ratings",
+      "hours": 3
+    },
+    {
+      "text": "Thermal simulation of a single cell and EV battery pack using Ansys — temperature distribution under charge and discharge load; hotspot identification.",
+      "hours": 3
+    },
+    {
+      "text": "Thermal shock test of a battery pack assembly — pre-conditioning, thermal cycling execution and post-test inspection.",
+      "hours": 3
+    },
+    {
+      "text": "Evaluation of SoC balancing techniques — passive balancing activation verification and balancing current measurement on multi-cell series pack.",
+      "hours": 3
+    },
+    {
+      "text": "Functional testing of Battery Management System — overvoltage protection trigger, overcurrent protection trigger and CAN communication monitoring.",
+      "hours": 3
+    },
+    {
+      "text": "Comparative evaluation of Coulomb counting and EKF-based SoC estimation — implementation using laboratory battery pack data; RMSE comparison at different load profiles.",
+      "hours": 3
+    },
+    {
+      "text": "Capacity evaluation of a battery pack — full charge and discharge at rated current; usable energy measurement and efficiency calculation.",
+      "hours": 3
+    },
+    {
+      "text": "Hands-on battery pack assembly — cell grading by OCV and internal resistance, spot welding of nickel strips, BMS wiring, integration and initial capacity verification.",
+      "hours": 3
+    },
+    {
+      "text": "Machine learning for EV applications — linear regression model for range prediction; decision tree classifier for battery fault detection; feedforward neural network for SoC estimation using Scikit-learn; model evaluation using RMSE and accuracy metrics.",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Plett, G. L. , \"Battery Management Systems, Volume I,Battery Modeling (2nd ed.) ISBN: 978-1630818906.\", Artech House, 2nd Edition, 2022",
+    "Plett, G. L, \"Battery Management Systems, Volume II: Equivalent-Circuit Methods (2nd ed.),ISBN: 978-1630818913.\", Artech House, 2nd Edition, 2022",
+    "Husain, I., \"Electric and Hybrid Vehicles: Design Fundamentals (3rd ed.),ISBN: 978-0367457334.\", CRC Press, 3rd Edition, 2021",
+    "Andrea, D. , \"Battery Management Systems for Large Lithium-Ion Battery Packs,ISBN: 978-1608071272.\", Artech House, 1st Edition, 2021"
+  ],
+  "references": [
+    "Linden, D., & Reddy, T. B., \"Linden's Handbook of Batteries (5th ed.),ISBN: 978-1260116427.\", McGraw Hill, 5th Edition, 2020",
+    "Rahimi-Eichi, H., Ojha, U., Baronti, F., & Chow, M.-Y.,, \"Battery Management System: An Overview of Its Application in the Smart Grid and Electric Vehicles. ,\", IEEE Industrial Electronics Magazine, 2nd Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Seminar, Course Project, Case Study"
+  ]
+}

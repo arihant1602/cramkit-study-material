@@ -1,0 +1,73 @@
+{
+  "code": "BAITE312",
+  "title": "Financial Analytics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To impart proficiency in financial data analytics tools and techniques",
+    "To learn analytical methods for examining financial statements and discovering patterns",
+    "To familiarize predictive and portfolio analytical techniques for financial decision-making"
+  ],
+  "outcomes": [
+    "Explore financial data collection and preprocessing techniques",
+    "Analyze the core financial concepts using analytical tools",
+    "Apply data analytics techniques for detecting financial patterns",
+    "Practice various analytical techniques to detect financial fraud and valuation",
+    "Analyze the impact of trading Indicators and predicting stock prices"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Financial Data",
+      "hours": 9,
+      "topics": "Analytics in Finance- Data Driven Finance - Data in Finance - Fundamental Data - Obtaining Fundamental Data - Market Data - Analysts’ Data - Alternate Data - Wrangling Financial Data - Reading Financial Data - Data Types - Clean Variable Names - Managing Missing Data - Managing Invalid Data - Managing Outliers - Long and Wide Form Data."
+    },
+    {
+      "n": 2,
+      "title": "Exploratory Analysis of Financial Data",
+      "hours": 7,
+      "topics": "Univariate Analysis of Fundamental Data - Bi-variate and Multi-variate Analysis of Fundamental Data - Analysis of Time Series Data - Understanding Basic Finance using R and Python - Time Value of Money - Risk and Return - Asset Valuation."
+    },
+    {
+      "n": 3,
+      "title": "Accounting Data Analytics",
+      "hours": 9,
+      "topics": "Detecting Patterns in Financial Statements - Predicting Corporate Bankruptcy - Applications of Natural Language Processing in Finance - Sourcing Text Data - Text Preprocessing - Summarizing a Document- Sentiment Analysis - Sentiment Analysis Using Machine Learning."
+    },
+    {
+      "n": 4,
+      "title": "Fraud Valuation and Portfolio Analytics",
+      "hours": 9,
+      "topics": "Financial Fraud Analytics - Benford’s Law - Predicting Credit Card Frauds - Valuation Analytics - Theory of Valuation - Building a Valuation Model - Creating a Valuation Function - Estimating Implied Returns - Extension of the Model - Building the Valuation - Portfolio Analytics - Return and Risk of a Portfolio - Markowitz Optimization Process - Portfolio Optimization - Portfolio Performance Evaluation - Portfolio Insurance."
+    },
+    {
+      "n": 5,
+      "title": "Trading Indicators and Predicting Stock Prices",
+      "hours": 9,
+      "topics": "Developing and Backtesting Technical Trading Rules - Trend Indicators - Momentum Indicators - Volatility Indicators - Volume Indicators – Backtesting - Predicting Stock Returns Based on Accounting Ratios - Predicting Stock Returns using Past Stock Returns (Prices) Data – Random Walk Model - Use of RNN and LSTM - Use of CNN, ARIMA Model - Predict the stock Returns using Neural Network Model - Predicting Stock Prices using Technical Indicators."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Pitabas Mohanty, \"Financial Analytics\", Wiley India Pvt Ltd, 1st Edition, 2023"
+  ],
+  "references": [
+    "Clifford S. Ang, \"Analyzing Financial Data and Implementing Financial Models Using R\", Springer Texts in Business and Economics, 2 nd Edition, 2021",
+    "Robert Resutek and Vernon Richardson, \"Financial Statement Analysis: A Data Analytics Approach\", McGraw Hill, 1st Edition, 2024"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

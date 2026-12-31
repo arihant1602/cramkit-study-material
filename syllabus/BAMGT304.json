@@ -1,0 +1,74 @@
+{
+  "code": "BAMGT304",
+  "title": "Services Science and Services Operations Management",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To provide an understanding of service operations management and its strategic significance.",
+    "To facilitate the design, analysis, and implementation of high-quality service delivery systems.",
+    "To integrate Artificial Intelligence (AI) and Machine Learning (ML) into service management practices."
+  ],
+  "outcomes": [
+    "Distinguish between goods and services and explain their economic roles.",
+    "Design and evaluate service systems using advanced methodologies, including AI and ML.",
+    "Understanding quality management and service recovery frameworks to enhance customer satisfaction.",
+    "Manage capacity, demand forecasting, and supply chain effectively using AI-driven analytics.",
+    "Understanding innovative service solutions addressing contemporary business challenges."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Services and Service Design",
+      "hours": 9,
+      "topics": "Introduction to service operations, role of service in economy and society, introduction to Indian service sector, differences between services and operations, service package, characteristics, various frameworks to design service operation system, kind of service encounter, importance of encounters\nService-Dominant Logic, Goods-Dominant Logic to Service-Dominant Logic, Value Co-creation, Customer Journey and Service Design, Design Thinking methods to aid Service Design, Development of Strategic Service Vision (SSV), Data Envelopment Analysis, NSD cycle, Service Blueprinting, Elements of service delivery system"
+    },
+    {
+      "n": 2,
+      "title": "Quality and Yield Management",
+      "hours": 9,
+      "topics": "Models of facility locations (Huff's retail model), role of service-scape in layout design, SERVQUAL, walk through audit, dimensions of service quality & other quality tools, AI for Anomaly Detection"
+    },
+    {
+      "n": 3,
+      "title": "Service Guarantee and Service Recovery",
+      "hours": 7,
+      "topics": "Service guarantee, benefits, types, design of service of guarantees, service failure, service recovery, strategy, customer response analysis."
+    },
+    {
+      "n": 4,
+      "title": "Forecasting Managing Capacity and facilities",
+      "hours": 9,
+      "topics": "Forecasting Demand for Services, review of different types of forecasting methods, managing capacity and demand: Strategies for matching capacity and demand, AI-driven Predictions, psychology of waiting, application of various tools used in managing waiting line in services, managing facilitating Goods, review of inventory models, role of inventory in services, Role of AI in inventory optimization"
+    },
+    {
+      "n": 5,
+      "title": "Service Supply Chain Queuing Models and Service Innovation",
+      "hours": 9,
+      "topics": "Managing service supply relationship: Understanding the supply chain/hub of service, Strategies for managing suppliers of service, Introduction to Linear Programming, Vehicle Routing Problem: Managing after-sales service, Understanding services that involve transportation of people and vehicles, Techniques for optimizing vehicle routes, AI/ML Supply Chain Solutions. Services Productivity, Need for Services Innovation, Case studies."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Recent Trends in Operations, Expert lecture on recent trends"
+    }
+  ],
+  "textbooks": [
+    "James Fitzsimmons and Mona Fitzsimmons, \"Service Management: Operations, Strategy, Information Technology\", McGraw Hill publications, 10th Edition, 2022"
+  ],
+  "references": [
+    "Zeithaml, V. A., Bitner, M. J., & Gremler, D. D. , \"Services marketing: Integrating customer focus across the firm\", McGraw Hill, 8th Edition, 2024",
+    "Reason, Ben, and Lovlie, Lavrans, \"Service Design for Business: A Practical Guide to Optimizing the Customer Experience\", Pan Macmillan India, 1st Edition, 2016"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Seminar, Presentation"
+  ]
+}

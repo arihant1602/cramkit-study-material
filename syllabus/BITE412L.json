@@ -1,0 +1,86 @@
+{
+  "code": "BITE412L",
+  "title": "Cloud Computing",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To expose the students to frontier areas of cloud computing and virtualization techniques",
+    "To provide comprehensive and in-depth knowledge of cloud technologies, architecture and applications",
+    "To understand the security aspects of cloud computing and build a trusted cloud computing system"
+  ],
+  "outcomes": [
+    "Apply the virtualization techniques for cloud computing services",
+    "Compare, contrast, and evaluate the fundamental trade-offs in planning the multi-cloud system",
+    "Propose solutions to complex problems using Cloud HPC systems",
+    "Recommend cloud security methods, the risks involved their impact and provide a secure cloud environment",
+    "Analyze and solve industry-related problems using modern tools"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Cloud Computing",
+      "hours": 6,
+      "topics": "Definition- Characteristics- Cloud Models- Cloud Computing Concepts & Technologies-Cloud Computing Services & Platforms - Generic Case Studies"
+    },
+    {
+      "n": 2,
+      "title": "Virtualization",
+      "hours": 6,
+      "topics": "Implementation Levels of Virtualization – Tools and Mechanisms- Virtualization of CPU, Memory and I/O Devices- Virtual Clusters and Resource Management — Virtualization for Data-Center Automation."
+    },
+    {
+      "n": 3,
+      "title": "Cloud Platform Architecture over Virtualized Data Centers",
+      "hours": 6,
+      "topics": "Cloud Service Models- Data-center Design and Interconnection Networks- Architectural Design of Compute and Storage Clouds-Public Cloud Platforms- Inter-cloud resource management."
+    },
+    {
+      "n": 4,
+      "title": "Cloud Application Development",
+      "hours": 7,
+      "topics": "Design Considerations for Cloud Applications-Cloud Application Design Methodologies-Reference Architectures for Cloud Applications-Python Web Application Framework – Django-Designing a RESTful Web API- Serverless computing."
+    },
+    {
+      "n": 5,
+      "title": "Cloud Programming and Software Environments",
+      "hours": 6,
+      "topics": "Parallel and Distributed Programming Paradigms – Programming Support the Google App Engine- Programming on Amazon AWS and Microsoft Azure-Emerging cloud software environments."
+    },
+    {
+      "n": 6,
+      "title": "Cloud Storage",
+      "hours": 6,
+      "topics": "Amazon Simple Storage Service (S3)- Buckets- Objects- Storage Classes - Cross- Region Replication - Elastic File System (EFS)- Elastic Block Store (EBS) - Storage Gateway."
+    },
+    {
+      "n": 7,
+      "title": "Cloud Security",
+      "hours": 6,
+      "topics": "CSA Cloud Security Architecture - Authentication – Authorization- Identity & Access Management - Data Security- Key Management- Auditing - Key Management Service (KMS)- Cloud HSM- Directory Service."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Arshdeep Bahga & Vijay Madisetti, \"Cloud Computing Solution Architecture – A Hands-On Approach”, VPT Publisher; 1st edition, 2019.",
+    "Kai Hwang, Geoffrey C Fox, Jack G Dongarra, Distributed and Cloud Computing, From Parallel Processing to the Internet of Things, Morgan Kaufmann Publishers, 2012."
+  ],
+  "references": [
+    "Rajkumar Buyya, Chirstian Vecchiola, S.Thamarai Selvi, \"Mastering Cloud Computing”, Tata McGraw Hill, India , 2013.",
+    "Dan C. Marinescu, \"Cloud Computing Theory and Practice” Second Edition, Elsevier India, 2019."
+  ],
+  "evaluation": [
+    "Continuous Assessment Tests, Assignment, Quiz, Final Assessment Test"
+  ],
+  "scanned": true
+}

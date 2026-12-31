@@ -1,0 +1,84 @@
+{
+  "code": "BCSE328L",
+  "title": "Cryptocurrency Technologies",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To introduce the cryptocurrency concepts and techniques used in business transactions.",
+    "To provide skills and knowledge about operations and management in cryptocurrency technologies applied in large scale business.",
+    "To develop own cryptocurrencies that meets the business and customer needs."
+  ],
+  "outcomes": [
+    "Understand the evolution, principles and benefits of cryptocurrencies.",
+    "Assess existing technologies to choose an appropriate technology that meets business needs.",
+    "Implement the scripting foundations to cater the needs of generating own cryptocurrencies.",
+    "Decide a suitable model to capture the business needs by interpreting different crypto primitives.",
+    "Infer the various bitcoin related security and privacy issues and building own cryptocurrencies."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Cryptocurrency",
+      "hours": 7,
+      "topics": "Cryptocurrency - Origin and Importance - Legal Status - Usage of Cryptocurrency - Blockchain Structure - Interaction between Blockchain and Cryptocurrencies - Importance and uses of Cryptocurrency - Hardware and Software requirements of Block chain."
+    },
+    {
+      "n": 2,
+      "title": "Functional Aspects of Cryptocurrency",
+      "hours": 8,
+      "topics": "Bitcoin and other Cryptocurrencies - Distributed consensus and atomic broadcast - Alternatives to Bitcoin consensus - Alternative coins - Byzantine fault-tolerant consensus methods - Blockchain based cryptocurrency and its applications - Technologies borrowed in Blockchain."
+    },
+    {
+      "n": 3,
+      "title": "Bitcoin Scripting",
+      "hours": 5,
+      "topics": "Bitcoin scripting language and their uses - Transactions - Signatures - Pay to script hash - Segregated Witness - Pay To Multi-signature - Storing Data - Timelocks - Hash Time-Locked Contracts - Atomic Swaps - Payment Channels."
+    },
+    {
+      "n": 4,
+      "title": "Crypto Primitives for Cryptocurrency",
+      "hours": 5,
+      "topics": "Hash functions - Puzzle-friendly Hash - Collison resistant hash - Hash pointers and digital signatures - public key crypto - verifiable random functions - Zero-knowledge systems - Bitcoin Blockchain - Interaction with the blockchain - Elliptic curve cryptography in blockchain - SHA-256."
+    },
+    {
+      "n": 5,
+      "title": "Security & Privacy Issues in Cryptocurrency",
+      "hours": 4,
+      "topics": "Building a Secure Bitcoin payment system - Building a Secure payment gateway - Compiling Bitcoin from source new cryptocurrency - Cloning Bitcoin - Reader coin rebranding - Securing Peer-to-Peer Auctions in Ethereum - Applications of blockchain in cyber security."
+    },
+    {
+      "n": 6,
+      "title": "Building Own Cryptocurrency",
+      "hours": 7,
+      "topics": "Coding Own Cryptocurrency on Ethereum - Building ERC-20 Token - Integrity of information - E-Governance and other contract enforcement mechanisms - Limitations of blockchain - Myths vs. reality of blockchain technology."
+    },
+    {
+      "n": 7,
+      "title": "Future Directions of Cryptocurrency",
+      "hours": 7,
+      "topics": "Smart Property - Efficient micro-payments - Coupling Transactions and Payment (Interdependent Transactions) - Public Randomness Source Prediction Markets - Escrow transactions - Green addresses - Auctions and Markets - Multi-party Lotteries."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Daskalakis, Nikos, and Panagiotis Georgitseas. An Introduction to Cryptocurrencies: The Crypto Market Ecosystem, 2020, 1st Edition, Routledge, New York."
+  ],
+  "references": [
+    "Grabowski, Mark. Cryptocurrencies: A Primer on Digital Money, 2019, 1st Edition, Routledge, New York.",
+    "Narayanan, Arvind, et al. Bitcoin and cryptocurrency technologies: a comprehensive introduction, 2016, 1st Edition, Princeton University Press, New Jersey."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT"
+  ]
+}

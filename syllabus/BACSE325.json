@@ -1,0 +1,137 @@
+{
+  "code": "BACSE325",
+  "title": "Full Stack Development",
+  "credits": 4,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 60
+  },
+  "objectives": [
+    "To provide foundational knowledge of web technologies including HyperText Markup Language (HTML), Cascading Style Sheets CSS), JavaScript and client-side frameworks.",
+    "To design and develop dynamic, interactive and responsive web applications using React and Angular.",
+    "To develop competency in server-side programming with Node.js, ExpressJS and MongoDB for building and deploying full-stack applications"
+  ],
+  "outcomes": [
+    "Apply HTML, CSS and JavaScript to create structured, styled and interactive web pages.",
+    "Build component-based applications in React with state management, routing and event handling.",
+    "Develop Angular applications using TypeScript with templates, services, routing and validation",
+    "Integrate MongoDB with Node.js applications for effective database operations, access control and data handling.",
+    "Design and implement full stack web applications with form handling, authentication and client-server communication."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Web Foundations",
+      "hours": 5,
+      "topics": "HTML Basics: Tags, Attributes, Meta Tags, Lists, Tables, Images, Forms- CSS Fundamentals: Selectors, Properties, Box Model- CSS Animations and Frameworks- JavaScript Essentials: Data types, Functions, Objects - Document Object Model (DOM) Basics and Event Handling: onclick, onchange, onmouseover - Simple Form Validation Using Regular Expressions."
+    },
+    {
+      "n": 2,
+      "title": "React Essentials",
+      "hours": 6,
+      "topics": "React: Architecture and Setup - JavaScript XML (JSX), Components, Props and State - React Styling: Inline and External CSS - Event Handling and Modularization - React Hooks: useState, useEffect - React Routing - Simple Client-Side Form Programming - React Native and Cross-Platform Development - Core Components -Styling."
+    },
+    {
+      "n": 3,
+      "title": "Angular with TypeScript",
+      "hours": 6,
+      "topics": "TypeScript - Angular Setup - Angular Components, Templates and Data Binding - Directives for DOM Manipulation and Dynamic Views - Forms and Basic Validation - Services and Routing - Communicating with Representational State Transfer (REST) Application Programming Interface (APIs)."
+    },
+    {
+      "n": 4,
+      "title": "Node.js and MongoDB",
+      "hours": 6,
+      "topics": "Node.js Setup and NPM Packages - Events, Listeners, Timers, Callbacks - Building Simple HTTP Services in Node.js - MongoDB: Environment, Users, Access Control - Managing Databases and Collections - Connecting Node.js with MongoDB."
+    },
+    {
+      "n": 5,
+      "title": "ExpressJS and RESTful APIs",
+      "hours": 5,
+      "topics": "Setting up ExpressJS - RESTful APIs and Routing - Templating and Data Handling - Form Handling and Authentication: Cookies and Sessions - Express on the Node.js runtime."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Build a Profile Page: In this exercise, you will build a personal profile page step by step to learn HTML fundamentals. Start with a basic HTML template and progressively add tags and attributes such as lang, id, class, and title. Include essential meta tags for charset, viewport, and description, then create lists: an unordered list for hobbies, an ordered list for goals, and a definition list for technical terms. Next, design a table with headings and rows to show educational details, followed by inserting images for a profile picture and gallery with proper alt text and captions. Build a form with inputs, radio buttons, checkboxes, and validation attributes like required and type=\"email\". After each step, a feedback panel should appear with hints, and if multiple edits are made quickly, they should be queued so validation and tips appear in sequence. Finally, attempt bonus challenges like adding a video, audio, or hyperlinks, ensuring smooth progression without overlapping or skipped steps",
+      "hours": 4
+    },
+    {
+      "text": "Design a digital recipe card to explore CSS fundamentals. Begin with applying basic selectors (element, class, id) to style headings, text, and images, then use properties like color, font-size, margin, and padding to refine the layout. Implement the box model by clearly showing content, padding, border, and margin for each recipe section, ensuring proper spacing and alignment. Add simple CSS animations such as fading in the title, scaling images on hover, and smoothly transitioning button colors. Finally, experiment with a CSS framework like Bootstrap or Tailwind to quickly style a responsive recipe card layout, comparing framework defaults with your custom CSS rules.",
+      "hours": 4
+    },
+    {
+      "text": "Build a small login form to practice JavaScript essentials. Start by declaring variables of different data types (string for username, number for a simple PIN). Write a function that checks if the entered details match stored values inside an object. Use DOM methods to read input fields and update messages on the page. Add event handling such as onclick for the login button and onmouseover to highlight the input box. Finally, apply a simple regular expression to validate that the username is an email format before allowing login.",
+      "hours": 4
+    },
+    {
+      "text": "Create a simple “To-Do Listâ€ application to practice React fundamentals. Begin by setting up a React project and using JSX to design the layout with a heading, input box, and button. Break the UI into components such as TodoInput, TodoItem, and TodoList, passing data through props to display tasks. Use state to store the list of tasks and update it dynamically when a new task is added or deleted. Finally, apply React styling (inline styles, CSS modules, or styled-components) to format the task list, highlight completed items, and style buttons for a polished look.",
+      "hours": 4
+    },
+    {
+      "text": "Build a small “Color Changerâ€ webpage to practice inline and external CSS along with JavaScript event handling and modularization. Start by applying inline CSS to style a heading and external CSS to design the overall page layout. Add buttons labeled with different colors, and use event handling (onclick) so that clicking a button changes the background color of the page. Organize the JavaScript code into separate functions (modules) such as changeToRed(), changeToBlue(), and changeToGreen() to demonstrate modularization. Finally, ensure that all styles and scripts are properly separated into external files for clean structure, while still showing how inline styles can override external rules when needed",
+      "hours": 4
+    },
+    {
+      "text": "Build a small “Student Portalâ€ app to practice React hooks, routing, and form handling. Begin with a homepage component styled using JSX, then create two routes using React Router: one for “Student Listâ€ and another for “Register Student.â€ In the registration form, use useState to store input values such as name and email, and apply simple validation before submission. Implement useEffect to display a welcome message when the form loads and to log form submissions to the console whenever the state updates. Finally, ensure smooth navigation between pages using Link components, and style the form with clear input boxes and a submit button for a polished client-side experience.",
+      "hours": 4
+    },
+    {
+      "text": "Build a simple “Product Catalogâ€ app to practice Angular components, templates, and data binding. Begin by creating a root component with a title and a ProductListComponent that displays product details such as name, price, and availability using interpolation. Add property binding to dynamically change the product image source and class binding to highlight items that are on sale. Use event binding with a button click to add a product to a favorites list, and apply two-way data binding with ngModel in an input box to filter products by name. Finally, structure the template for clarity with proper Angular directives like *ngFor and *ngIf, ensuring smooth interaction between components and the displayed data.",
+      "hours": 4
+    },
+    {
+      "text": "Build a simple “Event Bookingâ€ app to practice Angular directives and form validation. Begin with a form where users enter their name, select an event from a dropdown, and choose the number of tickets. Use two-way data binding with ngModel to capture input values, and apply structural directives like *ngIf to display a confirmation message only after the form is submitted. Add *ngFor to dynamically render the list of available events, and use attribute directives such as ngClass to highlight the selected option. Implement basic validation rules like required for all fields and a numeric range check for ticket count, showing real-time error messages under each field. Finally, on submission, display the booking summary in a dynamic view while disabling the form to prevent duplicate submissions.",
+      "hours": 4
+    },
+    {
+      "text": "Create a “Weather Dashboardâ€ app to practice Angular services, routing, and API communication. Begin with two routes: a home page with a search box and a results page to display weather details. Create a service that communicates with a public weather REST API to fetch temperature, humidity, and forecast based on the entered city. Use dependency injection to provide the service to multiple components, ensuring data flow is consistent. On the results page, display the fetched data dynamically with proper formatting, and handle errors gracefully if the API returns invalid input. Finally, style the dashboard with a clear layout, and enable smooth navigation between the home and results views using Angular routing.",
+      "hours": 4
+    },
+    {
+      "text": "Create a simple “Task Reminderâ€ app using Node.js to practice events, listeners, timers, and callbacks while building an HTTP service. Start by setting up an HTTP server that responds with a welcome message when accessed from the browser. Use the built-in events module to create a custom event called taskAdded, and attach a listener that logs when a new task is added. Implement a timer with setTimeout to simulate sending a reminder after a few seconds, and use a callback function to confirm completion. Finally, expose an endpoint (e.g., /addtask) where users can add tasks, triggering the event and timer, and return a dynamic HTTP response showing the task details.",
+      "hours": 4
+    },
+    {
+      "text": "Set up a MongoDB environment and practice user management with access control. Begin by installing and starting the MongoDB server, then create a new database named studentDB. Inside it, add a collection students with a few sample documents containing fields like name, age, and course. Configure user accounts by creating an administrator with full privileges and an application user with read/write access limited only to studentDB. Test access control by logging in with different users and performing operations such as inserting, updating, or querying documents to verify permissions. Finally, demonstrate how to enable authentication in the MongoDB configuration file and reconnect securely to the environment.",
+      "hours": 4
+    },
+    {
+      "text": "Build a simple “Library Managerâ€ app to practice managing databases and collections while connecting Node.js with MongoDB. Start by creating a database named libraryDB and a collection books with documents containing fields like title, author, and year. Use the official MongoDB Node.js driver (or Mongoose) to connect your Node.js application to the database. Implement routes in your Node.js server to perform basic operations: inserting a new book, retrieving all books, updating a book's year, and deleting a book by ID. Test these routes using a browser or Postman, ensuring that each operation modifies the collection as expected. Finally, log meaningful success/error messages to the console so you can track database interactions in real time",
+      "hours": 4
+    },
+    {
+      "text": "Build a “Student Records Managerâ€ app to practice ExpressJS setup, RESTful APIs, routing, templating, and data handling. Begin by setting up a basic ExpressJS server and define routes for GET /students to fetch all students, POST /students to add a new student, PUT /students/:id to update details, and DELETE /students/:id to remove a record. Use middleware to parse incoming JSON data and log requests to the console. Integrate a templating engine like EJS or Handlebars to render a dynamic HTML page that displays student records in a table. On form submission, handle the input data in the server, update the in-memory student list (or connect to a database), and re-render the updated page. Finally, test your routes with Postman and through the browser to ensure both API responses and rendered views work correctly.",
+      "hours": 4
+    },
+    {
+      "text": "Build a “Membership Subscriptionâ€ app to practice form handling and authentication using cookies and sessions. Start with a registration form where users provide their name, email, and password, and a login form to authenticate existing members. Use ExpressJS to process form submissions, validate input, and store user data in memory or a database. Implement sessions to track logged-in users and set cookies to maintain session state across page reloads. Once authenticated, display a dashboard with subscription details, and ensure that accessing this page without a valid session redirects users to the login page. Finally, include a logout option that clears the session and cookies, demonstrating secure management of user authentication and access control.",
+      "hours": 4
+    },
+    {
+      "text": "Build a “Simple Blogâ€ application to practice integrating Express with Node.js. Begin by setting up a Node.js project and installing Express to handle server-side routing. Create routes for GET /posts to display all blog posts, POST /posts to add a new post, and DELETE /posts/:id to remove a post. Use middleware to parse incoming JSON and URL-encoded data, and serve static files such as CSS for basic styling. Integrate dynamic HTML rendering using a templating engine like EJS or Pug to display posts on the browser. Finally, test the server by sending requests from the browser and Postman, ensuring that all routes work correctly and data flows seamlessly between the server, templates, and client.",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Brad Dayley, Brendan Dayley and Caleb Dayley, \"Node.js, MongoDB and Angular Web Development\", Addison-Wesley, 2nd Edition, 2019",
+    "Daniel Bugl and Matthias Zronek, \"Modern Full-Stack React Projects: Build, maintain, and deploy modern web apps using MongoDB, Express, React, and Node.js\", Packt Publishers, 1st Edition, 2024"
+  ],
+  "references": [
+    "Philip Ackermann, \"Full Stack Web Development\", SAP Press, 1st Edition, 2023",
+    "Frank Zammetti, \"Modern Full Stack Development: Using TypeScript, React, Node.js, Webpack, and Docker\", O’Reilly Media, 1st Edition, 2021",
+    "Vasan Subramanian, \"Pro MERN Stack: Full Stack Web App Development with Mongo, Express, React, and Node\", Apress, 2nd Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Group Discussion, Presentation, Course Project, Case Study"
+  ]
+}

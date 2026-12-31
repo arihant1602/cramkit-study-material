@@ -1,0 +1,102 @@
+{
+  "code": "BACSE205",
+  "title": "Fundamentals of Artificial Intelligence and Machine Learning",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To teach the theoretical foundations of Artificial Intelligence.",
+    "To train the students for better understanding, the context of supervised and unsupervised learning through real-life examples.",
+    "To understand the need for Reinforcement learning in real – world problems."
+  ],
+  "outcomes": [
+    "Understand the fundamental concepts of Artificial Intelligence, including intelligent agents, problem-solving strategies, and search algorithms.",
+    "Apply knowledge representation techniques and reasoning methods to make informed decisions.",
+    "Implement supervised learning algorithms to train predictive models and assess their performance.",
+    "Use unsupervised learning techniques to discover patterns and extract meaningful insights from unlabelled datasets.",
+    "Develop reinforcement learning agents that learn optimal behaviours through interaction with dynamic environments and feedback mechanisms."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of AI and Intelligent Agents",
+      "hours": 10,
+      "topics": "Introduction to AI - Types of AI - Structure of Intelligent Agents: PEAS framework and Agent Types - Search Techniques: Uninformed Search: Breadth First Search, Depth First Search, Uniform Cost Search, Iterative Deepening Search, Informed Search: Greedy Best First Search, A* Search - Adversarial Search: Mini Max Algorithm, Alpha Beta Pruning."
+    },
+    {
+      "n": 2,
+      "title": "Knowledge Representation and Logical Reasoning",
+      "hours": 6,
+      "topics": "Propositional Logic - First-Order Logic (FOL) - Knowledge representation and reasoning - Forward chaining, backward chaining, unification and resolution techniques."
+    },
+    {
+      "n": 3,
+      "title": "Supervised Learning and Model Evaluation",
+      "hours": 11,
+      "topics": "Machine Learning Life cycle - Gradient Descent and Stochastic Gradient Descent – Bias Variance Trade-off - Performance metrics – Regression: Linear Regression, Multiple Linear Regression. Classification: Logistic Regression, Decision Trees, ID3, CART, Bayesian Classification Methods, K Nearest Neighbor, Support Vector Machine- Perceptron - Backpropagation algorithm."
+    },
+    {
+      "n": 4,
+      "title": "Unsupervised Learning and Dimensionality Reduction",
+      "hours": 9,
+      "topics": "Clustering Techniques: Partitional-Based Clustering (K-Means, K-Mode) - Hierarchical Clustering (AGNES, DIANA) - Density-Based Clustering (DBSCAN) -– Optimal cluster size determining methods- Self Organizing Map (SOM) – Expectation Maximization - Dimensionality reduction methods: PCA (Principal Component Analysis), LDA (Linear Discriminant Analysis)."
+    },
+    {
+      "n": 5,
+      "title": "Reinforcement Learning",
+      "hours": 7,
+      "topics": "Core Concepts in Reinforcement Learning (RL): Foundation - Components - Types. Model-Free Methods: Q-Learning with Temporal Difference (TD) - SARSA - Monte Carlo -Policy-Based Methods: Proximal Policy Optimization (PPO)."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "AI Agents & Search Techniques\n• A vacuum cleaner reflex agent operates in a 5x5 grid where each cell may be clean or dirty. The agent senses only the current cell: if dirty, it cleans; if clean, it moves randomly. Simulate this behavior using Pygame and visualize the cleaning process.\n• A robot must find the shortest path from a start point to a goal in a 2D grid with obstacles. Implement and visualize search algorithms like BFS, DFS, and A* using Pygame to simulate the robot's pathfinding. Compare the performance of each algorithm in terms of path length and nodes explored.",
+      "hours": 5
+    },
+    {
+      "text": "Knowledge Representation and Reasoning\nA security system monitors rooms using sensors that report simple true/false conditions (e.g., motion detected, door open). Use PyDatalog to represent these conditions in propositional logic and determine if a room is secure or not. Visualize the results in Pygame, showing sensor states and logic outcomes for each room.",
+      "hours": 5
+    },
+    {
+      "text": "Supervised Learning\n• A real estate agency wants to predict house prices based on features like size, number of bedrooms, and location score. Implement a Linear Regression model using scikit-learn or TensorFlow to train on historical data and make predictions. Visualize the results, showing the regression line and prediction accuracy.\n• A healthcare provider wants to classify patients as at-risk or not based on features like age, blood pressure, and cholesterol levels. Use Decision Trees and Random Forest from scikit-learn to build classification models. Compare their performance using accuracy, confusion matrix, and feature importance visualization.",
+      "hours": 5
+    },
+    {
+      "text": "Unsupervised Learning and Dimensionality Reduction\n• A shopping website wants to segment customers based on their purchasing behavior. Use K-Means and DBSCAN from scikit-learn to cluster customer data and identify distinct groups. Visualize the clusters and compare the effectiveness of both algorithms.\n• An e-commerce platform wants to visualize high-dimensional customer data for pattern discovery. Apply PCA (using scikit-learn) and Self-Organizing Maps (SOM) (using MiniSom) to reduce data dimensions. Compare and visualize the results to highlight how each method captures customer groupings.",
+      "hours": 5
+    },
+    {
+      "text": "Reinforcement Learning\n• A game agent must learn to navigate a grid-world maze with rewards and penalties, without knowing the environment dynamics. Implement Q-Learning, SARSA, and Monte Carlo methods using TensorFlow or PyTorch to train the agent through trial-and-error. Compare their learning curves, policies, and cumulative rewards over episodes.\n• A robotic arm must learn to reach a target position with continuous control in a simulated environment. Implement Proximal Policy Optimization (PPO) using TensorFlow or PyTorch to train the agent through policy-based reinforcement learning. Evaluate and visualize the agent’s performance over training episodes using reward plots and action trajectories.",
+      "hours": 5
+    },
+    {
+      "text": "Model Evaluation\n• Supervised Learning: accuracy, precision, recall, F1-score, confusion matrix, and ROC-AUC (scikit-learn).\n• Unsupervised Learning: silhouette score, Davies-Bouldin Index, adjusted Rand index (scikit-learn)\n• Reinforcement Learning: cumulative reward, average episode return, learning curve (TensorFlow, PyTorch, Matplotlib)",
+      "hours": 5
+    }
+  ],
+  "textbooks": [
+    "Stuart Russell and Peter Norvig , \"Artificial Intelligence - A Modern Approach\", Prentice Hall, 4th Edition, 2022",
+    "Tom Mitchell, \"Machine Learning\", McGraw Hill, 3rd Edition, 1997"
+  ],
+  "references": [
+    "Ethem Alpaydın , \"Introduction to Machine Learning\", MIT Press, 4th Edition, 2021",
+    "Kevin Murphy, \"Machine learning: a probabilistic perspective\", MIT Press, 1st Edition, 2012",
+    "Bishop, Christopher M., and Nasser M. Nasrabadi, \"Pattern recognition and Machine Learning\", Springer, 1st Edition, 2006",
+    "Al Sweigart , \"Making Games with Python & Pygame\", CreateSpace Independent Publishing Platform, 1st Edition, 2012"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

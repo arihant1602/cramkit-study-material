@@ -1,0 +1,75 @@
+{
+  "code": "BACSE207",
+  "title": "Data Engineering",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To cultivate a comprehensive understanding of modern data engineering principles and practices.",
+    "To learn the fundamental concepts of scalable data storage, data generation, ingestion, and processing techniques.",
+    "To explore tools for developing, monitoring, and managing data pipelines, and to implement industry-standard frameworks for real-world challenges."
+  ],
+  "outcomes": [
+    "Build a comprehensive understanding of data engineering concepts, architectural patterns, and data storage mechanisms.",
+    "Develop skills to ingest data from diverse sources and implement data quality frameworks to monitor and enhance data integrity.",
+    "Specialize in constructing robust data pipeline frameworks optimized for scalability and performance.",
+    "Design and implement efficient data models and deploy data-serving solutions tailored for analytics applications.",
+    "Leverage industry-standard tools and security protocols to orchestrate modern data engineering workflows in real-world applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Data Engineering",
+      "hours": 8,
+      "topics": "Data Engineering Definition - Data Engineering and Data Science - Data Engineering Skills and Activities - Data Engineering Lifecycle - Designing Good Data Architecture - Principles of Good Data Architecture - Major Architecture Concepts, Types of Data Architecture - Data Generation in Source Systems – Files and Unstructured Data, APIs - Application databases - Data Storage Systems - Data Engineering Storage Abstractions."
+    },
+    {
+      "n": 2,
+      "title": "Data Ingestion and Data Quality Management",
+      "hours": 10,
+      "topics": "Data Ingestion – Ingestion Phase - Batch Ingestion - Message and Stream Ingestion – Ways to Ingest Data - Data Quality – Data Quality Metrics – Designing and Building Data Catalog - Data Quality for Stream Processing – Normalizing Data: Handling Heterogeneous Data Sources - Schema Checking and Type Coercion - Syntactic Versus Semantic Ambiguity in Data - Measuring and Maintaining High Data Reliability at Ingestion- Prioritizing Data Governance and Compliance."
+    },
+    {
+      "n": 3,
+      "title": "Data Pipelines and Workflow Orchestration",
+      "hours": 10,
+      "topics": "Data Pipelines – Modern Data Infrastructure - Common Data Pipeline Patterns (ETL and ELT) – Orchestrating Pipelines – Data Validation in Pipelines – Maintaining Pipelines – Measuring and Monitoring Pipeline Performance."
+    },
+    {
+      "n": 4,
+      "title": "Data Modelling and Serving Data",
+      "hours": 9,
+      "topics": "Queries - Query Optimizer – Queries on Streaming Data – Data Modeling – Normalization - Techniques for Modeling Batch Analytical Data and Streaming Data - Transformations – Batch Transformations – Stream Transformations and Processing – Serving Data for Analytics, Machine Learning, and Reverse ETL."
+    },
+    {
+      "n": 5,
+      "title": "Modern Data Engineering and Security",
+      "hours": 6,
+      "topics": "Security and Privacy - People, Processes, and Technology – Cloud Scale Data – “Enterprisey” Data Engineering - Modern Data Stack – Live Data Stack – Fusion of Data with Applications - Cloud Networking."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Joe Reis, Matt Housley, \"Fundamentals of Data Engineering\", O Reilly Media Inc, 1st Edition, 2022",
+    "James Densmore, \"Data Pipelines Pocket Reference\", O Reilly Media Inc, 1st Edition, 2021"
+  ],
+  "references": [
+    "Moses, B., Gavish, L., & Vorwerck, M, \"Data Quality Fundamentals: A Practitioner's Guide to Building Trustworthy Data Pipelines\", O Reilly Media Inc, 1st Edition, 2022",
+    "Gareth Eager, \"Data Engineering with AWS: Acquire the skills to design and build AWS-based data transformation pipelines like a pro\", Packt Publishing , 2nd Edition, 2023",
+    "Andreas Kretz, \"The Data Engineering \", Cookbook, 1st Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentaion"
+  ]
+}

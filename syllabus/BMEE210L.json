@@ -1,0 +1,87 @@
+{
+  "code": "BMEE210L",
+  "title": "Mechatronics and Measurement Systems",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To familiarize key elements of mechatronics system, impart knowledge of the elements and techniques involved in mechatronics systems for industrial automation.",
+    "To impart the theoretical and practical aspects of measurement system design.",
+    "To give insight to the principles of sensors & actuators, and their interfacing with DAQ."
+  ],
+  "outcomes": [
+    "Demonstrate the basic concepts, applications and elements of mechatronic systems.",
+    "Analyze various measuring instruments for different applications.",
+    "Compare various types of sensors and actuators used in mechatronics systems.",
+    "Apply the concept of signal processing and use of interfacing systems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Basics of Mechatronics Systems",
+      "hours": 6,
+      "topics": "Basic concepts in mechatronics, Mechatronics systems design approach, Key elements of mechatronics system, Role of sensors, actuators and measurements-Feedback in mechatronics systems- Emerging application areas of mechatronics."
+    },
+    {
+      "n": 2,
+      "title": "Measurement System",
+      "hours": 6,
+      "topics": "Introduction to measurement, Standards of measurement, Modes of measurement, generalized measurement system, Applications of Measurement System, Errors in measurement, sources of errors. Specifications: Sensitivity, resolution, bias, dead space- Static and dynamic characteristics- System response."
+    },
+    {
+      "n": 3,
+      "title": "Basic Sensors",
+      "hours": 7,
+      "topics": "Position and Speed Measurement- Proximity Sensors and Switches, Potentiometer, Linear Variable Differential Transformer, Digital Optical Encoder; Stress and Strain Measurement - Electrical Resistance Strain Gauge, Measuring Resistance Changes with a Wheatstone Bridge, Measuring Different States of Stress with Strain Gauges."
+    },
+    {
+      "n": 4,
+      "title": "Advanced Sensors",
+      "hours": 7,
+      "topics": "Force Measurement with Load Cells; Temperature Measurement- Liquid-in-Glass Thermometer, Bimetallic Strip, Electrical Resistance Thermometer, Thermocouple; Vibration and Acceleration Measurement - Piezoelectric Accelerometer; Pressure and Flow Measurement; Capative sensors- Fiber optic sensors-Semiconductor Sensors and Microelectromechanical Devices:IMU,Gyroscope."
+    },
+    {
+      "n": 5,
+      "title": "Actuators",
+      "hours": 6,
+      "topics": "Electromagnetic Principles-Solenoids and Relays-Electric Motors- DC Motors-Stepper Motors-Hydraulics- Hydraulic Valves, Hydraulic Actuators; Pneumatics."
+    },
+    {
+      "n": 6,
+      "title": "Data Acquisition",
+      "hours": 6,
+      "topics": "Introduction to Data Acquisition-Quantizing Theory-Analog-to-Digital Conversion- Digital-to- Analog Conversion-Signal Conditioning-Computer Based Instrumentation Systems-Software Design and Development-Data Recording and Logging-The Intelligent Multivariable Measurement System."
+    },
+    {
+      "n": 7,
+      "title": "Measurement Systems",
+      "hours": 5,
+      "topics": "Linear and angular measurements – taper measurement, threads, surface finish, inspection of straightness, flatness and alignment- Comparators - Gear testing-Coordinate measuring machines, Optical Tool Maker’s Microscope, Profile Projector."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Alciatore, D.G. and Histand, M.B. Introduction to mechatronics and measurement systems. 2019, New York, Ny: Mcgraw-Hill Education.",
+    "Bewoor, A.K. and Kulkarni, V.A., Metrology & Measurement, 2009, McGraw-Hill Education."
+  ],
+  "references": [
+    "DeSilva, C.W., Farbod Khoshnoud, Li, M. and Halgamuge, S.K, Mechatronics : Fundamentals and Applications. Boca Raton: 2016, CRC Press, Taylor & Francis Group.",
+    "William Charles Bolton, Mechatronics: electronic control systems in mechanical and electrical engineering. 2019, Harlow, England: Pearson.",
+    "Thomas G. Beckwith, Roy D. Marangoni, John H. Lienhard, Mechanical Measurements, 2009, Pearson Education.",
+    "Cesare Onwubolu Godfrey C Fantuzzi, Mechatronics: Principles and applications, 2020, S.L.: Butterworth-Heinemann Ltd.",
+    "Bentley, J.P. (2008). Principles of measurement systems. Harlow Pearson Prentice Hall."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT."
+  ]
+}

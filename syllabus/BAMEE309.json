@@ -1,0 +1,118 @@
+{
+  "code": "BAMEE309",
+  "title": "Industrial Automation and Robotics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To impart foundational knowledge of discrete and continuous automation systems and their operational principles.",
+    "To develop essential skills in Programmable Logic Controller (PLC) programming and to understand the fundamentals of Supervisory Control and Data Acquisition (SCADA) and industrial communication systems",
+    "To enable students to comprehend the role, integration, and applications of robotics in discrete and continuous manufacturing automation processes"
+  ],
+  "outcomes": [
+    "Understand the fundamental concepts, types, and architectures of manufacturing automation and transfer systems.",
+    "Explain the working principles and design aspects of vibratory and mechanical feeder automation systems.",
+    "Develop simple PLC programs and describe the components and networking of SCADA systems.",
+    "Identify and classify various types of industrial robots, AMRs, and AGVs, and explain their components, configurations, and applications.",
+    "Apply robotic automation techniques to manufacturing processes and evaluate human-robot interaction in industrial environments."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Basic of manufacturing automation and transfer system",
+      "hours": 8,
+      "topics": "Introduction to automation - Basic elements of automation systems - Levels of manufacturing automation - Discrete vs. process industry automation - Discrete and continuous control - Computer process control - Automatic assembly transfer systems: continuous transfer, intermittent transfer, indexing mechanisms, and operator-paced free-transfer machines."
+    },
+    {
+      "n": 2,
+      "title": "Vibratory and mechanical feeder automation",
+      "hours": 10,
+      "topics": "Fundamentals of vibratory conveying - Conveying performance metrics - Load sensitivity - Common issues such as reduced feed rates and inconsistency - Solutions through tuning vibration settings, adaptive controls, and balanced designs - Spiral elevators and balanced feeders - Orientation of parts in feed systems - Active orientation devices - Orienting systems: analysis and optimization - Hopper feeder mechanisms - Specialty feeders."
+    },
+    {
+      "n": 3,
+      "title": "Programmable Logic controller and SCADA",
+      "hours": 10,
+      "topics": "Introduction to PLC - Components and types of PLC - Discrete and analog I/O modules - Human Machine Interface (HMI) - Programming languages (IEC 61131- 3): ladder logic, function block diagram, and structured text - Programs using timers, counters, comparison, and arithmetic instructions - Variable Frequency Drive (VFD) - Introduction to Supervisory Control and Data Acquisition (SCADA): architecture, function, comparison with DCS, popular software - Communication protocols: MODBUS, PROFINET, OPC (UA/DA)."
+    },
+    {
+      "n": 4,
+      "title": "Introduction to Robotics",
+      "hours": 8,
+      "topics": "History and evolution of robotics - Definitions and components of a robot - Industrial robot types: Cartesian, SCARA, Articulated, and Delta - Robot end-effectors: mechanical and magnetic grippers, suction cups, and soft grippers - Tool changers - Autonomous Mobile Robots (AMR): types and basic components - Automated Guided Vehicles (AGV): fundamental structure and types - Comparison between AMR and AGV."
+    },
+    {
+      "n": 5,
+      "title": "Application of Robotics Automation",
+      "hours": 7,
+      "topics": "Applications in material handling, assembly, inspection, machine tending, press tending, palletizing/de-palletizing, material removal, painting, welding, and adhesive dispensing - Human-Robot Interaction (HRI): coexistence, cooperation, and collaboration - Industrial collaborative robotic systems and safety considerations."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Implementation of basic logic functions using a PLC program",
+      "hours": 3
+    },
+    {
+      "text": "Development of a PLC program utilizing timer instructions.",
+      "hours": 3
+    },
+    {
+      "text": "Development of a PLC program utilizing counter instructions.",
+      "hours": 3
+    },
+    {
+      "text": "PLC-based control of a sequence of operations using a double-acting pneumatic cylinder.",
+      "hours": 3
+    },
+    {
+      "text": "PLC-based control of a hydraulic actuator.",
+      "hours": 3
+    },
+    {
+      "text": "Configuration of user frame and tool frame for an industrial robot.",
+      "hours": 3
+    },
+    {
+      "text": "Programming an industrial robot to execute a simple 2D profile.",
+      "hours": 3
+    },
+    {
+      "text": "Programming an industrial robot to execute a curved 2D profile.",
+      "hours": 3
+    },
+    {
+      "text": "Programming an industrial robot for pick-and-place operations.",
+      "hours": 3
+    },
+    {
+      "text": "Design and simulation of a robotic work cell using simulation software.",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Jean Westcott, A.K. Gupta, S.K. Arora, \"Industrial Automation and Robotics: An Introduction\", Mercury Learning and Information, 1st Edition, 2024",
+    "M. P. Groover, \"Production Systems, and Computer-Integrated Manufacturing\", Pearson, 5th Edition, 2021",
+    "Arturo Molina Gutiérrez, \"Enabling Systems for Intelligent Manufacturing in Industry 4.0\", CRC Press, 1st Edition, 2021"
+  ],
+  "references": [
+    "M. P. Groover, M. Weiss, R. N. Nagel, N. G. Odrey, \"Industrial Robotics: Technology, Programming, and Applications,\", McGraw Hill Education, 2nd Edition, 2012",
+    "F. D. Petruzella, \"Programmable Logic Controllers,\", McGraw Hill, 6th Edition, 2022",
+    "K. Dinwiddie, \"K. Dinwiddie, Industrial Robotics\", Cengage Learning, 1st Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Course Project, Case Study"
+  ]
+}

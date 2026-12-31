@@ -1,0 +1,117 @@
+{
+  "code": "BABIT101",
+  "title": "Biochemistry",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "Classification of Biomolecules based on structure",
+    "Relate structure and function of macromolecules",
+    "Understand the biochemical pathways"
+  ],
+  "outcomes": [
+    "Understand the foundations of biochemistry and the importance of solvents",
+    "Classify biomolecules based on their structure and properties",
+    "Describe the biochemical pathways",
+    "Infer the structure-function relation of biomolecules",
+    "Demonstrate the biochemical behavior of biomolecules"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Biochemistry",
+      "hours": 6,
+      "topics": "Properties of living system: Review on cellular, chemical, physical, genetic and evolutionary backgrounds to biochemistry; Structure of water; Solvent and ionization property of water and water as a reactant; pH and buffers and their importance."
+    },
+    {
+      "n": 2,
+      "title": "Carbohydrates",
+      "hours": 9,
+      "topics": "Classification; Structure and function; Glycoconjugates: Proteoglycans, Glycoproteins and glycolipids; Glycolysis; TCA cycle; Oxidative phosphorylation; Gluconeogenesis and pentose phosphate pathway and their regulation."
+    },
+    {
+      "n": 3,
+      "title": "Proteins",
+      "hours": 10,
+      "topics": "Classification and function of proteins; Structural organisation of proteins: primary, secondary, tertiary and quaternary (Silk fibroin, Collagen, Myoglobin and Hemoglobin); Classification; Structure and biological importance of amino acids; Acid base properties and stereochemistry of amino acids; Amino acid synthesis precursors and routes of nonessential amino acids."
+    },
+    {
+      "n": 4,
+      "title": "Lipids",
+      "hours": 9,
+      "topics": "Fatty acids: Classification, structure, properties, function and metabolism; Simple lipids triacylglycerol and waxes: Classification, structure, properties and biological function; Compound lipids: Phospholipids and glycolipids; Cholesterol: Structure, properties and importance."
+    },
+    {
+      "n": 5,
+      "title": "Nucleic acids",
+      "hours": 9,
+      "topics": "Composition; Properties and function of nucleic acids; Structure of DNA; Metabolism: Synthesis of purines and pyrimidines."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Contemporary Topics"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Laboratory practices in biochemistry and reagent preparation (calculations)",
+      "hours": 3
+    },
+    {
+      "text": "Preparation of buffers",
+      "hours": 3
+    },
+    {
+      "text": "pKa estimation",
+      "hours": 3
+    },
+    {
+      "text": "Acid-base titration of amino acids",
+      "hours": 3
+    },
+    {
+      "text": "Qualitative analysis of carbohydrates",
+      "hours": 3
+    },
+    {
+      "text": "Qualitative analysis of amino acids",
+      "hours": 3
+    },
+    {
+      "text": "Protein estimation by Lowry’s method",
+      "hours": 3
+    },
+    {
+      "text": "Estimation of reducing sugar by DNS method",
+      "hours": 3
+    },
+    {
+      "text": "Quantification of amino acids by Ninhydrin method",
+      "hours": 3
+    },
+    {
+      "text": "Estimation of total sugars by Anthrone method",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "David L. Nelson and Michael M. Cox., W.H, \"Lehninger Principles of Biochemistry: International Edition\", Freeman and Co Ltd USA, 8th Edition, 2019",
+    "Donald Voet, Judith G. Voet, \"Voet's Biochemistry, 4th Edition\", Wiley India, 4th Edition, 2021"
+  ],
+  "references": [
+    "Thomas M. Devlin, \"Textbook of Biochemistry with Clinical Correlations\", Wiley, 7th Edition, 2015",
+    "Jeremy M. Berg, Lubert Stryer, John Tymoczko and Gregory Gatto, , \"Biochemistry\", Macmillan International Higher Education New York USA, 9th Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Seminar, Group Discussion, Presentation"
+  ]
+}

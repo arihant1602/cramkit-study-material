@@ -1,0 +1,111 @@
+{
+  "code": "BAECE315",
+  "title": "Embedded System Design",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BAECE204",
+  "objectives": [
+    "To acquaint students with the definition, characteristics, challenges and design lifecycle of Embedded Systems.",
+    "To impart the fundamental knowledge of I/O interfacing, design using UML models, and communication protocols",
+    "To understand the building process of embedded systems and impart various programming tools to build Embedded Systems."
+  ],
+  "outcomes": [
+    "Develop a typical embedded system using different modelling approaches",
+    "Compare and select the right processors and memory architecture.",
+    "Demonstrate proficiency in using device drivers, firmware and debugging tools",
+    "Compare and contrast various wired and wireless communication protocols",
+    "Design any application by interfacing various peripherals for the given specification and constraints"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Embedded Systems design flow Modelling",
+      "hours": 9,
+      "topics": "Introduction to embedded systems, Characteristics of embedded systems, Classification of embedded systems, Embedded product development cycle, Embedded System Design challenges &constraints, Embedded systems modelling- Finite state machine model, Petrinet Model, Control Data Flow graph, Unified Modelling Language, Need for Co-Design in embedded system design"
+    },
+    {
+      "n": 2,
+      "title": "Embedded Hardware design",
+      "hours": 8,
+      "topics": "Processor classification - general purpose, customized, application-specific processors, microcontroller architectures: RISC and CISC, Embedded Memory, Cache Memory, and Various memory mapping techniques: virtual memory and paging, DMA, Strategic selection of processor and memory, Power Supply Design Considerations for Embedded Systems"
+    },
+    {
+      "n": 3,
+      "title": "Embedded Software Development Environment",
+      "hours": 9,
+      "topics": "Cross assemblers/compilers, Linker, Runtime Library, Pre-processor Workflow, make files, Compiler Tool chains - gcc & ARM, Device Driver, Firmware, Middleware - Debugging tools: Emulators, Simulators, In-Circuit Debuggers, Logic Analyzer, Integrated Development Environment, Introduction to basic concepts of RTOS- Task, process & threads, Multiprocessing and Multitasking, Preemptive and non-preemptive scheduling"
+    },
+    {
+      "n": 4,
+      "title": "Programming the Peripherals of Microcontrollers",
+      "hours": 7,
+      "topics": "Programming GPIO pins, Timers / Counters, Watchdog Timer, PWM generation, ADC, DAC, LED, switches, keypad, LCD"
+    },
+    {
+      "n": 5,
+      "title": "Emerging Communication Protocols",
+      "hours": 10,
+      "topics": "UART, SPI, I2C, NFC, CAN, Bluetooth, Zigbee, Wi-Fi, LoRa"
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "GPIO Programming: Digital Input & Output (LEDs, Push-buttons) 2"
+    },
+    {
+      "text": "Timer/Counters Programming: Periodic Interrupts & Time Measurement.",
+      "hours": 4
+    },
+    {
+      "text": "PWM Programming: Motor/LED Brightness Control.",
+      "hours": 2
+    },
+    {
+      "text": "Analog-to-Digital Converter (ADC) Programming: Sensor Interfacing.",
+      "hours": 4
+    },
+    {
+      "text": "Digital-to-Analog Converter (DAC) Programming & Waveform Generation.",
+      "hours": 2
+    },
+    {
+      "text": "UART Programming: Serial Communication & Protocol Design. 2"
+    },
+    {
+      "text": "SPI: High-speed Peripheral Interface Programming (EEPROM/ADC/Display).",
+      "hours": 2
+    },
+    {
+      "text": "Microcontroller programming with Ultrasonic sensor-smart parking system.",
+      "hours": 4
+    },
+    {
+      "text": "Microcontroller programming with 7-segment display.",
+      "hours": 4
+    },
+    {
+      "text": "Microcontroller programming with Ultrasonic sensor-smart parking system",
+      "hours": 4
+    }
+  ],
+  "textbooks": [
+    "Marilyn Wolf, , \"“Computers as Components: Principles of Embedded Computing System Designâ€, \", The Morgan Kaufmann Series in Computer Architecture and Design , 1st Edition, 2022",
+    "Raj Kamal, , \"“Embedded systemsâ€, \", Tata McGraw Hill , 2nd Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Course Based Design Project, Case Study"
+  ]
+}

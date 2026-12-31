@@ -1,0 +1,104 @@
+{
+  "code": "BACSE328",
+  "title": "Computer Vision",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To provide the foundational understanding of image formation, image analysis and the fundamentals of 2D and 3D Computer Vision.",
+    "To impart knowledge in the application of deep learning techniques for computer vision tasks.",
+    "To build competency in applying advanced concepts in 3D vision, including model reconstruction and motion analysis techniques."
+  ],
+  "outcomes": [
+    "Apply the principles of image formation and perform basic 2D and 3D image analysis techniques.",
+    "Demonstrate fundamental computer vision methods to analyze images in terms of edge, region and feature detection.",
+    "Implement segmentation and grouping techniques to process the images.",
+    "Design and train deep learning models for object detection, motion and depth estimation.",
+    "Construct and render 3D models from images using reconstruction, volumetric, and image - based rendering techniques."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Vision and Image Processing",
+      "hours": 7,
+      "topics": "Computer Vision - Human Vision System - Photometric Image Formation - Lighting, Reflectance and Shading, Sampling and Aliasing, Linear Filters and Convolution, Correlation and Patterns, Fourier Transform, Image Pyramids."
+    },
+    {
+      "n": 2,
+      "title": "Feature Detection and Matching",
+      "hours": 9,
+      "topics": "Points and Patches - Feature Detectors, Feature Descriptors, Feature Matching, Feature Tracking - Edges - Edge Detection, Edge Linking - Lines - Successive Approximation, Hough Transforms, Vanishing Points."
+    },
+    {
+      "n": 3,
+      "title": "Segmentation and Grouping",
+      "hours": 9,
+      "topics": "Active Contours - Split and Merge - Watershed - Region Splitting, Region Merging, Graph-based Segmentation, Probabilistic Aggregation - Mean Shift and Mode Finding - K-means and Mixtures of Gaussians, Normalized Cuts."
+    },
+    {
+      "n": 4,
+      "title": "Object Detection, Motion and Depth Estimation",
+      "hours": 9,
+      "topics": "Deep Learning Networks for Object Detection and Recognition - Object Detection - Face Detection - Face Recognition - Eigenfaces, Active Appearance and 3D Shape Models - Translational Alignment, Parametric Motion, Optical Flow, Layered Motion - Structure from Motion and SLAM - Pose Estimation, Simultaneous Localization and Mapping."
+    },
+    {
+      "n": 5,
+      "title": "3D Reconstruction and Image Rendering",
+      "hours": 9,
+      "topics": "Shape from X - 3D Scanning - Surface Representations - Point-based Representations - Volumetric Representations - Model-based Reconstruction - Image-based Rendering - View Interpolation, Layered Depth Images, Light Fields and Lumigraphs - Contour Tracking and Rotoscoping."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Basic Image Processing Operations:\na) Enhance the contrast in low - light medical X - ray images.\nb) Prepare the images for skin tone analysis in dermatology. Data Set can be obtained from Kaggle/UCI like public repository.",
+      "hours": 4
+    },
+    {
+      "text": "Image Enhancement and Alignment operations: Detect cracks in industrial components.\nSample Dataset: Crack Forest Dataset.",
+      "hours": 4
+    },
+    {
+      "text": "Image Segmentation and Feature Extraction operations:\na) Separate tumour regions in brain MRI scans.\nb) Classify skin lesions in dermatology.\nSample Datasets: Multimodal Brain Tumor Segmentation Challenge/ PH² database",
+      "hours": 4
+    },
+    {
+      "text": "Object detection using YOLO, RCNN: Detect laptops, mice, keyboards, and utensils in workspace images.\nData Set can be obtained from Kaggle/UCI like public repository.",
+      "hours": 4
+    },
+    {
+      "text": "Object tracking using Kalman Filter: Track a person walking across a hallway using a fixed CCTV camera.\nSample Dataset: CAVIAR Dataset.",
+      "hours": 4
+    },
+    {
+      "text": "Mini Project-1(Camera Calibration and Pose Estimation):\na) Calibrate a monocular camera for distortion correction in autonomous drones.\nb) Estimate camera pose in clinical spaces using reference object detection.\nReference Paper: https://pure.tudelft.nl/ws/portalfiles/portal/157666770/Automatic_Came ra_Pose_Estimation_by_Key_Point_Matching_of_Reference_Objects. pdf\nData Set can be obtained from Kaggle/UCI like public repository.",
+      "hours": 5
+    },
+    {
+      "text": "Mini Project-2(3D Reconstruction): Estimate depth in autonomous driving using stereo cameras.\nSample Dataset: The KITTI Vision Benchmark Suite.",
+      "hours": 5
+    }
+  ],
+  "textbooks": [
+    "Richard Szeliski, \"Computer Vision: Algorithms and Applications\", Springer Nature, 2nd Edition, 2022",
+    "David A. Forsyth and Jean Ponce. , \"Computer Vision: A Modern Approach\", Pearson Education, 2nd Edition, 2015"
+  ],
+  "references": [
+    "Richard Hartley and Andrew Zisserman, \"Multiple View Geometry in Computer Vision\", Cambridge University Press, 2nd Edition, 2024",
+    "E. R. Davies, \"Computer and Machine Vision \", Academic Press, 4th Edition, 2012"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination, Presentation, Course Project"
+  ]
+}

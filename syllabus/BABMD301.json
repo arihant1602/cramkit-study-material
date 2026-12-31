@@ -1,0 +1,76 @@
+{
+  "code": "BABMD301",
+  "title": "Human Anatomy and Biomechanics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Familiarize the key anatomical and medical terminologies relevant to human anatomy.",
+    "Assimilate the concepts of solid mechanics and fluid dynamics of human body.",
+    "Illustrate the biomechanical parameters and design constraints involved in the development of the orthoses and prostheses."
+  ],
+  "outcomes": [
+    "Identify the structure, function, and organization of the skeletal, muscular, and neurological systems.",
+    "Comprehend the structure, function and organization of cardiac, respiratory and excretory systems.",
+    "Interpret the fundamental concepts of solid mechanics in relation to human body systems.",
+    "Analyze the normal and pathological, posture and gait to propose assistive device solutions for optimization.",
+    "Apply the concepts of biofluid dynamics and computational biomechanics to simulate physiological conditions."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Skeletal and Neuro Muscular System",
+      "hours": 8,
+      "topics": "Primary tissues - epithelial, connective - blood, adipose, bones, muscular - smooth, cardiac, skeletal, nervous - neurons; Structure, function and organization Joints and other soft tissues, Structure and organization of brain, Generation of EEG, EMG, ENG, VAG. Ascending and descending pathways. Spatial and temporal summations, reflexes."
+    },
+    {
+      "n": 2,
+      "title": "Cardiorespiratory and Excretory System",
+      "hours": 8,
+      "topics": "Structure and function: Heart, lung, kidney; Conductive system, Einthoven triangle, generation of ECG, Structure of nephron and urine formation; Lung volumes and capacities, exchange of gas."
+    },
+    {
+      "n": 3,
+      "title": "Concepts of Biomechanics",
+      "hours": 9,
+      "topics": "Kinematics, Kinetics, Force systems, levers in the body, Muscle contraction, Analysis of human joints - Shoulder, elbow, spine, hip, knee and ankle."
+    },
+    {
+      "n": 4,
+      "title": "Human Ergonomics",
+      "hours": 9,
+      "topics": "Posture & Gait: Normal, Ideal, Abnormal; Factors influencing posture and gait: Age, gender, occupation, sports, hobbies; Assistive devices: orthotics and prosthetics, materials used."
+    },
+    {
+      "n": 5,
+      "title": "Mechanical properties of biofluids",
+      "hours": 9,
+      "topics": "Classification of biofluids - Newtonian, Non Newtonian, types, purpose, model; Forces governing fluid flow, blood rheology; concepts of computational mechanics – solid, fluid; Analysis – solid, fluid."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Gerard J. Tortora, Bryan Derrickson, \"Principles of Anatomy and Physiology\", Wiley USA, 15th Edition, 2017",
+    "Pamela K Levangie, Cynthia C Norkins, \"Joint Structure and Function: A Comprehensive Analysis\", F A Davis Company USA, 6th Edition, 2019"
+  ],
+  "references": [
+    "Susan J Hall, \"Basic Biomechanics\", Mc Graw Hill India, 9th Edition, 2021",
+    "R S Bridger, \"Introduction to Human Factors and Ergonomics\", CRS Press Taylor and Francis Group USA, 4th Edition, 2018",
+    "Y C Fung, \"Biomechanics – Mechanical Properties of Living Tissue\", Springer USA, 2nd Edition, 2016",
+    "Singiresu S Rao, \"The Finite Element Method in Engineering\", Elsevier USA, 6th Edition, 2019"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

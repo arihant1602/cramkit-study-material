@@ -1,0 +1,84 @@
+{
+  "code": "BJAP101L",
+  "title": "Japanese I",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "Develop interest in Japanese language by teaching them culture and general etiquettes.",
+    "Develop four basic skills that is reading, writing, listening, and speaking Japanese language.",
+    "Develop skills to understand and use everyday expressions as well as basic phrases."
+  ],
+  "outcomes": [
+    "Greet in Japanese and remember Japanese alphabets.",
+    "Introduce themselves as well as can briefly exchange the personal details related to family, home, favorite foods etc., in Japanese.",
+    "Create simple questions and its answers in Japanese as well as can briefly describe their daily routine in Japanese.",
+    "Understand the Japanese culture and etiquettes."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction, Hiragana, Katakana and Kanji",
+      "hours": 4,
+      "topics": "Introduction of Japanese language and alphabets: Hiragana and katakana Reading and writing Hiragana and Katakana, 20 Nouns in Hiragana and 10 Nouns in Katakana, Numerals\nBasic rule of Japanese phonetics."
+    },
+    {
+      "n": 2,
+      "title": "Konnichiwa. Hajimemashite.",
+      "hours": 4,
+      "topics": "Daily greetings and basic phrases to introduce yourself\nExpress about your name, occupation, age, where you live, where you are from and what language you can speak\nBody Language such as bowing, pointing to your face, etc."
+    },
+    {
+      "n": 3,
+      "title": "WatashinoKazoku",
+      "hours": 4,
+      "topics": "Talk briefly about your family, how many members there are and who they are, Talk about your family showing a photo. Learn some phrases to give compliments."
+    },
+    {
+      "n": 4,
+      "title": "Sukinatabemono. Hitotsukudasai.",
+      "hours": 4,
+      "topics": "Talk briefly about your favorite foods and dishes. Talk about your breakfast and where to go for lunch.\nOrder food in a fast food restaurant."
+    },
+    {
+      "n": 5,
+      "title": "Watashinoie. Ojamashimasu.",
+      "hours": 4,
+      "topics": "Say what kind of home you live in. Say what you have in your room and around your home Invite your friend to your place / visit your friend's house."
+    },
+    {
+      "n": 6,
+      "title": "Nanjiniokimasuka. Itsugaiidesuka.",
+      "hours": 4,
+      "topics": "Say the time and days you do something, Talk about your plans in the week Talk about your plans and schedule."
+    },
+    {
+      "n": 7,
+      "title": "KonoHitohaDareDesuka.",
+      "hours": 4,
+      "topics": "Demonstrative pronoun - Kore, Sore, Are and Dore, (This, That, Over there, which) Kono, sono, Ano and Dono (this, that, over there, which) Kochira, Sochira, Achira and Dochira. this way.…) Koko, Soko, Asoko and Doko (Here, There.... location).Classification of Question words (Dare, Nani, Itsu, Doyatte, dooshite, Ikutsu, Ikura)."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "The Japan Foundation (2017), Marugoto Japanese Language and Culture Starter (A1)Course book For Communicative Language Activities, New Delhi: Goyal Publishers (9788183078054)."
+  ],
+  "references": [
+    "The Japan Foundation (2017), Marugoto Japanese Language and Culture Starter A1 Course book For Communicative Language Competences, New Delhi: Goyal Publishers (9788183078047).",
+    "Banno, Eri et al (2020), Genki: An Integrated Course in Elementary Japanese [Third Edition], Japan: The Japan Times."
+  ],
+  "evaluation": [
+    "CAT, Digital Assignment, Quiz, FAT"
+  ],
+  "scanned": true
+}

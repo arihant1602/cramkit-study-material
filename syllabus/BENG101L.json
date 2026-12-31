@@ -1,0 +1,89 @@
+{
+  "code": "BENG101L",
+  "title": "Technical English Communication",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To develop LSRW skills for effective communication in professional situations",
+    "To enhance knowledge of grammar and vocabulary for meaningful communication",
+    "To understand information from diverse texts for effective technical communication"
+  ],
+  "outcomes": [
+    "Use grammar and vocabulary appropriately while writing and speaking",
+    "Apply the concepts of communication skills in formal and informal situations",
+    "Demonstrate effective reading and listening skills to synthesize and draw intelligent inferences",
+    "Write clearly and significantly in academic and general contexts"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "‘ Introduction to Communication ‘",
+      "hours": 4,
+      "topics": "Nature and Process - Types of communication: Intra-personal, Interpersonal, Group-verbal and non-verbal communication / Cross-cultural Communication - Communication Barriers and Essentials of good communication - Principles of Effective Communications"
+    },
+    {
+      "n": 2,
+      "title": "Grammatical Aspects",
+      "hours": 4,
+      "topics": "Sentence Pattern - Modal Verbs - Concord (SVA) - Conditionals - Error detection"
+    },
+    {
+      "n": 3,
+      "title": "Written Correspondence",
+      "hours": 4,
+      "topics": "Job Application Letters - Resume Writing - Statement of Purpose"
+    },
+    {
+      "n": 4,
+      "title": "Business Correspondence",
+      "hours": 4,
+      "topics": "Business Letters: Calling for Quotation, Complaint & Sales Letter – Memo - Minutes of Meeting - Describing products and processes"
+    },
+    {
+      "n": 5,
+      "title": "Professional Writing",
+      "hours": 4,
+      "topics": "Paraphrasing & Summarizing - Executive Summary - Structure and Types of Proposal — Recommendations"
+    },
+    {
+      "n": 6,
+      "title": "Team Building & Leadership Skills",
+      "hours": 4,
+      "topics": "Principles of Leadership - Team Leadership Model - Negotiation Skills - Conflict Management"
+    },
+    {
+      "n": 7,
+      "title": "Research Writing",
+      "hours": 4,
+      "topics": "Interpreting and Analysing a research article - Approaches to Review Paper Writing - Structure of a research article - Referencing"
+    },
+    {
+      "n": 8,
+      "title": "‘ Guest Lecture from Industry and R&D organizations",
+      "hours": 2,
+      "topics": "Contemporary Issues"
+    }
+  ],
+  "textbooks": [
+    "Raman, Meenakshi & Sangeeta Sharma. (2015). Technical Communication: Principles and Practice, (3rd Edition). India: Oxford University Press."
+  ],
+  "references": [
+    "Taylor, Shirley & Chandra .V. (2010). Communication for Business A Practical Approach 4th Edition. India: Pearson Longman.",
+    "Kumar, Sanjay & Pushpalatha. (2018). English Language and Communication Skills for Engineers. India: Oxford University Press.",
+    "Koneru Aruna. (2020). English Language Skills for Engineers. India: McGraw Hill Education.",
+    "Rizvi, M. Ashraf. (2018). Effective Technical Communication 2nd Edition. Chennai: McGraw Hill Education.",
+    "Mishra, Sunitha & Muralikrishna,C. (2014). Communication Skills for Engineers. India: Pearson Education.",
+    "Watkins, P. (2018). Teaching and Developing Reading Skills: Cambridge Handbooks for Language teachers. India: Cambridge University Press."
+  ],
+  "evaluation": [
+    "CAT / Assignment / Quiz / FAT / Group Discussion"
+  ],
+  "scanned": true
+}

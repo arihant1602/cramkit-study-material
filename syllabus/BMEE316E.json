@@ -1,0 +1,134 @@
+{
+  "code": "BMEE316E",
+  "title": "Industrial Robotics",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BMEE207L, BMEE207P",
+  "objectives": [
+    "To impart knowledge on the fundamentals of industrial robot types and their positioning systems.",
+    "To impart the mathematic foundation of robot manipulators, trajectory planning, and control.",
+    "To provide knowledge to design, fabricate, and control the manipulator robotics with gripper system."
+  ],
+  "outcomes": [
+    "Specify various types of Robots for industrial applications with sound knowledge of the positioning system.",
+    "Represent the rigid body motion and its transformation mathematically.",
+    "Solve and model the kinematics equations of various manipulator configurations.",
+    "Solve and model the differential motion and dynamics of various manipulator configurations.",
+    "Compute the collision-free trajectory planning.",
+    "Identify the challenges and control problems in manipulator robotics.",
+    "Design and fabricate the gripping system for selected robot applications."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Anatomy and Positioning System of robot",
+      "hours": 5,
+      "topics": "Introduction to Industrial robotics – Manipulator configuration (examples with product specification): two link planar, Cartesian, Cylindrical, Polar, Articulated, SCARA, Delta and Stewart platform – CAD modelling of manipulator configuration (students by own) – Analysis of Positioning Systems (Actuator + Gear reduction unit): open-loop study with stepper motor, Closed-loop study with servo motor – Precision in Positioning system: control resolution, accuracy and repeatability– Harmonic drives in robotic manipulators."
+    },
+    {
+      "n": 2,
+      "title": "Configuration space and Rigid body motion",
+      "hours": 4,
+      "topics": "DOF – C-space: Topology and representation, velocity constraints – Rigid body Motion: Description of position, orientations and frames – Changing descriptions from frame to frame (Homogeneous matrix) – Operation: Translation, rotation (rotation and Euler matrix) and transformation – Denavit-Hartenberg representation – Numerical."
+    },
+    {
+      "n": 3,
+      "title": "Robot kinematics",
+      "hours": 8,
+      "topics": "Forward and Inverse kinematics: Two link planar (RR), cylindrical robot (RPP) and articulated arm (RRR) with Modelling and 3D virtual realization – other manipulators configurations: 6DOF articulated robotic arm, SCARA and Stewart platform."
+    },
+    {
+      "n": 4,
+      "title": "Differential motion and dynamics of robot",
+      "hours": 8,
+      "topics": "Angular velocity – Velocity kinematic: Jacobian for 2 link planar (RPP), cylindrical robot (RPP) and articulated arm (RRR) – Forward and inverse dynamics of simple pendulum, double stage pendulum and two link planar."
+    },
+    {
+      "n": 5,
+      "title": "Manipulator Trajectory planning",
+      "hours": 7,
+      "topics": "Path Planning – Trajectory planning – Classification of Trajectory planning - Join space schemes: Cubic polynomials – Cubic polynomials via point – Higher order polynomials – Linear function with parabolic blends – Cartesian space schemes: Geometric problems with Cartesian paths – two link planar trajectory planning."
+    },
+    {
+      "n": 6,
+      "title": "Manipulator control",
+      "hours": 5,
+      "topics": "Linear control of manipulator: second-order linear system, control of second order system trajectory following control, disturbance rejection – Non-linear control: Control problems in manipulators, multi-input and multi-output control system – Lyapunov stability analysis – adaptive control."
+    },
+    {
+      "n": 7,
+      "title": "Gripper Design",
+      "hours": 6,
+      "topics": "Gripper definitions and conceptual basics – Grasping in Natural system – Prehension strategy – Gripping procedure, conditions and force – Gripper Flexibility – Gripper classification – Requirements and gripper characteristics – Planning and selection of grippers – Impactive mechanical grippers: Single and multi-grippers– Ingressive gripper – Astrictive prehension – Special grippers: Microgrippers, soft grippers, compliance gripper."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Develop the code to realize the Forward kinematics equation for the selected manipulator configuration. Matlab: Minimum 2DOF to Maximum of 4DOF.",
+      "hours": 3
+    },
+    {
+      "text": "Develop the code to realize the Inverse kinematics equation for the selected manipulator configuration. Matlab: Minimum 2DOF to Maximum of 4DOF",
+      "hours": 3
+    },
+    {
+      "text": "Develop the code to realize the trajectory planning of single link arm using cubic polynomial equation and plot the response of position, velocity and acceleration. Matlab/Python",
+      "hours": 3
+    },
+    {
+      "text": "Develop the code to realize the trajectory planning of single link arm using linear function with parabolic blend (LFPB) and plot the response of position, velocity and acceleration. Matlab/Python",
+      "hours": 3
+    },
+    {
+      "text": "Realization of selected manipulator configuration in the virtual environment. [Coppeliasim, gazebo simulator, Sim-Mechanics (Matlab- Simulink) and any other virtual simulator].",
+      "hours": 3
+    },
+    {
+      "text": "Teach the industrial robot with appropriate Tool Centre Point (TCP) valve and USER Frame valve for the given tool and targeted location using three point teaching approach. [Simulation/Robo machine].",
+      "hours": 3
+    },
+    {
+      "text": "Program the Industrial robot to execute a 2D profile in a selected plane by recording the vertices of the 2D geometry profile using target teaching approach. [Simulation/Robo machine].",
+      "hours": 3
+    },
+    {
+      "text": "Program the Industrial robot to execute a 2D profile in a selected plane using position register, offset and other special functions (Target calculation approach). [Simulation/Robo machine].",
+      "hours": 3
+    },
+    {
+      "text": "Interface an End of Arm Tool (EOAT) for the selected industrial robot and establish the Digital Input connection to communicate the EOAT. [Simulation/Robo machine].",
+      "hours": 3
+    },
+    {
+      "text": "Design the robotic work cell for the given application along with all system integration components. Estimate the cycle time info with task profile. [Simulation only].",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Craig, John. J. (2008), Introduction to Robotics: Mechanics and Control, Second Edition, Pearson Education, New Delhi.",
+    "Lab Manual prepared by the Faculty member."
+  ],
+  "references": [
+    "Bruno Siciliano (2010) Robotics Modelling, Planning and Control, Springer-Verlag London Limited 2010.",
+    "Mikell P. Groover, Mitchell Weiss (2013), Industrial Robotics Technology – Programming and Applications, McGraw Hill Edition 2.",
+    "F. C. Park and K. M. Lynch (2017), Introduction To Robotics Mechanics, Planning, And Control, First Edition, Cambridge University Press.",
+    "Gareth J.Monkman, Stefan Hesse (2007) Robot Grippers, WILEY-VH Verlag GmbH & Co, KGaA, Weinheim."
+  ],
+  "evaluation": [
+    "CAT / written assignment / Quiz / FAT",
+    "Viva-voce examination, Lab performance & FAT"
+  ]
+}

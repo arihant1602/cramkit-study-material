@@ -1,0 +1,145 @@
+{
+  "code": "ENG2000",
+  "title": "Foundation English - II",
+  "credits": 2,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 4
+  },
+  "totalHours": {
+    "lecture": 60
+  },
+  "objectives": [
+    "To practice grammar and vocabulary effectively",
+    "To acquire proficiency levels in LSRW skills in diverse social situations.",
+    "To analyze information and converse effectively in technical communication."
+  ],
+  "outcomes": [
+    "Accomplish a deliberate reading and writing process with proper grammar and vocabulary.",
+    "Comprehend sentence structures while Listening and Reading.",
+    "Communicate effectively and share ideas in formal and informal situations.",
+    "Understand specialized articles and technical instructions and write clear technical correspondence.",
+    "Critically think and analyze with verbal ability. Student Learning Outcomes (SLO): 3,16, 18"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Grammatical Aspects",
+      "hours": 4,
+      "topics": "Sentence Pattern, Modal Verbs, Concord (SVA), Conditionals, Connectives Activity : Worksheets, Exercises"
+    },
+    {
+      "n": 2,
+      "title": "Vocabulary Enrichment",
+      "hours": 4,
+      "topics": "Active & Passive Vocabulary, Prefix and Suffix, High Frequency Words Activity : Worksheets, Exercises"
+    },
+    {
+      "n": 3,
+      "title": "Phonics in English",
+      "hours": 4,
+      "topics": "Speech Sounds Vowels and Consonants Minimal Pairs- Consonant Clusters- Past Tense Marker and Plural Marker\nActivity : Worksheets, Exercises"
+    },
+    {
+      "n": 4,
+      "title": "Syntactic and Semantic Errors",
+      "hours": 2,
+      "topics": "Tenses /SVA/Articles/ Prepositions/ Punctuation & Right Choice of Vocabulary Activity : Worksheets, Exercises"
+    },
+    {
+      "n": 5,
+      "title": "Stylistic errors",
+      "hours": 2,
+      "topics": "Dangling Modifiers, Parallelism, Standard English, Ambiguity, Redundancy, Brevity Activity : Worksheets, Exercises"
+    },
+    {
+      "n": 6,
+      "title": "Listening and Note making",
+      "hours": 6,
+      "topics": "Intensive and Extensive Listening - Scenes from plays of Shakespeare (Eg: Court scene in The Merchant of Venice, Disguise Scene in The Twelfth Night, Death of Desdemona in Othello, Death scene in Julius Caesar and Balcony scene from Romeo and Juliet)\nActivity : Summarizing; Note-making and drawing inferences from Short videos"
+    },
+    {
+      "n": 7,
+      "title": "Art of Public Speaking",
+      "hours": 6,
+      "topics": "Impromptu, Importance of Non-verbal Communication, Technical Talks, Dynamics of Professional Presentations Individual & Group\nActivity : Ice Breaking; Extempore speech; Structured technical talk and Group presentation"
+    },
+    {
+      "n": 8,
+      "title": "Reading Comprehension Skills",
+      "hours": 4,
+      "topics": "Skimming, scanning, comprehensive reading, guessing words from context, understanding text organization, recognizing argument and counter-argument; distinguishing between main information and supporting detail, fact and opinion, hypothesis versus evidence; summarizing and note-taking, Critical Reasoning Questions Reading and Discussion Activity: Reading of Newspapers Articles and Worksheets on Critical Reasoning from web resources"
+    },
+    {
+      "n": 9,
+      "title": "Creative Writing",
+      "hours": 4,
+      "topics": "Structure of an essay, Developing ideas on analytical/ abstract topics Activity: Movie Review, Essay Writing on suggested Topics, Picture Descriptions"
+    },
+    {
+      "n": 10,
+      "title": "Verbal Aptitude",
+      "hours": 6,
+      "topics": "Word Analogy, Sentence Completion using Appropriate words, Sentence Correction Activity: Practicing the use of appropriate words and sentences through web tools."
+    },
+    {
+      "n": 11,
+      "title": "Business Correspondence",
+      "hours": 4,
+      "topics": "Formal Letters- Format and purpose: Business Letters - Sales and complaint letter Activity: Letter writing- request for Internship, Industrial Visit and Recommendation"
+    },
+    {
+      "n": 12,
+      "title": "Career Development",
+      "hours": 6,
+      "topics": "Telephone Etiquette, Resume Preparation, Video Profile Activity: Preparation of Video Profile"
+    },
+    {
+      "n": 13,
+      "title": "Art of Technical Writing - I",
+      "hours": 4,
+      "topics": "Technical Instructions, Process and Functional Description Activity: Writing Technical Instructions"
+    },
+    {
+      "n": 14,
+      "title": "Art of Technical Writing II",
+      "hours": 4,
+      "topics": "Format of a Report and Proposal\nActivity: Technical Report Writing, Technical Proposal"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Reading and Analyzing Critical Reasoning questions"
+    },
+    {
+      "text": "Listening and Interpretation of Videos"
+    },
+    {
+      "text": "Letter to the Editor"
+    },
+    {
+      "text": "Developing structured Technical Talk"
+    },
+    {
+      "text": "Drafting SOP (Statement of Purpose)"
+    },
+    {
+      "text": "Video Profile"
+    }
+  ],
+  "textbooks": [
+    "Sanjay Kumar & Pushp Lata, Communication Skills, 2nd Edition, OUP, 2015",
+    "Wren & Martin, High School English Grammar & Composition, Regular ed., ND: Blackie ELT Books, 2018"
+  ],
+  "references": [
+    "Peter Watkins, Teaching and Developing Reading Skills: Cambridge Handbooks for Language Teachers, Cambridge, 2018",
+    "Aruna Koneru, Professional Speaking Skills, OUP, 2015.",
+    "J.C.Nesfield, English Grammar English Grammar Composition and Usage, Macmillan. 2015.",
+    "Richard Johnson-Sheehan, Technical Communication Today, 6th edition, ND: Pearson, 2017.",
+    "Balasubramaniam, Textbook of English Phonetics For Indian Students , 3rd Edition , S. Chand Publishers, 2013.\nWeb Resources\n1. https://www.hitbullseye.com/Sentence-Correction-Practice.php\n2. https://hitbullseye.com/Critical-Reasoning-Practice-Questions.php"
+  ],
+  "evaluation": [
+    "Presentation, Discussion, Role Play, Assignments , FAT"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "code": "BHUM110L",
+  "title": "Cognitive Psychology",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To enable the students to recognise a good grounding in the fundamentals of cognition.",
+    "To enable the students to gain the understanding of various theoretical concepts and frameworks in cognitive psychology.",
+    "To enable the students to identify and apply the different aspects of cognitive processes."
+  ],
+  "outcomes": [
+    "Explain evolution and application of cognitive psychology.",
+    "Comprehensive understanding of cognitive processes such as perception and attention.",
+    "Comprehend the cognitive process of memory.",
+    "Realise strategies to enhance thinking and problem-solving processes.",
+    "Recognise decision-making and reasoning processes.",
+    "Identify the relationship between cognitive and emotional development."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction",
+      "hours": 5,
+      "topics": "Meaning - Nature - Evolution and contemporary cognitive psychology: Experimental cognitive psychology – Computational cognitive science - Cognitive neuropsychology - Cognitive neuroscience - Application of cognitive psychology"
+    },
+    {
+      "n": 2,
+      "title": "Cognition and Emotion",
+      "hours": 6,
+      "topics": "Cognitive Development Theories - Piaget’s cognitive development - Vygotsky’s theory - Influence of cognition on emotion: Appraisal approach - Emotion regulation - Process model - Influence of emotion on cognition: Anxiety - Sadness - Anger - Positive mood"
+    },
+    {
+      "n": 3,
+      "title": "Attention and Perception",
+      "hours": 7,
+      "topics": "Attention - Selective auditory attention - Models of selective attention - Selective visual attention -Multitasking - Attention and consciousness - Factors affecting attention-Sensation and perception - Perceptual organization - Visual object recognition - face recognition - In sight but out of mind - Conscious awareness"
+    },
+    {
+      "n": 4,
+      "title": "Memory",
+      "hours": 7,
+      "topics": "Introduction - Models of memory: Atkinson and Shiffrin model, Baddeley and Hitch working memory model - Everyday memory: Autobiographical memory, Eyewitness memory - Prospective memory - Forgetting and misremembering – Memory enhancement techniques"
+    },
+    {
+      "n": 5,
+      "title": "Thinking and Reasoning",
+      "hours": 6,
+      "topics": "Nature and meaning of thinking-Types of thinking - Reasoning- Types of reasoning - Theories of reasoning: Mental models - Heuristic analytic theory - Rationality of Human reasoning"
+    },
+    {
+      "n": 6,
+      "title": "Problem Solving and Decision-making",
+      "hours": 7,
+      "topics": "Introduction - Classical problems and general methods of solution: Generate and test technique -Means-end analysis - Working backward - Backtracking - Reasoning by analogy - Blocks to Problem Solving: Mental set, Using incomplete or incorrect representations - Lack of problem specific knowledge or expertise - Finding creative solutions-Decision-making: Phases of decision- making-Losses and gains: Loss aversion - Framing effect - Sunk-cost effect - Emotional factors - Social context"
+    },
+    {
+      "n": 7,
+      "title": "Cognition and Artificial intelligence",
+      "hours": 5,
+      "topics": "Artificial cognition - Computational neural networks and human brain - Metacognitive awareness and Generative pretrained transformer - Human perception and artificial intelligence - Human vs. machine emotions - AI dependence - Digital well-being"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Guest Lectures by Experts"
+    }
+  ],
+  "textbooks": [
+    "Eysenck, M. W., & Brysbaert, M. (2023), Fundamentals of Cognition, 4th Edition, Routledge, Taylor & Francis group",
+    "Galotti, K.M. (2017), Cognitive Psychology In and Out of the Laboratory, 6th Edition, Sage."
+  ],
+  "references": [
+    "Kellogg, R.T. (2015), Fundamentals of Cognitive Psychology, 3rd Edition, Sage Publications.",
+    "Goswami, U.C. (2020), Cognitive Development and Cognitive Neuroscience: The Learning Brain. London; New York: Routledge, Taylor & Francis Group",
+    "Sternberg, R.J., Stenberg, K. (2016), Cognitive Psychology, 7th Edition. Wadsworth",
+    "Groome, D., & Eysenck, M.W. (2016), An introduction to Applied Cognitive Psychology, London; New York; Routledge, Taylor & Francis"
+  ],
+  "evaluation": [
+    "CAT, Quiz, Digital Assignments and FAT"
+  ]
+}

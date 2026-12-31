@@ -1,0 +1,87 @@
+{
+  "code": "BHUM219L",
+  "title": "Principles of Accounting",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the Accounting fundamental concepts and principles.",
+    "To know the accounting Process and preparation of Financial Statements.",
+    "To analyse the financial statements for business decision making."
+  ],
+  "outcomes": [
+    "Acquire knowledge on double entry system of book keeping.",
+    "Prepare the Financial Statements",
+    "Develop understanding on Global and Indian Accounting Standards.",
+    "Apply different depreciation methods for capital assets.",
+    "Analyse, interpret and use accounting data in managerial decision making.",
+    "Acquire knowledge on Accounting Information System"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Accounting",
+      "hours": 6,
+      "topics": "Fundamentals of Accounting – Meaning – Scope, Objects and limitations; Financial Accounting – Role of Financial Accounting – Differences – Financial Accounting - Management Accounting – Accounting concepts & convention - Bank Reconciliation Statement"
+    },
+    {
+      "n": 2,
+      "title": "Accounting Framework",
+      "hours": 5,
+      "topics": "Capital and Revenue items - Double Entry System - Introduction to Journal - Ledger and Procedure for Recording and Posting - Introduction to Trial Balance"
+    },
+    {
+      "n": 3,
+      "title": "Accounting Standards",
+      "hours": 5,
+      "topics": "IFRS - GAAP – Ind AS - Specific Standards - AS 1 : Disclosure of Accounting Policies - AS 2 : Valuation of Inventories - AS 3 : Cash Flow Statements - AS 10 : Property, Plant and Equipment - AS 11 : The Effects of Changes in Foreign Exchange Rates - AS 12 : Accounting for Government Grants - AS 13 : Accounting for Investments - AS 16 : Borrowing Costs"
+    },
+    {
+      "n": 4,
+      "title": "Financial Statements and Analysis",
+      "hours": 9,
+      "topics": "Financial Statements - Meaning and Components of Financial Statements - Preparation of Final Accounts - Profit and Loss Account - Balance Sheet – Problems with Simple Adjustments. Comparative Financial Statement – Common Size Financial Statements and Trend Analysis – Key Ratios"
+    },
+    {
+      "n": 5,
+      "title": "Depreciation",
+      "hours": 6,
+      "topics": "Depreciation – Concepts – Causes – Methods of Deprecation – Problems on Straight Line Method and Written Down Value Method."
+    },
+    {
+      "n": 6,
+      "title": "Accounts from Incomplete Records",
+      "hours": 6,
+      "topics": "Single Entry System – Features - Advantages – Disadvantages - Single Entry Versus Double Entry- Statement of Affairs – Meaning – Profit Calculation."
+    },
+    {
+      "n": 7,
+      "title": "Accounting Information System",
+      "hours": 6,
+      "topics": "Application of Computers in Accounting- Data analytics in Accounting – Frauds and Errors – Controls. Revenue Cycle – Expenditure Cycle – Production Cycle- Payroll Accounting- Introduction to ERP, Accounting Softwares and Core Banking"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "R.L. Gupta and V. K Gupta, (2019) Principles and Practice of Accountancy, Sultan Chand and Sons",
+    "S.P. Jain, K.L. Narang, Simmi Agrawal and Monika Sehgal (2018), Financial Accounting, Volume 1, 21st Edition, Kalyani Publishers, New Delhi"
+  ],
+  "references": [
+    "M.C. Shukla, T.S. Grewal and S.C. Gupta, (2022), Advanced Accounts Volume 1, 19th Edition, S. Chand Publishing, New Delhi",
+    "S.N. Maheshwari, CA S.K. Maheshwari and S.K. Maheshwari, (2018), Advanced Accountancy, Volume 1, 11th Edition, Vikas Publishing House Ltd., New Delhi",
+    "T. Horngren Charles, L. Sundern Gary, A. Elliott John, R. Philbrick Danna, (2017), Introduction to Financial Accounting, Pearson Education, India"
+  ],
+  "evaluation": [
+    "CAT / Assignment / Quiz/ Final Assessment Test"
+  ]
+}

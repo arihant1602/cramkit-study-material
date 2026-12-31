@@ -1,0 +1,75 @@
+{
+  "code": "BAHUM119",
+  "title": "International Relations",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand India’s bilateral relationships and its role in global economic, security and political regimes",
+    "To analyse the issues and developments pertaining to India’s foreign policy",
+    "To update the knowledge on contemporary issues and challenges at the global level"
+  ],
+  "outcomes": [
+    "Trace the historical development of India’s foreign policy.",
+    "Describe social, economic and political institutions (regional and global).",
+    "Critically evaluate the role of India as emerging super power.",
+    "Examine Sustainable Developmental goals of contemporary Indian society and the world.",
+    "Identify the opportunities and challenges between India and rest of the world."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Indias International Relations A Historical Perspective",
+      "hours": 8,
+      "topics": "A Historical Perspective of diplomatic relations - Genesis of India's Foreign Policy - Objectives and Principles - Determinants - Internal and External Dimension - Non- Alignment: Concepts, Policy and Relevance - Evolution of India's Foreign Policy - Neo-Colonialism."
+    },
+    {
+      "n": 2,
+      "title": "India and the Global Economic and Political Scenario",
+      "hours": 11,
+      "topics": "India and the United Nations: Security Council Reforms - India and World Trade Organization (WTO) -World Bank - IMF - G7 - G20. India's Multilateral Engagement: Association of South East Asian Nations (ASEAN) - South Asian Association for Regional Cooperation (SAARC) - East Asia Summit (EAS) - European Union (EU) - BRICS."
+    },
+    {
+      "n": 3,
+      "title": "Emerging India",
+      "hours": 6,
+      "topics": "Globalization - SWOT - Asian Century - India's Role in the World Today - Strategic Challenges."
+    },
+    {
+      "n": 4,
+      "title": "Indias Foreign Policy towards Neighboring and Major Countries",
+      "hours": 10,
+      "topics": "Pakistan - Afghanistan - Sri Lanka - Bangladesh - Nepal - Bhutan - Maldives. USA - Russia - China - Japan - UK - France - Germany."
+    },
+    {
+      "n": 5,
+      "title": "Indias Domestic and External Challenges",
+      "hours": 8,
+      "topics": "Poverty - Education - Health - Terrorism - Climate Change - Energy and Food Security."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Expert Talk / Guest lecture"
+    }
+  ],
+  "textbooks": [
+    "Peu Ghosh , \"International Relations\", PHI Learning, 5th Edition, 2020",
+    "Mitra, Subrata K., Schottli, Jivanta. and Pauli, Markus, \"Statecraft and Foreign Policy: India (1947-2023)\", UCL Press, 2023"
+  ],
+  "references": [
+    "Quick Book, \"International Relations \", Drishti Publications, 1st Edition, 2025",
+    "Gupta K. R., \"India's International Relations\", Atlantic Publishers and Distributors Pvt Ltd, 1st Edition, 2009",
+    "Singh Pavneet, \"International Relations For UPSC\", McGraw Hill Education India, 4th Edition, 2024"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

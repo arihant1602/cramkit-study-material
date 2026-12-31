@@ -1,0 +1,68 @@
+{
+  "code": "BACHI101",
+  "title": "Chinese Level I",
+  "credits": 2,
+  "weekly": {
+    "lecture": 1,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 15,
+    "lab": 30
+  },
+  "objectives": [
+    "Develop four basic skills related to reading, listening, speaking and writing in the target language",
+    "Develop the skills to interact in target language in everyday real-life situation",
+    "Develop the understanding of the usages of the target language and culture"
+  ],
+  "outcomes": [
+    "Introduce oneself and setup a basic dialogue in the target language",
+    "Communicate using the basic grammar and vocabulary levels in the target language and comprehension of the spoken/written language in translating simple sentences",
+    "Comprehend the culture and society of the country of the target language through simple texts, songs, films and photos"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Module 1",
+      "hours": 4,
+      "topics": "• Phonetics: Syllable initials:/ b/p/m/f\n• Syllable simple finals:/ a/o/e/i/u/ü\n• Phonetics: Syllable initials:/ d/t/n/l\n• Syllable compound finals: an/ie/uo/\n• Phonetics: Syllable initials:/ g/k/h/\n• Syllable compound finals:/ ai/ao/ei/en Phonetics: Syllable initials:/ j/q/x Syllable compound finals:/ ang/eng/ong/iang/iong Phonetics: Syllable initials:/ z/c/s Phonetics: Syllable initials:/ zh/ch/sh/r Tones: /1/ 2 / 3/ 4\nChinese Characters\nRadicals\nStroke order"
+    },
+    {
+      "n": 2,
+      "title": "Module 2",
+      "hours": 3,
+      "topics": "• Learn the basic ways to greet people, and tell one’s own name and other’s name\n• The personal pronouns “你，我，他/她，您，您们”\nQuestion with the interrogative pronoun “谁”"
+    },
+    {
+      "n": 3,
+      "title": "Module 3",
+      "hours": 2,
+      "topics": "• Learn to ask and tell Family names, given names Special questions with “什么” “几” “多少”"
+    },
+    {
+      "n": 4,
+      "title": "Module 4",
+      "hours": 3,
+      "topics": "• Learn to ask and tell one’s Nationality and origin\n• Using “不” and “没” to express negation\n• Learn selecting gifts for Chinese\nSuperstations related with basic Chinese words"
+    },
+    {
+      "n": 5,
+      "title": "Module 5",
+      "hours": 3,
+      "topics": "Age (Learn to ask and tell one’s age)\nThe numerals\nTime (Learn to tell time in native speakers’ style) Currency (Get idea about the usage of notes and coins in China)"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Phonetics and Pronunciation Salutation\nFamily\nNationality and Culture Numbers",
+      "hours": 15
+    }
+  ],
+  "textbooks": [
+    "Jiang Liping, \"HSK Standard Course 1\", Beijing Language and Culture University Press, 7th Edition, 2014"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Oral Examination"
+  ]
+}

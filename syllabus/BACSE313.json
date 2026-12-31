@@ -1,0 +1,124 @@
+{
+  "code": "BACSE313",
+  "title": "Internet of Things",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To explain the architecture, challenges, and communication technologies underlying the Internet of Things (IoT).",
+    "To analyse the functioning of network, transport, and application layer protocols and interpret IoT data management and analytics methods.",
+    "To demonstrate the use of IoT applications in different industry domains."
+  ],
+  "outcomes": [
+    "Understand IoT architecture, functional components, and the role of smart objects in IoT ecosystems.",
+    "Analyse different IoT access technologies and evaluate their suitability for specific real-world applications using practical lab experiments or simulators.",
+    "Evaluate different network, transport, and application layer protocols for efficient IoT communication.",
+    "Apply data analytics techniques and computing models for IoT data processing and decision-making.",
+    "Design, simulate, and evaluate IoT applications in domains such as smart cities, precision agriculture, healthcare monitoring, and industrial automation."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to IoT",
+      "hours": 9,
+      "topics": "Definition - Characteristics - Challenges - IoT network architecture and design - The core IoT functional stack - Smart objects: sensors, actuators - Wireless sensor networks (WSN) - Comparison of WSN, CPS, M2M and IoT - Levels in IoT - Advanced layered IoT architectures."
+    },
+    {
+      "n": 2,
+      "title": "Connecting Smart Objects",
+      "hours": 9,
+      "topics": "Communications Criteria - IoT access technologies: IEEE 802.15.4, IEEE 1901.2, IEEE 802.11ah, LoRaWAN, NB-IoT and other LTE variants -5G - Bluetooth Low Energy."
+    },
+    {
+      "n": 3,
+      "title": "Network, Transport and Application Layer",
+      "hours": 10,
+      "topics": "IP Optimizations - 6LoWPAN - RPL - Routing protocols in WSN- SPIN, LEACH and GPSR - Transport layer optimizations - Application layer - MQTT - CoAP - AMQP - DDS - HTTP - REST - XMPP - MQTTS - CoAPS."
+    },
+    {
+      "n": 4,
+      "title": "IoT and Cloud",
+      "hours": 8,
+      "topics": "IoT data management and compute Stack: Fog computing, Edge computing - The hierarchy of Cloud, Fog and Edge - IoT cloud platforms: AWS IoT core, Azure IoT hub, Google IoT core - Web services - API-driven IoT application development."
+    },
+    {
+      "n": 5,
+      "title": "IoT Analytics and Application Domains",
+      "hours": 7,
+      "topics": "An introduction to data analytics for IoT - Big Data analytics tools and Technology - Edge Streaming Analytics - Network Analytics - Application domains: Home Automation, Cities, Environment, Energy, Retail, Logistics, Agriculture, Industry, Health and Lifestyle."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Basic sensor data acquisition using Arduino/ESP32 - read temperature, humidity, and light data and display it using Serial monitor.",
+      "hours": 2
+    },
+    {
+      "text": "Wireless communication between smart objects - send sensor data wirelessly between two nodes using Zigbee or ESP-NOW.",
+      "hours": 2
+    },
+    {
+      "text": "ESP32 Wi-Fi data upload to local server - Real-time sensor data logging using socket programming.",
+      "hours": 2
+    },
+    {
+      "text": "Bluetooth Low Energy (BLE) communication with mobile App - Control an LED or read a sensor value using a BLE Android app.",
+      "hours": 2
+    },
+    {
+      "text": "LoRa Communication between nodes- Implement point-to-point LoRa communication using SX1278 modules.",
+      "hours": 4
+    },
+    {
+      "text": "MQTT protocol demo with Mosquitto Broker- ESP32 publishes sensor data and laptop/subscriber receives and visualizes it.",
+      "hours": 2
+    },
+    {
+      "text": "REST API on ESP32 for IoT Control - Toggle an LED or get sensor readings via HTTP GET/POST requests.",
+      "hours": 2
+    },
+    {
+      "text": "CoAP client and server communication - Server on your Raspberry Pi and interact with it using the NodeMCU as a CoAP client, and use Copper CoAP client plugin on Firefox.",
+      "hours": 4
+    },
+    {
+      "text": "Streaming sensor data to Edge device with basic analytics - Compute moving average or threshold-based alert locally on ESP32.",
+      "hours": 2
+    },
+    {
+      "text": "Cloud integration with ThingSpeak or Firebase-log temperature/humidity and visualize graphs in the cloud dashboard.",
+      "hours": 4
+    },
+    {
+      "text": "Simple ML model on collected sensor data-Use Python and Scikit-learn to classify or cluster temperature/humidity data.",
+      "hours": 2
+    },
+    {
+      "text": "Build a lightweight anomaly-detection pipeline for IoT sensor data, simulate a streaming / edge scenario and detect anomalies such as device faults, environmental spikes or intrusion. Use a small synthetic dataset.",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Hanes David, Gonzalo Salgueiro, Patrick Grossetete, Robert Barton, and Jerome Henry , \"IoT fundamentals: Networking technologies, protocols, and use cases for the internet of things\", CISCO Press, 1st Edition, 2017",
+    "Sudip Misra, Anandarup Mukherjee, Arijit Roy, \"Introduction to IoT\", Cambridge University Press, 1st Edition, 2022"
+  ],
+  "references": [
+    "Arshdeep Bahga, Vijay Madisetti, \"Internet of Things: A hands-on Approach\", University Press, 1st Edition, 2015",
+    "Zeadally, Sherali, and Nafaa Jabeur, \"Cyber-physical system design with sensor networking technologies\", Institution of Engineering and Technology, 1st Edition, 2016"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}

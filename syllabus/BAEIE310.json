@@ -1,0 +1,118 @@
+{
+  "code": "BAEIE310",
+  "title": "Building Automation",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "objectives": [
+    "To impart knowledge on various systems involved in a building management system",
+    "To explore the factors influencing controller design for building automation",
+    "To develop practical skills in implementing, configuring, and troubleshooting building automation systems"
+  ],
+  "outcomes": [
+    "Illustrate the need and concept of building, infrastructure subsystems, systems and automation",
+    "Design fire alarm systems following the standards for buildings",
+    "Construct the access control system with enhanced security for buildings",
+    "Realize controller to control various factors in a HVAC system",
+    "Recommend suitable communication systems and energy management systems"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Building Management System",
+      "hours": 7,
+      "topics": "Concept and application of Building Management System (BMS) and Automation: requirements and design considerations and its effect on functional efficiency of building automation system, architecture and components of BMSBMS (HVAC, Fire & Security) project cycle, Project steps BMS. Verticals: Advantages & Applications of BMS, Examples Integration: IBMS. Architecture, Normal & Emergency operation. Advantages of BMS"
+    },
+    {
+      "n": 2,
+      "title": "Fire Alarm System",
+      "hours": 8,
+      "topics": "Fundamentals: Fire modes, History, Components, and Principles of Operation. FAS Components: Different fire sensors, smoke detectors and their types, Fire control panels, design considerations for the FA system. Field Components, Panel Components, Applications. FAS Architectures: Types of Architectures, Examples. FAS loops: Classification of loops, Examples. Fire Standards: FAS Design procedure in brief, NFPA 72A, BS 5839, IS Concept of IP enabled fire & alarm system, design aspects and components of PA system."
+    },
+    {
+      "n": 3,
+      "title": "Access Control System",
+      "hours": 8,
+      "topics": "CCTV: Camera: Operation & types, Camera Selection Criteria, Camera Applications, DVR Based system, DVM, Network design, Storage design. Components of CCTV system like cameras, types of lenses, typical types of cables, controlling system. Security Design: Security system design for verticals. Concept of automation in access control system for safety, Physical security system with components, RFID enabled access control with components, Computer system access control - DAC, MAC, RBAC."
+    },
+    {
+      "n": 4,
+      "title": "Heating Ventilation and Air Conditioning HVAC system",
+      "hours": 10,
+      "topics": "Introduction to HVAC, HVAC Fundamentals: Air Properties, Psychometric Chart, Heat Transfer mechanisms. Human Comfort: Human comfort zones, Effect of Heat, Humidity, Heat loss.\nProcesses: Heating Process & Applications - Boiler, Heater, Cooling Process & Applications - Chiller, Ventilation Process & Applications - Central Fan System, AHU, Exhaust Fans, Unitary Systems (VAV, FCU).\nField Control: Field components & use, DDC, DCS & applications. Control Panel: HVAC Control Panel, MCC Basics"
+    },
+    {
+      "n": 5,
+      "title": "Networking Protocols and Energy Management System",
+      "hours": 10,
+      "topics": "Panel Components Communication: Communication Basics, Networks, BACNet, Modbus, LONASHRAE Symbols -Energy Management: Energy Savings concept & methods, lighting control, Building Efficiency improvement, Green Building, Concept & Examples."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Lectures from Industry / Academic experts"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Creating Alarms in a Building Management System a. Binary input alarm (Change of state) - BMS b. Analog input alarm (Out of range) - BMS",
+      "hours": 2
+    },
+    {
+      "text": "Creating Trends in a Building Management System a. Change of value trend (Binary value) - BMS b. Interval trend log (Analog value) - BMS",
+      "hours": 2
+    },
+    {
+      "text": "Developing Functional Block Diagram to handle logical operations in a BMS",
+      "hours": 2
+    },
+    {
+      "text": "Developing Functional Block Diagram to handle continuous control operations in a BMS",
+      "hours": 2
+    },
+    {
+      "text": "Controlling a HVAC system using PLC mode",
+      "hours": 2
+    },
+    {
+      "text": "Controlling a HVAC system using MCU mode",
+      "hours": 2
+    },
+    {
+      "text": "Study of access control system in a BMS",
+      "hours": 2
+    },
+    {
+      "text": "Study of monitoring system (CCTV) in a BMS",
+      "hours": 2
+    },
+    {
+      "text": "Study of Fire and Safety system in a BMS",
+      "hours": 2
+    },
+    {
+      "text": "Automating a lighting system in a building",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Gerardus Blokdyk, \"Building Automation System a Complete Guide\", Emereo Pty Limited, 3rd Edition, 2020",
+    "Fouad Sabry, \"Building Automation: Intelligent Systems for Efficient Infrastructure Management\", One Billion Knowledgeable, 1st Edition, 2024"
+  ],
+  "references": [
+    "Faye C. McQuiston, Jerald D. Parker, Jeffrey D. Spitler, Hessam Taherian, \"Heating, Ventilating, and Air Conditioning: Analysis and Design\", Wiley United Kingdom, 1st Edition, 2023",
+    "Habibi, Shahryar, \"Building Automation and Digital Technologies\", Elsevier Science, 1st Edition, 2022",
+    "Robert Gagnon, \"Design of Special Hazards and Fire Alarm Systems\", Jones and Bartlett Learning, 1st Edition, 2016"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment, Course Based Design Project, Course Project, Case Study"
+  ]
+}

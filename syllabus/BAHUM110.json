@@ -1,0 +1,77 @@
+{
+  "code": "BAHUM110",
+  "title": "Sustainability and Society",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "Understand the concept, evolution, and dimensions of sustainability in relation to economic, social, and environmental development.",
+    "Analyze the interconnections between education, economy, ecology, human rights, and sustainability within global and Indian contexts",
+    "Apply sustainable development goals, indigenous practices, and innovative approaches to address contemporary sustainability challenges"
+  ],
+  "outcomes": [
+    "Explain the core concepts, principles, and historical development of sustainability and sustainable development goals (SDGs).",
+    "Understand the role of education, economy, and technology—especially green and carbon-neutral initiatives—in promoting sustainable societies.",
+    "Analyze the issues of discrimination, human rights, gender equality, and inclusivity in achieving sustainability.",
+    "Examine indigenous ecological knowledge, natural resource management practices, and global sustainability debates from multiple perspectives.",
+    "Create ethical, culturally sensitive, and innovative strategies for sustainable living and policy development in local and global contexts."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "UNDERSTANDING SUSTAINABILITY",
+      "hours": 8,
+      "topics": "Concept and Context of Sustainability: Definition - Brief History - Growth and Development - Sustainable Development: Economic, Environment, and Social Aspects; 17 SDGs - Prospects, Achievements and Challenges in India-Local Sustainable Goals-International convention on climate change"
+    },
+    {
+      "n": 2,
+      "title": "EDUCATION AND ECONOMY",
+      "hours": 9,
+      "topics": "Economy and Education: Nexus and Contradictions - Role of Education in Sustainable Development - Education and Media for Sustainable Societies - Education for Climate Action -Green Technology: Green Tribunals - Green Economy: Employment and Social Protection - Carbon Neutrality -Carbon Printing"
+    },
+    {
+      "n": 3,
+      "title": "DISCRIMINATION AND SUSTAINABILITY",
+      "hours": 9,
+      "topics": "Human Rights: Migrants and Refugees - Human Trafficking - Children's Rights: Prevention and Protection Measures; Understanding Gender Equality and Inequality - Forms of Discrimination and Suppression - LGBTQ+ and Sustainable Development"
+    },
+    {
+      "n": 4,
+      "title": "ECOLOGY AND INDIGENOUS GROUPS",
+      "hours": 8,
+      "topics": "Nature and People: Habitat, Control, and Conflict; Demography of Indigenous Groups - Understanding Indigenous Knowledge and Practices; Natural Resource Management - Challenges and Opportunities for Sustainability"
+    },
+    {
+      "n": 5,
+      "title": "SUSTAINABILITY DEBATES: GLOBAL AND INDIAN PERSPECTIVES",
+      "hours": 9,
+      "topics": "Challenges: Food Security - Agricultural Distress - Water Scarcity - Energy - Worldwide and Indian Scenario; Impact of Globalization - Rapid Urbanization and Slums - Innovation and Technologies - Case Studies; Ethics and Culture for Sustainable Future"
+    },
+    {
+      "n": 6,
+      "title": "CONTEMPORARY ISSUES",
+      "hours": 2,
+      "topics": "Guest Lectures by Experts"
+    }
+  ],
+  "textbooks": [
+    "Bhamoriya, Vaibhav and Robert, B. , \"Introduction to Sustainability, 2ed, An Indian Adaptation.\", Wiley., 2nd Edition, 2024",
+    "Theis, Tom, and Jonathan Tomkin. (2022). , \"Sustainability: A Comprehensive Foundation. OpenStax CNX. \", University of Illinois Press, 2022"
+  ],
+  "references": [
+    "Kaltenborn, M., Krajewski, M., and Kuhn, H., \"Sustainable Development Goals and Human Rights\", Springer Nature, 2020",
+    "Pandey, U. C., and Kumar, C., \"SDG5 - Gender Equality and Empowerment of Women and Girls. \", Emerald Publishing Limited., 2022",
+    "Gadgil, M. and Guha, R., \"Ecology and Equity: The use and abuse of nature in contemporary India, \", Delhi, Penguin., 2011",
+    "Srivastava, V. K. , \"Concept of 'tribe' in the draft national tribal policy. P29-35\", Economic and Political Weekly, , 2008",
+    "Guha, R. (1996)., \" Savaging the civilised: Verrier Elwin and the tribal question in late colonial India.\", The University of Chicago Press , 1996"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

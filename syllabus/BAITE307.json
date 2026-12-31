@@ -1,0 +1,74 @@
+{
+  "code": "BAITE307",
+  "title": "Vulnerability Analysis and Control",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To understand the fundamentals of vulnerability management process, scanning methods and standards",
+    "To manage assets securely using patching, configuration and threat intelligence",
+    "To practice offensive and defensive security methods"
+  ],
+  "outcomes": [
+    "Illustrate the concepts, processes and tools involved in effective vulnerability management",
+    "Interpret asset management, patching and secure configuration techniques to maintain a secure infrastructure",
+    "Perform penetration testing and exploitation techniques across various platforms",
+    "Analyze advanced malware threats targeting mobile, IoT and embedded devices",
+    "Apply modern security principles in cloud and software development environment"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Vulnerability Management",
+      "hours": 8,
+      "topics": "Origins of VM - Sources of Vulnerabilities - Vulnerability Creation Process - Rationale for a VM program - Roles - Architecture - Agents - Types of Scanning - Active, Passive, Hybrid and Inference - Standards for Vulnerability Test Data and Severity Rating."
+    },
+    {
+      "n": 2,
+      "title": "Vulnerability Governance",
+      "hours": 9,
+      "topics": "Asset Management - Patch Management - Secure Configuration - Continuous Vulnerability Management - Vulnerability Scoring and Software Identification - Vulnerability Chaining - Vulnerability Threat Intelligence."
+    },
+    {
+      "n": 3,
+      "title": "Penetration Testing",
+      "hours": 9,
+      "topics": "Pen testing - Ethos, Taxonomy and Tradecraft - Programs - Systems Exploitation - Basic and Advanced Linux and Windows Exploits - Powershell Exploits - Web Application Exploitation -Tools - Nmap, Nessus, Metasploit, Nikto."
+    },
+    {
+      "n": 4,
+      "title": "Advanced Malware Analysis",
+      "hours": 9,
+      "topics": "Mobile Malware - Android and iOS Platform - Ransomware - ATM Malware - Next Gen Honeypots - Exploiting IoT - Shodan IoT Search Engine- IoT Worms - Tools - Smartphone Pentest Framework."
+    },
+    {
+      "n": 5,
+      "title": "Modern Security Practices",
+      "hours": 8,
+      "topics": "Cloud, DevSecOps and Software Supply Chain Security - Hybrid and Multi cloud Environments- Human Factors Security Engineering - Cognition and Metacognition - Vulnerability Cognition - The Art of Decision Making – Secure by Design - Software Product Security Principles - Secure Software Development-Vulnerability Management Maturity Model."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Chris Hughes, Nikki Robinson, \"Effective Vulnerability Management: Managing Risk in the Vulnerable Digital Ecosystem\", Wiley Publication, 1st Edition, 2024",
+    "Allen Harper, Daniel Regalado, Ryan Linn, Stephen Sims, Branko Spasojevic, Linda Martinez, Michael Baucom, Chris Eagle and Shon Harris, \"Gray Hat Hacking: The Ethical Hacker's Handbook\", McGraw Hill, 5th Edition, 2020"
+  ],
+  "references": [
+    "Park Foreman, \"Vulnerability Management\", CRC Press, 2nd Edition, 2019",
+    "Georgia Weidman, \"Penetration Testing: A Hands-on Introduction to Hacking\", No Starch Press, 1st Edition, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

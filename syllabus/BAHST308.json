@@ -1,0 +1,80 @@
+{
+  "code": "BAHST308",
+  "title": "Tissue Engineering and Regenerative Medicine",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BAHST202",
+  "objectives": [
+    "To provide an understanding of the biological and engineering principles underlying tissue regeneration.",
+    "To familiarize students with biomaterials, scaffold fabrication, and characterization techniques.",
+    "To introduce in vitro and in vivo strategies, including bioreactors and host integration."
+  ],
+  "outcomes": [
+    "Explain the cellular, molecular, and extracellular components of tissue regeneration.",
+    "Evaluate biomaterials and scaffold fabrication strategies for different tissues.",
+    "Select and utilize appropriate cell sources for tissue engineering.",
+    "Design in vitro and in vivo models for tissue repair and regeneration.",
+    "Assess ethical, regulatory, and translational aspects of regenerative medicine."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Tissue Engineering",
+      "hours": 6,
+      "topics": "Definition, scope, and clinical significance of tissue engineering; overview of wound healing and regeneration; Role of extracellular matrix (ECM) in structure and function; Cell-ECM interactions - adhesion, signalling, and mechanotransduction; Major applications in skin, bone, cartilage, and vasculature."
+    },
+    {
+      "n": 2,
+      "title": "Biomaterials and Scaffold Design",
+      "hours": 9,
+      "topics": "Types of biomaterials - natural, synthetic, and composites; Key scaffold properties - biocompatibility, porosity, degradation, mechanical strength; Fabrication techniques - freeze-drying, electrospinning, hydrogel formation, and 3D bioprinting; Characterization - morphology, mechanical, and biological evaluation."
+    },
+    {
+      "n": 3,
+      "title": "Cells for Tissue Engineering",
+      "hours": 8,
+      "topics": "Overview of cell sources - primary cells, stem cells (adult, embryonic, iPSC), and progenitor cells; Basics of differentiation and lineage specification; 2D vs 3D culture approaches; spheroids, organoids, and co-culture concepts; Principles of cell-material interactions and cell viability."
+    },
+    {
+      "n": 4,
+      "title": "In Vitro Tissue Development",
+      "hours": 9,
+      "topics": "Bioreactors - concept, purpose, and comparison of static vs dynamic culture; biochemical and mechanical cues in tissue maturation; perfusion and oxygenation strategies; illustrative examples of engineered skin, cartilage, and bone tissues; assessment of tissue growth and function."
+    },
+    {
+      "n": 5,
+      "title": "In Vivo Tissue Engineering and Host Response",
+      "hours": 9,
+      "topics": "Host response - inflammation, angiogenesis, and integration with native tissues; immune tolerance and rejection mechanisms; use of small-animal models and preclinical evaluation; Implant failures; translational pathways - clinical examples of skin substitutes, bone grafts, and corneal implants."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 4,
+      "topics": "Talks from industry experts."
+    }
+  ],
+  "textbooks": [
+    "Lanza, Robert, Robert Langer, Joseph P. Vacanti, and Anthony Atala, \"Principles of tissue engineering\", Academic press, 5th Edition, 2020",
+    "Robert Lanza and Anthony Atala, \"Essentials of stem cell biology\", Academic Press, 3rd Edition, 2014",
+    "Bar-Cohen, Yoseph, \"Biomimetics: biologically inspired technologies\", CRC Press, 1st Edition, 2005",
+    "Eggermont, Marjan, Vikram Shyam, and Aloysius F. Hepp, \"Biomimicry for materials, design and habitats: Innovations and applications\", Elsevier, 1st Edition, 2022"
+  ],
+  "references": [
+    "Fisher, John P., Antonios G. Mikos, Joseph D. Bronzino, and Donald R. Peterson, \"Tissue engineering: principles and practices\", CRC Press, 1st Edition, 2012",
+    "Van Blitterswijk, Clemens, and Jan De Boer, \"Tissue engineering\", Academic Press, 1st Edition, 2022",
+    "Ravi Birla, \"Introduction to tissue engineering: applications and challenges\", John Wiley & Sons, Inc, 1st Edition, 2014",
+    "Bharat Bhushan, \"Biomimetics: bioinspired hierarchical-structured surfaces for green science and technology\", Springer Cham, 3rd Edition, 2018",
+    "Cohen, Yael Helfman, and Yoram Reich, \"Biomimetic design method for innovation and sustainability\", Springer, 1st Edition, 2016"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Quiz, Final Assessment Test, Presentation, Course Project, Case Study"
+  ]
+}

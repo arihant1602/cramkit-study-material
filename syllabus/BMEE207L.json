@@ -1,0 +1,88 @@
+{
+  "code": "BMEE207L",
+  "title": "Kinematics & Dynamics of Machines",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE201L",
+  "objectives": [
+    "To enable students to understand the fundamental concepts of mechanisms.",
+    "To facilitate students to understand the functions of cams, gears, and flywheel.",
+    "To impart knowledge on design of mechanisms and dynamic loads acting on the mechanism.",
+    "To give an insight on the concepts of balancing, vibration and speed governing devices."
+  ],
+  "outcomes": [
+    "Examine the kinematic behaviour of various planar mechanisms.",
+    "Construct velocity and acceleration diagrams for various planar mechanisms.",
+    "Analyse kinematics of cam and gear-train mechanisms.",
+    "Investigate the dynamic forces acting on planar mechanisms.",
+    "Analyse the balancing of masses and vibrations of mechanical systems.",
+    "Assess the characteristics of governors and gyroscopic effects."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Mechanisms and kinematics",
+      "hours": 6,
+      "topics": "Introduction, mechanisms and machines, terminology, planar mechanism - Kinematic diagram and inversion, Mobility, Coincident joints, Grubbler and Grashoff’s law, Four bar, single and double slider mechanisms and their inversions."
+    },
+    {
+      "n": 2,
+      "title": "Velocity and Accelerations in Mechanisms",
+      "hours": 8,
+      "topics": "Velocity and acceleration in planar mechanisms - Relative velocity method, Coriolis component of acceleration, Kennedy’s Theorem, Instantaneous Centre method."
+    },
+    {
+      "n": 3,
+      "title": "Kinematic analysis of Cams and Gears",
+      "hours": 7,
+      "topics": "Cams: Types of cams – Types of followers – Definitions – Motions of the followers – Layout of cam profiles. Gear: terminology, fundamental of gearing, involute profile, interference and undercutting, minimum number of teeth, contact ratio - Gear trains: simple, compound and epicyclic."
+    },
+    {
+      "n": 4,
+      "title": "Synthesis of planar mechanism",
+      "hours": 4,
+      "topics": "Two position and Three position synthesis of planar mechanism - Graphical and analytical methods - Freudenstein equation."
+    },
+    {
+      "n": 5,
+      "title": "Dynamic Force Analysis",
+      "hours": 6,
+      "topics": "Introduction-D’ Alembert’s principle-static and inertial force analysis of reciprocating engine- Equivalent dynamic system. Turning moment diagram-four stroke engine-multicylinder engine-design of flywheel of IC engine-design of flywheel rim- design of flywheel of punching press."
+    },
+    {
+      "n": 6,
+      "title": "Balancing and Vibration",
+      "hours": 8,
+      "topics": "Static and Dynamic Balancing of Rotating Masses, Balancing of Reciprocating Masses. Introduction to vibration - Terminologies - Single degree of freedom- damped and undamped- free and forced vibration – Vibration isolation and Transmissibility. Transverse vibrations of shafts – Whirling of shaft -Torsional vibration of single rotor and two rotors’ systems."
+    },
+    {
+      "n": 7,
+      "title": "Governors and Gyroscope",
+      "hours": 4,
+      "topics": "Governors: Centrifugal Governors- types and its characteristics - Working principle of electronic governor. Gyroscope – Gyroscopic Effects on the Movement of airplanes and Ships – Gyroscope Stabilization."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Rattan S. S, Theory of Machines, Tata McGraw Hill, 2019"
+  ],
+  "references": [
+    "Joseph Edward Shigley and John Joseph Uicker Jr., Theory of Machines and Mechanisms SI Edition, 2014, Oxford University Press",
+    "Norton R. L, Kinematics and Dynamics of Machinery, , 2017, McGraw-Hill Education",
+    "Norton R. L., Design of Machinery, An Introduction to the Synthesis and Analysis of Mechanisms and Machines, 2019McGraw-Hill Higher Education"
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

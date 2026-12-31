@@ -1,0 +1,79 @@
+{
+  "code": "BMEE304P",
+  "title": "Metal Forming and Machining Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "prerequisite": "BMEE209L, BMEE209P",
+  "objectives": [
+    "To provide practical exposure on deformation behavior of ferrous and non-ferrous metals.",
+    "To impart hands-on experience on machine tools and machining processes."
+  ],
+  "outcomes": [
+    "Investigate the deformation characteristics of ferrous and non-ferrous metals as per ASTM standard.",
+    "Evaluate the effect of cutting parameters in machining operations.",
+    "Generate various features on components through machining operations."
+  ],
+  "experiments": [
+    {
+      "text": "Erichsen cupping test to determine the formability of ferrous metals and nonferrous metals."
+    },
+    {
+      "text": "Rolling of ferrous metals and non-ferrous metals."
+    },
+    {
+      "text": "Compression test for flow stress analysis."
+    },
+    {
+      "text": "Deformation and recrystallization in copper."
+    },
+    {
+      "text": "Cold work-annealing cycle for deformation of low carbon steel."
+    },
+    {
+      "text": "Study the effect of cutting parameters on temperature generation in machining."
+    },
+    {
+      "text": "Measurement and analysis of cutting forces in turning operation."
+    },
+    {
+      "text": "Measurement of surface finish in grinding operation."
+    },
+    {
+      "text": "Grinding of single point cutting tool using tool and cutter grinder."
+    },
+    {
+      "text": "Gear manufacturing in milling machine."
+    },
+    {
+      "text": "Helical gear cutting using gear hobbing and gear shaping."
+    },
+    {
+      "text": "Programing and profile cutting in wire-EDM."
+    }
+  ],
+  "textbooks": [
+    "B.L.Juneja, Fundamentals of Metal Forming Processes, 2010, New Age International, 2nd edition.",
+    "Geoffrey Boothroyd and Winston. A. Knight, Fundamentals of Machining and Machine Tools, 2005, CRC Press, 3rd edition.",
+    "K. C. Jain, A. K. Chitale, Textbook of Production Engineering, 2014, PHI Learning Pvt.",
+    "Lab Manual prepared by course faculty."
+  ],
+  "references": [
+    "Amitabha Ghosh and Asok Kumar Mallik, Manufacturing Science, 2010, 2nd edition, East-West Press.",
+    "Dixit U.S. and Ganesh Narayanan R, Metal Forming: Technology and Process Modelling, 2013, McGraw-Hill Education, Noida.",
+    "Dieter G.E., Mechanical Metallurgy, 1995, McGraw-Hill.",
+    "Hosford W.F. Caddell R.M., Metal Forming – Mechanics and Metallurgy, 2011, 4th edition, Cambridge University Press.",
+    "Amitabha Battacharyya, “Metal Cutting, Theory and Practice”, 1984, New Central Book Agency.",
+    "Hassan Abdel-Gawad ElHofy, Fundamentals of Machining Processes (Conventional and Nonconventional Processes), 2018, CRC press, 3rd Edition.",
+    "Rao P.N., Manufacturing Technology: Metal Cutting and Machine Tools, 2018, Volume 2, 4th Edition, McGraw Hill Education."
+  ],
+  "evaluation": [
+    "Continuous assessment, FAT, Oral examination"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "code": "BMEE409E",
+  "title": "Computational Fluid Dynamics",
+  "credits": 3,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 30,
+    "lab": 30
+  },
+  "prerequisite": "BMEE204L, BMEE204P, BMEE402L, BMEE402P",
+  "objectives": [
+    "To familiarise students with the mathematical representation of governing equations for fluid flow and heat transfer problems.",
+    "To equip the students to address complex fluid flow and heat transfer problems by approximating the governing equations through Finite difference and finite volume discretization methods.",
+    "To enable students to understand different types of grids and their suitability for different engineering applications.",
+    "Develop the students to use appropriate turbulence model for solving engineering problems."
+  ],
+  "outcomes": [
+    "Apply mathematical and engineering fundamentals to recognize the type of flow and arrive at equations governing the flow.",
+    "Apply the numerical techniques to find the solution for the system of algebraic equations.",
+    "Generate appropriate type of grids required for solving engineering problems.",
+    "Solve governing equations using finite difference and finite volume approaches.",
+    "Apply suitable turbulence model for the analysis of real world engineering problems.",
+    "Solve fluid flow and heat transfer problems using commercial CFD tools."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamental of Fluid Dynamics and Governing Equations",
+      "hours": 6,
+      "topics": "Introduction and fundamentals of CFD, Classification of flows, Overview and Importance of CFD, Physical verses Numerical Techniques, Applications of CFD\nConservation and Non-conservation form – Continuity, Momentum, Energy and Species Transport Equations, Simplified Mathematical models – Incompressible – Inviscid – Potential – Creeping flow, Characteristics of PDE: Elliptic, Parabolic and Hyperbolic."
+    },
+    {
+      "n": 2,
+      "title": "Solution of Linear Algebraic Equations",
+      "hours": 4,
+      "topics": "Direct Methods - Elimination methods, Tri-diagonal Algorithm, LU Decomposition method, Error Analysis. Iteration Methods - Point iterative/block iterative methods, Gauss-Seidel iteration (concept of central coefficient and residue, Success over Relaxation) and other techniques"
+    },
+    {
+      "n": 3,
+      "title": "Grid Generation",
+      "hours": 3,
+      "topics": "Overview of mesh generation, Structured and Unstructured meshes, Guideline on mesh quality and design, Mesh refinement and adaptation, Grid Transformation."
+    },
+    {
+      "n": 4,
+      "title": "Finite Difference Method and Discretization",
+      "hours": 6,
+      "topics": "Comparison of finite difference and finite volume techniques. Convergence, Consistency, Error and Stability, Accuracy, Boundary conditions, CFD model formulation. Finite Difference Method: Taylor series - Forward, Backward and Central difference schemes, One Dimension and Two Dimension FDM Problems – Explicit, Implicit and Semi- Implicit schemes."
+    },
+    {
+      "n": 5,
+      "title": "Finite Volume Method",
+      "hours": 3,
+      "topics": "Integral form of Discretization – Steady and Transient One and Two-dimensional diffusion. Properties of discretization schemes – Conservativeness, boundedness and transportiveness\nConvection and Diffusion: Central difference, upwind and QUICK schemes."
+    },
+    {
+      "n": 6,
+      "title": "Solution Techniques for Incompressible Flows",
+      "hours": 3,
+      "topics": "Pressure-Velocity coupling, collocated and staggered grid arrangements, velocity-stream function approach, MAC algorithm, SIMPLE and PIMPLE algorithms."
+    },
+    {
+      "n": 7,
+      "title": "Turbulence Modelling",
+      "hours": 3,
+      "topics": "Introduction – Types of Turbulence modelling – Reynolds Time Averaging, Boussinesq approach – One equation and Two equation models, Introduction to LES, DES and DNS."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Modeling of simple and Complex geometries",
+      "hours": 2
+    },
+    {
+      "text": "Meshing of simple and complex geometries",
+      "hours": 2
+    },
+    {
+      "text": "Pre-processing : Case setup and analysing for already mesh generated model",
+      "hours": 2
+    },
+    {
+      "text": "Steady state temperature distribution in rectangular plate",
+      "hours": 2
+    },
+    {
+      "text": "Flow in a circular pipe – Laminar and Turbulent",
+      "hours": 2
+    },
+    {
+      "text": "Flow over an air foil – Laminar and Turbulent flow",
+      "hours": 2
+    },
+    {
+      "text": "Diffuser for a hydro-power turbine",
+      "hours": 2
+    },
+    {
+      "text": "Two phase flow in a pipe",
+      "hours": 2
+    },
+    {
+      "text": "Supersonic flow past a wedge in a channel",
+      "hours": 2
+    },
+    {
+      "text": "Exercise Problem (for each student – different exercise) : Pre-processing, solver and post-processing",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Joel H. Ferziger, Milovan Peric, Robert L. Street, Computational Methods for Fluid Dynamics, 2020, 4th Edition, Springer Publisher."
+  ],
+  "references": [
+    "Versteeg H.K, Malalasekara W, An Introduction to Computational Fluid Dynamics – The Finite Volume Method, 2011, 3rd Edition, Pearson.",
+    "John D Anderson, Computational Fluid Dynamics – The Basics with Applications, 1st Edition, McGraw Hill 2012.",
+    "Muralidhar K, Sundararajan T, Computational Fluid Flow and Heat Transfer, 2014, Narosa Publications, New Delhi.",
+    "Chung T.J, 2014, Computational Fluid Dynamics, Cambridge University Press."
+  ],
+  "evaluation": [
+    "CAT, written assignment, Quiz, FAT.",
+    "Viva-voce examination, Lab performance, FAT."
+  ]
+}

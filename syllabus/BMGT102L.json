@@ -1,0 +1,85 @@
+{
+  "code": "BMGT102L",
+  "title": "Human Resource Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the contributions of human resources to organizational effectiveness.",
+    "To apply various concepts of HR to manage the organization effectively.",
+    "To create various HRM concepts to enhance personal and organizational effectiveness."
+  ],
+  "outcomes": [
+    "Appraise and evaluate the basic principles of HRM.",
+    "Develop appropriate HR planning process for effective recruitment and selection.",
+    "Design various skills, procedures, and techniques to retain human resources.",
+    "Evaluate the basic and mandatory labor laws governing human resources.",
+    "Create a safety environment for managing human resources."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "HRM – Overview",
+      "hours": 6,
+      "topics": "Nature and scope of HRM, evolution and development of HRM, HR philosophy, policies, procedures and practices, dynamics of HRM environment, business ethics and CSR, equal employment opportunity, work force diversity, HR audit and evaluation, e-HRM, and strategic HRM."
+    },
+    {
+      "n": 2,
+      "title": "Human Resource Planning Process",
+      "hours": 6,
+      "topics": "Human resource planning and process - forecasting requirements, succession planning, job analysis, job analysis methods, job descriptions, job design, and global talent management."
+    },
+    {
+      "n": 3,
+      "title": "Recruitment and Selection",
+      "hours": 6,
+      "topics": "Recruitment process, methods, databases, job posting and bidding, recruitment sources, technology for recruiting, selection tests, interview planning, screening, selection decision, metrics for evaluating the effectiveness of recruitment, and factors affecting the selection process."
+    },
+    {
+      "n": 4,
+      "title": "Training and Development (T&D)",
+      "hours": 6,
+      "topics": "Training and development process, training needs, training methods, training and development delivery systems, implementing T&D programs, metrics for evaluating T&D effectiveness, and factors influencing T&D process."
+    },
+    {
+      "n": 5,
+      "title": "Performance Management and Appraisal",
+      "hours": 7,
+      "topics": "Performance appraisal process, establishing criteria for performance appraisal, performance appraisal methods and interview, appraisal problems, performance management, career planning and development, employee engagement, executive development, knowledge management, and importance of knowledge sharing culture for organizational effectiveness."
+    },
+    {
+      "n": 6,
+      "title": "Compensation and Benefits",
+      "hours": 6,
+      "topics": "Compensation overview, components of direct financial compensation, contextual influences on direct financial compensation, job evaluation, competitive pay structure, indirect compensation benefits - legal benefits, health care plans, retirement plans, workplace flexibility, and employment law."
+    },
+    {
+      "n": 7,
+      "title": "Employee Relations, Safety, and Health",
+      "hours": 6,
+      "topics": "Need for a safe and healthy environment, employee union and union structure, welfare activities, nature of industrial relations and labor laws, internal employee relations, resolving disputes, concept of collective bargaining, workplace bullying and violence, social networking and employee wellness, physical fitness programs, employee assistance programs, and HR ethical practices."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Topics",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Gary Dessler & Biju Varrkey, Human Resource Management, 2020, 16th Edition, Pearson Education, India",
+    "Neeru Kapoor, Concept Building Approach to Human Resource Management, 2021, 2nd\nEdition, Cengage Learning, India"
+  ],
+  "references": [
+    "Sharon Armstrong & Barbara Mitchell, The Essential HR Handbook, 2019, 10th Edition, Red Wheel/Weiser, USA",
+    "K Aswathappa and Sadhna Dash, Human Resource Management - Text and Cases, 2021, 9th Edition, McGraw-Hill, India"
+  ],
+  "evaluation": [
+    "CAT, Written Assignment, Quiz, and FAT"
+  ]
+}

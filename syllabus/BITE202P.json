@@ -1,0 +1,91 @@
+{
+  "code": "BITE202P",
+  "title": "Digital Logic and Microprocessors Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To acquire the basic knowledge of digital logic components and circuits.",
+    "prepare students to perform the design and analysis of digital electronic circuits.",
+    "To understand the architecture and the 8086 programming for the Intel microprocessors."
+  ],
+  "outcomes": [
+    "Understanding the structure of various number systems and Illustrate simplification of Boolean functions to achieve optimized design of digital logic circuits.",
+    "Demonstrate the design, and analysis of various combinational logic circuits and sequential logic circuits using flip flops and logic gates.",
+    "Deploy the sequential logic design techniques for developing various counters and Registers.",
+    "Demonstrate the knowledge of 8086 Microprocessor architecture to develop assembly language programs by applying various addressing modes, instructions sets, and assembler directives of the 8086 microprocessors.",
+    "Organizing working of different peripherals interfaced with 8086 Microprocessor."
+  ],
+  "experiments": [
+    {
+      "text": "Basic Logic gates verification and Boolean expression resolving.",
+      "hours": 2
+    },
+    {
+      "text": "Design Boolean function using universal gates",
+      "hours": 2
+    },
+    {
+      "text": "Design of combinational circuits: Adders and Subtractors.",
+      "hours": 2
+    },
+    {
+      "text": "Design of Parallel Adder and Magnitude Comparator",
+      "hours": 2
+    },
+    {
+      "text": "Decoder and Encoder, BCD to seven segment encoder and code converters.",
+      "hours": 2
+    },
+    {
+      "text": "De-multiplexers, multiplexer, implementing Boolean function using multiplexers and decoders.",
+      "hours": 2
+    },
+    {
+      "text": "– Verification of Flip flops and conversion of flip flops.",
+      "hours": 2
+    },
+    {
+      "text": "Design of sequential circuits using various Flips-flops and logic gates.",
+      "hours": 2
+    },
+    {
+      "text": "Design of Synchronous counter and its types.",
+      "hours": 2
+    },
+    {
+      "text": "Design of Asynchronous counter and its types.",
+      "hours": 2
+    },
+    {
+      "text": "Design of various Registers.",
+      "hours": 2
+    },
+    {
+      "text": "Programs to demonstrate the application of shift registers.",
+      "hours": 2
+    },
+    {
+      "text": "8086 Assembly language sample programs-|\n• Program to separate odd and even number from a given sequence.\n• Program to convert BCD to decimal number.\n• Program to search the given value in an array.\n• Program to perform 16- bit arithmetic operation using register pair.",
+      "hours": 2
+    },
+    {
+      "text": "8086 Assembly language sample programs-lI|\n• Program to find factorial of a given number.\n• Program to generate the average of n numbers.\n• Find the smallest among three numbers.\n• Program to transfer block of ten 16-bit data to from one location to the other location in the memory.",
+      "hours": 2
+    },
+    {
+      "text": "8086 Assembly language sample programs-ll|\n• Program to get the count of even numbers from the list of n numbers.\n• Program to generate a Fibonacci sequence.\n• Program to sort a given array of elements.\n• Program to perform block transfer.",
+      "hours": 2
+    }
+  ],
+  "evaluation": [
+    "Lab assessments / Lab FAT / Oral examination"
+  ],
+  "scanned": true
+}

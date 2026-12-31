@@ -1,0 +1,87 @@
+{
+  "code": "BHUM220L",
+  "title": "Financial Markets and Institutions",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the structure, operations and different instruments of capital markets",
+    "To explain the role and challenges of financial intermediation",
+    "To acquire knowledge on the regulatory framework of the financial system"
+  ],
+  "outcomes": [
+    "Explain the regulator’s role in a country’s Financial System.",
+    "Articulate the structure of Indian capital market operations.",
+    "Appreciate the operation of the capital market.",
+    "Comprehend the Money market operations.",
+    "Assimilate the role of depositories and stock broking services.",
+    "Explain various financial services offered by financial institutions."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "An Overview of Financial Environment",
+      "hours": 7,
+      "topics": "The nature and role of financial system- Financial structure – Different financial functions - Role of financial Markets and Institutions - Recent developments. Indian financial system – History and developments. Globalization and financial sector changes. Reforms in the financial system."
+    },
+    {
+      "n": 2,
+      "title": "Financial Institutions",
+      "hours": 6,
+      "topics": "Overview of Financial Institutions - Regulatory and non - regulatory institutions - Banking and nonbanking institutions – Role and functions."
+    },
+    {
+      "n": 3,
+      "title": "Regulatory Framework",
+      "hours": 6,
+      "topics": "Financial system regulators: Reserve Bank of India (RBI) – Securities and Exchange Board of India (SEBI) – Pension Fund Regulatory and Development Authority (PFRDA) - Insurance Regulatory and Development Authority (IRDA). Role and functions – Acts and regulations."
+    },
+    {
+      "n": 4,
+      "title": "Primary Market",
+      "hours": 5,
+      "topics": "New issues - Primary market operation - Intermediaries – lead managers - underwriting- bankers to Issue - listing mechanism – listing regulations. Registrar and share transfer agents."
+    },
+    {
+      "n": 5,
+      "title": "Secondary Market",
+      "hours": 7,
+      "topics": "Stock exchanges - intermediaries and stock broking services – custodial services – depository System - clearing and settlement systems. Role of technology in financial markets operations."
+    },
+    {
+      "n": 6,
+      "title": "Money Market",
+      "hours": 5,
+      "topics": "Instruments - Intermediaries – importance and applications."
+    },
+    {
+      "n": 7,
+      "title": "Financial Services",
+      "hours": 7,
+      "topics": "Fee based Financial services: Merchant banking - Mergers and Acquisitions – Credit Syndication - Credit Rating. Fund based Financial services: Leasing – Hire Purchasing- Mutual Funds - Bills Discounting – Factoring and Forfaiting –Housing finance – Venture Capital – Insurance."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Bharti V. Pathak (2018), Indian Financial System, Pearson India, 5th Edition. Anthony Saunders, Marcia Millon Cornett and Anshul Jain (2021), Financial",
+    "Markets and Institutions, McGraw Hill, 7th Edition."
+  ],
+  "references": [
+    "L.M.Bhole and Jitendra Mahakud (2017), Financial Institutions and Markets.",
+    "Structure, Growth and Innovations, McGraw Hill Education, 6th Edition. Mishkin, Frederic S, Stanley G Eakins, Tulsi Jayakumar and R.K.Pattnaik",
+    "(2017), Financial Markets and Institutions, Pearson Education, 8th Edition."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT."
+  ]
+}

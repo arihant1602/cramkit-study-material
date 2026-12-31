@@ -1,0 +1,69 @@
+{
+  "code": "BCSE207P",
+  "title": "Programming for Data Science Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To provide necessary knowledge on data manipulation and to perform analysis on the practical problems using statistical and machine learning approach.",
+    "To generate report and visualize the results in graphical form using programming tools.",
+    "To learn and implement R programs for data science."
+  ],
+  "outcomes": [
+    "Program and use R language to solve problems.",
+    "Design a suitable form for analysis from real-time data.",
+    "Formulate insights from the data through statistical inferences.",
+    "Evaluate and visualize the results, analyze the performance of the models."
+  ],
+  "experiments": [
+    {
+      "text": "Functions in R",
+      "hours": 4
+    },
+    {
+      "text": "Vectors and Lists",
+      "hours": 2
+    },
+    {
+      "text": "Data Frames",
+      "hours": 4
+    },
+    {
+      "text": "Handling Missing Data",
+      "hours": 4
+    },
+    {
+      "text": "Manipulating Data with dplyr and tidyr",
+      "hours": 2
+    },
+    {
+      "text": "Processing JSON Data",
+      "hours": 2
+    },
+    {
+      "text": "APIs",
+      "hours": 3
+    },
+    {
+      "text": "Data Visualization",
+      "hours": 3
+    },
+    {
+      "text": "Interactive Visualization in R",
+      "hours": 3
+    },
+    {
+      "text": "Case Study",
+      "hours": 3
+    }
+  ],
+  "evaluation": [
+    "Continuous assessment / FAT / Oral examination and others"
+  ]
+}

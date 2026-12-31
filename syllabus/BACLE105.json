@@ -1,0 +1,74 @@
+{
+  "code": "BACLE105",
+  "title": "Disaster Mitigation and Management",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide adequate knowledge to know about disasters and its impacts, preparedness, response, and recovery to face disaster among government bodies, institutions, NGO’s, etc.",
+    "To obtain the knowledge different disaster and proactive mitigation and preparedness strategies to reduce the impact of disasters.",
+    "To provide adequate knowledge about applications of different technological tools in disaster monitoring and information dissemination."
+  ],
+  "outcomes": [
+    "Describe the safety precautions and measures to handle the disasters.",
+    "Describe different disasters and the corresponding mitigation methods.",
+    "Examine how quickly to response and prepare response for different disasters.",
+    "Describe how different technological tools are used in disaster. monitoring and early warning",
+    "Discuss various aspects of community involvement in disaster management."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Disaster Management",
+      "hours": 9,
+      "topics": "Definition of disaster; Types of disaster; Overview on Disaster Management (DM); Global scenario; Hyogo Framework for Action (HFA), Sendai framework for disaster risk reduction; Disaster management system; Important community needs; Hazard, vulnerability and risk– History of disaster Management in India; Disaster Management Act; Disaster management structure in India: Nodal agencies for disaster management in India."
+    },
+    {
+      "n": 2,
+      "title": "Natural Disasters",
+      "hours": 9,
+      "topics": "Natural disasters: Earthquakes and tsunamis, landslides, cyclones, floods, droughts, thunders and lightnings, heat waves; Causes, types, assessment, mitigation and preparedness and safety measures."
+    },
+    {
+      "n": 3,
+      "title": "Human-induced Disasters",
+      "hours": 8,
+      "topics": "Man-made disasters: Chemical and industrial disasters, nuclear disasters, biological disasters and epidemics, fire accidents; Causes and prevention; Offsite and onsite emergency management plans; Road accidents (Causes and Do’s and Don’ts)."
+    },
+    {
+      "n": 4,
+      "title": "Applications of Technological Tools for DM",
+      "hours": 9,
+      "topics": "Modelling, risk analysis and loss estimation; Natural disaster risk reduction strategies; Prevention and mitigation; Applications of space technology: Satellite communications, GPS, GIS and Remote sensing and Information / Communication Technologies (ICT) in Early warning systems; Disaster Monitoring and Support Centre: Information dissemination; Application of AI in Disaster Management; Mobile communications: social media etc.; Case studies."
+    },
+    {
+      "n": 5,
+      "title": "Community Based Disaster Management",
+      "hours": 8,
+      "topics": "Emergency health care: First Aid; Psychological effects after disasters: Socio psycho care, Managing stress, Education and training; Search and Rescue; Disaster mock drill; Establishment of capacity building among various stake holders: Government, Educational institutions, Civil Society; Traditional and indigenous knowledge in Disaster Management."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Lectures by industrial experts."
+    }
+  ],
+  "textbooks": [
+    "McEntire, D. A., \"Disaster Response and Recovery: Strategies and Tactics for Resilience\", John Wiley & Sons Inc, 3rd Edition, 2021",
+    "Srivastava A. K., \"Text book of Disaster Management\", Scientific Publishers (India), 1st Edition, 2021"
+  ],
+  "references": [
+    "Ranke, U., \"Natural Disaster Risk Management-Geosciences and Social Responsibility\", Springer International Publishing, 1 st Edition, 2016",
+    "Janki A., \"Disaster Studies: Exploring Intersectionalities in Disaster Discourse\", Springer Nature , 1st Edition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentaion"
+  ]
+}

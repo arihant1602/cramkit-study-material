@@ -1,0 +1,70 @@
+{
+  "code": "BAHUM103",
+  "title": "Ethics and Values",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To comprehend the fundamental principles of ethics and values and their application in personal and professional life.",
+    "To cultivate ethical awareness, sound judgments, ethical decision-making, and community values.",
+    "To understand the need and importance of physical health, mental health, and social health."
+  ],
+  "outcomes": [
+    "Apply ethical principles and values in personal and professional life.",
+    "Understand the social issues like human rights violations, corruption, and cybercrimes with ethical strategies.",
+    "Develop skills to make informed decisions about healthy lifestyles, digital wellbeing, and responsible technology use."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Ethics, Morals and Values",
+      "hours": 5,
+      "topics": "Meaning and nature. Gandhian values: truth and non-violence, Conflict of values, Comparative analysis of past and present leaders, Society’s interests versus self-interests and ethical dilemmas, Personal and social responsibility: helping the needy, charity, and serving the society."
+    },
+    {
+      "n": 2,
+      "title": "Human Rights and Social Issues",
+      "hours": 4,
+      "topics": "Constitutional rights and duties, human rights violations, Harassment: types and prevention, POSH, Violence: domestic violence, sexual assault, terrorism."
+    },
+    {
+      "n": 3,
+      "title": "Personal, Professional, and Business Ethics",
+      "hours": 9,
+      "topics": "Corruption: ethical values, causes, impact, laws, prevention, Caste-based discrimination, Gender inequality and discrimination at work place, Electoral malpractices, White collar crimes, Tax evasions, Unfair trade practices. Dishonesty – Stealing – Malpractices in Examinations –Plagiarism, Digital ethics and online behavior, Privacy concerns and data protection. Artificial intelligence and ethics. Business Ethics: Ethical leadership, Environmental responsibility, Corporate social responsibility. Environmental, Social, and Governance (ESG), SDGs and Sustainability"
+    },
+    {
+      "n": 4,
+      "title": "Health and Substance Abuse",
+      "hours": 8,
+      "topics": "Mental Health: Understanding mental health and wellbeing, Stress, Depression and Suicide: Causes, prevention and remedial measures. Practice of Yoga and Meditation. Sexual health: Impact of pre-marital pregnancy and Sexually Transmitted Diseases. Peer pressure, Alcoholism: causes, impact, ethical issues, laws, prevention. Smoking: Ill effects of smoking, prevention, Abuse of different types of legal and illegal drugs: causes, impact, laws and prevention"
+    },
+    {
+      "n": 5,
+      "title": "Digital Wellbeing and Ethics",
+      "hours": 4,
+      "topics": "Hacking, Piracy and other cybercrimes, Information Technology Act, 2000 (IT Act), Impact of technology abuse, Behavioural Addiction: mobile phone usage, video games, and social networking websites, Social and academic impact of AI."
+    }
+  ],
+  "textbooks": [
+    "Hariharan, N.P. , \"A Guide to Personal Behaviour Ethics & Values\", Anuradha Publications, 1st Edition, 2014"
+  ],
+  "references": [
+    "Dhaliwal, K.K , \"Gandhian Philosophy of Ethics: A Study of Relationship between his Presupposition and Precepts\", Writers Choice, 1st Edition, 2016",
+    "Vittal, N. , \"“Ending Corruption? - How to Clean up India?”\", Penguin Publishers, 1st Edition, 2012",
+    "Pagliaro, L.A. and Pagliaro, A.M , \"“Handbook of Child and Adolescent Drug and Substance Abuse: Pharmacological , Developmental and Clinical Considerations”\", Wiley Publishers, 1st Edition, 2012",
+    "Pandey, P. K , \"“Sexual Harassment and Law in India”\", Lambert Publishers, 1st Edition, 2012",
+    "Brick, J , \"Handbook of the Medical Consequences of Alcohol and Drug\", Taylor & Francis, 1st Edition, 2012",
+    "Nelson, J. S & Stout, L. A. , \"Business Ethics: What Everyone Needs to Know\", Oxford University Press, 1st Edition, 2022",
+    "Christopher Burr and Luciano Floridi, \"Ethics of Digital Well-Being: A Multidisciplinary Approach\", Springer International Publishing AG, 1st Edition, 2021"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentaion"
+  ]
+}

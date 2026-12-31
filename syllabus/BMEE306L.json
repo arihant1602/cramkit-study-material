@@ -1,0 +1,90 @@
+{
+  "code": "BMEE306L",
+  "title": "Computer Aided Design and Finite Element Analysis",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "prerequisite": "BMEE202L, BMEE202P",
+  "objectives": [
+    "To impart knowledge on the design of engineering products and processes at continuum scale.",
+    "To give insight to convert the physical problem into an engineering problem through geometrical and numerical modelling capabilities.",
+    "To familiarize the application of finite element methods on structural, thermal and dynamic problems.",
+    "To develop the knowledge and skills needed to evaluate design solutions."
+  ],
+  "outcomes": [
+    "Develop concept model into CAD model using geometric modelling techniques.",
+    "Apply suitable product data exchange techniques to convert geometric model into numerical model.",
+    "Generate mathematical representation of curves, surfaces and solids using interpolation and approximation concepts.",
+    "Formulate 1D and 2D finite element equations at element and assembly level for static structural, thermal and dynamic applications.",
+    "Apply finite element formulations using linear and quadratic shape functions to compute desired results.",
+    "Solve complex engineering problem using the first principles and commercial CAD/FEM tools."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to CAD",
+      "hours": 4,
+      "topics": "Raster-scan graphics-Coordinate systems-Database structures for graphic modelling-Engineering Data Management system- Transformation of geometry-3D Transformations-Clipping-Hidden line/surface removal-Colour-Shading"
+    },
+    {
+      "n": 2,
+      "title": "Geometric modelling – Analytical and Synthetic curves",
+      "hours": 4,
+      "topics": "Requirements of geometric modelling-Wireframe modelling-analytical curves-Cubic spline-Bezier spline-B-spline-NURBS- Solving analytical and synthetic curve problems"
+    },
+    {
+      "n": 3,
+      "title": "Geometric modelling – Surface and solid modelling-CAD Standards",
+      "hours": 5,
+      "topics": "Surface representation-Analytical and Synthetic surfaces-Solid representation methods-constrained based modelling-parametric modelling- Standardisation in graphics-Exchange of modelling data-software modules-software development-Efficient use of CAD software"
+    },
+    {
+      "n": 4,
+      "title": "Introduction to approximation methods",
+      "hours": 4,
+      "topics": "Introduction to Finite Element Method - Direct formulation - Minimum total potential energy formulation - Variational approach - Weighted Residual formulation – Weak Formulation"
+    },
+    {
+      "n": 5,
+      "title": "Interpolation Functions",
+      "hours": 8,
+      "topics": "Polynomial form of interpolation functions - Simplex, Complex, Multiplex elements, Selection of order of interpolation functions, Convergence requirements, Global local and natural coordinates system. Derivation of shape function equation for various elements: One dimensional element (linear, quadratic and cubic), Two dimensional elements – linear, bilinear and quadratic - Beam element."
+    },
+    {
+      "n": 6,
+      "title": "Analysis of One Dimensional and Two-dimensional problems",
+      "hours": 14,
+      "topics": "Generic form of 1D finite element equations –Bar, Truss, Beam -1D thermal – Isoparametric elements-Numerical Integration-Problem solving\nGeneric form of 2D finite element equations - Triangular element - Rectangular elements- - Applications in solid mechanics (plane stress, plane strain and axisymmetric) and heat transfer"
+    },
+    {
+      "n": 7,
+      "title": "Dynamic Problems",
+      "hours": 4,
+      "topics": "Dynamic analysis using finite element method -Eigen value and Eigen vectors- 1D Bar and Beam-vibration problems –Problem solving"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Ibrahim Zeid, “Mastering CAD/CAM”, 2013, McGraw Hill Education (India) P Ltd., SIE. th",
+    "Rao S. S., Finite Element Method in Engineering, 2010, 5 edition, Butterworth-Heinemann."
+  ],
+  "references": [
+    "Saeed Moaveni, Finite Element Analysis, Theory and Application with ANSYS, 2021, Pearson Fifth Edition.",
+    "Tirupathi R. Chandrupatla and Ashok D. Belugundu, Introduction to Finite Elements in Engineering, 2011, 4th Edition, Prentice Hall.",
+    "Seshu. P, Finite Element Analysis, 2013, Prentice Hall of India.",
+    "J.N.Reddy, Introduction to Finite Element Method, 2019, McGraw -Hill International Edition."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT"
+  ]
+}

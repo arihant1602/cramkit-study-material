@@ -1,0 +1,86 @@
+{
+  "code": "BHUM212L",
+  "title": "Mathematics for Economic Analysis",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To provide basic mathematical tools and techniques to solve the problems that arise from Economics",
+    "To develop skills in Mathematical Modelling",
+    "To demonstrate the use of Mathematics in understanding theoretical Economics"
+  ],
+  "outcomes": [
+    "Demonstrate the use of tools of differentiation in solving the economic problems.",
+    "Apply mathematical techniques to economic theory.",
+    "Describe economic problems in mathematical terms.",
+    "Implement methods from calculus to find the optimal location and value (maximum/minimum) of a mathematical function.",
+    "Explain the constrained optimization techniques in economic models and apply them to economic problems.",
+    "Apply the optimization techniques to economic problems."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Economic Models and Functions",
+      "hours": 6,
+      "topics": "Equations and Identities, The Real Number System, The Concept of Sets, Functions – Types. Graphs of Functions, Types of Functions; Linear, Quadratic, Polynomial, Power, Exponential and Logarithmic functions – Limits and continuity. Economic Applications - Demand, Cost and Revenue functions."
+    },
+    {
+      "n": 2,
+      "title": "Unconstrained Optimization",
+      "hours": 5,
+      "topics": "Slopes of Curves, Simple Rules of Differentiation, Second and Higher order derivatives, Maxima and Minima, Convex and Concave functions. Economic Applications – Marginal Revenue, Marginal Propensity to Consume."
+    },
+    {
+      "n": 3,
+      "title": "Derivatives and Optimization",
+      "hours": 5,
+      "topics": "The Chain Rule, Partial Elasticities, Homogeneous and Homothetic functions and Systems of Equations. Economic Applications – Macroeconomic Models."
+    },
+    {
+      "n": 4,
+      "title": "Multi Variable Optimization",
+      "hours": 7,
+      "topics": "Functions of Several Variables, Geometric representation of functions of several variables, Partial derivatives, Higher order partial derivatives. Economic Applications - Marginal Product of Labour and Capital."
+    },
+    {
+      "n": 5,
+      "title": "Constrained Optimization",
+      "hours": 6,
+      "topics": "The Lagrange Multiplier method, Economic Interpretations of Lagrange Multipliers, Linear Programming Problems - Kuhn-Tucker Method, Kuhn- Tucker Sufficiency Theorem, Arrow - Enthoven Sufficiency Theorem. Economic Applications – Utility Maximization with Constraints."
+    },
+    {
+      "n": 6,
+      "title": "Integration, Differential and Difference Equations",
+      "hours": 6,
+      "topics": "Definite and Indefinite Integrals and Economic Applications, First order and Second order Difference equations, First order and second order differential equations. Economic Applications- Income Distribution."
+    },
+    {
+      "n": 7,
+      "title": "Matrix and Vector Algebra",
+      "hours": 8,
+      "topics": "Systems of Linear Equations – Matrices and Matrix Operations – Matrix Multiplication – The Transpose – Vectors – Determinants and Inverse of a Matrix – The Leontief Model. Linear Programming – Graphical Approach – The Duality Theorem – Matrix Formulation."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Knut Sydsaeter, Peter Hammond, Arne Strom and Andres Carvajal (2021), Essential Mathematics for Economic Analysis. Pearson, Sixth Edition."
+  ],
+  "references": [
+    "Chiang, Alpha C and Kevin Wainwright (2017), Fundamental Methods of Mathematical Economics. McGraw Hill Education, 4th Edition.",
+    "Simon C P and Lawrence Blume (2018), Mathematics for Economists, Viva Norton Student Edition.",
+    "Dowling, Edward T (2011), Shaum’s Outline Series on Introduction to Mathematical Economics. McGraw Hill, 3rd Edition."
+  ],
+  "evaluation": [
+    "CAT, Quiz, Assignment and FAT"
+  ]
+}

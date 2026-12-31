@@ -1,0 +1,72 @@
+{
+  "code": "BACSE108",
+  "title": "Mathematical Foundations of Quantum Technologies",
+  "credits": 3,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45
+  },
+  "objectives": [
+    "To understand the fundamental quantum properties, concepts, and principles.",
+    "To develop the mathematical foundations of quantum phenomena, including Schrödingerization of linear PDEs.",
+    "To distinguish between Fast Fourier Transform (FFT) and Quantum Fourier Transform (QFT)."
+  ],
+  "outcomes": [
+    "Understand various quantum phenomena, principles and properties.",
+    "Apply mathematical techniques for quantum algorithms.",
+    "Design quantum gate and circuit operations using matrices.",
+    "Apply Schrödingerization of a Linear PDE."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Linear Algebra",
+      "hours": 11,
+      "topics": "Vector Space - Basis Vectors and Linear Combinations - Orthogonality and Orthonormality - Inner Product and Hilbert Spaces - Matrices - Hermitian and Unitary Matrices - Eigen Value and Eigen Vector Properties of Hermitian and Unitary Matrices Tensors - Tensor Product of Vector Spaces - Dirac Notation - Density Operators - Probabilities and Measurements - Measurements In Bases."
+    },
+    {
+      "n": 2,
+      "title": "Quantum Properties",
+      "hours": 9,
+      "topics": "Introduction To Quantum Computing - Motivation - Difference Between Classical and Quantum Computing Reversible Computing - Quantum Properties - Wave Particle - Duality - Superposition - Entanglement - Coherence - Measurement - Classical Probability Vs Quantum Probability - Probability Amplitudes - Born Rule - Normalization - Linear Algebra in Quantum Technologies."
+    },
+    {
+      "n": 3,
+      "title": "Qubits and Quantum Gates",
+      "hours": 8,
+      "topics": "Qubits - Bra- Ket Notation - Multi-qubits States - Bloch Sphere Representation - Superposition of Qubits - Quantum Entanglement - Operations on Qubits Quantum Gates: NOT - Hadamard, T, CNOT, Toffoli, Z -Quantum Measuring and Transforming using Gates - Design of Quantum Circuits."
+    },
+    {
+      "n": 4,
+      "title": "Schrodingerization of a Linear PDE",
+      "hours": 8,
+      "topics": "First and Second Order PDE - Time Dependent Schrödinger Equation - Time Independent Schrödinger Equation - Schrödingerization of a Linear PDE - Discretization and Hamiltonianization - Block-Encoding and Quantum Simulation."
+    },
+    {
+      "n": 5,
+      "title": "Number Theory and Fourier Transforms",
+      "hours": 7,
+      "topics": "Prime Factorization - Modular Arithmetic - Discrete Logarithms - Lattice Based Problems - Fourier Transform - Fast Fourier Transform - Quantum Fourier Transform - Phase Kick -back Quantum Phase Estimation - Quantum Walks."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Martin Laforest, \"The Mathematics of Quantum Computing\", University of Waterloo, 1st Edition, 2015",
+    "Mikio Nakahara and Tetsuo Ohmi, \"Quantum Computing\", CRC Press, 1st Edition, 2008",
+    "Anirban Pathak, \"Elements of Quantum Computation and Quantum Communication\", CRC Press, 1st Edition, 2013"
+  ],
+  "references": [
+    "Ronald de Wolf, \"Quantum Computing: Lecture Notes\", University of Amsterdam, 1st Edition, 2023"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

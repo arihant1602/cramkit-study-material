@@ -1,0 +1,71 @@
+{
+  "code": "BAHST304",
+  "title": "Biosensors, Wearable Devices, and Internet of Medical Things",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "Introduce the principles of biosensors, biological recognition elements, and transduction mechanisms for biomedical applications.",
+    "Explain the design, fabrication, and characterization of wearable health monitoring devices and sensors for continuous physiological measuremen",
+    "Familiarize students with Internet of Medical Things (IoMT) architectures, communication protocols, edge computing, and cloud platforms for healthcare data management. Explore machine learning and artificial intelligence techniques for processing wearable sensor data and clinical decision support. Enable students to analyze and design integrated biosensor- IoMT systems addressing real-worl"
+  ],
+  "outcomes": [
+    "Explain the working principles of electrochemical, optical, piezoelectric, and thermal biosensors and their biomedical applications.",
+    "Design and analyze wearable sensors for monitoring vital signs including heart rate, blood pressure, respiratory rate, temperature, and biochemical parameters",
+    "Describe IoMT system architectures including device layer, edge/gateway layer, cloud platform, and application layer with appropriate communication protocols",
+    "Apply signal processing and machine learning techniques to extract clinically relevant information from wearable sensor data streams",
+    "Evaluate regulatory, security, privacy, and ethical considerations in deploying biosensor-based wearable and IoMT solutions in healthcare settings."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Fundamentals of Biosensors and Biological Recognition",
+      "hours": 8
+    },
+    {
+      "n": 2,
+      "title": "Biosensor Transduction Mechanisms and Technologies",
+      "hours": 9
+    },
+    {
+      "n": 3,
+      "title": "Wearable Devices and Continuous Health Monitoring",
+      "hours": 9
+    },
+    {
+      "n": 4,
+      "title": "Internet of Medical Things Architecture and Implementation",
+      "hours": 8
+    },
+    {
+      "n": 5,
+      "title": "Data Analytics and Intelligent Healthcare Systems",
+      "hours": 9
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "sections": [
+    {
+      "title": "Topics (VIT printed these out of order)",
+      "text": "Introduction and components of biosensors; Biological recognition elements (enzymes, antibodies, nucleic acids, cells); Principles of molecular recognition (specificity and affinity);\nImmobilization techniques for biomolecules; Performance characteristics (sensitivity, selectivity, LOD, stability); Biosensor generations (first to fourth); Signal processing in biosensors; Applications of biosensors in clinical diagnostics\nElectrochemical biosensors (amperometric, potentiometric, conductometric, impedimetric);\nVoltammetry and amperometric measurement basics; Optical biosensors (fluorescence, chemiluminescence, SPR); Piezoelectric biosensors (QCM and SAW); Thermal biosensors;\nNanomaterial-enhanced biosensors (gold nanoparticles, CNTs, graphene); FET and ISFET-based biosensors; Lab-on-a-chip and point-of-care integration; Emerging miniaturized biosensor platforms\nChallenges in wearable sensing (motion artifacts, calibration); Data security in wearable systems\nIntroduction to wearable and implantable health devices; Physiological sensing technologies\n(PPG, GSR, bioimpedance, IMU); Continuous monitoring of vital signs; Wearable biochemical sensors (sweat-based monitoring); Flexible and epidermal electronics; Design considerations\n(biocompatibility, power, miniaturization); Signal acquisition and wireless transmission; platforms for IoMT (AWS IoT, Azure IoT, Google Cloud Healthcare API); Interoperability standards (HL7, FHIR, DICOM, IEEE 11073); EHR connectivity and system integration\nWireless Body Area Networks (WBAN); Edge and fog computing in healthcare; Cloud Introduction to IoT and Internet of Medical Things; IoMT architecture layers (device, network, cloud, application); Communication protocols (BLE, Zigbee, Wi-Fi, LoRa, MQTT, CoAP);"
+    }
+  ],
+  "textbooks": [
+    "Patel S, \"Wearable Technology in Medicine and Health Care.\", Elsevier, 1st Edition, 2018",
+    "Darwish, A., & Hassanien, A. E. , \"Wearable and Implantable Medical Devices. \", Academic Press, 1st\nEdition, 2020"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Final Assessment Test, Course Based Design Project"
+  ]
+}

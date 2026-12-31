@@ -1,0 +1,74 @@
+{
+  "code": "BAITE305",
+  "title": "Network and Information Security",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To acquire an understanding of the foundational principles and concepts of Network and Information Security",
+    "To develop skills to design, implement and evaluate secure network protocols and mechanisms",
+    "To examine the application of network and internet security principles and concepts"
+  ],
+  "outcomes": [
+    "Assess the strengths and weaknesses of classical and symmetric algorithms",
+    "Analyse the effectiveness of Asymmetric ciphers and integrity algorithms",
+    "Describe the foundational concepts of mutual trust - including key distribution and user authentication",
+    "Analyse the security features and vulnerabilities of application, transport and IP secure protocols",
+    "Assess and recommend intrusion detection and wireless security solutions based on organizational needs and threat landscapes"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Classical and Symmetric Ciphers",
+      "hours": 9,
+      "topics": "Security Objectives – The Challenges of Information Security – The OSI Security Architecture - Security Attacks – Security Services – Security Mechanisms – Cryptography – Network Security – Classical Encryption Techniques – Block Ciphers and DES – AES."
+    },
+    {
+      "n": 2,
+      "title": "Asymmetric Ciphers and Data Integrity Algorithms",
+      "hours": 9,
+      "topics": "Public-Key Cryptography and RSA – Diffie–Hellman Key Exchange – Elgamal and Elliptic-curve cryptography –Applications of Cryptographic Hash Functions – Requirements and Security – Secure Hash Algorithm (SHA) – SHA- 512 – Message Authentication Codes – Requirements – Functions - Security - HMAC - Digital Signatures."
+    },
+    {
+      "n": 3,
+      "title": "Mutual Trust",
+      "hours": 9,
+      "topics": "Symmetric Key Distribution Using Symmetric Encryption and Asymmetric Encryption - Distribution of Public Keys - X.509 Certificates - Public-Key Infrastructure - Remote User-Authentication Principles - Kerberos - Federated Identity Management."
+    },
+    {
+      "n": 4,
+      "title": "Application, Transport and IP Security",
+      "hours": 8,
+      "topics": "Electronic Mail Security - Web Security Considerations - Transport Layer Security - HTTPS - SSH - IP Security - Overview - Policy - ESP - Internet Key Exchange."
+    },
+    {
+      "n": 5,
+      "title": "IDS and Wireless Security",
+      "hours": 8,
+      "topics": "Network Endpoint Security - Intrusion Detection Systems - Distributed Denial of Service Attacks - Wireless Security - Mobile Device Security - IEEE 802.11i Wireless LAN Security – Impact of AI in Security and Privacy."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2,
+      "topics": "Contemporary Issues"
+    }
+  ],
+  "textbooks": [
+    "William Stallings, \"Cryptography and Network Security- Principles and Practice\", Pearson Publishers, 8th Edition, 2023"
+  ],
+  "references": [
+    "Atul Kahate, \"Cryptography and Network Security\", Mc-Graw Hill Publishers, 4th Edition, 2019",
+    "Behrouz A. Forouzan, \"Cryptography and Network Security\", McGraw Hill International Edition, 3rd Edition, 2015"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test"
+  ]
+}

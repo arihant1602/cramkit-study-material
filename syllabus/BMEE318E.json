@@ -1,0 +1,136 @@
+{
+  "code": "BMEE318E",
+  "title": "Fluid Power Systems",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 45,
+    "lab": 30
+  },
+  "prerequisite": "BMEE204L, BMEE204P",
+  "objectives": [
+    "To introduce fundamental principles of fluids for power transmission.",
+    "To impart constructs to design fluid power circuits for widespread industrial applications.",
+    "To realize the maintenance and troubleshooting procedures for fluid power systems."
+  ],
+  "outcomes": [
+    "Demonstrate the fundamental concepts governing fluid power.",
+    "Analyse the functions of hydraulic and pneumatic components.",
+    "Design fluid power circuits for industrial applications.",
+    "Develop electro-hydraulic and electro–pneumatic systems for an industrial application.",
+    "Examine the maintenance and identify faults in fluid power systems.",
+    "Demonstrate fluid power circuits and analyse the experimental data."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Basics of fluid power system and fluid characteristics",
+      "hours": 5,
+      "topics": "Introduction to fluid power systems - structure, advantages, limitations, and applications. Properties of fluids, governing laws. Gas laws - Vacuum. Distribution of fluid power and energy losses. ISO symbols for fluid power system."
+    },
+    {
+      "n": 2,
+      "title": "Hydraulic and Pneumatic Power Sources",
+      "hours": 6,
+      "topics": "Hydraulic pumps - classification, characteristics, and pump selection. Flow, pressure, drive torque and power - hydraulic power Pack - pump efficiency. Air compressors - types and performance - sizing. Vacuum pumps. Pneumatic conditioners: filters, regulators, lubricators, mufflers, and air dryers. Selection of prime movers for fluid power systems."
+    },
+    {
+      "n": 3,
+      "title": "Fluid power actuators and control valves",
+      "hours": 6,
+      "topics": "Fluid power actuators: cylinders and motors - selection and characteristics. Control valves: pressure, flow, and direction control - electronic control components - valve configurations - selection criteria."
+    },
+    {
+      "n": 4,
+      "title": "Basic fluid power circuits",
+      "hours": 7,
+      "topics": "Hydraulic circuits: control of single acting and double acting cylinder, regenerative, synchronizing, sequencing, and pressure intensifier circuits. Pneumatic circuits: meter-in, meter-out and bleed-off circuits, fail-safe, and counter-balance circuits."
+    },
+    {
+      "n": 5,
+      "title": "Design of fluid power circuits",
+      "hours": 7,
+      "topics": "Design of hydraulic and pneumatic circuits: Cascade and sequential logic circuit - Compound circuit – Step counter circuit. Telescopic cylinder - Accumulator circuits."
+    },
+    {
+      "n": 6,
+      "title": "Electro-hydraulic and electro-pneumatic systems",
+      "hours": 6,
+      "topics": "Electrical control of pneumatic and hydraulic circuits: relays, timers, counters, programmable logic controller, and servo systems - Applications."
+    },
+    {
+      "n": 7,
+      "title": "Maintenance of fluid power systems",
+      "hours": 6,
+      "topics": "Installation and maintenance of hydraulic and pneumatic systems - pressure compensation - temperature effects - fault finding - safety procedures."
+    },
+    {
+      "n": 8,
+      "title": "Contemporary issues",
+      "hours": 2
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Study of hydraulic/pneumatic components and standard symbols"
+    },
+    {
+      "text": "Development of single cylinder hydraulic circuit with simulation software"
+    },
+    {
+      "text": "Development of single multi-cylinder hydraulic circuits with simulation software"
+    },
+    {
+      "text": "Development of electro-hydraulic circuits with simulation software"
+    },
+    {
+      "text": "Development of single cylinder pneumatic circuits with simulation software"
+    },
+    {
+      "text": "Development of multi-cylinder pneumatic circuits with simulation software"
+    },
+    {
+      "text": "Development of electro-pneumatic circuits with simulation software"
+    },
+    {
+      "text": "Development of PLC controlled fluid power circuits with simulation software"
+    },
+    {
+      "text": "Design hydraulic circuits with single acting cylinder"
+    },
+    {
+      "text": "Design hydraulic circuits with double acting cylinder"
+    },
+    {
+      "text": "Design hydraulic circuits with hydraulic rotary actuator"
+    },
+    {
+      "text": "Design of pneumatic circuits with multi cylinders"
+    },
+    {
+      "text": "Design of multi-cylinders sequencing with pilot control valves"
+    },
+    {
+      "text": "Design and control of multi-cylinders sequencing with PLC processor"
+    },
+    {
+      "text": "Design fluid power circuits for an industrial application"
+    }
+  ],
+  "textbooks": [
+    "John S. Cundiff, Michael F. Kocher, Fluid Power Circuits and Controls: Fundamentals and Applications, 2019, Second Edition. CRC Press.",
+    "Lab manual prepared by the Faculty member"
+  ],
+  "references": [
+    "Daines, J. R., Daines, M. J, Fluid Power: Hydraulics and Pneumatics, 2019, United States: Goodheart-Willcox Company, Incorporated.",
+    "Anthony Esposito, Fluid Power with Applications, India: Dorling Kindersley, 2014."
+  ],
+  "evaluation": [
+    "CAT, Written assignment, Quiz, FAT",
+    "Continuous assessment, FAT, Oral examination"
+  ]
+}

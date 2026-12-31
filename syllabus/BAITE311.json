@@ -1,0 +1,75 @@
+{
+  "code": "BAITE311",
+  "title": "Introduction to Finance",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To introduce core financial management principles",
+    "To develop analytical skills in investment and financing decisions",
+    "To provide insights into corporate finance strategies"
+  ],
+  "outcomes": [
+    "Explain fundamental concepts of finance, financial management, and time value of money",
+    "Analyze financial statements, valuation techniques and fund flow",
+    "Apply capital budgeting techniques for investment evaluation",
+    "Evaluate capital structure, financing options, and working capital policies",
+    "Understand AI application, tools and opinion dynamics in finance",
+    "NA"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Foundations of Finance",
+      "hours": 8,
+      "topics": "Financial Management Overview - Finance Function - Finance and Related Disciplines - Scope of Financial Management - Objectives of Financial Management - Agency Problem - Organisation of Finance Function - Emerging Role of Finance Managers - Time Value of Money - Rationale of Time Value of Money - Compounding Technique - Present Value or Discounting Technique - Practical Applications - Compounding Techniques - Present Value Techniques."
+    },
+    {
+      "n": 2,
+      "title": "Financial Statement Valuation and Fund Flow",
+      "hours": 9,
+      "topics": "Valuation of Bonds and Shares - Basic Valuation Model - Valuation of Bonds/Debentures - Valuation of Preference Shares - Valuation of Ordinary Shares - Other Approaches to Valuation of Shares - Relationship Among Financial Decisions - Return - Risk and Share Values - Statement of Cash Flows - Sources and Uses of Cash - Usefulness of Statement of Cash Flows - Preparation of Statement of Cash Flows - AS-7 - Statement of Cash Flows - Ratio Analysis - Liquidity Ratios - Leverage/Capital Structure Ratios, Profitability Ratios - Activity/Efficiency Ratios - Integrated Analysis of Ratios."
+    },
+    {
+      "n": 3,
+      "title": "Capital Budgeting",
+      "hours": 9,
+      "topics": "Principles and Techniques - Nature to Capital Budgeting - Data Requirement- Identifying Relevant Cash Flows - Evaluation Techniques, Aspects - Net Present Value (NPV) - Internal Rate of Return (IRR) - Payback Period - Profitability Index (PI) - Project selection under capital rationing - Inflation and Capital Budgeting - Concept and Measurement - Importance and Concept of Cost of Capital - Cost of Debt - Preference Shares - Equity Capital - Retained Earnings - Computation of Overall Cost of Capital."
+    },
+    {
+      "n": 4,
+      "title": "Essentials of Financial Management",
+      "hours": 9,
+      "topics": "Working Capital Management - Nature and Planning, Management of Cash and Marketable Securities - Motives of Holding Cash - Objectives of Cash Management - Factors Determining Cash Balances - Determining Cash Need - Cash Management – Strategies - Techniques/Processes - Marketable Securities - Capital Structure - Cost of Capital & Valuations - Capital Structure Theories - Designing Capital Structure - Probability Aspect - Earnings Before Interest and Tax - Liquidity Aspect -Cash Flow Analysis."
+    },
+    {
+      "n": 5,
+      "title": "AI in Finance",
+      "hours": 8,
+      "topics": "Understanding Artificial Intelligence and Its Capabilities - Applications of Artificial Intelligence in Financial Services - Future Trends in Artificial Intelligence - Selected Scenarios for a Crypto-AI World."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Khan, M. Y., & Jain, P. K., \"Financial Management: Text, Problems and Cases\", McGraw Hill Education India, 8th Edition, 2018",
+    "Arslanian, H., & Fischer, F., \"The future of finance: The impact of FinTech, AI, and crypto on financial services\", Springer, 1st Edition, 2019"
+  ],
+  "references": [
+    "Easton, P. D., Wild, J. J., Halsey, R. F., McAnally, M. L., Fairfield, P. M., & Morse, W. J., \"Financial & Managerial Accounting for MBAs \", Cambridge Business Publishers, 7th Edition, 2025",
+    "Brealey, R. A., Myers, S. C., Allen, F., & Edmans, A., \" Principles of Corporate Finance\", McGraw Hill Education, 14th Edition, 2022"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

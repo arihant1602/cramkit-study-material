@@ -1,0 +1,75 @@
+{
+  "code": "BAITE302",
+  "title": "Foundations of Data Science",
+  "credits": 4,
+  "weekly": {
+    "lecture": 3,
+    "tutorial": 1,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 45,
+    "tutorial": 15
+  },
+  "objectives": [
+    "To provide students with a solid understanding of the core principles, processes, and terminology within the field of data science",
+    "To equip students with the ability to understand different types of data, apply essential data preprocessing techniques",
+    "To understand and recognize the managerial considerations around data science applications, data management & visualization practices"
+  ],
+  "outcomes": [
+    "Illustrate the data science process, its key components, underlying techniques and tools",
+    "Apply exploratory data analysis techniques to clean, transform and summarize datasets for meaningful insights",
+    "Perform text mining and applying natural language processing techniques to analyze and extract insights from textual data",
+    "Apply data visualization techniques and dashboards for effective communication",
+    "Apply programming constructs in Data Science",
+    "Above five"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Introduction to Data Science",
+      "hours": 7,
+      "topics": "Need for Data Science - Data Science Process - Business Intelligence and Data Science - Prerequisites for a Data Scientist - Components of Data Science -Tools and Skills Required - Analytics for Data Science - Examples of Data Analytics - Data Analytics Life Cycle - Sampling Techniques and Probability - Probability Theory - Inferential Statistics - Basic Statistics with SQL - Filtering - Joins and Aggregation - Preparing Data for Analytics Tool - Advanced NoSQL for Data Science - Document Databases - Wide-Column & Graph Databases."
+    },
+    {
+      "n": 2,
+      "title": "Exploratory Data Analysis",
+      "hours": 9,
+      "topics": "Data Cleaning – Handling Missing Data - Cleaning Anomalous Values-Transforming Quantitative Variables - Transforming Categorical Variables-Reshaping a Dataset - Combining Datasets - Central Tendency – Variability – Shape – Resistant Central Tendency and Variability – Data Association – Identifying Outliers - Selecting Variables - Filtering and Ordering Observations - Summarizing and Structuring Data - Merging Tables - Case Studies."
+    },
+    {
+      "n": 3,
+      "title": "Analysis of Text Data",
+      "hours": 9,
+      "topics": "Information Retrieval – Text Analytics - Text Analysis Subtasks - Cleaning and Parsing - Searching and Retrieval - Text Mining - Stemming - Lemmatization - Basic Text Analysis Steps - Implementation – Keyword Clustering – Natural Language Processing (NLP) - Major Components - Stages - Statistical NLP - Document Preprocessing - Parameterization - Applications of NLP."
+    },
+    {
+      "n": 4,
+      "title": "Data Visualization",
+      "hours": 9,
+      "topics": "Importing Data - Visualizing and Filtering data - Performing Calculations using Vectors and functions - Calculating Summary Statistics - Correlation between Variables - Dimensions and Measures, Descriptive Statistics - Basic Charts - Special Chart Types - Dashboard Design and Principles - The Grammar of Graphics – Visualization of Quantitative and Categorical Variables - one variable and multi-variables - Visual Misrepresentation - Data Visualization Guidelines – Case Studies."
+    },
+    {
+      "n": 5,
+      "title": "Data Science Programming",
+      "hours": 9,
+      "topics": "Data Frame Manipulation -Time Series Data - Clustering-Dimensionality Reduction - IDEs for Data Science - Reading and Getting Data - Ordered and Unordered Factors - Handling Arrays and Matrices - Handling Lists - Manipulating Objects - Data Distribution - Calculating Summary Statistics – Accessing Subsets of Data – Performing Calculations by Category – Plotting Data - Case Studies."
+    },
+    {
+      "n": 6,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Sanjeev Wagh, Manisha Bhende, Anuradha Thakare, \"Fundamentals of Data Science\", CRC PRESS, 1st Edition, 2022",
+    "Brennan Davis, Hunter Glanz, \"Data Science for All\", Pearson, 1st Edition, 2024"
+  ],
+  "references": [
+    "James Densmore, \"Data pipelines pocket reference: Moving and processing data for analytics\", O'Reilly Media, 1st Edition, 2021",
+    "Vijay Kotu, Bala Deshpande, \"Data Science: Concepts and Practice\", Morgan Kaufmann, 2nd Edition, 2018"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Seminar, Group Discussion, Presentation"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "code": "BCSE312L",
+  "title": "Programming for IoT Boards",
+  "credits": 2,
+  "weekly": {
+    "lecture": 2,
+    "tutorial": 0,
+    "lab": 0
+  },
+  "totalHours": {
+    "lecture": 30
+  },
+  "objectives": [
+    "To introduce Internet of Things (IoT) environment and its technologies for designing smart systems",
+    "To explore open-source computer hardware/software platform, development and debugging environment, programming constructs and necessary libraries",
+    "To learn embedded programming constructs and real time systems"
+  ],
+  "outcomes": [
+    "Investigate various challenges and explore open source hardware prototyping platforms for designing IoT devices",
+    "Understand basic circuits, sensors and interfacing, data conversion process and shield libraries to interface with the real world",
+    "Program SBC by exploring protocols, data conversion process, API and expansion boards for practical IoT devices using Python",
+    "Learn embedded programming constructs and constraints in real time systems for real world socio-economic problems"
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "IoT Ecosystem",
+      "hours": 3,
+      "topics": "Challenges and Levels of implementation - Enabling Technologies - Overview of Processing Elements and Peripherals"
+    },
+    {
+      "n": 2,
+      "title": "Programming for Prototyping Boards",
+      "hours": 4,
+      "topics": "Environment: Board, IDE, shields – Programming: syntax, variables, types, operators, constructs and functions – Sketch: skeleton, compile and upload, accessing pins – debugging: UART communication protocol and serial library"
+    },
+    {
+      "n": 3,
+      "title": "Interfacing for Prototyping Boards",
+      "hours": 5,
+      "topics": "Circuits: design, wiring, passive components - sensors and actuators: interfacing, read and write - software libraries – shields - interfacing and libraries"
+    },
+    {
+      "n": 4,
+      "title": "Programming for Single Board Computers",
+      "hours": 4,
+      "topics": "Board schematic – setup - configure and use - OS implications: linux - basics, file system and processes - shell CLI – GUI - Programming API's - RPi.GPIO - PWM library to access pins -Tkinter."
+    },
+    {
+      "n": 5,
+      "title": "Interfacing with Single Board Computers",
+      "hours": 5,
+      "topics": "Networking - Internet Connectivity - Standard Internet Protocols – MQTT – CoAP - Networking Socket Interface - Cloud - Public APIs and SDK's for accessing cloud services - Social Network APIs - Interfacing - sensors and actuators - Pi Camera - Servo - APIs for data conversion."
+    },
+    {
+      "n": 6,
+      "title": "Embedded Programming and RTOS",
+      "hours": 4,
+      "topics": "MCU – GPIO – WDT - timers/counters - I/O - A/D - D/A – PWM – Interrupts – Memory - serial communication UART - I2C – SPI - Peripheral Interfacing OS – basics – types – tasks – process - threads (POSIX Threads) - thread preemption - Preemptive Task Scheduling Policies - Priority Inversion - Task communication - Task Synchronization issues - racing and deadlock - binary and counting semaphores (Mutex example) - choosing RTOS"
+    },
+    {
+      "n": 7,
+      "title": "Real World Projects",
+      "hours": 3,
+      "topics": "IoT Integrated Primary Health Care - Face Detection by AI - Cloud IoT Systems for Smart Agriculture - Smart Home Gadgets - Autonomous Car Features – speed and horn intensity control"
+    },
+    {
+      "n": 8,
+      "title": "Contemporary Issues",
+      "hours": 2
+    }
+  ],
+  "textbooks": [
+    "Yamanoor, Sai, and Srihari Yamanoor. Python Programming with Raspberry Pi, 2017, 1st edition, Packt Publishing Ltd,. UK"
+  ],
+  "references": [
+    "Donald Norris, The Internet of Things: Do-It-Yourself Projects with Arduino, Raspberry Pi, and BeagleBone Black, 2015, 1st edition, McGraw Hill Education, India",
+    "Marco Schwartz, Home Automation with Arduino, 3rd edition, Open Home Automation 2014. Schwartz, Marco. Internet of things with arduino cookbook, 2016, 1st edition, Packt Publishing Ltd., UK",
+    "Kooijman, Matthijs. Building Wireless Sensor Networks Using Arduino, 2015, 1st edition, Packt Publishing Ltd., UK"
+  ],
+  "evaluation": [
+    "CAT / Written Assignment / Quiz / FAT"
+  ]
+}

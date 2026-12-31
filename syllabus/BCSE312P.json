@@ -1,0 +1,68 @@
+{
+  "code": "BCSE312P",
+  "title": "Programming for IoT Boards Lab",
+  "credits": 1,
+  "weekly": {
+    "lecture": 0,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lab": 30
+  },
+  "objectives": [
+    "To introduce Internet of Things (IoT) environment and its technologies for designing smart systems",
+    "To explore open-source computer hardware/software platform, development and debugging environment, programming constructs and necessary libraries",
+    "To learn embedded programming constructs and real time systems"
+  ],
+  "outcomes": [
+    "Use open-source hardware prototyping platform and peripherals for building digital devices and interactive objects that can sense and control the physical world.",
+    "Program SBC for practical IoT devices using Python and explore protocols, data conversion process, API’s and expansion boards for real world interaction."
+  ],
+  "experiments": [
+    {
+      "text": "Introduction to IoT Development Kit and Development Environment"
+    },
+    {
+      "text": "Internet Controlled LEDs"
+    },
+    {
+      "text": "Temperature Logger"
+    },
+    {
+      "text": "Home Automation"
+    },
+    {
+      "text": "Soil Moisture Sensor"
+    },
+    {
+      "text": "Light Color Control"
+    },
+    {
+      "text": "Home Security System"
+    },
+    {
+      "text": "Parking Sensor"
+    },
+    {
+      "text": "Motor Control"
+    },
+    {
+      "text": "Water Level Control"
+    },
+    {
+      "text": "Street Light Control"
+    }
+  ],
+  "textbooks": [
+    "Yamanoor, Sai, and Srihari Yamanoor. Python Programming with Raspberry Pi, 2017,1st edition, Packt Publishing Ltd,UK.",
+    "Donald Norris, The Internet of Things: Do-It-Yourself Projects with Arduino, Raspberry Pi, and BeagleBone Black, 2015,1st edition,McGraw Hill Education, USA."
+  ],
+  "references": [
+    "Schwartz, Marco. Home Automation with Arduino: Automate your Home using Open- Source Hardware. 2013, 1st Edition, CreateSpace Independent Publishing, USA.",
+    "Kooijman, Matthijs. Building Wireless Sensor Networks Using Arduino, 2015, 1st edition, Packt Publishing Ltd, UK."
+  ],
+  "evaluation": [
+    "CAT / Mid-Term Lab/ FAT"
+  ]
+}

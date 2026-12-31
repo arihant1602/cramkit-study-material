@@ -1,0 +1,90 @@
+{
+  "code": "BAGER101",
+  "title": "German Level I",
+  "credits": 2,
+  "weekly": {
+    "lecture": 1,
+    "tutorial": 0,
+    "lab": 2
+  },
+  "totalHours": {
+    "lecture": 15,
+    "lab": 30
+  },
+  "objectives": [
+    "Demonstrate proficiency in reading, writing, listening and speaking in basic German",
+    "Communicate in German in everyday situations",
+    "Adapt in German speaking countries or to work with German speaking people"
+  ],
+  "outcomes": [
+    "Introduce oneself and setup a basic dialogue in the target language.",
+    "Communicate using the basic grammar and vocabulary levels in the target language",
+    "Demonstrate comprehension of the spoken/written language in translating simple sentences."
+  ],
+  "modules": [
+    {
+      "n": 1,
+      "title": "Die erste Begegnung",
+      "hours": 3,
+      "topics": "Grüßen und Verbschieden; sich und andere vorstellen; Namen, Telefonnummer und E-Mail- Adresse buchstabieren; Zahlen bis 100 ; über Länder, Sprachen und Nationalitäten sprechen. Wortschatz: Begrüßungen, Verabschieden, das Deutsche Alphabet, Zahlen, Länder und Sprachen Grammatik: ,,W” Fragen, Aussagesätze, Personal Pronomen im Singular und Verb konjugation (sein/kommen/wohnen/lernen/studieren/sprechen/buchstabiere\nn), Bestimmter Artikel"
+    },
+    {
+      "n": 2,
+      "title": "Hobbys und Berufe",
+      "hours": 3,
+      "topics": "Über Hobbys und Freizeitaktivitäten sprechen; Wochentage und Monate nennen; die Uhrzeit nennen; über Arbeit, Berufe und Arbeitszeiten sprechen;\nWortschatz: Hobbys und Berufe, Uhrzeiten\nGrammatik: Regel-und-unregelmäßigen verbkonjugationen, Bestimmter und Unbestimmter Artikeln, Ja/Nein Fragen, Negation (nicht vs kein), Wortfolge und Satzbau"
+    },
+    {
+      "n": 3,
+      "title": "Alltag und Familie",
+      "hours": 3,
+      "topics": "Über Alltagsroutine sprechen; über Familie sprechen; sich verabreden; einen Termin telefonisch vereinbaren;\nWortschatz: Familie, Tageablauf\nGrammatik: Possessive pronomen, Zeitangaben (am, um, im), Modal verben, Nominativ und Akkusativ (Artikeln und Personal Pronomen)"
+    },
+    {
+      "n": 4,
+      "title": "Essen und Trinken",
+      "hours": 3,
+      "topics": "Über Essen sprechen; Gespräche beim Essen führen; Gespräche beim Einkauf führen; über Vorlieben beim Essen sprechen;\nWortschatz: Lebensmittel, Getränke, Mahlzeiten\nGrammatik: verben - möchten/mögen, Akkusativ, verben mit Akkusativ, Akkusativpräpositionen"
+    },
+    {
+      "n": 5,
+      "title": "Zusammen mit Freunden",
+      "hours": 3,
+      "topics": "Etwas gemeinsam Planen; über Geburtstage sprechen; eine Einladung verstehen und schreiben; eine Speisekarte verstehen; im Restaurant bestellen und bezahlen; sich im Kaufhaus orientieren Wortschatz: Freizeitaktivitäten, Essen, Getränke, Eigenschaften, Verantstaltungen Grammatik: trennbare Verben, Personalpronomen im Akkusativ, Präteritum von haben und sein"
+    }
+  ],
+  "experiments": [
+    {
+      "text": "Audio-Video Clips for Alphabet, Landkarte and Begrüßungen",
+      "hours": 3
+    },
+    {
+      "text": "Hörverstehen –Audio-Videos:Hobbys und Berufe",
+      "hours": 3
+    },
+    {
+      "text": "Sprechen- Alltag und Familie",
+      "hours": 3
+    },
+    {
+      "text": "Gespräche führen- Essen und Trinken",
+      "hours": 3
+    },
+    {
+      "text": "Leseverstehen-Einladungschreiben",
+      "hours": 3
+    }
+  ],
+  "textbooks": [
+    "Stefanie Dengler, Paul Rusch, Helen Schmitz, Tanja Sieber, Ernst Klett Sprachen GmbH, \"Netzwerk neu A1.1, \", Stuttgart, 1st Edition, 2019",
+    "Stefanie Dengler, Paul Rusch, Helen Schmitz, Tanja Sieber, Ernst Klett Sprachen GmbH, , \"Netzwerk A1\", Stuttgart, 1st Edition, 2017"
+  ],
+  "references": [
+    "HartmutAufderstrasse,JuttaMüller, , \"Lagune\", Thomas Storz, 1st Edition, 2012",
+    "Heinz Griesbach, Dora Schulz, \"Deutsche Sprachlehre für Ausländer\", Stuttgart, 1st Edition, 2013",
+    "Hermann Funk, Christina Kuhn, CorneslenVerlag, \"Studio d A1\", Berlin, 1st Edition, 2010"
+  ],
+  "evaluation": [
+    "Continuous Assessment Test, Digital Assignment, Quiz, Final Assessment Test, Lab Continuous Assessment, Lab Final Assessment"
+  ]
+}
